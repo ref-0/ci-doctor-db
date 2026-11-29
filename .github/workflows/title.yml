@@ -1,0 +1,43 @@
+# Checks a pull request's title against .agents/repo/commits.md, since main takes it as the merge's subject. It runs
+# `ref0-workspace commit-message --title`, from the root lockfile's @ref0/workspace, with the root package.json's
+# scopes. The title is read from the API when the job runs, not from the event, so a rerun checks a renamed title.
+name: Title
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: title-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  title:
+    name: The title follows commits.md
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      # The root's tools alone, as its lockfile pins them, and no install scripts: the hooks aren't wanted here.
+      - name: Install
+        run: |
+          npm install --global --no-audit --no-fund "$(jq -r .packageManager package.json)"
+          pnpm install --frozen-lockfile --ignore-scripts
+      - name: Check the title
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          title="$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR" --jq .title)"
+          pnpm exec ref0-workspace commit-message --title "$title"
