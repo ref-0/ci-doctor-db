@@ -152,6 +152,9 @@ export function reportRow(dir: string, file: string, text: string, misfits: Misf
     passed_on_rerun_rate: num(r.wait?.passedOnRerunRate),
     main_red_rate: num(r.main?.redRate),
     job_minutes_per_merged_pr: num(r.efficiency?.jobMinutesPerMergedPr),
+    usd_per_merged_pr: num(r.efficiency?.usdPerMergedPr),
+    priced_share: num(r.efficiency?.pricedShare),
+    prices_date: str(r.efficiency?.prices?.date),
     runs_per_merged_pr: num(r.profile?.runsPerMergedPr),
     setup_share: num(r.jobs?.setupShare),
     queue_p90_sec: num(r.jobs?.queueP90Sec),
@@ -168,6 +171,7 @@ export function reportRow(dir: string, file: string, text: string, misfits: Misf
     ...practices,
 
     stack: JSON.stringify(stack),
+    runners: JSON.stringify(Array.isArray(r.efficiency?.runners) ? r.efficiency.runners : []),
   };
 }
 

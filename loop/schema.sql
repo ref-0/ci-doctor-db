@@ -50,6 +50,9 @@ CREATE TABLE IF NOT EXISTS reports (
   passed_on_rerun_rate REAL,
   main_red_rate  REAL,
   job_minutes_per_merged_pr REAL,
+  usd_per_merged_pr REAL,                    -- a merged PR's CI at list prices, US dollars; NULL before the scorer priced it, or with no priced runner
+  priced_share   REAL,                       -- share of job minutes on a runner with a list price
+  prices_date    TEXT,                       -- YYYY-MM-DD the list prices were read
   runs_per_merged_pr REAL,
   setup_share    REAL,
   queue_p90_sec  REAL,
@@ -85,7 +88,11 @@ CREATE TABLE IF NOT EXISTS reports (
   -- The stack, as JSON: the published scorer's report.stack, with languages, packages, workspace, testRunners,
   -- lintFormat, libraries, runners, agentFiles and unknown. A research report has only the first four it shares:
   -- {"languages":[[name,pct]],"packages":{npm,cargo,go,python},"runners":[[provider,jobs]],"agentFiles":[...]}
-  stack          TEXT NOT NULL DEFAULT '{}'
+  stack          TEXT NOT NULL DEFAULT '{}',
+
+  -- The providers whose runners the PR jobs ran on, as JSON: the scorer's efficiency.runners, largest share of job
+  -- minutes first: [{name,label,jobs,minutesShare,usdShare,pricedShare,queueP50Sec,queueP90Sec,setupMinPerJob}]
+  runners        TEXT NOT NULL DEFAULT '[]'
 );
 
 CREATE INDEX IF NOT EXISTS reports_repo_order ON reports (repo, date DESC, seq DESC);

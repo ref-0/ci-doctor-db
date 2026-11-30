@@ -113,6 +113,21 @@ test("a published scorer's report keeps its own stack, with no misfits", () => {
   assert.deepEqual(JSON.parse(String(row?.stack)), stack);
 });
 
+test("a report's cost and runners are columns, and an older report has neither", () => {
+  const report = { repo: 'pip/garden', date: '2026-11-30', score: 70, grade: 'C+', practices: {}, stack: {}, read: { calls: 40, fromCache: 0 } };
+  const runners = [{ name: 'Blacksmith', label: 'blacksmith-4vcpu-ubuntu-2404', jobs: 12, minutesShare: 1, usdShare: 1, pricedShare: 1, queueP50Sec: 6, queueP90Sec: 8, setupMinPerJob: 0.5 }];
+  const efficiency = { usdPerMergedPr: 1.88, pricedShare: 1, prices: { date: '2026-11-30', providers: ['GitHub', 'Blacksmith'] }, runners };
+  const misfits: Misfit[] = [];
+
+  const priced = reportRow('pip__garden', '2026-11-30.json', JSON.stringify({ ...report, efficiency }), misfits);
+  const older = reportRow('pip__garden', '2026-11-30.json', JSON.stringify(report), misfits);
+
+  assert.deepEqual(misfits, []);
+  assert.deepEqual([priced?.usd_per_merged_pr, priced?.priced_share, priced?.prices_date], [1.88, 1, '2026-11-30']);
+  assert.deepEqual(JSON.parse(String(priced?.runners)), runners);
+  assert.deepEqual([older?.usd_per_merged_pr, older?.priced_share, older?.prices_date, older?.runners], [null, null, null, '[]']);
+});
+
 test('a submitted report keeps who sent it, and a measured one has nobody; neither has misfits', () => {
   const report = { repo: 'pip/garden', date: '2026-11-23', scorerVersion: '0.4.0', score: 70, grade: 'C+', practices: {}, stack: {}, evidence: {}, jobGraph: {}, graphs: {}, read: { calls: 40, fromCache: 0 } };
   const misfits: Misfit[] = [];
