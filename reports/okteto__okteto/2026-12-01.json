@@ -1,0 +1,866 @@
+{
+ "repo": "okteto/okteto",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "unscored": "Pull requests here wait on CircleCI, outside GitHub Actions: on 3 of 3 sampled pushes it was still running when the Actions checks finished, until at least 11 minutes after the push against 0.5 minutes at the median. The score reads only GitHub Actions.",
+ "profile": {
+  "ageYears": 8.3,
+  "stars": 3559,
+  "forks": 325,
+  "languages": [
+   [
+    "Go",
+    99
+   ],
+   [
+    "Shell",
+    1
+   ],
+   [
+    "Dockerfile",
+    0
+   ],
+   [
+    "Makefile",
+    0
+   ]
+  ],
+  "linesOfCode": 163885,
+  "files": 950,
+  "sourceFiles": 769,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 72713,
+   "tests": 77917,
+   "integration": 13254,
+   "support": 0
+  },
+  "testShare": 0.5563167948868148,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 2,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 13.8,
+  "commitsPerWeekYear": 6.9,
+  "pace": 1.9,
+  "activeAuthors28d": 9,
+  "prsOpenedPerWeek": 18.9,
+  "prsMergedPerWeek": 18.9,
+  "botShareOfMergedPrs": 20,
+  "openToMergeHours": {
+   "p50": 92.3,
+   "p90": 220.2,
+   "n": 16
+  },
+  "prRunsPerDay": 33.2,
+  "runsPerMergedPr": 12.3
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 183,
+  "runsInPeriod": 183,
+  "truncated": false,
+  "mainDays": 0
+ },
+ "size": "small",
+ "headsPerWeek": 31,
+ "score": null,
+ "grade": null,
+ "band": null,
+ "parts": {},
+ "detail": {
+  "speed": {
+   "wait": 100,
+   "forSize": 100,
+   "tail": 100
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": null
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 64,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 4.9,
+  "prBilledMinutesPerDay": 8.6,
+  "jobMinutesPerMergedPr": 1.8,
+  "prVcpuMinutesPerDay": 19.6,
+  "vcpuMinutesPerMergedPr": 7.3,
+  "expectedVcpuMinutesPerMergedPr": 729.8,
+  "sizedShare": 1,
+  "usdPerMergedPr": 0.02,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.43,
+  "cancelledShare": 0,
+  "failedShare": 0.06,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "pre-commit",
+    "job": "Run pre-commit",
+    "step": "Run pre-commit",
+    "runs": 3,
+    "p50Sec": 49,
+    "p90Sec": 49
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 3,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 3,
+    "setupMinPerJob": 0.27
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 182.4,
+  "expectedWait": 11.5,
+  "workflowsOnPrs": 1
+ },
+ "evidence": {
+  "confidence": null,
+  "reasons": [],
+  "measured": 0.92,
+  "missing": [
+   "reliability.mainRed"
+  ],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [
+    {
+     "ci": "CircleCI",
+     "path": ".circleci/config.yml"
+    }
+   ],
+   "pushes": [
+    {
+     "sha": "b603d4c218d49ab9e94f431d75dad6f998795984",
+     "actionsMin": 0.5,
+     "ci": [
+      {
+       "name": "CircleCI",
+       "minutes": 11.1
+      }
+     ]
+    },
+    {
+     "sha": "7888011bf7906de40af1c08bf9bf27d5c2794bc5",
+     "actionsMin": 1.3,
+     "ci": [
+      {
+       "name": "CircleCI",
+       "minutes": 10.4
+      }
+     ]
+    },
+    {
+     "sha": "3693a80eed87b50600662da04c2f6d2bcc58f201",
+     "actionsMin": 0.4,
+     "ci": [
+      {
+       "name": "CircleCI",
+       "minutes": 12.5
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "wait": {
+  "heads": 33,
+  "ranHeads": 31,
+  "timed": 25,
+  "p50": 1.0666666666666667,
+  "p75": 1.2833333333333334,
+  "p90": 1.3833333333333333,
+  "redRate": 0.03225806451612903,
+  "rerunRate": 0.03225806451612903,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0,
+  "botHeads": 5,
+  "lightHeads": 0,
+  "neverRan": 1,
+  "botPushes": 7,
+  "bots": [
+   [
+    "github-actions[bot]",
+    3
+   ],
+   [
+    "dependabot[bot]",
+    2
+   ],
+   [
+    "devin-ai-integration[bot]",
+    2
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "pre-commit",
+    25
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/pre-commit.yml",
+  "redBy": [
+   [
+    "pre-commit",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Run CircleCI from label",
+   "Pull Request Labels",
+   "Backport"
+  ],
+  "heavyWorkflows": [
+   "pre-commit"
+  ],
+  "allPushesP50": 1.0666666666666667
+ },
+ "main": {
+  "heads": 0,
+  "p50": null,
+  "p90": null,
+  "redRate": null,
+  "redBy": []
+ },
+ "botRunShare": 0.15853658536585366,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 1,
+  "spanMin": 1.1333333333333333,
+  "jobMinutes": 1.1166666666666667,
+  "billedMinutes": 2,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 1,
+  "queueP90Sec": 3,
+  "setupShare": 0.234375,
+  "setupMinPerJob": 0.25,
+  "critical": {
+   "name": "Run pre-commit",
+   "minutes": 1.1166666666666667,
+   "shareOfSpan": 0.961038961038961
+  },
+  "longest": {
+   "name": "Run pre-commit",
+   "minutes": 1.1166666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/pre-commit.yml"
+  ],
+  "jobs": 1,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Run pre-commit",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "Run pre-commit",
+    "minutes": 1.1,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 1.1,
+    "setupMin": 0.3
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 1.1,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 0,
+  "workMinP50": 1.1,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46613195856,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.5,
+    "path": [
+     "Run pre-commit"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Run pre-commit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46503436535,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 1.2,
+    "path": [
+     "Run pre-commit"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Run pre-commit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46498557461,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 1.3,
+    "path": [
+     "Run pre-commit"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Run pre-commit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46492642219,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.4,
+    "path": [
+     "Run pre-commit"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Run pre-commit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46491917701,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 1.1,
+    "path": [
+     "Run pre-commit"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Run pre-commit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46450298650,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 1.3,
+    "path": [
+     "Run pre-commit"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Run pre-commit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 7,
+  "cancelInProgress": true,
+  "pathFilters": false,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": null,
+  "depBotsBatched": true,
+  "agentsMd": [],
+  "agentRules": true,
+  "preCommit": true,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/pre-commit.yml",
+   "scheduled": ".github/workflows/renovate.yml",
+   "depCache": ".github/workflows/pre-commit.yml",
+   "stableCacheKeys": ".github/workflows/pre-commit.yml",
+   "depBotsBatched": ".github/renovate.json",
+   "agentRules": ".claude/agents/committer.md",
+   "preCommit": ".pre-commit-config.yaml"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "Go",
+    99
+   ],
+   [
+    "Shell",
+    1
+   ],
+   [
+    "Dockerfile",
+    0
+   ],
+   [
+    "Makefile",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Go modules"
+   ],
+   "tools": [
+    "Make"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 2,
+   "python": 0
+  },
+  "testRunners": [
+   "go test"
+  ],
+  "lintFormat": [
+   "Prettier",
+   "golangci-lint"
+  ],
+  "libraries": [
+   {
+    "name": "github.com/gliderlabs/ssh",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "github.com/google/uuid",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "github.com/shirou/gopsutil",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "github.com/sirupsen/logrus",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "golang.org/x/crypto",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "al.essio.dev/pkg/shellescape",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/a8m/envsubst",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/agext/levenshtein",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/bluekeyes/go-gitdiff",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/briandowns/spinner",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/chainguard-dev/git-urls",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/cheggaaa/pb/v3",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/chzyer/readline",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/compose-spec/godotenv",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/creack/pty",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/denisbrodbeck/machineid",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/docker/cli",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/docker/docker-credential-helpers",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/dukex/mixpanel",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/fatih/color",
+    "ecosystem": "go",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ],
+  "agentFiles": [
+   "CLAUDE.md",
+   ".claude/skills",
+   ".claude/agents"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "github.com/okteto/okteto",
+     "path": "go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/okteto/tools",
+     "path": "tools/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    }
+   ],
+   "count": 2,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 2,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "github.com/okteto/okteto",
+     "dir": "",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/okteto/tools",
+     "dir": "tools",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "github.com/okteto/okteto"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 950
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Run pre-commit",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "Run pre-commit"
+   ],
+   "pathMinP50": 1.1,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Go it applies the principles, without a Go-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 30,
+ "read": {
+  "calls": 30,
+  "fromCache": 0
+ }
+}

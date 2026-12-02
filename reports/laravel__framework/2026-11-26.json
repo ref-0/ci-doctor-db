@@ -3434,6 +3434,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -3443,6 +3445,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [],
   "agentRules": false,
@@ -3452,6 +3455,7 @@
    "pathFilters": ".github/workflows/update-assets.yml",
    "scheduled": ".github/workflows/databases-nightly.yml",
    "depCache": ".github/workflows/split.yml",
+   "stableCacheKeys": ".github/workflows/split.yml",
    "frozenInstall": ".github/workflows/update-assets.yml",
    "timeouts": ".github/workflows/databases-nightly.yml",
    "depBotsBatched": ".github/dependabot.yml"
@@ -4044,7 +4048,9 @@
  "fixes": [
   {
    "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -4061,5 +4067,6 @@
  "read": {
   "calls": 86,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

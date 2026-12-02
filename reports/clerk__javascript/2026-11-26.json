@@ -4572,6 +4572,8 @@
   "depCache": true,
   "remoteCache": true,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -4581,6 +4583,7 @@
   "eslint": true,
   "testRunner": "vitest",
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -4604,6 +4607,7 @@
    "depCache": ".github/workflows/electron-passkeys.yml",
    "remoteCache": ".github/workflows/api-changes.yml",
    "compilerCache": ".github/workflows/electron-passkeys.yml",
+   "stableCacheKeys": ".github/workflows/expo-native-build.yml",
    "frozenInstall": ".github/workflows/api-changes.yml",
    "timeouts": ".github/workflows/actionlint.yml",
    "fastLint": "oxlint.config.mjs",
@@ -19757,31 +19761,45 @@
  "fixes": [
   {
    "text": "4% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Setup on the critical path: 1.0 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "A blocker most jobs wait on: \"Build Packages\" holds up 35 of 39 jobs, 45.5 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Split @clerk/react#.: it re-exports 66 modules to at least 3 packages, so an edit to any of them reaches all of those packages' checks; give each area its own entry, listed by name, not `export *`",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "3 cached tasks declare no inputs, such as @clerk/clerk-js#bundlewatch: declare each one's inputs, so an edit it doesn't read keeps its cache",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "@clerk/javascript#test:integration:ap-flows's inputs cover 5029 of 6722 files: narrow them to what it reads",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A chain of 9 tasks runs one after another on a cache miss: cut the `dependsOn` edges a task doesn't need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -19790,5 +19808,5 @@
   "calls": 94,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

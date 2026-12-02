@@ -16950,16 +16950,18 @@
   ]
  },
  "practices": {
-  "workflows": 23,
+  "workflows": 24,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
-  "draftSkip": false,
+  "draftSkip": true,
   "mergeQueue": false,
   "scheduled": true,
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
   "frozenInstall": false,
   "shardsConfigured": false,
   "timeouts": true,
@@ -16969,6 +16971,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -16981,6 +16984,7 @@
    "cancelInProgress": ".github/workflows/ci.yml",
    "pathFilters": ".github/workflows/test.yml",
    "affected": ".github/workflows/test.yml",
+   "draftSkip": ".github/workflows/pr-classifiers.yml",
    "scheduled": ".github/workflows/update-tox.yml",
    "depCache": ".github/workflows/test-integrations-agents.yml",
    "timeouts": ".github/workflows/ci.yml",
@@ -20091,7 +20095,9 @@
  "fixes": [
   {
    "text": "6% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -20104,5 +20110,6 @@
  "read": {
   "calls": 104,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

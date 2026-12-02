@@ -1,0 +1,6570 @@
+{
+ "repo": "windmill-labs/windmill",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 4.6,
+  "stars": 18790,
+  "forks": 1180,
+  "languages": [
+   [
+    "Rust",
+    34
+   ],
+   [
+    "TypeScript",
+    24
+   ],
+   [
+    "Svelte",
+    22
+   ],
+   [
+    "HTML",
+    17
+   ]
+  ],
+  "linesOfCode": 1846706,
+  "files": 11840,
+  "sourceFiles": 5002,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 1511285,
+   "tests": 314661,
+   "integration": 10347,
+   "support": 10413
+  },
+  "testShare": 0.18163184345630812,
+  "packages": {
+   "npm": 11,
+   "cargo": 82,
+   "go": 1,
+   "python": 1
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 93.8,
+  "pace": 1.4,
+  "activeAuthors28d": "≥18",
+  "prsOpenedPerWeek": 161.1,
+  "prsMergedPerWeek": 136,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 2.4,
+   "p90": 47.7,
+   "n": 100
+  },
+  "prRunsPerDay": 642.6,
+  "runsPerMergedPr": 33.1
+ },
+ "window": {
+  "days": 1.9,
+  "runs": 991,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 2.7
+ },
+ "size": "large",
+ "headsPerWeek": 633,
+ "score": 59,
+ "grade": "D+",
+ "band": "ok",
+ "parts": {
+  "speed": 55,
+  "reliability": 63,
+  "efficiency": 63
+ },
+ "detail": {
+  "speed": {
+   "wait": 46,
+   "forSize": 67,
+   "tail": 62
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 12
+  },
+  "efficiency": {
+   "minutesPerPr": 76,
+   "runsPerPr": 24,
+   "setup": 39,
+   "queue": 86,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 1981,
+  "prBilledMinutesPerDay": 2212.1,
+  "jobMinutesPerMergedPr": 102,
+  "prVcpuMinutesPerDay": 26018.8,
+  "vcpuMinutesPerMergedPr": 1339.6,
+  "expectedVcpuMinutesPerMergedPr": 1622.9,
+  "sizedShare": 0.95,
+  "usdPerMergedPr": 1.59,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.08,
+  "cancelledShare": 0.01,
+  "failedShare": 0.1,
+  "osMatrix": {
+   "minutesShare": 0.11,
+   "jobs": [
+    "test-*"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Build windmill:main",
+    "job": "build_ee",
+    "step": "Build and push publicly ee",
+    "runs": 3,
+    "p50Sec": 1170,
+    "p90Sec": 1435
+   },
+   {
+    "workflow": "Build windmill:main",
+    "job": "build",
+    "step": "Build and push publicly",
+    "runs": 3,
+    "p50Sec": 958,
+    "p90Sec": 1027
+   },
+   {
+    "workflow": "Backend only integration tests",
+    "job": "cargo_test",
+    "step": "cargo test (run)",
+    "runs": 3,
+    "p50Sec": 542,
+    "p90Sec": 560
+   },
+   {
+    "workflow": "Backend only integration tests",
+    "job": "cargo_test",
+    "step": "cargo test (build)",
+    "runs": 3,
+    "p50Sec": 510,
+    "p90Sec": 511
+   },
+   {
+    "workflow": "CLI Tests",
+    "job": "test-*",
+    "step": "Run CLI tests",
+    "runs": 6,
+    "p50Sec": 436,
+    "p90Sec": 530
+   },
+   {
+    "workflow": "Build windmill:main",
+    "job": "run_integration_test",
+    "step": "Prepare test run",
+    "runs": 3,
+    "p50Sec": 131,
+    "p90Sec": 151
+   },
+   {
+    "workflow": "AI Agent Integration Tests",
+    "job": "ai_agent_e#e",
+    "step": "Run AI agent integration tests",
+    "runs": 3,
+    "p50Sec": 120,
+    "p90Sec": 334
+   },
+   {
+    "workflow": "AI Evals (global mode)",
+    "job": "ai_evals_global",
+    "step": "Run global AI evals",
+    "runs": 3,
+    "p50Sec": 112,
+    "p90Sec": 127
+   }
+  ],
+  "runners": [
+   {
+    "name": "Ubicloud",
+    "label": "ubicloud-standard-16",
+    "jobs": 27,
+    "minutesShare": 0.74,
+    "usdShare": 0.44,
+    "pricedShare": 1,
+    "queueP50Sec": 16,
+    "queueP90Sec": 33,
+    "setupMinPerJob": 0.53
+   },
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 21,
+    "minutesShare": 0.15,
+    "usdShare": 0.08,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 3,
+    "setupMinPerJob": 0.3
+   },
+   {
+    "name": "Blacksmith",
+    "label": "blacksmith-16vcpu-windows-2025",
+    "jobs": 3,
+    "minutesShare": 0.11,
+    "usdShare": 0.48,
+    "pricedShare": 1,
+    "queueP50Sec": 20,
+    "queueP90Sec": 22,
+    "setupMinPerJob": 1.29
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 405.7,
+  "expectedWait": 23,
+  "workflowsOnPrs": 12
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 168,
+  "ranHeads": 148,
+  "timed": 101,
+  "p50": 19.7,
+  "p75": 20.316666666666666,
+  "p90": 21.166666666666668,
+  "redRate": 0.17567567567567569,
+  "rerunRate": 0.006756756756756757,
+  "passedOnRerunRate": 0.006756756756756757,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.060810810810810814,
+  "botHeads": 19,
+  "lightHeads": 18,
+  "neverRan": 0,
+  "botPushes": 27,
+  "bots": [
+   [
+    "dependabot[bot]",
+    14
+   ],
+   [
+    "windmill-internal-app[bot]",
+    13
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "Backend only integration tests",
+    95
+   ],
+   [
+    "CLI Tests",
+    3
+   ],
+   [
+    "Build windmill:main",
+    2
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/backend-test.yml",
+  "redBy": [
+   [
+    "Backend only integration tests",
+    17
+   ],
+   [
+    "Pi Auto Review",
+    11
+   ],
+   [
+    "Create discord thread when a PR is opened, react with green checkmark when PR is merged",
+    5
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Codex Auto Review",
+   "Claude Auto Review",
+   "Verify actions lockfile",
+   "CLA Assistant"
+  ],
+  "heavyWorkflows": [
+   "Backend only integration tests",
+   "CLI Tests"
+  ],
+  "allPushesP50": 19.566666666666666
+ },
+ "main": {
+  "heads": 42,
+  "p50": 24.8,
+  "p90": 46.95,
+  "redRate": 0.35714285714285715,
+  "redBy": [
+   [
+    "Build windmill:main",
+    8
+   ],
+   [
+    "Backend only integration tests",
+    6
+   ],
+   [
+    "CLI Tests",
+    3
+   ]
+  ]
+ },
+ "botRunShare": 0.1539491298527443,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 1,
+  "spanMin": 20.233333333333334,
+  "jobMinutes": 20,
+  "billedMinutes": 20,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 15,
+  "queueP90Sec": 16,
+  "setupShare": 0.08681408681408681,
+  "setupMinPerJob": 1.7666666666666666,
+  "critical": {
+   "name": "cargo_test",
+   "minutes": 20,
+   "shareOfSpan": 0.9874055415617129
+  },
+  "longest": {
+   "name": "cargo_test",
+   "minutes": 20
+  },
+  "providers": [
+   [
+    "Ubicloud",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/backend-test.yml"
+  ],
+  "jobs": 1,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "cargo_test",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "cargo_test",
+    "minutes": 20.2,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.3,
+    "workMin": 20,
+    "setupMin": 1.8
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 20.2,
+  "blockedMinP50": 0,
+  "queueMinP50": 0.3,
+  "hiddenMinP50": 0,
+  "workMinP50": 20,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46641873338,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 20.2,
+    "path": [
+     "cargo_test"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "cargo_test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 20.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 20,
+      "setupMin": 1.9,
+      "runner": "ubicloud-standard-16",
+      "vcpus": 16
+     }
+    ]
+   },
+   {
+    "id": 46641562224,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 19.9,
+    "path": [
+     "cargo_test"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "cargo_test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 19.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 19.6,
+      "setupMin": 1.5,
+      "runner": "ubicloud-standard-16",
+      "vcpus": 16
+     }
+    ]
+   },
+   {
+    "id": 46640987456,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 20.7,
+    "path": [
+     "cargo_test"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "cargo_test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 20.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 20.4,
+      "setupMin": 2.1,
+      "runner": "ubicloud-standard-16",
+      "vcpus": 16
+     }
+    ]
+   },
+   {
+    "id": 46640948040,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 20.7,
+    "path": [
+     "cargo_test"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "cargo_test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 20.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 20.5,
+      "setupMin": 1.8,
+      "runner": "ubicloud-standard-16",
+      "vcpus": 16
+     }
+    ]
+   },
+   {
+    "id": 46640442109,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 20.1,
+    "path": [
+     "cargo_test"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "cargo_test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 20.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 19.9,
+      "setupMin": 2,
+      "runner": "ubicloud-standard-16",
+      "vcpus": 16
+     }
+    ]
+   },
+   {
+    "id": 46638480074,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 20.7,
+    "path": [
+     "cargo_test"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "cargo_test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 20.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 20.4,
+      "setupMin": 1.7,
+      "runner": "ubicloud-standard-16",
+      "vcpus": 16
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 53,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": null,
+  "hints": [
+   {
+    "practice": "compilerCache",
+    "path": ".github/workflows/rust-client-check.yml",
+    "kind": "word"
+   },
+   {
+    "practice": "preCommit",
+    "path": ".githooks/pre-commit",
+    "kind": "config"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/ai-agent-tests.yml",
+   "pathFilters": ".github/workflows/actions-lock.yml",
+   "affected": ".github/workflows/git-sync-test.yml",
+   "draftSkip": ".github/workflows/ai-agent-tests.yml",
+   "mergeQueue": ".github/workflows/frontend-check.yml",
+   "scheduled": ".github/workflows/ai-evals-scheduled.yml",
+   "depCache": ".github/workflows/backend-test-windows.yml",
+   "stableCacheKeys": ".github/workflows/backend-test.yml",
+   "dockerLayerCache": ".github/workflows/build-caddy-l4-image.yml",
+   "frozenInstall": ".github/workflows/ai-evals-scheduled.yml",
+   "timeouts": ".github/workflows/ai-agent-tests.yml",
+   "depBotsBatched": ".github/dependabot.yml",
+   "agentRules": ".agents/skills/UPSTREAM.md"
+  },
+  "unknown": [
+   "compilerCache: .github/workflows/rust-client-check.yml hints at it, in a form the scorer doesn't check (word)",
+   "preCommit: .githooks/pre-commit hints at it, in a form the scorer doesn't check (config)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    34
+   ],
+   [
+    "TypeScript",
+    24
+   ],
+   [
+    "Svelte",
+    22
+   ],
+   [
+    "HTML",
+    17
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "uv",
+    "pip",
+    "Cargo",
+    "Go modules"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 11,
+   "cargo": 82,
+   "go": 1,
+   "python": 1
+  },
+  "testRunners": [
+   "Vitest",
+   "Jest",
+   "Playwright",
+   "node:test",
+   "Bun test",
+   "cargo test",
+   "pytest"
+  ],
+  "lintFormat": [
+   "Oxlint",
+   "Prettier",
+   "Stylelint",
+   "Black",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 76
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 65
+   },
+   {
+    "name": "anyhow",
+    "ecosystem": "cargo",
+    "packages": 57
+   },
+   {
+    "name": "sqlx",
+    "ecosystem": "cargo",
+    "packages": 55
+   },
+   {
+    "name": "tracing",
+    "ecosystem": "cargo",
+    "packages": 52
+   },
+   {
+    "name": "lazy_static",
+    "ecosystem": "cargo",
+    "packages": 45
+   },
+   {
+    "name": "tokio",
+    "ecosystem": "cargo",
+    "packages": 45
+   },
+   {
+    "name": "axum",
+    "ecosystem": "cargo",
+    "packages": 44
+   },
+   {
+    "name": "chrono",
+    "ecosystem": "cargo",
+    "packages": 41
+   },
+   {
+    "name": "uuid",
+    "ecosystem": "cargo",
+    "packages": 32
+   },
+   {
+    "name": "itertools",
+    "ecosystem": "cargo",
+    "packages": 30
+   },
+   {
+    "name": "futures",
+    "ecosystem": "cargo",
+    "packages": 25
+   },
+   {
+    "name": "regex",
+    "ecosystem": "cargo",
+    "packages": 24
+   },
+   {
+    "name": "reqwest",
+    "ecosystem": "cargo",
+    "packages": 22
+   },
+   {
+    "name": "base64",
+    "ecosystem": "cargo",
+    "packages": 21
+   },
+   {
+    "name": "async-trait",
+    "ecosystem": "cargo",
+    "packages": 20
+   },
+   {
+    "name": "http",
+    "ecosystem": "cargo",
+    "packages": 18
+   },
+   {
+    "name": "sha2",
+    "ecosystem": "cargo",
+    "packages": 16
+   },
+   {
+    "name": "hex",
+    "ecosystem": "cargo",
+    "packages": 14
+   },
+   {
+    "name": "quick_cache",
+    "ecosystem": "cargo",
+    "packages": 14
+   }
+  ],
+  "runners": [
+   [
+    "Ubicloud",
+    6
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".claude/skills",
+   ".agents/skills",
+   ".claude/agents",
+   ".mcp.json"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "windmill-ai-evals",
+     "path": "ai_evals/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "windmill",
+     "path": "backend/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-ai",
+      "windmill-api",
+      "windmill-api-agent-workers",
+      "windmill-api-auth",
+      "windmill-api-client",
+      "windmill-api-scripts",
+      "windmill-api-settings",
+      "windmill-api-users",
+      "windmill-audit",
+      "windmill-autoscaling",
+      "windmill-common",
+      "windmill-dep-map",
+      "windmill-git-sync",
+      "windmill-indexer",
+      "windmill-object-store",
+      "windmill-operator",
+      "windmill-parser-ts",
+      "windmill-queue",
+      "windmill-runtime-nativets",
+      "windmill-store",
+      "windmill-test-utils",
+      "windmill-trigger",
+      "windmill-trigger-azure",
+      "windmill-trigger-gcp",
+      "windmill-trigger-kafka",
+      "windmill-trigger-mqtt",
+      "windmill-trigger-nats",
+      "windmill-trigger-postgres",
+      "windmill-trigger-sqs",
+      "windmill-trigger-websocket",
+      "windmill-types",
+      "windmill-worker",
+      "windmill-worker-volumes"
+     ]
+    },
+    {
+     "name": "windmill-parser-bash",
+     "path": "backend/parsers/windmill-parser-bash/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-csharp",
+     "path": "backend/parsers/windmill-parser-csharp/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-go",
+     "path": "backend/parsers/windmill-parser-go/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-graphql",
+     "path": "backend/parsers/windmill-parser-graphql/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-java",
+     "path": "backend/parsers/windmill-parser-java/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-nu",
+     "path": "backend/parsers/windmill-parser-nu/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-php",
+     "path": "backend/parsers/windmill-parser-php/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-py-asset",
+     "path": "backend/parsers/windmill-parser-py-asset/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser",
+      "windmill-parser-sql-asset"
+     ]
+    },
+    {
+     "name": "windmill-parser-py-imports",
+     "path": "backend/parsers/windmill-parser-py-imports/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common",
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-py",
+     "path": "backend/parsers/windmill-parser-py/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-r",
+     "path": "backend/parsers/windmill-parser-r/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-ruby",
+     "path": "backend/parsers/windmill-parser-ruby/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-rust",
+     "path": "backend/parsers/windmill-parser-rust/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-sql-asset",
+     "path": "backend/parsers/windmill-parser-sql-asset/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser",
+      "windmill-types"
+     ]
+    },
+    {
+     "name": "windmill-parser-sql",
+     "path": "backend/parsers/windmill-parser-sql/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-ts-asset",
+     "path": "backend/parsers/windmill-parser-ts-asset/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser",
+      "windmill-parser-sql-asset"
+     ]
+    },
+    {
+     "name": "windmill-parser-ts",
+     "path": "backend/parsers/windmill-parser-ts/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser-wac",
+     "path": "backend/parsers/windmill-parser-wac/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "windmill-parser-wasm",
+     "path": "backend/parsers/windmill-parser-wasm/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser",
+      "windmill-parser-bash",
+      "windmill-parser-csharp",
+      "windmill-parser-go",
+      "windmill-parser-graphql",
+      "windmill-parser-java",
+      "windmill-parser-nu",
+      "windmill-parser-php",
+      "windmill-parser-py",
+      "windmill-parser-py-asset",
+      "windmill-parser-py-imports",
+      "windmill-parser-r",
+      "windmill-parser-ruby",
+      "windmill-parser-rust",
+      "windmill-parser-sql",
+      "windmill-parser-sql-asset",
+      "windmill-parser-ts",
+      "windmill-parser-ts-asset",
+      "windmill-parser-wac",
+      "windmill-parser-yaml"
+     ]
+    },
+    {
+     "name": "windmill-parser-wasm",
+     "path": "backend/parsers/windmill-parser-wasm/pkg/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "windmill-parser-yaml",
+     "path": "backend/parsers/windmill-parser-yaml/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-parser",
+     "path": "backend/parsers/windmill-parser/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "windmill-sql-datatype-parser-wasm",
+     "path": "backend/parsers/windmill-sql-datatype-parser-wasm/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "windmill-ai",
+     "path": "backend/windmill-ai/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common",
+      "windmill-mcp",
+      "windmill-parser",
+      "windmill-types"
+     ]
+    },
+    {
+     "name": "windmill-alerting",
+     "path": "backend/windmill-alerting/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common"
+     ]
+    },
+    {
+     "name": "windmill-api-agent-workers",
+     "path": "backend/windmill-api-agent-workers/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-parser-py-imports",
+      "windmill-queue",
+      "windmill-worker"
+     ]
+    },
+    {
+     "name": "windmill-api-assets",
+     "path": "backend/windmill-api-assets/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-parser-sql-asset"
+     ]
+    },
+    {
+     "name": "windmill-api-auth",
+     "path": "backend/windmill-api-auth/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-audit",
+      "windmill-common",
+      "windmill-mcp"
+     ]
+    },
+    {
+     "name": "windmill-api-client",
+     "path": "backend/windmill-api-client/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "windmill-api-configs",
+     "path": "backend/windmill-api-configs/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-audit",
+      "windmill-autoscaling",
+      "windmill-common",
+      "windmill-worker"
+     ]
+    },
+    {
+     "name": "windmill-api-debug",
+     "path": "backend/windmill-api-debug/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-audit",
+      "windmill-common"
+     ]
+    },
+    {
+     "name": "windmill-api-embeddings",
+     "path": "backend/windmill-api-embeddings/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common",
+      "windmill-store"
+     ]
+    },
+    {
+     "name": "windmill-api-flow-conversations",
+     "path": "backend/windmill-api-flow-conversations/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common"
+     ]
+    },
+    {
+     "name": "windmill-api-flows",
+     "path": "backend/windmill-api-flows/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-dep-map",
+      "windmill-git-sync",
+      "windmill-native-triggers",
+      "windmill-queue"
+     ]
+    },
+    {
+     "name": "windmill-api-groups",
+     "path": "backend/windmill-api-groups/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-api-workspaces",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-git-sync"
+     ]
+    },
+    {
+     "name": "windmill-api-inputs",
+     "path": "backend/windmill-api-inputs/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common"
+     ]
+    },
+    {
+     "name": "windmill-api-jobs",
+     "path": "backend/windmill-api-jobs/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-api-sse",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-queue"
+     ]
+    },
+    {
+     "name": "windmill-api-npm-proxy",
+     "path": "backend/windmill-api-npm-proxy/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-object-store"
+     ]
+    },
+    {
+     "name": "windmill-api-openapi",
+     "path": "backend/windmill-api-openapi/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-store",
+      "windmill-trigger-http"
+     ]
+    },
+    {
+     "name": "windmill-api-schedule",
+     "path": "backend/windmill-api-schedule/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-api-settings",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-queue"
+     ]
+    },
+    {
+     "name": "windmill-api-scripts",
+     "path": "backend/windmill-api-scripts/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-dep-map",
+      "windmill-git-sync",
+      "windmill-native-triggers",
+      "windmill-object-store",
+      "windmill-parser",
+      "windmill-parser-bash",
+      "windmill-parser-go",
+      "windmill-parser-graphql",
+      "windmill-parser-py",
+      "windmill-parser-py-asset",
+      "windmill-parser-sql",
+      "windmill-parser-sql-asset",
+      "windmill-parser-ts",
+      "windmill-parser-ts-asset",
+      "windmill-parser-yaml",
+      "windmill-queue"
+     ]
+    },
+    {
+     "name": "windmill-api-settings",
+     "path": "backend/windmill-api-settings/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-ai",
+      "windmill-alerting",
+      "windmill-api-auth",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-oauth",
+      "windmill-object-store"
+     ]
+    },
+    {
+     "name": "windmill-api-sse",
+     "path": "backend/windmill-api-sse/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common"
+     ]
+    },
+    {
+     "name": "windmill-api-users",
+     "path": "backend/windmill-api-users/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-git-sync"
+     ]
+    },
+    {
+     "name": "windmill-api-workers",
+     "path": "backend/windmill-api-workers/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-queue"
+     ]
+    },
+    {
+     "name": "windmill-api-workspaces",
+     "path": "backend/windmill-api-workspaces/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-api-jobs",
+      "windmill-api-users",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-dep-map",
+      "windmill-git-sync",
+      "windmill-object-store",
+      "windmill-queue",
+      "windmill-store",
+      "windmill-types"
+     ]
+    },
+    {
+     "name": "windmill-api",
+     "path": "backend/windmill-api/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-ai",
+      "windmill-alerting",
+      "windmill-api-agent-workers",
+      "windmill-api-assets",
+      "windmill-api-auth",
+      "windmill-api-configs",
+      "windmill-api-debug",
+      "windmill-api-embeddings",
+      "windmill-api-flow-conversations",
+      "windmill-api-flows",
+      "windmill-api-groups",
+      "windmill-api-inputs",
+      "windmill-api-jobs",
+      "windmill-api-npm-proxy",
+      "windmill-api-openapi",
+      "windmill-api-schedule",
+      "windmill-api-scripts",
+      "windmill-api-settings",
+      "windmill-api-sse",
+      "windmill-api-users",
+      "windmill-api-workers",
+      "windmill-api-workspaces",
+      "windmill-audit",
+      "windmill-autoscaling",
+      "windmill-common",
+      "windmill-dep-map",
+      "windmill-git-sync",
+      "windmill-indexer",
+      "windmill-jseval",
+      "windmill-mcp",
+      "windmill-native-triggers",
+      "windmill-oauth",
+      "windmill-object-store",
+      "windmill-parser",
+      "windmill-parser-py",
+      "windmill-parser-py-imports",
+      "windmill-parser-sql",
+      "windmill-parser-sql-asset",
+      "windmill-parser-ts",
+      "windmill-queue",
+      "windmill-store",
+      "windmill-trigger",
+      "windmill-trigger-amqp",
+      "windmill-trigger-azure",
+      "windmill-trigger-email",
+      "windmill-trigger-gcp",
+      "windmill-trigger-http",
+      "windmill-trigger-kafka",
+      "windmill-trigger-mqtt",
+      "windmill-trigger-nats",
+      "windmill-trigger-postgres",
+      "windmill-trigger-sqs",
+      "windmill-trigger-websocket",
+      "windmill-types",
+      "windmill-worker",
+      "windmill-worker-volumes"
+     ]
+    },
+    {
+     "name": "windmill-audit",
+     "path": "backend/windmill-audit/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common"
+     ]
+    },
+    {
+     "name": "windmill-autoscaling",
+     "path": "backend/windmill-autoscaling/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common",
+      "windmill-queue"
+     ]
+    },
+    {
+     "name": "windmill-common",
+     "path": "backend/windmill-common/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-macros",
+      "windmill-parser",
+      "windmill-parser-py",
+      "windmill-parser-sql",
+      "windmill-parser-sql-asset",
+      "windmill-parser-ts",
+      "windmill-types"
+     ]
+    },
+    {
+     "name": "windmill-dep-map",
+     "path": "backend/windmill-dep-map/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common",
+      "windmill-parser-py-imports",
+      "windmill-parser-ts",
+      "windmill-queue"
+     ]
+    },
+    {
+     "name": "windmill-git-sync",
+     "path": "backend/windmill-git-sync/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-audit",
+      "windmill-common",
+      "windmill-dep-map",
+      "windmill-queue"
+     ]
+    },
+    {
+     "name": "windmill-indexer",
+     "path": "backend/windmill-indexer/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common",
+      "windmill-object-store"
+     ]
+    },
+    {
+     "name": "windmill-jseval",
+     "path": "backend/windmill-jseval/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common"
+     ]
+    },
+    {
+     "name": "windmill-macros",
+     "path": "backend/windmill-macros/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "windmill-mcp",
+     "path": "backend/windmill-mcp/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common"
+     ]
+    },
+    {
+     "name": "windmill-native-triggers",
+     "path": "backend/windmill-native-triggers/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-oauth",
+      "windmill-queue",
+      "windmill-store"
+     ]
+    },
+    {
+     "name": "windmill-oauth",
+     "path": "backend/windmill-oauth/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common"
+     ]
+    },
+    {
+     "name": "windmill-object-store",
+     "path": "backend/windmill-object-store/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common",
+      "windmill-parser-sql",
+      "windmill-types"
+     ]
+    },
+    {
+     "name": "windmill-operator",
+     "path": "backend/windmill-operator/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-audit",
+      "windmill-common"
+     ]
+    },
+    {
+     "name": "windmill-queue",
+     "path": "backend/windmill-queue/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-audit",
+      "windmill-common",
+      "windmill-jseval"
+     ]
+    },
+    {
+     "name": "windmill-runtime-nativets",
+     "path": "backend/windmill-runtime-nativets/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common",
+      "windmill-parser-ts",
+      "windmill-queue"
+     ]
+    },
+    {
+     "name": "windmill-store",
+     "path": "backend/windmill-store/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-dep-map",
+      "windmill-git-sync",
+      "windmill-mcp",
+      "windmill-oauth"
+     ]
+    },
+    {
+     "name": "windmill-test-utils",
+     "path": "backend/windmill-test-utils/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api",
+      "windmill-api-agent-workers",
+      "windmill-api-client",
+      "windmill-common",
+      "windmill-queue",
+      "windmill-runtime-nativets",
+      "windmill-worker"
+     ]
+    },
+    {
+     "name": "windmill-trigger-amqp",
+     "path": "backend/windmill-trigger-amqp/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-store",
+      "windmill-trigger"
+     ]
+    },
+    {
+     "name": "windmill-trigger-azure",
+     "path": "backend/windmill-trigger-azure/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-store",
+      "windmill-trigger"
+     ]
+    },
+    {
+     "name": "windmill-trigger-email",
+     "path": "backend/windmill-trigger-email/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-trigger"
+     ]
+    },
+    {
+     "name": "windmill-trigger-gcp",
+     "path": "backend/windmill-trigger-gcp/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-store",
+      "windmill-trigger"
+     ]
+    },
+    {
+     "name": "windmill-trigger-http",
+     "path": "backend/windmill-trigger-http/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-trigger",
+      "windmill-types"
+     ]
+    },
+    {
+     "name": "windmill-trigger-kafka",
+     "path": "backend/windmill-trigger-kafka/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-store",
+      "windmill-trigger"
+     ]
+    },
+    {
+     "name": "windmill-trigger-mqtt",
+     "path": "backend/windmill-trigger-mqtt/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-store",
+      "windmill-trigger"
+     ]
+    },
+    {
+     "name": "windmill-trigger-nats",
+     "path": "backend/windmill-trigger-nats/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-store",
+      "windmill-trigger"
+     ]
+    },
+    {
+     "name": "windmill-trigger-postgres",
+     "path": "backend/windmill-trigger-postgres/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-store",
+      "windmill-trigger"
+     ]
+    },
+    {
+     "name": "windmill-trigger-sqs",
+     "path": "backend/windmill-trigger-sqs/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-store",
+      "windmill-trigger"
+     ]
+    },
+    {
+     "name": "windmill-trigger-websocket",
+     "path": "backend/windmill-trigger-websocket/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-queue",
+      "windmill-trigger"
+     ]
+    },
+    {
+     "name": "windmill-trigger",
+     "path": "backend/windmill-trigger/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-api-auth",
+      "windmill-api-jobs",
+      "windmill-api-sse",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-git-sync",
+      "windmill-parser",
+      "windmill-parser-py",
+      "windmill-parser-ts",
+      "windmill-queue"
+     ]
+    },
+    {
+     "name": "windmill-types",
+     "path": "backend/windmill-types/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-parser"
+     ]
+    },
+    {
+     "name": "windmill-worker-volumes",
+     "path": "backend/windmill-worker-volumes/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-common"
+     ]
+    },
+    {
+     "name": "windmill-worker",
+     "path": "backend/windmill-worker/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "windmill-ai",
+      "windmill-audit",
+      "windmill-common",
+      "windmill-dep-map",
+      "windmill-git-sync",
+      "windmill-jseval",
+      "windmill-macros",
+      "windmill-mcp",
+      "windmill-object-store",
+      "windmill-parser",
+      "windmill-parser-bash",
+      "windmill-parser-csharp",
+      "windmill-parser-go",
+      "windmill-parser-graphql",
+      "windmill-parser-java",
+      "windmill-parser-nu",
+      "windmill-parser-php",
+      "windmill-parser-py",
+      "windmill-parser-py-imports",
+      "windmill-parser-r",
+      "windmill-parser-ruby",
+      "windmill-parser-rust",
+      "windmill-parser-sql",
+      "windmill-parser-ts",
+      "windmill-parser-yaml",
+      "windmill-queue",
+      "windmill-runtime-nativets",
+      "windmill-types",
+      "windmill-worker-volumes"
+     ]
+    },
+    {
+     "name": "@windmill-labs/chat-sdk",
+     "path": "chat-sdk/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 4,
+      "root": true
+     }
+    },
+    {
+     "name": "wmill-dev",
+     "path": "cli/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "windmill-yaml-validator"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@windmill-labs/utils-internal",
+     "path": "cli/windmill-utils-internal/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 2,
+      "root": true
+     }
+    },
+    {
+     "name": "windmill-ephemeral-backends",
+     "path": "ephemeral-backends/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@windmill-labs/components",
+     "path": "frontend/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "windmill-sql-datatype-parser-wasm"
+     ],
+     "exports": {
+      "entries": 73,
+      "root": true
+     }
+    },
+    {
+     "name": "github.com/windmill-labs/windmill-go-client",
+     "path": "go-client/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "windmill-multiplayer",
+     "path": "multiplayer/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "python-client/wmill/pyproject.toml",
+     "path": "python-client/wmill/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "windmill-client",
+     "path": "typescript-client/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "windmill-yaml-validator",
+     "path": "windmill-yaml-validator/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "wm-ts-nav",
+     "path": "wm-ts-nav/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    }
+   ],
+   "count": 92,
+   "edges": 389,
+   "cycles": [],
+   "maxDepth": 13,
+   "topFanIn": [
+    {
+     "name": "windmill-common",
+     "ecosystem": "cargo",
+     "dependents": 54
+    },
+    {
+     "name": "windmill-api-auth",
+     "ecosystem": "cargo",
+     "dependents": 33
+    },
+    {
+     "name": "windmill-parser",
+     "ecosystem": "cargo",
+     "dependents": 26
+    },
+    {
+     "name": "windmill-audit",
+     "ecosystem": "cargo",
+     "dependents": 22
+    },
+    {
+     "name": "windmill-git-sync",
+     "ecosystem": "cargo",
+     "dependents": 22
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 92,
+    "edges": 389
+   },
+   "nodes": [
+    {
+     "id": "windmill-common",
+     "dir": "backend/windmill-common",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 54,
+     "depth": 3
+    },
+    {
+     "id": "windmill-api-auth",
+     "dir": "backend/windmill-api-auth",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 33,
+     "depth": 5
+    },
+    {
+     "id": "windmill-parser",
+     "dir": "backend/parsers/windmill-parser",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 26,
+     "depth": 0
+    },
+    {
+     "id": "windmill-audit",
+     "dir": "backend/windmill-audit",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 22,
+     "depth": 4
+    },
+    {
+     "id": "windmill-git-sync",
+     "dir": "backend/windmill-git-sync",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 22,
+     "depth": 7
+    },
+    {
+     "id": "windmill-queue",
+     "dir": "backend/windmill-queue",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 18,
+     "depth": 5
+    },
+    {
+     "id": "windmill-store",
+     "dir": "backend/windmill-store",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 14,
+     "depth": 8
+    },
+    {
+     "id": "windmill-trigger",
+     "dir": "backend/windmill-trigger",
+     "ecosystem": "cargo",
+     "dependencies": 10,
+     "dependents": 13,
+     "depth": 8
+    },
+    {
+     "id": "windmill-parser-ts",
+     "dir": "backend/parsers/windmill-parser-ts",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 9,
+     "depth": 1
+    },
+    {
+     "id": "windmill-types",
+     "dir": "backend/windmill-types",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 9,
+     "depth": 1
+    },
+    {
+     "id": "windmill-dep-map",
+     "dir": "backend/windmill-dep-map",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 8,
+     "depth": 6
+    },
+    {
+     "id": "windmill-object-store",
+     "dir": "backend/windmill-object-store",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 8,
+     "depth": 4
+    },
+    {
+     "id": "windmill-parser-sql-asset",
+     "dir": "backend/parsers/windmill-parser-sql-asset",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 7,
+     "depth": 2
+    },
+    {
+     "id": "windmill-parser-py",
+     "dir": "backend/parsers/windmill-parser-py",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 6,
+     "depth": 1
+    },
+    {
+     "id": "windmill-parser-sql",
+     "dir": "backend/parsers/windmill-parser-sql",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 6,
+     "depth": 1
+    },
+    {
+     "id": "windmill-mcp",
+     "dir": "backend/windmill-mcp",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 5,
+     "depth": 4
+    },
+    {
+     "id": "windmill-parser-py-imports",
+     "dir": "backend/parsers/windmill-parser-py-imports",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 5,
+     "depth": 4
+    },
+    {
+     "id": "windmill-worker",
+     "dir": "backend/windmill-worker",
+     "ecosystem": "cargo",
+     "dependencies": 29,
+     "dependents": 5,
+     "depth": 8
+    },
+    {
+     "id": "windmill-ai",
+     "dir": "backend/windmill-ai",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 4,
+     "depth": 5
+    },
+    {
+     "id": "windmill-oauth",
+     "dir": "backend/windmill-oauth",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 4,
+     "depth": 4
+    },
+    {
+     "id": "windmill-api-agent-workers",
+     "dir": "backend/windmill-api-agent-workers",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 3,
+     "depth": 9
+    },
+    {
+     "id": "windmill-api-jobs",
+     "dir": "backend/windmill-api-jobs",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 3,
+     "depth": 6
+    },
+    {
+     "id": "windmill-api-settings",
+     "dir": "backend/windmill-api-settings",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 3,
+     "depth": 6
+    },
+    {
+     "id": "windmill-api-sse",
+     "dir": "backend/windmill-api-sse",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 3,
+     "depth": 4
+    },
+    {
+     "id": "windmill-api-users",
+     "dir": "backend/windmill-api-users",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 3,
+     "depth": 8
+    },
+    {
+     "id": "windmill-autoscaling",
+     "dir": "backend/windmill-autoscaling",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 3,
+     "depth": 6
+    },
+    {
+     "id": "windmill-jseval",
+     "dir": "backend/windmill-jseval",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 3,
+     "depth": 4
+    },
+    {
+     "id": "windmill-native-triggers",
+     "dir": "backend/windmill-native-triggers",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 3,
+     "depth": 9
+    },
+    {
+     "id": "windmill-parser-bash",
+     "dir": "backend/parsers/windmill-parser-bash",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 3,
+     "depth": 1
+    },
+    {
+     "id": "windmill-parser-go",
+     "dir": "backend/parsers/windmill-parser-go",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 3,
+     "depth": 1
+    },
+    {
+     "id": "windmill-parser-graphql",
+     "dir": "backend/parsers/windmill-parser-graphql",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 3,
+     "depth": 1
+    },
+    {
+     "id": "windmill-parser-yaml",
+     "dir": "backend/parsers/windmill-parser-yaml",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 3,
+     "depth": 1
+    },
+    {
+     "id": "windmill-runtime-nativets",
+     "dir": "backend/windmill-runtime-nativets",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 3,
+     "depth": 6
+    },
+    {
+     "id": "windmill-worker-volumes",
+     "dir": "backend/windmill-worker-volumes",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 3,
+     "depth": 4
+    },
+    {
+     "id": "windmill-alerting",
+     "dir": "backend/windmill-alerting",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 4
+    },
+    {
+     "id": "windmill-api",
+     "dir": "backend/windmill-api",
+     "ecosystem": "cargo",
+     "dependencies": 56,
+     "dependents": 2,
+     "depth": 11
+    },
+    {
+     "id": "windmill-api-client",
+     "dir": "backend/windmill-api-client",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "windmill-api-scripts",
+     "dir": "backend/windmill-api-scripts",
+     "ecosystem": "cargo",
+     "dependencies": 19,
+     "dependents": 2,
+     "depth": 10
+    },
+    {
+     "id": "windmill-api-workspaces",
+     "dir": "backend/windmill-api-workspaces",
+     "ecosystem": "cargo",
+     "dependencies": 11,
+     "dependents": 2,
+     "depth": 9
+    },
+    {
+     "id": "windmill-indexer",
+     "dir": "backend/windmill-indexer",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 2,
+     "depth": 5
+    },
+    {
+     "id": "windmill-macros",
+     "dir": "backend/windmill-macros",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "windmill-parser-csharp",
+     "dir": "backend/parsers/windmill-parser-csharp",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "windmill-parser-java",
+     "dir": "backend/parsers/windmill-parser-java",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "windmill-parser-nu",
+     "dir": "backend/parsers/windmill-parser-nu",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "windmill-parser-php",
+     "dir": "backend/parsers/windmill-parser-php",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "windmill-parser-py-asset",
+     "dir": "backend/parsers/windmill-parser-py-asset",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 2,
+     "depth": 3
+    },
+    {
+     "id": "windmill-parser-r",
+     "dir": "backend/parsers/windmill-parser-r",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "windmill-parser-ruby",
+     "dir": "backend/parsers/windmill-parser-ruby",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "windmill-parser-rust",
+     "dir": "backend/parsers/windmill-parser-rust",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "windmill-parser-ts-asset",
+     "dir": "backend/parsers/windmill-parser-ts-asset",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 2,
+     "depth": 3
+    },
+    {
+     "id": "windmill-trigger-azure",
+     "dir": "backend/windmill-trigger-azure",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 2,
+     "depth": 9
+    },
+    {
+     "id": "windmill-trigger-gcp",
+     "dir": "backend/windmill-trigger-gcp",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 2,
+     "depth": 9
+    },
+    {
+     "id": "windmill-trigger-http",
+     "dir": "backend/windmill-trigger-http",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 2,
+     "depth": 9
+    },
+    {
+     "id": "windmill-trigger-kafka",
+     "dir": "backend/windmill-trigger-kafka",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 2,
+     "depth": 9
+    },
+    {
+     "id": "windmill-trigger-mqtt",
+     "dir": "backend/windmill-trigger-mqtt",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 2,
+     "depth": 9
+    },
+    {
+     "id": "windmill-trigger-nats",
+     "dir": "backend/windmill-trigger-nats",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 2,
+     "depth": 9
+    },
+    {
+     "id": "windmill-trigger-postgres",
+     "dir": "backend/windmill-trigger-postgres",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 2,
+     "depth": 9
+    },
+    {
+     "id": "windmill-trigger-sqs",
+     "dir": "backend/windmill-trigger-sqs",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 2,
+     "depth": 9
+    },
+    {
+     "id": "windmill-trigger-websocket",
+     "dir": "backend/windmill-trigger-websocket",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 2,
+     "depth": 9
+    },
+    {
+     "id": "windmill-api-assets",
+     "dir": "backend/windmill-api-assets",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 1,
+     "depth": 6
+    },
+    {
+     "id": "windmill-api-configs",
+     "dir": "backend/windmill-api-configs",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 1,
+     "depth": 9
+    },
+    {
+     "id": "windmill-api-debug",
+     "dir": "backend/windmill-api-debug",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 1,
+     "depth": 6
+    },
+    {
+     "id": "windmill-api-embeddings",
+     "dir": "backend/windmill-api-embeddings",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 1,
+     "depth": 9
+    },
+    {
+     "id": "windmill-api-flow-conversations",
+     "dir": "backend/windmill-api-flow-conversations",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 1,
+     "depth": 6
+    },
+    {
+     "id": "windmill-api-flows",
+     "dir": "backend/windmill-api-flows",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 1,
+     "depth": 10
+    },
+    {
+     "id": "windmill-api-groups",
+     "dir": "backend/windmill-api-groups",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 1,
+     "depth": 10
+    },
+    {
+     "id": "windmill-api-inputs",
+     "dir": "backend/windmill-api-inputs",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 1,
+     "depth": 6
+    },
+    {
+     "id": "windmill-api-npm-proxy",
+     "dir": "backend/windmill-api-npm-proxy",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 1,
+     "depth": 6
+    },
+    {
+     "id": "windmill-api-openapi",
+     "dir": "backend/windmill-api-openapi",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 1,
+     "depth": 10
+    },
+    {
+     "id": "windmill-api-schedule",
+     "dir": "backend/windmill-api-schedule",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 1,
+     "depth": 8
+    },
+    {
+     "id": "windmill-api-workers",
+     "dir": "backend/windmill-api-workers",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 1,
+     "depth": 6
+    },
+    {
+     "id": "windmill-operator",
+     "dir": "backend/windmill-operator",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 1,
+     "depth": 5
+    },
+    {
+     "id": "windmill-parser-wac",
+     "dir": "backend/parsers/windmill-parser-wac",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "windmill-sql-datatype-parser-wasm",
+     "dir": "backend/parsers/windmill-sql-datatype-parser-wasm",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "windmill-test-utils",
+     "dir": "backend/windmill-test-utils",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 1,
+     "depth": 12
+    },
+    {
+     "id": "windmill-trigger-amqp",
+     "dir": "backend/windmill-trigger-amqp",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 1,
+     "depth": 9
+    },
+    {
+     "id": "windmill-trigger-email",
+     "dir": "backend/windmill-trigger-email",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 1,
+     "depth": 9
+    },
+    {
+     "id": "windmill-yaml-validator",
+     "dir": "windmill-yaml-validator",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/chat-sdk",
+     "dir": "chat-sdk",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components",
+     "dir": "frontend",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@windmill-labs/utils-internal",
+     "dir": "cli/windmill-utils-internal",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/windmill-labs/windmill-go-client",
+     "dir": "go-client",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "python-client/wmill/pyproject.toml",
+     "dir": "python-client/wmill",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "windmill",
+     "dir": "backend",
+     "ecosystem": "cargo",
+     "dependencies": 33,
+     "dependents": 0,
+     "depth": 13
+    },
+    {
+     "id": "windmill-ai-evals",
+     "dir": "ai_evals",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "windmill-client",
+     "dir": "typescript-client",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "windmill-ephemeral-backends",
+     "dir": "ephemeral-backends",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "windmill-multiplayer",
+     "dir": "multiplayer",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "windmill-parser-wasm",
+     "dir": "backend/parsers/windmill-parser-wasm",
+     "ecosystem": "cargo",
+     "dependencies": 20,
+     "dependents": 0,
+     "depth": 5
+    },
+    {
+     "id": "windmill-parser-wasm",
+     "dir": "backend/parsers/windmill-parser-wasm/pkg",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "wm-ts-nav",
+     "dir": "wm-ts-nav",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "wmill-dev",
+     "dir": "cli",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "windmill",
+     "to": "windmill-ai",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-api-agent-workers",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-api-client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-api-scripts",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-api-settings",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-api-users",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-autoscaling",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-dep-map",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-git-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-indexer",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-operator",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-parser-ts",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-runtime-nativets",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-trigger",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-trigger-azure",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-trigger-gcp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-trigger-kafka",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-trigger-mqtt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-trigger-nats",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-trigger-postgres",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-trigger-sqs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-trigger-websocket",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-types",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-worker",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill",
+     "to": "windmill-worker-volumes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-bash",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-csharp",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-go",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-graphql",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-java",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-nu",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-php",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-py-asset",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-py-asset",
+     "to": "windmill-parser-sql-asset",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-py-imports",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-py-imports",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-py",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-r",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-ruby",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-rust",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-sql-asset",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-sql-asset",
+     "to": "windmill-types",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-sql",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-ts-asset",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-ts-asset",
+     "to": "windmill-parser-sql-asset",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-ts",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-bash",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-csharp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-go",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-graphql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-java",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-nu",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-php",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-py",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-py-asset",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-py-imports",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-r",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-ruby",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-rust",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-sql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-sql-asset",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-ts",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-ts-asset",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-wac",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-wasm",
+     "to": "windmill-parser-yaml",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-parser-yaml",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-ai",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-ai",
+     "to": "windmill-mcp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-ai",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-ai",
+     "to": "windmill-types",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-alerting",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-agent-workers",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-agent-workers",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-agent-workers",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-agent-workers",
+     "to": "windmill-parser-py-imports",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-agent-workers",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-agent-workers",
+     "to": "windmill-worker",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-assets",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-assets",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-assets",
+     "to": "windmill-parser-sql-asset",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-auth",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-auth",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-auth",
+     "to": "windmill-mcp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-configs",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-configs",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-configs",
+     "to": "windmill-autoscaling",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-configs",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-configs",
+     "to": "windmill-worker",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-debug",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-debug",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-debug",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-embeddings",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-embeddings",
+     "to": "windmill-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-flow-conversations",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-flow-conversations",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-flows",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-flows",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-flows",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-flows",
+     "to": "windmill-dep-map",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-flows",
+     "to": "windmill-git-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-flows",
+     "to": "windmill-native-triggers",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-flows",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-groups",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-groups",
+     "to": "windmill-api-workspaces",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-groups",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-groups",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-groups",
+     "to": "windmill-git-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-inputs",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-inputs",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-jobs",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-jobs",
+     "to": "windmill-api-sse",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-jobs",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-jobs",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-jobs",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-npm-proxy",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-npm-proxy",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-npm-proxy",
+     "to": "windmill-object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-openapi",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-openapi",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-openapi",
+     "to": "windmill-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-openapi",
+     "to": "windmill-trigger-http",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-schedule",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-schedule",
+     "to": "windmill-api-settings",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-schedule",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-schedule",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-schedule",
+     "to": "windmill-git-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-schedule",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-dep-map",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-git-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-native-triggers",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-parser-bash",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-parser-go",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-parser-graphql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-parser-py",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-parser-py-asset",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-parser-sql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-parser-sql-asset",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-parser-ts",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-parser-ts-asset",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-parser-yaml",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-scripts",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-settings",
+     "to": "windmill-ai",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-settings",
+     "to": "windmill-alerting",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-settings",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-settings",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-settings",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-settings",
+     "to": "windmill-oauth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-settings",
+     "to": "windmill-object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-sse",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-users",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-users",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-users",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-users",
+     "to": "windmill-git-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workers",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workers",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workers",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workspaces",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workspaces",
+     "to": "windmill-api-jobs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workspaces",
+     "to": "windmill-api-users",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workspaces",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workspaces",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workspaces",
+     "to": "windmill-dep-map",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workspaces",
+     "to": "windmill-git-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workspaces",
+     "to": "windmill-object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workspaces",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workspaces",
+     "to": "windmill-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api-workspaces",
+     "to": "windmill-types",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-ai",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-alerting",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-agent-workers",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-assets",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-configs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-debug",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-embeddings",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-flow-conversations",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-flows",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-groups",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-inputs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-jobs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-npm-proxy",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-openapi",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-schedule",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-scripts",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-settings",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-sse",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-users",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-workers",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-api-workspaces",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-autoscaling",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-dep-map",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-git-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-indexer",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-jseval",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-mcp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-native-triggers",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-oauth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-parser-py",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-parser-py-imports",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-parser-sql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-parser-sql-asset",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-parser-ts",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-trigger",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-trigger-amqp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-trigger-azure",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-trigger-email",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-trigger-gcp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-trigger-http",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-trigger-kafka",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-trigger-mqtt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-trigger-nats",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-trigger-postgres",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-trigger-sqs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-trigger-websocket",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-types",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-worker",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-api",
+     "to": "windmill-worker-volumes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-audit",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-autoscaling",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-autoscaling",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-common",
+     "to": "windmill-macros",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-common",
+     "to": "windmill-parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-common",
+     "to": "windmill-parser-py",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-common",
+     "to": "windmill-parser-sql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-common",
+     "to": "windmill-parser-sql-asset",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-common",
+     "to": "windmill-parser-ts",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-common",
+     "to": "windmill-types",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-dep-map",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-dep-map",
+     "to": "windmill-parser-py-imports",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-dep-map",
+     "to": "windmill-parser-ts",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-dep-map",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-git-sync",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-git-sync",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-git-sync",
+     "to": "windmill-dep-map",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-git-sync",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-indexer",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-indexer",
+     "to": "windmill-object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-jseval",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-mcp",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-native-triggers",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-native-triggers",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-native-triggers",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-native-triggers",
+     "to": "windmill-oauth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-native-triggers",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-native-triggers",
+     "to": "windmill-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-oauth",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-object-store",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-object-store",
+     "to": "windmill-parser-sql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-object-store",
+     "to": "windmill-types",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-operator",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-operator",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-queue",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-queue",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-queue",
+     "to": "windmill-jseval",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-runtime-nativets",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-runtime-nativets",
+     "to": "windmill-parser-ts",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-runtime-nativets",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-store",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-store",
+     "to": "windmill-audit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-store",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-store",
+     "to": "windmill-dep-map",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-store",
+     "to": "windmill-git-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-store",
+     "to": "windmill-mcp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-store",
+     "to": "windmill-oauth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-test-utils",
+     "to": "windmill-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-test-utils",
+     "to": "windmill-api-agent-workers",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-test-utils",
+     "to": "windmill-api-client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-test-utils",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-test-utils",
+     "to": "windmill-queue",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-test-utils",
+     "to": "windmill-runtime-nativets",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-test-utils",
+     "to": "windmill-worker",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-trigger-amqp",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-trigger-amqp",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-trigger-amqp",
+     "to": "windmill-git-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-trigger-amqp",
+     "to": "windmill-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-trigger-amqp",
+     "to": "windmill-trigger",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-trigger-azure",
+     "to": "windmill-api-auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-trigger-azure",
+     "to": "windmill-common",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-trigger-azure",
+     "to": "windmill-git-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "windmill-trigger-azure",
+     "to": "windmill-store",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 13,
+   "chain": [
+    "windmill",
+    "windmill-test-utils",
+    "windmill-api",
+    "windmill-api-flows",
+    "windmill-native-triggers",
+    "windmill-store",
+    "windmill-git-sync",
+    "windmill-dep-map",
+    "windmill-queue",
+    "windmill-audit",
+    "windmill-common",
+    "windmill-parser-sql-asset",
+    "windmill-types",
+    "windmill-parser"
+   ],
+   "topFanIn": [
+    {
+     "name": "windmill-common",
+     "ecosystem": "cargo",
+     "dependents": 54
+    },
+    {
+     "name": "windmill-api-auth",
+     "ecosystem": "cargo",
+     "dependents": 33
+    },
+    {
+     "name": "windmill-parser",
+     "ecosystem": "cargo",
+     "dependents": 26
+    },
+    {
+     "name": "windmill-audit",
+     "ecosystem": "cargo",
+     "dependents": 22
+    },
+    {
+     "name": "windmill-git-sync",
+     "ecosystem": "cargo",
+     "dependents": 22
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 82,
+    "edges": 2,
+    "packages": 11,
+    "packagesWithEntries": 6,
+    "filesRead": 17,
+    "undecided": 75
+   },
+   "nodes": [
+    {
+     "id": "windmill-yaml-validator#.",
+     "pkg": "windmill-yaml-validator",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "windmill-yaml-validator/src/index.ts",
+     "guessed": true,
+     "reexports": 2,
+     "stars": 1,
+     "barrel": true,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 2
+    },
+    {
+     "id": "@windmill-labs/chat-sdk#.",
+     "pkg": "@windmill-labs/chat-sdk",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "chat-sdk/src/index.ts",
+     "guessed": true,
+     "reexports": 7,
+     "stars": 0,
+     "barrel": true,
+     "overload": 0
+    },
+    {
+     "id": "@windmill-labs/chat-sdk#./ai-sdk",
+     "pkg": "@windmill-labs/chat-sdk",
+     "key": "./ai-sdk",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "chat-sdk/src/ai-sdk.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@windmill-labs/chat-sdk#./assistant-ui",
+     "pkg": "@windmill-labs/chat-sdk",
+     "key": "./assistant-ui",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "chat-sdk/src/assistant-ui.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@windmill-labs/chat-sdk#./react",
+     "pkg": "@windmill-labs/chat-sdk",
+     "key": "./react",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "chat-sdk/src/react.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@windmill-labs/components#./package.json",
+     "pkg": "@windmill-labs/components",
+     "key": "./package.json",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "frontend/package.json",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@windmill-labs/components#./scripts/untar_ui_builder.js",
+     "pkg": "@windmill-labs/components",
+     "key": "./scripts/untar_ui_builder.js",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "frontend/scripts/untar_ui_builder.js",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "windmill-parser-wasm#.",
+     "pkg": "windmill-parser-wasm",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "backend/parsers/windmill-parser-wasm/pkg/windmill_parser_wasm.js",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@windmill-labs/components#.",
+     "pkg": "@windmill-labs/components",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./assets/app.css",
+     "pkg": "@windmill-labs/components",
+     "key": "./assets/app.css",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./common",
+     "pkg": "@windmill-labs/components",
+     "key": "./common",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/apps/editor/AppPreview.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/apps/editor/AppPreview.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/apps/editor/inlineScriptsPanel/utils",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/apps/editor/inlineScriptsPanel/utils",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/apps/inputType",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/apps/inputType",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/apps/types",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/apps/types",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/AppWrapper.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/AppWrapper.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/common/alert/Alert.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/common/alert/Alert.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/common/badge/Badge.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/common/badge/Badge.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/common/button/Button.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/common/button/Button.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/common/drawer/Drawer.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/common/drawer/Drawer.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/common/drawer/DrawerContent.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/common/drawer/DrawerContent.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/common/kbd/Kbd.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/common/kbd/Kbd.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/common/tabs/Tab.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/common/tabs/Tab.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/common/tabs/Tabs.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/common/tabs/Tabs.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/common/toggleButton-v2/ToggleButton.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/common/toggleButton-v2/ToggleButton.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/common/toggleButton-v2/ToggleButtonGroup.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/common/toggleButton-v2/ToggleButtonGroup.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/copilot/chat/AIChatMessage.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/copilot/chat/AIChatMessage.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/copilot/chat/ChatTypingIndicator.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/copilot/chat/ChatTypingIndicator.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/copilot/chat/chatViewHost",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/copilot/chat/chatViewHost",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/copilot/chat/readOnlyChatViewHost.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/copilot/chat/readOnlyChatViewHost.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/copilot/chat/shared",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/copilot/chat/shared",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/copilot/chat/ToolGroupDisplay.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/copilot/chat/ToolGroupDisplay.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/copilot/chat/toolGroups",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/copilot/chat/toolGroups",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/custom_ui",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/custom_ui",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/DarkModeObserver.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/DarkModeObserver.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/DropdownV2.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/DropdownV2.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/EditableSchemaSdkWrapper.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/EditableSchemaSdkWrapper.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/FlowEditor.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/FlowEditor.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/FlowRecordingReplay.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/FlowRecordingReplay.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/flows/FlowHistoryInner.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/flows/FlowHistoryInner.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/flows/flowStore",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/flows/flowStore",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/FlowStatusViewer.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/FlowStatusViewer.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/FlowViewer.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/FlowViewer.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/FlowWrapper.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/FlowWrapper.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/IconedResourceType.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/IconedResourceType.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/icons",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/icons",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/icons/SchedulePollIcon.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/icons/SchedulePollIcon.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/icons/store",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/icons/store",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/icons/WindmillIcon.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/icons/WindmillIcon.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/icons/WindmillIcon2.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/icons/WindmillIcon2.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/JobLoader.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/JobLoader.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/PipelineRecordingReplay.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/PipelineRecordingReplay.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/RadioButton.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/RadioButton.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/RawAppRecordingReplay.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/RawAppRecordingReplay.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/recording/agentRecording",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/recording/agentRecording",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/recording/AgentRecordingTranscript.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/recording/AgentRecordingTranscript.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/recording/rawAppRecordingLoad",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/recording/rawAppRecordingLoad",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/recording/rawAppSnapshot",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/recording/rawAppSnapshot",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/recording/types",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/recording/types",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/ResourceEditor.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/ResourceEditor.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/SchemaEditor.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/SchemaEditor.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/SchemaForm.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/SchemaForm.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/SchemaViewer.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/SchemaViewer.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/scriptBuilder",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/scriptBuilder",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/ScriptEditor.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/ScriptEditor.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/scriptEditor/LogPanel.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/scriptEditor/LogPanel.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/ScriptRecordingReplay.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/ScriptRecordingReplay.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/ScriptWrapper.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/ScriptWrapper.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/SimpleEditor.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/SimpleEditor.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/text_input/TextInput.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/text_input/TextInput.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./components/Toggle.svelte",
+     "pkg": "@windmill-labs/components",
+     "key": "./components/Toggle.svelte",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./externalDomain",
+     "pkg": "@windmill-labs/components",
+     "key": "./externalDomain",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./gen",
+     "pkg": "@windmill-labs/components",
+     "key": "./gen",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./gen/core/OpenAPI",
+     "pkg": "@windmill-labs/components",
+     "key": "./gen/core/OpenAPI",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./infer",
+     "pkg": "@windmill-labs/components",
+     "key": "./infer",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./script_helpers",
+     "pkg": "@windmill-labs/components",
+     "key": "./script_helpers",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./stores",
+     "pkg": "@windmill-labs/components",
+     "key": "./stores",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./tailwindUtils",
+     "pkg": "@windmill-labs/components",
+     "key": "./tailwindUtils",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/components#./utils",
+     "pkg": "@windmill-labs/components",
+     "key": "./utils",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/utils-internal#.",
+     "pkg": "@windmill-labs/utils-internal",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@windmill-labs/utils-internal#./config",
+     "pkg": "@windmill-labs/utils-internal",
+     "key": "./config",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "windmill-client#.",
+     "pkg": "windmill-client",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    }
+   ],
+   "edges": [
+    {
+     "from": "wmill-dev",
+     "to": "windmill-yaml-validator",
+     "files": null
+    },
+    {
+     "from": "@windmill-labs/components",
+     "to": "windmill-sql-datatype-parser-wasm",
+     "files": null
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 1,
+   "worst": null,
+   "unknown": [
+    "1 entry of 82 belong to packages with more than one entry, so which entry each importer imports shows only in the files read: their importers are at least those seen, at most the package's, and only those seen raise a flag",
+    "74 entries of 82 unknown, such as @windmill-labs/components#.: every target is build output that isn't in the tree, with no source beside it"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 53,
+    "edges": 8,
+    "cached": 0,
+    "trackedFiles": 11840
+   },
+   "nodes": [
+    {
+     "id": "@windmill-labs/chat-sdk#build",
+     "pkg": "@windmill-labs/chat-sdk",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/chat-sdk#check",
+     "pkg": "@windmill-labs/chat-sdk",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/chat-sdk#test",
+     "pkg": "@windmill-labs/chat-sdk",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#build",
+     "pkg": "@windmill-labs/components",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#build:utils",
+     "pkg": "@windmill-labs/components",
+     "name": "build:utils",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#check",
+     "pkg": "@windmill-labs/components",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#check:fast",
+     "pkg": "@windmill-labs/components",
+     "name": "check:fast",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#check:watch",
+     "pkg": "@windmill-labs/components",
+     "name": "check:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#dev",
+     "pkg": "@windmill-labs/components",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#dev:ui-builder",
+     "pkg": "@windmill-labs/components",
+     "name": "dev:ui-builder",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#filter-classes",
+     "pkg": "@windmill-labs/components",
+     "name": "filter-classes",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#format",
+     "pkg": "@windmill-labs/components",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#format:check",
+     "pkg": "@windmill-labs/components",
+     "name": "format:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#gen:display-catalog",
+     "pkg": "@windmill-labs/components",
+     "name": "gen:display-catalog",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#gen:mcp-session",
+     "pkg": "@windmill-labs/components",
+     "name": "gen:mcp-session",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#generate-backend-client",
+     "pkg": "@windmill-labs/components",
+     "name": "generate-backend-client",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#generate-backend-client-mac",
+     "pkg": "@windmill-labs/components",
+     "name": "generate-backend-client-mac",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#lint",
+     "pkg": "@windmill-labs/components",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#package",
+     "pkg": "@windmill-labs/components",
+     "name": "package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#postinstall",
+     "pkg": "@windmill-labs/components",
+     "name": "postinstall",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#pretest",
+     "pkg": "@windmill-labs/components",
+     "name": "pretest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#preview",
+     "pkg": "@windmill-labs/components",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#test:e2e",
+     "pkg": "@windmill-labs/components",
+     "name": "test:e2e",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/components#test:unit",
+     "pkg": "@windmill-labs/components",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/utils-internal#build",
+     "pkg": "@windmill-labs/utils-internal",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@windmill-labs/utils-internal#build:cjs",
+     "pkg": "@windmill-labs/utils-internal",
+     "name": "build:cjs",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/utils-internal#build:esm",
+     "pkg": "@windmill-labs/utils-internal",
+     "name": "build:esm",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/utils-internal#dev",
+     "pkg": "@windmill-labs/utils-internal",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@windmill-labs/utils-internal#prepublishOnly",
+     "pkg": "@windmill-labs/utils-internal",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "windmill-ai-evals#cli",
+     "pkg": "windmill-ai-evals",
+     "name": "cli",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "windmill-ai-evals#test:frontend-graph",
+     "pkg": "windmill-ai-evals",
+     "name": "test:frontend-graph",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "windmill-ai-evals#typecheck",
+     "pkg": "windmill-ai-evals",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "windmill-ephemeral-backends#manager",
+     "pkg": "windmill-ephemeral-backends",
+     "name": "manager",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "windmill-ephemeral-backends#start",
+     "pkg": "windmill-ephemeral-backends",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "windmill-multiplayer#dev",
+     "pkg": "windmill-multiplayer",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "windmill-multiplayer#start",
+     "pkg": "windmill-multiplayer",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "windmill-multiplayer#test",
+     "pkg": "windmill-multiplayer",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "windmill-yaml-validator#build",
+     "pkg": "windmill-yaml-validator",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "windmill-yaml-validator#gen",
+     "pkg": "windmill-yaml-validator",
+     "name": "gen",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "windmill-yaml-validator#prepublishOnly",
+     "pkg": "windmill-yaml-validator",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "windmill-yaml-validator#pretest",
+     "pkg": "windmill-yaml-validator",
+     "name": "pretest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "windmill-yaml-validator#test",
+     "pkg": "windmill-yaml-validator",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "windmill-yaml-validator#test:watch",
+     "pkg": "windmill-yaml-validator",
+     "name": "test:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wmill-dev#build",
+     "pkg": "wmill-dev",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wmill-dev#check",
+     "pkg": "wmill-dev",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wmill-dev#dev",
+     "pkg": "wmill-dev",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wmill-dev#gen-client",
+     "pkg": "wmill-dev",
+     "name": "gen-client",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wmill-dev#gen:ai-review",
+     "pkg": "wmill-dev",
+     "name": "gen:ai-review",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wmill-dev#gen:app-policy",
+     "pkg": "wmill-dev",
+     "name": "gen:app-policy",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wmill-dev#gen:dev-recorder",
+     "pkg": "wmill-dev",
+     "name": "gen:dev-recorder",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wmill-dev#preinstall",
+     "pkg": "wmill-dev",
+     "name": "preinstall",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wmill-dev#test",
+     "pkg": "wmill-dev",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wmill-dev#test:unit",
+     "pkg": "wmill-dev",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "@windmill-labs/utils-internal#build",
+     "to": "@windmill-labs/utils-internal#build:cjs",
+     "how": "calls"
+    },
+    {
+     "from": "@windmill-labs/utils-internal#build",
+     "to": "@windmill-labs/utils-internal#build:esm",
+     "how": "calls"
+    },
+    {
+     "from": "@windmill-labs/utils-internal#prepublishOnly",
+     "to": "@windmill-labs/utils-internal#build",
+     "how": "calls"
+    },
+    {
+     "from": "windmill-yaml-validator#build",
+     "to": "windmill-yaml-validator#gen",
+     "how": "calls"
+    },
+    {
+     "from": "windmill-yaml-validator#pretest",
+     "to": "windmill-yaml-validator#gen",
+     "how": "calls"
+    },
+    {
+     "from": "windmill-yaml-validator#test",
+     "to": "windmill-yaml-validator#pretest",
+     "how": "lifecycle"
+    },
+    {
+     "from": "windmill-yaml-validator#prepublishOnly",
+     "to": "windmill-yaml-validator#build",
+     "how": "calls"
+    },
+    {
+     "from": "wmill-dev#test:unit",
+     "to": "wmill-dev#test",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 3,
+   "chain": [
+    "@windmill-labs/utils-internal#prepublishOnly",
+    "@windmill-labs/utils-internal#build",
+    "@windmill-labs/utils-internal#build:cjs"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "cargo_test",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.2,
+     "workMin": 20,
+     "runner": "ubicloud-standard-16",
+     "vcpus": 16
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "cargo_test"
+   ],
+   "pathMinP50": 20.2,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 17,
+   "calls": 3
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Each job spends 1.8 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "\"cargo_test\" runs 20 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 83,
+ "read": {
+  "calls": 83,
+  "fromCache": 0
+ }
+}

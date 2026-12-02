@@ -1,0 +1,1012 @@
+{
+ "repo": "Solenopsisbot/decaf",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.1,
+  "stars": 1,
+  "forks": 2,
+  "languages": [
+   [
+    "Rust",
+    96
+   ],
+   [
+    "Python",
+    4
+   ],
+   [
+    "Java",
+    1
+   ]
+  ],
+  "linesOfCode": 1074399,
+  "files": 2329,
+  "sourceFiles": 1862,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 788078,
+   "tests": 195484,
+   "integration": 28522,
+   "support": 62315
+  },
+  "testShare": 0.2664937864769982,
+  "packages": {
+   "npm": 0,
+   "cargo": 5,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 85.2,
+  "pace": 12.6,
+  "activeAuthors28d": "≥3",
+  "prsOpenedPerWeek": 29.1,
+  "prsMergedPerWeek": 38.4,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 5,
+   "p90": 53.7,
+   "n": 41
+  },
+  "prRunsPerDay": 17,
+  "runsPerMergedPr": 3.1
+ },
+ "window": {
+  "days": 7.5,
+  "runs": 127,
+  "runsInPeriod": 127,
+  "truncated": false,
+  "mainDays": 7.5
+ },
+ "size": "large",
+ "headsPerWeek": 60,
+ "score": 47,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 15,
+  "reliability": 89,
+  "efficiency": 100
+ },
+ "detail": {
+  "speed": {
+   "wait": 16,
+   "forSize": 9,
+   "tail": 25
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 72
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 100,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 541.5,
+  "prBilledMinutesPerDay": 556,
+  "jobMinutesPerMergedPr": 98.6,
+  "prVcpuMinutesPerDay": 2165.8,
+  "vcpuMinutesPerMergedPr": 394.4,
+  "expectedVcpuMinutesPerMergedPr": 1357.3,
+  "sizedShare": 1,
+  "usdPerMergedPr": 0.61,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.03,
+  "cancelledShare": 0,
+  "failedShare": 0.07,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "ci",
+    "job": "gates",
+    "step": "Rust tests",
+    "runs": 3,
+    "p50Sec": 2512,
+    "p90Sec": 2585
+   },
+   {
+    "workflow": "ci",
+    "job": "mod-horizon",
+    "step": "Unit tests (mod-horizon)",
+    "runs": 3,
+    "p50Sec": 445,
+    "p90Sec": 525
+   },
+   {
+    "workflow": "ci",
+    "job": "mod",
+    "step": "Unit tests (mod)",
+    "runs": 3,
+    "p50Sec": 315,
+    "p90Sec": 796
+   },
+   {
+    "workflow": "real-mod-corpus",
+    "job": "corpus",
+    "step": "Build the native probe",
+    "runs": 3,
+    "p50Sec": 135,
+    "p90Sec": 138
+   },
+   {
+    "workflow": "ci",
+    "job": "gates",
+    "step": "Python tests",
+    "runs": 3,
+    "p50Sec": 57,
+    "p90Sec": 63
+   },
+   {
+    "workflow": "ci",
+    "job": "mod",
+    "step": "Fetch the pinned Sunrise SDK",
+    "runs": 3,
+    "p50Sec": 56,
+    "p90Sec": 62
+   },
+   {
+    "workflow": "ci",
+    "job": "mod",
+    "step": "Clippy (mod)",
+    "runs": 3,
+    "p50Sec": 38,
+    "p90Sec": 38
+   },
+   {
+    "workflow": "ci",
+    "job": "mod-horizon",
+    "step": "Clippy (mod-horizon)",
+    "runs": 3,
+    "p50Sec": 30,
+    "p90Sec": 34
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 12,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 2,
+    "setupMinPerJob": 0.16
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 339.3,
+  "expectedWait": 20.3,
+  "workflowsOnPrs": 2
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 64,
+  "ranHeads": 64,
+  "timed": 64,
+  "p50": 43.666666666666664,
+  "p75": 51.2,
+  "p90": 60.31666666666667,
+  "redRate": 0.078125,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "ci",
+    64
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "ci",
+    5
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "ci"
+  ],
+  "allPushesP50": 43.666666666666664
+ },
+ "main": {
+  "heads": 41,
+  "p50": 46.016666666666666,
+  "p90": 57.416666666666664,
+  "redRate": 0.14634146341463414,
+  "redBy": [
+   [
+    "ci",
+    6
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 3,
+  "spanMin": 38.8,
+  "jobMinutes": 49.833333333333336,
+  "billedMinutes": 51,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 2,
+  "queueP90Sec": 2,
+  "setupShare": 0.011412708204811845,
+  "setupMinPerJob": 0.20555555555555557,
+  "critical": {
+   "name": "gates",
+   "minutes": 38.766666666666666,
+   "shareOfSpan": 0.9991408934707904
+  },
+  "longest": {
+   "name": "gates",
+   "minutes": 38.766666666666666
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    18
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 3,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "gates",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "gates",
+    "minutes": 38.8,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 38.8,
+    "setupMin": 0.3
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 38.8,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 0,
+  "workMinP50": 38.8,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46486585144,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 38.8,
+    "path": [
+     "gates"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "mod-horizon",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gates",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 38.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 38.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "mod",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 11,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46475627929,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 29.6,
+    "path": [
+     "gates"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "gates",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 29.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 29.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "mod-horizon",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "mod",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 11.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46446465184,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 29.8,
+    "path": [
+     "gates"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "gates",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 29.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 29.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "mod",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "mod-horizon",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46309953857,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 49.4,
+    "path": [
+     "gates"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "mod-horizon",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gates",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 49.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 49.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "mod",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46308507105,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 49.3,
+    "path": [
+     "gates"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "mod-horizon",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gates",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 49.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 49.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "mod",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 10,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46201389879,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 48.5,
+    "path": [
+     "gates"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "mod-horizon",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gates",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 48.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 48.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "mod",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 3,
+  "cancelInProgress": false,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": true,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "pathFilters": ".github/workflows/real-mod-corpus.yml",
+   "scheduled": ".github/workflows/nightly-java-corpus.yml",
+   "depCache": ".github/workflows/ci.yml",
+   "compilerCache": ".github/workflows/ci.yml",
+   "stableCacheKeys": ".github/workflows/nightly-java-corpus.yml",
+   "frozenInstall": ".github/workflows/ci.yml",
+   "timeouts": ".github/workflows/ci.yml",
+   "artifactRetention": ".github/workflows/nightly-java-corpus.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    96
+   ],
+   [
+    "Python",
+    4
+   ],
+   [
+    "Java",
+    1
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Cargo"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 5,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "cargo test"
+  ],
+  "lintFormat": [
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "libc",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "zip",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "crc32fast",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "log",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "jni",
+    "ecosystem": "cargo",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    18
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "horizon-jvm",
+     "path": "crates/horizon-jvm/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "horizon-native-java",
+     "path": "crates/horizon-native-java/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    }
+   ],
+   "count": 3,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 3,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "horizon-jvm",
+     "dir": "crates/horizon-jvm",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "horizon-native-java",
+     "dir": "crates/horizon-native-java",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "Cargo.toml"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 2329
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 3,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "mod-horizon",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "gates",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 38.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "mod",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 11,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "gates"
+   ],
+   "pathMinP50": 38.8,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"gates\" runs 39 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  }
+ ],
+ "apiCalls": 37,
+ "read": {
+  "calls": 37,
+  "fromCache": 0
+ }
+}

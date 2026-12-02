@@ -1266,6 +1266,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -1275,7 +1277,8 @@
   "eslint": true,
   "testRunner": "jest",
   "testResults": true,
-  "depBotsBatched": null,
+  "artifactRetention": true,
+  "depBotsBatched": false,
   "agentsMd": [
    "AGENTS.md",
    "CLAUDE.md"
@@ -1287,17 +1290,17 @@
    "cancelInProgress": ".github/workflows/canary.yml",
    "draftSkip": ".github/workflows/pr-size.yml",
    "depCache": ".github/workflows/canary.yml",
+   "stableCacheKeys": ".github/workflows/windows-tests.yml",
    "frozenInstall": ".github/workflows/canary.yml",
    "shardsConfigured": ".github/workflows/node.js.yml",
    "timeouts": ".github/workflows/windows-tests.yml",
    "eslint": "package.json",
    "testResults": ".github/workflows/windows-tests.yml",
+   "artifactRetention": ".github/workflows/windows-tests.yml",
    "agentRules": ".claude/agents/code-reviewer.md",
    "preCommit": ".husky/pre-commit"
   },
-  "unknown": [
-   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
-  ]
+  "unknown": []
  },
  "stack": {
   "languages": [
@@ -2493,15 +2496,21 @@
  "fixes": [
   {
    "text": "10 test files take over 10 s; the slowest, apps/obsidian/src/projects/ui/ProjectFilesView.test.tsx, takes 56 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "p90 is 16.4× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Jobs wait 194 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [],
@@ -2509,5 +2518,6 @@
  "read": {
   "calls": 80,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

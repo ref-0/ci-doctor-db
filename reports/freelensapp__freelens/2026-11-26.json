@@ -966,6 +966,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -975,6 +977,7 @@
   "eslint": false,
   "testRunner": "vitest",
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -988,6 +991,7 @@
    "affected": ".github/workflows/binaries-lock-check.yaml",
    "scheduled": ".github/workflows/integration-tests.yaml",
    "depCache": ".github/workflows/claude-task.yaml",
+   "stableCacheKeys": ".github/workflows/claude-task.yaml",
    "frozenInstall": ".github/workflows/binaries-lock-check.yaml",
    "shardsConfigured": ".github/workflows/unit-tests.yaml",
    "timeouts": ".github/workflows/binaries-lock-check.yaml",
@@ -8994,31 +8998,45 @@
  "fixes": [
   {
    "text": "Share a remote cache for turbo.json: it has none in CI",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Jobs wait 310 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Split @freelensapp/utilities#.: it re-exports 50 modules to at least 18 packages, so an edit to any of them reaches all of those packages' checks; give each area its own entry, listed by name, not `export *`",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
   },
   {
    "text": "33 cached tasks declare no inputs, such as @freelensapp/application-for-electron-main#test:unit: declare each one's inputs, so an edit it doesn't read keeps its cache",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "@freelensapp/core#test:unit's inputs cover 4183 of 5186 files: narrow them to what it reads",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A chain of 8 tasks runs one after another on a cache miss: cut the `dependsOn` edges a task doesn't need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -9026,5 +9044,6 @@
  "read": {
   "calls": 135,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

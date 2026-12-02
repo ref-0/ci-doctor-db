@@ -2096,6 +2096,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": false,
   "shardsConfigured": false,
   "timeouts": true,
@@ -2105,6 +2107,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": true,
   "depBotsBatched": true,
   "agentsMd": [],
   "agentRules": false,
@@ -2115,7 +2118,9 @@
    "pathFilters": ".github/workflows/checkdocs.yml",
    "scheduled": ".github/workflows/checkurls.yml",
    "depCache": ".github/workflows/http3-linux.yml",
+   "stableCacheKeys": ".github/workflows/http3-linux.yml",
    "timeouts": ".github/workflows/checkdocs.yml",
+   "artifactRetention": ".github/workflows/curl-for-win.yml",
    "depBotsBatched": ".github/renovate.json"
   },
   "unknown": []
@@ -2456,11 +2461,15 @@
  "fixes": [
   {
    "text": "\"freebsd 14.5, CM clang openssl arm64\" runs 9 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   },
   {
    "text": "7% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -2478,5 +2487,5 @@
   "calls": 108,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

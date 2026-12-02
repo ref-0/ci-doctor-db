@@ -1253,6 +1253,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": false,
   "shardsConfigured": false,
   "timeouts": false,
@@ -1262,6 +1264,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": false,
   "agentsMd": [
    "AGENTS.md"
@@ -1272,7 +1275,8 @@
   "where": {
    "pathFilters": ".github/workflows/markdown.yml",
    "scheduled": ".github/workflows/codeql.yml",
-   "depCache": ".github/workflows/ort/action.yml"
+   "depCache": ".github/workflows/ort/action.yml",
+   "stableCacheKeys": ".github/workflows/ort/action.yml"
   },
   "unknown": []
  },
@@ -1522,15 +1526,21 @@
  "fixes": [
   {
    "text": "Jobs wait 580 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
   },
   {
    "text": "Set timeout-minutes on jobs",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -1543,5 +1553,6 @@
  "read": {
   "calls": 90,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

@@ -1,0 +1,5590 @@
+{
+ "repo": "tuist/tuist",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "unscored": "177 of 180 PR pushes in the window came from bots (renovate[bot], tuist-automation[bot]), and only pushes people make are timed; 5 are needed.",
+ "profile": {
+  "ageYears": 8.6,
+  "stars": 5871,
+  "forks": 782,
+  "languages": [
+   [
+    "Elixir",
+    31
+   ],
+   [
+    "Rust",
+    29
+   ],
+   [
+    "Swift",
+    22
+   ],
+   [
+    "Go",
+    8
+   ]
+  ],
+  "linesOfCode": 4287891,
+  "files": 30043,
+  "sourceFiles": 15944,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 2766635,
+   "tests": 1274585,
+   "integration": 230118,
+   "support": 16553
+  },
+  "testShare": 0.3547795260142668,
+  "packages": {
+   "npm": 10,
+   "cargo": 93,
+   "go": 26,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 151.8,
+  "pace": 4.1,
+  "activeAuthors28d": "≥3",
+  "prsOpenedPerWeek": 24.3,
+  "prsMergedPerWeek": 12.1,
+  "botShareOfMergedPrs": 69.2,
+  "openToMergeHours": {
+   "p50": 0.1,
+   "p90": 19.5,
+   "n": 4
+  },
+  "prRunsPerDay": 953.9,
+  "runsPerMergedPr": 549.9
+ },
+ "window": {
+  "days": 1.1,
+  "runs": 997,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 0.6
+ },
+ "size": "large",
+ "headsPerWeek": 1181,
+ "score": null,
+ "grade": null,
+ "band": null,
+ "parts": {},
+ "detail": {
+  "speed": {
+   "wait": 37,
+   "forSize": 47,
+   "tail": 56
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 13
+  },
+  "efficiency": {
+   "minutesPerPr": 0,
+   "runsPerPr": 0,
+   "setup": null,
+   "queue": null,
+   "shardIdle": null,
+   "path": null,
+   "graphs": 75
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 7083.4,
+  "prBilledMinutesPerDay": 8276.8,
+  "jobMinutesPerMergedPr": 4083.6,
+  "prVcpuMinutesPerDay": 28333.6,
+  "vcpuMinutesPerMergedPr": 16334.4,
+  "expectedVcpuMinutesPerMergedPr": 2143,
+  "sizedShare": 0.8,
+  "usdPerMergedPr": 26.48,
+  "pricedShare": 0.8,
+  "standardRunnersFree": true,
+  "roundingShare": 0.13,
+  "cancelledShare": 0.02,
+  "failedShare": 0.32,
+  "osMatrix": {
+   "minutesShare": 0.2,
+   "jobs": [
+    "native"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "CLI",
+    "job": "* Build",
+    "step": "Build tuist CLI",
+    "runs": 3,
+    "p50Sec": 541,
+    "p90Sec": 541
+   },
+   {
+    "workflow": "CLI",
+    "job": "* Unit Tests",
+    "step": "Run unit tests",
+    "runs": 3,
+    "p50Sec": 422,
+    "p90Sec": 511
+   },
+   {
+    "workflow": "tuist/tuist Tests",
+    "job": "Acceptance Tests",
+    "step": "Run shard 0",
+    "runs": 3,
+    "p50Sec": 345,
+    "p90Sec": 386
+   },
+   {
+    "workflow": "Linux Runner Image",
+    "job": "build-os-variants",
+    "step": "Run docker/build-push-action@v6",
+    "runs": 3,
+    "p50Sec": 218,
+    "p90Sec": 259
+   },
+   {
+    "workflow": "Linux Runner Image",
+    "job": "build",
+    "step": "Run docker/build-push-action@v6",
+    "runs": 3,
+    "p50Sec": 188,
+    "p90Sec": 216
+   },
+   {
+    "workflow": "Sandbox Orbs Isolated Validation",
+    "job": "Real Firecracker Orb lifecycle",
+    "step": "Build guest template",
+    "runs": 3,
+    "p50Sec": 162,
+    "p90Sec": 167
+   },
+   {
+    "workflow": "Sandbox Template Image",
+    "job": "test",
+    "step": "Build guest for validation",
+    "runs": 3,
+    "p50Sec": 146,
+    "p90Sec": 170
+   },
+   {
+    "workflow": "CLI",
+    "job": "SwiftPM Build",
+    "step": "Build",
+    "runs": 3,
+    "p50Sec": 143,
+    "p90Sec": 194
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 81,
+    "minutesShare": 0.95,
+    "usdShare": 1,
+    "pricedShare": 0.84,
+    "queueP50Sec": 3,
+    "queueP90Sec": 8,
+    "setupMinPerJob": 0.87
+   },
+   {
+    "name": "tuist-linux",
+    "label": "tuist-linux",
+    "jobs": 36,
+    "minutesShare": 0.04,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 10,
+    "queueP90Sec": 18,
+    "setupMinPerJob": 0.29
+   },
+   {
+    "name": "tuist-linux-large",
+    "label": "tuist-linux-large",
+    "jobs": 3,
+    "minutesShare": 0.01,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 10,
+    "queueP90Sec": 10,
+    "setupMinPerJob": 5.32
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 535.8,
+  "expectedWait": 21.2,
+  "workflowsOnPrs": 17
+ },
+ "evidence": {
+  "confidence": null,
+  "reasons": [],
+  "measured": 0.91,
+  "missing": [
+   "efficiency.setup",
+   "efficiency.queue",
+   "efficiency.path"
+  ],
+  "outsideCi": {
+   "sampled": 0,
+   "read": 0,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 180,
+  "ranHeads": 179,
+  "timed": 1,
+  "p50": 24.933333333333334,
+  "p75": 24.933333333333334,
+  "p90": 24.933333333333334,
+  "redRate": 0.8156424581005587,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.09497206703910614,
+  "botHeads": 159,
+  "lightHeads": 2,
+  "neverRan": 0,
+  "botPushes": 177,
+  "bots": [
+   [
+    "renovate[bot]",
+    159
+   ],
+   [
+    "tuist-automation[bot]",
+    18
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "SwifterPM",
+    1
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/swifterpm.yml",
+  "redBy": [
+   [
+    "Luft",
+    137
+   ],
+   [
+    "CAPI Scaleway Apple Silicon Provider Image",
+    5
+   ],
+   [
+    "tuist/tuist Tests",
+    2
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "mise lock",
+   "Luft Server Deployment",
+   "CLA Check"
+  ],
+  "heavyWorkflows": [
+   "CodeQL Advanced",
+   "Luft",
+   "CLI"
+  ],
+  "allPushesP50": 1.8
+ },
+ "main": {
+  "heads": 51,
+  "p50": 12.266666666666667,
+  "p90": 17.95,
+  "redRate": 0.35294117647058826,
+  "redBy": [
+   [
+    "Server",
+    8
+   ],
+   [
+    "Helm",
+    8
+   ],
+   [
+    "CAPI Scaleway Apple Silicon Provider Image",
+    2
+   ]
+  ]
+ },
+ "botRunShare": 0.763677811550152,
+ "practices": {
+  "workflows": 161,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": true,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
+  "frozenInstall": true,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "npm",
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".github/copilot-instructions.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/android.yml",
+   "pathFilters": ".github/workflows/android.yml",
+   "affected": ".github/workflows/server-production-deployment.yml",
+   "draftSkip": ".github/workflows/android.yml",
+   "mergeQueue": ".github/workflows/android.yml",
+   "scheduled": ".github/workflows/bazel-release.yml",
+   "depCache": ".github/workflows/android.yml",
+   "remoteCache": ".github/workflows/remote-execution-benchmark-image.yml",
+   "compilerCache": ".github/workflows/kura.yml",
+   "stableCacheKeys": ".github/workflows/atlas-inbox-worker-deploy.yml",
+   "dockerLayerCache": ".github/workflows/atlas-release.yml",
+   "frozenInstall": ".github/workflows/app-release-tests.yml",
+   "shardsConfigured": ".github/workflows/linux-shard-storage-smoke.yml",
+   "timeouts": ".github/workflows/android.yml",
+   "testResults": ".github/workflows/certificate-trust.yml",
+   "depBotsBatched": "renovate.json"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "Elixir",
+    31
+   ],
+   [
+    "Rust",
+    29
+   ],
+   [
+    "Swift",
+    22
+   ],
+   [
+    "Go",
+    8
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "npm",
+    "Cargo",
+    "Go modules"
+   ],
+   "tools": [
+    "Go workspace"
+   ]
+  },
+  "packages": {
+   "npm": 10,
+   "cargo": 93,
+   "go": 26,
+   "python": 0
+  },
+  "testRunners": [
+   "Vitest",
+   "Jest",
+   "Playwright",
+   "node:test",
+   "cargo test",
+   "go test"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Prettier",
+   "Stylelint",
+   "Clippy",
+   "rustfmt",
+   "golangci-lint"
+  ],
+  "libraries": [
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 66
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 59
+   },
+   {
+    "name": "snafu",
+    "ecosystem": "cargo",
+    "packages": 56
+   },
+   {
+    "name": "tokio",
+    "ecosystem": "cargo",
+    "packages": 55
+   },
+   {
+    "name": "async-trait",
+    "ecosystem": "cargo",
+    "packages": 39
+   },
+   {
+    "name": "futures",
+    "ecosystem": "cargo",
+    "packages": 32
+   },
+   {
+    "name": "bytes",
+    "ecosystem": "cargo",
+    "packages": 25
+   },
+   {
+    "name": "lazy_static",
+    "ecosystem": "cargo",
+    "packages": 25
+   },
+   {
+    "name": "rand",
+    "ecosystem": "cargo",
+    "packages": 23
+   },
+   {
+    "name": "prometheus",
+    "ecosystem": "cargo",
+    "packages": 22
+   },
+   {
+    "name": "prost",
+    "ecosystem": "cargo",
+    "packages": 22
+   },
+   {
+    "name": "datafusion",
+    "ecosystem": "cargo",
+    "packages": 21
+   },
+   {
+    "name": "datafusion-common",
+    "ecosystem": "cargo",
+    "packages": 21
+   },
+   {
+    "name": "base64",
+    "ecosystem": "cargo",
+    "packages": 20
+   },
+   {
+    "name": "datafusion-expr",
+    "ecosystem": "cargo",
+    "packages": 20
+   },
+   {
+    "name": "humantime-serde",
+    "ecosystem": "cargo",
+    "packages": 20
+   },
+   {
+    "name": "uuid",
+    "ecosystem": "cargo",
+    "packages": 20
+   },
+   {
+    "name": "chrono",
+    "ecosystem": "cargo",
+    "packages": 19
+   },
+   {
+    "name": "tempfile",
+    "ecosystem": "cargo",
+    "packages": 19
+   },
+   {
+    "name": "futures-util",
+    "ecosystem": "cargo",
+    "packages": 18
+   }
+  ],
+  "runners": null,
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".github/copilot-instructions.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "atlas-browser-dependencies",
+     "path": "atlas/assets/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "atlas-inbox-worker",
+     "path": "atlas/workers/inbox/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "tuist-cas-plugin",
+     "path": "cas-plugin/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "tuist-codebase-search",
+     "path": "codebase-search/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "condukt_bashkit",
+     "path": "condukt/native/condukt_bashkit/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "condukt_egress",
+     "path": "condukt/native/condukt_egress/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "condukt_microsandbox",
+     "path": "condukt/native/condukt_microsandbox/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/grafana-datasource",
+     "path": "grafana-datasource/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "tuist-metrics-datasource",
+     "path": "grafana-datasource/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@tuist/handbook",
+     "path": "handbook/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/cloudflare-operator",
+     "path": "infra/cloudflare-operator/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/cluster-api-provider-tuist",
+     "path": "infra/cluster-api-provider-tuist/go.mod",
+     "ecosystem": "go",
+     "internal": [
+      "github.com/tuist/tuist/infra/macos-host-bootstrap"
+     ]
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/egress-tree-agent",
+     "path": "infra/egress-tree-agent/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/hetzner-robot-controller",
+     "path": "infra/hetzner-robot-controller/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/kura-controller",
+     "path": "infra/kura-controller/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/kura-volumes-csi",
+     "path": "infra/kura-volumes-csi/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/linux-runner-image",
+     "path": "infra/linux-runner-image/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/macos-host-bootstrap",
+     "path": "infra/macos-host-bootstrap/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/macos-host-sensors",
+     "path": "infra/macos-host-sensors/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/macos-log-shipper",
+     "path": "infra/macos-log-shipper/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/mdm/enroller",
+     "path": "infra/mdm/enroller/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/rack-switch-controller",
+     "path": "infra/rack-switch-controller/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/rack-switch-fleet/edge/tor-console",
+     "path": "infra/rack-switch-fleet/edge/tor-console/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "registry-router",
+     "path": "infra/registry-router/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/runner-cache",
+     "path": "infra/runner-cache/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/runner-image",
+     "path": "infra/runner-image/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/runners-controller",
+     "path": "infra/runners-controller/go.mod",
+     "ecosystem": "go",
+     "internal": [
+      "github.com/tuist/tuist/infra/runner-cache"
+     ]
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/sandbox-image",
+     "path": "infra/sandbox-image/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/sandboxd",
+     "path": "infra/sandboxd/go.mod",
+     "ecosystem": "go",
+     "internal": [
+      "github.com/tuist/tuist/infra/runner-cache"
+     ]
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/stable-egress-controller",
+     "path": "infra/stable-egress-controller/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/tuist/tuist/infra/tart-kubelet",
+     "path": "infra/tart-kubelet/go.mod",
+     "ecosystem": "go",
+     "internal": [
+      "github.com/tuist/tuist/infra/runner-cache",
+      "github.com/tuist/tuist/infra/sandboxd"
+     ]
+    },
+    {
+     "name": "github.com/tuist/tuist/kube-impersonator",
+     "path": "kube-impersonator/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "kura",
+     "path": "kura/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "kura-core",
+      "kura-node",
+      "kura-reapi"
+     ]
+    },
+    {
+     "name": "kura-core",
+     "path": "kura/crates/kura-core/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "kura-node",
+     "path": "kura/crates/kura-node/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "kura-core"
+     ]
+    },
+    {
+     "name": "kura-reapi",
+     "path": "kura/crates/kura-reapi/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "kura-core",
+      "kura-node"
+     ]
+    },
+    {
+     "name": "luft/Cargo.toml",
+     "path": "luft/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "tuist-app-core",
+     "path": "luft/crates/core/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tuist-jwt",
+      "tuist-oauth"
+     ]
+    },
+    {
+     "name": "tuist-credentials",
+     "path": "luft/crates/credentials/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "tuist-jwt",
+     "path": "luft/crates/jwt/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "tuist-navigation",
+     "path": "luft/crates/navigation/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tuist-app-core"
+     ]
+    },
+    {
+     "name": "tuist-oauth",
+     "path": "luft/crates/oauth/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "luft-runner",
+     "path": "luft/crates/runner/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "tuist-session",
+     "path": "luft/crates/session/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tuist-credentials",
+      "tuist-jwt",
+      "tuist-oauth"
+     ]
+    },
+    {
+     "name": "tuist-updater",
+     "path": "luft/crates/updater/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "luft-web",
+     "path": "luft/crates/web/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tuist-app-core"
+     ]
+    },
+    {
+     "name": "luft-gpui-web",
+     "path": "luft/gpui-web/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tuist-app-core"
+     ]
+    },
+    {
+     "name": "tuist-desktop",
+     "path": "luft/gpui/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tuist-app-core",
+      "tuist-credentials",
+      "tuist-navigation",
+      "tuist-session",
+      "tuist-updater"
+     ]
+    },
+    {
+     "name": "luft-web",
+     "path": "luft/web/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "noora",
+     "path": "noora/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 4,
+      "root": true
+     }
+    },
+    {
+     "name": "package.json",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "pulse/Cargo.toml",
+     "path": "pulse/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "api",
+     "path": "pulse/src/api/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-decimal",
+      "common-error",
+      "common-macro",
+      "common-time",
+      "datatypes"
+     ]
+    },
+    {
+     "name": "auth",
+     "path": "pulse/src/auth/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-config",
+      "common-error",
+      "common-macro",
+      "common-telemetry",
+      "common-test-util",
+      "sql"
+     ]
+    },
+    {
+     "name": "cache",
+     "path": "pulse/src/cache/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "catalog",
+      "common-error",
+      "common-macro",
+      "common-meta",
+      "partition"
+     ]
+    },
+    {
+     "name": "catalog",
+     "path": "pulse/src/catalog/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "cache",
+      "common-base",
+      "common-catalog",
+      "common-error",
+      "common-event-recorder",
+      "common-frontend",
+      "common-macro",
+      "common-meta",
+      "common-procedure",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-telemetry",
+      "common-time",
+      "common-version",
+      "common-workload",
+      "datatypes",
+      "meta-client",
+      "partition",
+      "session",
+      "sql",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "cli",
+     "path": "pulse/src/cli/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cache",
+      "client",
+      "common-base",
+      "common-catalog",
+      "common-config",
+      "common-datasource",
+      "common-error",
+      "common-grpc",
+      "common-macro",
+      "common-meta",
+      "common-procedure",
+      "common-runtime",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "common-wal",
+      "datatypes",
+      "meta-client",
+      "meta-srv",
+      "object-store",
+      "operator",
+      "partition",
+      "query",
+      "servers",
+      "sql",
+      "standalone",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "client",
+     "path": "pulse/src/client/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-catalog",
+      "common-error",
+      "common-grpc",
+      "common-macro",
+      "common-meta",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-telemetry",
+      "datatypes",
+      "query",
+      "store-api",
+      "substrait"
+     ]
+    },
+    {
+     "name": "cmd",
+     "path": "pulse/src/cmd/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "auth",
+      "cache",
+      "catalog",
+      "cli",
+      "client",
+      "common-base",
+      "common-catalog",
+      "common-config",
+      "common-datasource",
+      "common-error",
+      "common-grpc",
+      "common-macro",
+      "common-mem-prof",
+      "common-meta",
+      "common-options",
+      "common-procedure",
+      "common-query",
+      "common-runtime",
+      "common-stat",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "common-version",
+      "common-wal",
+      "datanode",
+      "datatypes",
+      "file-engine",
+      "flow",
+      "frontend",
+      "log-store",
+      "meta-client",
+      "meta-srv",
+      "metric-engine",
+      "mito-codec",
+      "mito2",
+      "object-store",
+      "plugins",
+      "query",
+      "servers",
+      "standalone",
+      "store-api"
+     ]
+    },
+    {
+     "name": "common-base",
+     "path": "pulse/src/common/base/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-test-util"
+     ]
+    },
+    {
+     "name": "common-batcher",
+     "path": "pulse/src/common/batcher/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "common-catalog",
+     "path": "pulse/src/common/catalog/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "common-config",
+     "path": "pulse/src/common/config/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-error",
+      "common-macro",
+      "common-telemetry",
+      "common-test-util",
+      "common-wal",
+      "datanode",
+      "meta-client",
+      "object-store"
+     ]
+    },
+    {
+     "name": "common-datasource",
+     "path": "pulse/src/common/datasource/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-error",
+      "common-macro",
+      "common-recordbatch",
+      "common-runtime",
+      "common-telemetry",
+      "common-test-util",
+      "datatypes",
+      "object-store"
+     ]
+    },
+    {
+     "name": "common-decimal",
+     "path": "pulse/src/common/decimal/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-error",
+      "common-macro"
+     ]
+    },
+    {
+     "name": "common-error",
+     "path": "pulse/src/common/error/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-macro"
+     ]
+    },
+    {
+     "name": "common-event-recorder",
+     "path": "pulse/src/common/event-recorder/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-error",
+      "common-macro",
+      "common-telemetry",
+      "common-time",
+      "store-api"
+     ]
+    },
+    {
+     "name": "common-frontend",
+     "path": "pulse/src/common/frontend/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-error",
+      "common-event-recorder",
+      "common-grpc",
+      "common-macro",
+      "common-meta",
+      "meta-client"
+     ]
+    },
+    {
+     "name": "common-function",
+     "path": "pulse/src/common/function/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "catalog",
+      "common-base",
+      "common-catalog",
+      "common-error",
+      "common-macro",
+      "common-meta",
+      "common-query",
+      "common-telemetry",
+      "common-time",
+      "common-version",
+      "datatypes",
+      "mito-codec",
+      "session",
+      "sql",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "common-grpc-expr",
+     "path": "pulse/src/common/grpc-expr/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-catalog",
+      "common-error",
+      "common-macro",
+      "common-query",
+      "common-sql",
+      "common-time",
+      "datatypes",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "common-grpc",
+     "path": "pulse/src/common/grpc/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-config",
+      "common-error",
+      "common-macro",
+      "common-recordbatch",
+      "common-runtime",
+      "common-telemetry",
+      "common-time",
+      "datatypes"
+     ]
+    },
+    {
+     "name": "common-macro",
+     "path": "pulse/src/common/macro/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "common-mem-prof",
+     "path": "pulse/src/common/mem-prof/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-error",
+      "common-macro"
+     ]
+    },
+    {
+     "name": "common-memory-manager",
+     "path": "pulse/src/common/memory-manager/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-error",
+      "common-macro"
+     ]
+    },
+    {
+     "name": "common-meta",
+     "path": "pulse/src/common/meta/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-catalog",
+      "common-error",
+      "common-event-recorder",
+      "common-grpc-expr",
+      "common-macro",
+      "common-procedure",
+      "common-procedure-test",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "common-wal",
+      "common-workload",
+      "datatypes",
+      "object-store",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "common-options",
+     "path": "pulse/src/common/options/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-grpc"
+     ]
+    },
+    {
+     "name": "common-plugins",
+     "path": "pulse/src/common/plugins/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "common-pprof",
+     "path": "pulse/src/common/pprof/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-error",
+      "common-macro"
+     ]
+    },
+    {
+     "name": "common-procedure-test",
+     "path": "pulse/src/common/procedure-test/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-procedure"
+     ]
+    },
+    {
+     "name": "common-procedure",
+     "path": "pulse/src/common/procedure/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-error",
+      "common-event-recorder",
+      "common-macro",
+      "common-runtime",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "object-store"
+     ]
+    },
+    {
+     "name": "common-pulse-telemetry",
+     "path": "pulse/src/common/pulse-telemetry/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-runtime",
+      "common-telemetry",
+      "common-test-util",
+      "common-version"
+     ]
+    },
+    {
+     "name": "common-query",
+     "path": "pulse/src/common/query/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-error",
+      "common-macro",
+      "common-recordbatch",
+      "common-time",
+      "datatypes",
+      "store-api"
+     ]
+    },
+    {
+     "name": "common-recordbatch",
+     "path": "pulse/src/common/recordbatch/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-error",
+      "common-macro",
+      "common-memory-manager",
+      "common-telemetry",
+      "common-time",
+      "datatypes"
+     ]
+    },
+    {
+     "name": "common-runtime",
+     "path": "pulse/src/common/runtime/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-error",
+      "common-macro",
+      "common-telemetry"
+     ]
+    },
+    {
+     "name": "common-session",
+     "path": "pulse/src/common/session/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "common-sql",
+     "path": "pulse/src/common/sql/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-decimal",
+      "common-error",
+      "common-macro",
+      "common-time",
+      "datatypes"
+     ]
+    },
+    {
+     "name": "common-stat",
+     "path": "pulse/src/common/stat/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-runtime",
+      "common-telemetry"
+     ]
+    },
+    {
+     "name": "substrait",
+     "path": "pulse/src/common/substrait/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-error",
+      "common-function",
+      "common-macro",
+      "promql"
+     ]
+    },
+    {
+     "name": "common-telemetry",
+     "path": "pulse/src/common/telemetry/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-error",
+      "common-version"
+     ]
+    },
+    {
+     "name": "common-test-util",
+     "path": "pulse/src/common/test-util/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-grpc",
+      "common-query",
+      "common-recordbatch"
+     ]
+    },
+    {
+     "name": "common-time",
+     "path": "pulse/src/common/time/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-error",
+      "common-macro"
+     ]
+    },
+    {
+     "name": "common-version",
+     "path": "pulse/src/common/version/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "common-wal",
+     "path": "pulse/src/common/wal/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-error",
+      "common-macro",
+      "common-telemetry"
+     ]
+    },
+    {
+     "name": "common-workload",
+     "path": "pulse/src/common/workload/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-telemetry"
+     ]
+    },
+    {
+     "name": "datanode",
+     "path": "pulse/src/datanode/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "cache",
+      "common-base",
+      "common-catalog",
+      "common-config",
+      "common-datasource",
+      "common-error",
+      "common-function",
+      "common-macro",
+      "common-meta",
+      "common-options",
+      "common-procedure",
+      "common-pulse-telemetry",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-stat",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "common-version",
+      "common-wal",
+      "common-workload",
+      "datatypes",
+      "file-engine",
+      "log-store",
+      "meta-client",
+      "metric-engine",
+      "mito2",
+      "object-store",
+      "partition",
+      "query",
+      "servers",
+      "session",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "datatypes",
+     "path": "pulse/src/datatypes/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-decimal",
+      "common-error",
+      "common-macro",
+      "common-telemetry",
+      "common-time"
+     ]
+    },
+    {
+     "name": "file-engine",
+     "path": "pulse/src/file-engine/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-catalog",
+      "common-datasource",
+      "common-error",
+      "common-macro",
+      "common-recordbatch",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "datatypes",
+      "object-store",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "flow",
+     "path": "pulse/src/flow/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "catalog",
+      "client",
+      "common-base",
+      "common-catalog",
+      "common-config",
+      "common-error",
+      "common-function",
+      "common-grpc",
+      "common-macro",
+      "common-meta",
+      "common-options",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-stat",
+      "common-telemetry",
+      "common-time",
+      "common-version",
+      "datatypes",
+      "meta-client",
+      "operator",
+      "query",
+      "servers",
+      "session",
+      "sql",
+      "store-api",
+      "substrait",
+      "table"
+     ]
+    },
+    {
+     "name": "frontend",
+     "path": "pulse/src/frontend/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "auth",
+      "cache",
+      "catalog",
+      "client",
+      "common-base",
+      "common-batcher",
+      "common-catalog",
+      "common-config",
+      "common-datasource",
+      "common-error",
+      "common-event-recorder",
+      "common-frontend",
+      "common-function",
+      "common-grpc",
+      "common-macro",
+      "common-memory-manager",
+      "common-meta",
+      "common-options",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-stat",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "common-version",
+      "datatypes",
+      "log-query",
+      "meta-client",
+      "operator",
+      "partition",
+      "pipeline",
+      "query",
+      "servers",
+      "session",
+      "sql",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "index",
+     "path": "pulse/src/index/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-error",
+      "common-macro",
+      "common-runtime",
+      "common-telemetry",
+      "common-test-util",
+      "puffin",
+      "store-api"
+     ]
+    },
+    {
+     "name": "log-query",
+     "path": "pulse/src/log-query/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-error",
+      "common-macro",
+      "table"
+     ]
+    },
+    {
+     "name": "log-store",
+     "path": "pulse/src/log-store/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-config",
+      "common-error",
+      "common-macro",
+      "common-meta",
+      "common-runtime",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "common-wal",
+      "object-store",
+      "store-api"
+     ]
+    },
+    {
+     "name": "meta-client",
+     "path": "pulse/src/meta-client/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-error",
+      "common-event-recorder",
+      "common-grpc",
+      "common-macro",
+      "common-meta",
+      "common-options",
+      "common-telemetry",
+      "common-time",
+      "meta-srv"
+     ]
+    },
+    {
+     "name": "meta-srv",
+     "path": "pulse/src/meta-srv/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "client",
+      "common-base",
+      "common-catalog",
+      "common-config",
+      "common-error",
+      "common-event-recorder",
+      "common-grpc",
+      "common-macro",
+      "common-meta",
+      "common-options",
+      "common-procedure",
+      "common-procedure-test",
+      "common-pulse-telemetry",
+      "common-runtime",
+      "common-stat",
+      "common-telemetry",
+      "common-time",
+      "common-version",
+      "common-wal",
+      "common-workload",
+      "datatypes",
+      "partition",
+      "servers",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "metric-engine",
+     "path": "pulse/src/metric-engine/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-error",
+      "common-function",
+      "common-grpc",
+      "common-macro",
+      "common-meta",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-telemetry",
+      "common-time",
+      "common-wal",
+      "datatypes",
+      "mito-codec",
+      "mito2",
+      "object-store",
+      "partition",
+      "store-api"
+     ]
+    },
+    {
+     "name": "mito-codec",
+     "path": "pulse/src/mito-codec/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-decimal",
+      "common-error",
+      "common-macro",
+      "common-query",
+      "common-recordbatch",
+      "common-telemetry",
+      "common-time",
+      "datatypes",
+      "store-api"
+     ]
+    },
+    {
+     "name": "mito2",
+     "path": "pulse/src/mito2/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-datasource",
+      "common-error",
+      "common-function",
+      "common-grpc",
+      "common-macro",
+      "common-memory-manager",
+      "common-meta",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-stat",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "common-wal",
+      "datatypes",
+      "index",
+      "log-store",
+      "mito-codec",
+      "object-store",
+      "partition",
+      "puffin",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "object-store",
+     "path": "pulse/src/object-store/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-error",
+      "common-macro",
+      "common-runtime",
+      "common-telemetry",
+      "common-test-util"
+     ]
+    },
+    {
+     "name": "operator",
+     "path": "pulse/src/operator/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "cache",
+      "catalog",
+      "client",
+      "common-base",
+      "common-catalog",
+      "common-datasource",
+      "common-error",
+      "common-event-recorder",
+      "common-frontend",
+      "common-function",
+      "common-grpc",
+      "common-grpc-expr",
+      "common-macro",
+      "common-meta",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-sql",
+      "common-stat",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "datatypes",
+      "file-engine",
+      "meta-client",
+      "mito-codec",
+      "object-store",
+      "partition",
+      "query",
+      "session",
+      "sql",
+      "store-api",
+      "substrait",
+      "table"
+     ]
+    },
+    {
+     "name": "partition",
+     "path": "pulse/src/partition/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-error",
+      "common-macro",
+      "common-meta",
+      "common-time",
+      "datatypes",
+      "sql",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "pipeline",
+     "path": "pulse/src/pipeline/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "catalog",
+      "common-catalog",
+      "common-error",
+      "common-macro",
+      "common-meta",
+      "common-query",
+      "common-recordbatch",
+      "common-telemetry",
+      "common-time",
+      "datatypes",
+      "operator",
+      "query",
+      "session",
+      "sql",
+      "table"
+     ]
+    },
+    {
+     "name": "plugins",
+     "path": "pulse/src/plugins/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "auth",
+      "catalog",
+      "cli",
+      "common-base",
+      "common-error",
+      "common-meta",
+      "common-options",
+      "datanode",
+      "flow",
+      "frontend",
+      "meta-client",
+      "meta-srv",
+      "standalone"
+     ]
+    },
+    {
+     "name": "promql",
+     "path": "pulse/src/promql/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-error",
+      "common-macro",
+      "common-query",
+      "common-recordbatch",
+      "common-telemetry",
+      "datatypes"
+     ]
+    },
+    {
+     "name": "puffin",
+     "path": "pulse/src/puffin/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-error",
+      "common-macro",
+      "common-runtime",
+      "common-telemetry",
+      "common-test-util"
+     ]
+    },
+    {
+     "name": "query",
+     "path": "pulse/src/query/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "catalog",
+      "common-base",
+      "common-catalog",
+      "common-datasource",
+      "common-error",
+      "common-function",
+      "common-macro",
+      "common-meta",
+      "common-plugins",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-stat",
+      "common-telemetry",
+      "common-time",
+      "datatypes",
+      "log-query",
+      "object-store",
+      "partition",
+      "promql",
+      "session",
+      "sql",
+      "store-api",
+      "substrait",
+      "table"
+     ]
+    },
+    {
+     "name": "servers",
+     "path": "pulse/src/servers/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "auth",
+      "catalog",
+      "client",
+      "common-base",
+      "common-batcher",
+      "common-catalog",
+      "common-decimal",
+      "common-error",
+      "common-grpc",
+      "common-macro",
+      "common-mem-prof",
+      "common-memory-manager",
+      "common-meta",
+      "common-plugins",
+      "common-pprof",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-session",
+      "common-sql",
+      "common-stat",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "common-version",
+      "datatypes",
+      "log-query",
+      "metric-engine",
+      "operator",
+      "partition",
+      "pipeline",
+      "query",
+      "session",
+      "sql",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "session",
+     "path": "pulse/src/session/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "auth",
+      "common-base",
+      "common-catalog",
+      "common-error",
+      "common-macro",
+      "common-recordbatch",
+      "common-session",
+      "common-telemetry",
+      "common-time",
+      "sql"
+     ]
+    },
+    {
+     "name": "sql",
+     "path": "pulse/src/sql/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-catalog",
+      "common-datasource",
+      "common-error",
+      "common-macro",
+      "common-query",
+      "common-sql",
+      "common-time",
+      "datatypes",
+      "table"
+     ]
+    },
+    {
+     "name": "standalone",
+     "path": "pulse/src/standalone/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "catalog",
+      "client",
+      "common-base",
+      "common-config",
+      "common-error",
+      "common-event-recorder",
+      "common-macro",
+      "common-memory-manager",
+      "common-meta",
+      "common-options",
+      "common-procedure",
+      "common-query",
+      "common-recordbatch",
+      "common-stat",
+      "common-telemetry",
+      "common-time",
+      "common-version",
+      "common-wal",
+      "datanode",
+      "file-engine",
+      "flow",
+      "frontend",
+      "log-store",
+      "mito2",
+      "pipeline",
+      "query",
+      "servers",
+      "store-api",
+      "table"
+     ]
+    },
+    {
+     "name": "store-api",
+     "path": "pulse/src/store-api/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-error",
+      "common-grpc",
+      "common-macro",
+      "common-meta",
+      "common-recordbatch",
+      "common-sql",
+      "common-time",
+      "common-wal",
+      "datatypes"
+     ]
+    },
+    {
+     "name": "table",
+     "path": "pulse/src/table/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "common-base",
+      "common-catalog",
+      "common-datasource",
+      "common-error",
+      "common-macro",
+      "common-query",
+      "common-recordbatch",
+      "common-sql",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "datatypes",
+      "store-api"
+     ]
+    },
+    {
+     "name": "tests-fuzz",
+     "path": "pulse/tests-fuzz/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "common-base",
+      "common-error",
+      "common-macro",
+      "common-meta",
+      "common-query",
+      "common-runtime",
+      "common-telemetry",
+      "common-time",
+      "datatypes",
+      "partition",
+      "sql",
+      "store-api"
+     ]
+    },
+    {
+     "name": "tests-integration",
+     "path": "pulse/tests-integration/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "api",
+      "auth",
+      "cache",
+      "catalog",
+      "cli",
+      "client",
+      "cmd",
+      "common-base",
+      "common-catalog",
+      "common-config",
+      "common-datasource",
+      "common-error",
+      "common-event-recorder",
+      "common-frontend",
+      "common-grpc",
+      "common-memory-manager",
+      "common-meta",
+      "common-options",
+      "common-procedure",
+      "common-procedure-test",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-telemetry",
+      "common-test-util",
+      "common-time",
+      "common-wal",
+      "datanode",
+      "datatypes",
+      "flow",
+      "frontend",
+      "log-query",
+      "meta-client",
+      "meta-srv",
+      "mito2",
+      "object-store",
+      "operator",
+      "pipeline",
+      "plugins",
+      "query",
+      "servers",
+      "session",
+      "sql",
+      "standalone",
+      "store-api",
+      "substrait",
+      "table"
+     ]
+    },
+    {
+     "name": "@tuist/server",
+     "path": "server/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@tuist/status",
+     "path": "status/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 125,
+   "edges": 841,
+   "cycles": [
+    {
+     "ecosystem": "cargo",
+     "packages": [
+      "api",
+      "auth",
+      "cache",
+      "catalog",
+      "client",
+      "common-base",
+      "common-config",
+      "common-datasource",
+      "common-event-recorder",
+      "common-frontend",
+      "common-function",
+      "common-grpc",
+      "common-grpc-expr",
+      "common-meta",
+      "common-options",
+      "common-procedure",
+      "common-procedure-test",
+      "common-pulse-telemetry",
+      "common-query",
+      "common-recordbatch",
+      "common-runtime",
+      "common-sql",
+      "common-stat",
+      "common-telemetry",
+      "common-test-util",
+      "common-wal",
+      "common-workload",
+      "datanode",
+      "datatypes",
+      "file-engine",
+      "index",
+      "log-query",
+      "log-store",
+      "meta-client",
+      "meta-srv",
+      "metric-engine",
+      "mito-codec",
+      "mito2",
+      "object-store",
+      "operator",
+      "partition",
+      "pipeline",
+      "promql",
+      "puffin",
+      "query",
+      "servers",
+      "session",
+      "sql",
+      "store-api",
+      "substrait",
+      "table"
+     ]
+    }
+   ],
+   "maxDepth": 9,
+   "topFanIn": [
+    {
+     "name": "common-error",
+     "ecosystem": "cargo",
+     "dependents": 57
+    },
+    {
+     "name": "common-macro",
+     "ecosystem": "cargo",
+     "dependents": 55
+    },
+    {
+     "name": "common-base",
+     "ecosystem": "cargo",
+     "dependents": 43
+    },
+    {
+     "name": "common-telemetry",
+     "ecosystem": "cargo",
+     "dependents": 42
+    },
+    {
+     "name": "common-time",
+     "ecosystem": "cargo",
+     "dependents": 36
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 125,
+    "edges": 841
+   },
+   "nodes": [
+    {
+     "id": "common-error",
+     "dir": "pulse/src/common/error",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 57,
+     "depth": 1
+    },
+    {
+     "id": "common-macro",
+     "dir": "pulse/src/common/macro",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 55,
+     "depth": 0
+    },
+    {
+     "id": "common-base",
+     "dir": "pulse/src/common/base",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 43,
+     "depth": 3
+    },
+    {
+     "id": "common-telemetry",
+     "dir": "pulse/src/common/telemetry",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 42,
+     "depth": 3
+    },
+    {
+     "id": "common-time",
+     "dir": "pulse/src/common/time",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 36,
+     "depth": 2
+    },
+    {
+     "id": "api",
+     "dir": "pulse/src/api",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 32,
+     "depth": 3
+    },
+    {
+     "id": "datatypes",
+     "dir": "pulse/src/datatypes",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 32,
+     "depth": 3
+    },
+    {
+     "id": "store-api",
+     "dir": "pulse/src/store-api",
+     "ecosystem": "cargo",
+     "dependencies": 11,
+     "dependents": 27,
+     "depth": 3
+    },
+    {
+     "id": "common-meta",
+     "dir": "pulse/src/common/meta",
+     "ecosystem": "cargo",
+     "dependencies": 21,
+     "dependents": 25,
+     "depth": 3
+    },
+    {
+     "id": "common-runtime",
+     "dir": "pulse/src/common/runtime",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 25,
+     "depth": 3
+    },
+    {
+     "id": "common-recordbatch",
+     "dir": "pulse/src/common/recordbatch",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 24,
+     "depth": 3
+    },
+    {
+     "id": "common-query",
+     "dir": "pulse/src/common/query",
+     "ecosystem": "cargo",
+     "dependencies": 8,
+     "dependents": 23,
+     "depth": 3
+    },
+    {
+     "id": "common-test-util",
+     "dir": "pulse/src/common/test-util",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 21,
+     "depth": 3
+    },
+    {
+     "id": "common-catalog",
+     "dir": "pulse/src/common/catalog",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 20,
+     "depth": 0
+    },
+    {
+     "id": "table",
+     "dir": "pulse/src/table",
+     "ecosystem": "cargo",
+     "dependencies": 14,
+     "dependents": 20,
+     "depth": 3
+    },
+    {
+     "id": "common-grpc",
+     "dir": "pulse/src/common/grpc",
+     "ecosystem": "cargo",
+     "dependencies": 10,
+     "dependents": 16,
+     "depth": 3
+    },
+    {
+     "id": "object-store",
+     "dir": "pulse/src/object-store",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 14,
+     "depth": 3
+    },
+    {
+     "id": "sql",
+     "dir": "pulse/src/sql",
+     "ecosystem": "cargo",
+     "dependencies": 11,
+     "dependents": 14,
+     "depth": 3
+    },
+    {
+     "id": "catalog",
+     "dir": "pulse/src/catalog",
+     "ecosystem": "cargo",
+     "dependencies": 24,
+     "dependents": 12,
+     "depth": 3
+    },
+    {
+     "id": "common-wal",
+     "dir": "pulse/src/common/wal",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 12,
+     "depth": 3
+    },
+    {
+     "id": "partition",
+     "dir": "pulse/src/partition",
+     "ecosystem": "cargo",
+     "dependencies": 10,
+     "dependents": 12,
+     "depth": 3
+    },
+    {
+     "id": "common-config",
+     "dir": "pulse/src/common/config",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 11,
+     "depth": 3
+    },
+    {
+     "id": "common-datasource",
+     "dir": "pulse/src/common/datasource",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 11,
+     "depth": 3
+    },
+    {
+     "id": "common-version",
+     "dir": "pulse/src/common/version",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 11,
+     "depth": 0
+    },
+    {
+     "id": "meta-client",
+     "dir": "pulse/src/meta-client",
+     "ecosystem": "cargo",
+     "dependencies": 11,
+     "dependents": 11,
+     "depth": 3
+    },
+    {
+     "id": "query",
+     "dir": "pulse/src/query",
+     "ecosystem": "cargo",
+     "dependencies": 26,
+     "dependents": 11,
+     "depth": 3
+    },
+    {
+     "id": "common-event-recorder",
+     "dir": "pulse/src/common/event-recorder",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 10,
+     "depth": 3
+    },
+    {
+     "id": "common-stat",
+     "dir": "pulse/src/common/stat",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 10,
+     "depth": 3
+    },
+    {
+     "id": "session",
+     "dir": "pulse/src/session",
+     "ecosystem": "cargo",
+     "dependencies": 11,
+     "dependents": 10,
+     "depth": 3
+    },
+    {
+     "id": "client",
+     "dir": "pulse/src/client",
+     "ecosystem": "cargo",
+     "dependencies": 14,
+     "dependents": 9,
+     "depth": 3
+    },
+    {
+     "id": "common-options",
+     "dir": "pulse/src/common/options",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 9,
+     "depth": 3
+    },
+    {
+     "id": "common-procedure",
+     "dir": "pulse/src/common/procedure",
+     "ecosystem": "cargo",
+     "dependencies": 10,
+     "dependents": 9,
+     "depth": 3
+    },
+    {
+     "id": "common-function",
+     "dir": "pulse/src/common/function",
+     "ecosystem": "cargo",
+     "dependencies": 17,
+     "dependents": 8,
+     "depth": 3
+    },
+    {
+     "id": "servers",
+     "dir": "pulse/src/servers",
+     "ecosystem": "cargo",
+     "dependencies": 37,
+     "dependents": 8,
+     "depth": 3
+    },
+    {
+     "id": "cache",
+     "dir": "pulse/src/cache",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 7,
+     "depth": 3
+    },
+    {
+     "id": "auth",
+     "dir": "pulse/src/auth",
+     "ecosystem": "cargo",
+     "dependencies": 8,
+     "dependents": 6,
+     "depth": 3
+    },
+    {
+     "id": "common-memory-manager",
+     "dir": "pulse/src/common/memory-manager",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 6,
+     "depth": 2
+    },
+    {
+     "id": "common-sql",
+     "dir": "pulse/src/common/sql",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 6,
+     "depth": 3
+    },
+    {
+     "id": "operator",
+     "dir": "pulse/src/operator",
+     "ecosystem": "cargo",
+     "dependencies": 35,
+     "dependents": 6,
+     "depth": 3
+    },
+    {
+     "id": "common-decimal",
+     "dir": "pulse/src/common/decimal",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 5,
+     "depth": 2
+    },
+    {
+     "id": "datanode",
+     "dir": "pulse/src/datanode",
+     "ecosystem": "cargo",
+     "dependencies": 36,
+     "dependents": 5,
+     "depth": 3
+    },
+    {
+     "id": "meta-srv",
+     "dir": "pulse/src/meta-srv",
+     "ecosystem": "cargo",
+     "dependencies": 26,
+     "dependents": 5,
+     "depth": 3
+    },
+    {
+     "id": "mito-codec",
+     "dir": "pulse/src/mito-codec",
+     "ecosystem": "cargo",
+     "dependencies": 11,
+     "dependents": 5,
+     "depth": 3
+    },
+    {
+     "id": "mito2",
+     "dir": "pulse/src/mito2",
+     "ecosystem": "cargo",
+     "dependencies": 26,
+     "dependents": 5,
+     "depth": 3
+    },
+    {
+     "id": "substrait",
+     "dir": "pulse/src/common/substrait",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 5,
+     "depth": 3
+    },
+    {
+     "id": "common-frontend",
+     "dir": "pulse/src/common/frontend",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 4,
+     "depth": 3
+    },
+    {
+     "id": "common-workload",
+     "dir": "pulse/src/common/workload",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 4,
+     "depth": 3
+    },
+    {
+     "id": "file-engine",
+     "dir": "pulse/src/file-engine",
+     "ecosystem": "cargo",
+     "dependencies": 13,
+     "dependents": 4,
+     "depth": 3
+    },
+    {
+     "id": "flow",
+     "dir": "pulse/src/flow",
+     "ecosystem": "cargo",
+     "dependencies": 29,
+     "dependents": 4,
+     "depth": 4
+    },
+    {
+     "id": "frontend",
+     "dir": "pulse/src/frontend",
+     "ecosystem": "cargo",
+     "dependencies": 39,
+     "dependents": 4,
+     "depth": 4
+    },
+    {
+     "id": "log-query",
+     "dir": "pulse/src/log-query",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 4,
+     "depth": 3
+    },
+    {
+     "id": "log-store",
+     "dir": "pulse/src/log-store",
+     "ecosystem": "cargo",
+     "dependencies": 12,
+     "dependents": 4,
+     "depth": 3
+    },
+    {
+     "id": "pipeline",
+     "dir": "pulse/src/pipeline",
+     "ecosystem": "cargo",
+     "dependencies": 16,
+     "dependents": 4,
+     "depth": 3
+    },
+    {
+     "id": "standalone",
+     "dir": "pulse/src/standalone",
+     "ecosystem": "cargo",
+     "dependencies": 30,
+     "dependents": 4,
+     "depth": 5
+    },
+    {
+     "id": "tuist-app-core",
+     "dir": "luft/crates/core",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 4,
+     "depth": 1
+    },
+    {
+     "id": "cli",
+     "dir": "pulse/src/cli",
+     "ecosystem": "cargo",
+     "dependencies": 28,
+     "dependents": 3,
+     "depth": 6
+    },
+    {
+     "id": "common-procedure-test",
+     "dir": "pulse/src/common/procedure-test",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 3,
+     "depth": 3
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/runner-cache",
+     "dir": "infra/runner-cache",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "kura-core",
+     "dir": "kura/crates/kura-core",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "metric-engine",
+     "dir": "pulse/src/metric-engine",
+     "ecosystem": "cargo",
+     "dependencies": 19,
+     "dependents": 3,
+     "depth": 3
+    },
+    {
+     "id": "common-batcher",
+     "dir": "pulse/src/common/batcher",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "common-grpc-expr",
+     "dir": "pulse/src/common/grpc-expr",
+     "ecosystem": "cargo",
+     "dependencies": 10,
+     "dependents": 2,
+     "depth": 3
+    },
+    {
+     "id": "common-mem-prof",
+     "dir": "pulse/src/common/mem-prof",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "common-plugins",
+     "dir": "pulse/src/common/plugins",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "common-pulse-telemetry",
+     "dir": "pulse/src/common/pulse-telemetry",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 2,
+     "depth": 3
+    },
+    {
+     "id": "common-session",
+     "dir": "pulse/src/common/session",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "kura-node",
+     "dir": "kura/crates/kura-node",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "plugins",
+     "dir": "pulse/src/plugins",
+     "ecosystem": "cargo",
+     "dependencies": 13,
+     "dependents": 2,
+     "depth": 7
+    },
+    {
+     "id": "promql",
+     "dir": "pulse/src/promql",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 2,
+     "depth": 3
+    },
+    {
+     "id": "puffin",
+     "dir": "pulse/src/puffin",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 2,
+     "depth": 3
+    },
+    {
+     "id": "tuist-credentials",
+     "dir": "luft/crates/credentials",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "tuist-jwt",
+     "dir": "luft/crates/jwt",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "tuist-oauth",
+     "dir": "luft/crates/oauth",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "cmd",
+     "dir": "pulse/src/cmd",
+     "ecosystem": "cargo",
+     "dependencies": 42,
+     "dependents": 1,
+     "depth": 8
+    },
+    {
+     "id": "common-pprof",
+     "dir": "pulse/src/common/pprof",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 1,
+     "depth": 2
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/macos-host-bootstrap",
+     "dir": "infra/macos-host-bootstrap",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/sandboxd",
+     "dir": "infra/sandboxd",
+     "ecosystem": "go",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 1
+    },
+    {
+     "id": "index",
+     "dir": "pulse/src/index",
+     "ecosystem": "cargo",
+     "dependencies": 8,
+     "dependents": 1,
+     "depth": 3
+    },
+    {
+     "id": "kura-reapi",
+     "dir": "kura/crates/kura-reapi",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 1,
+     "depth": 2
+    },
+    {
+     "id": "tuist-navigation",
+     "dir": "luft/crates/navigation",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 2
+    },
+    {
+     "id": "tuist-session",
+     "dir": "luft/crates/session",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 1,
+     "depth": 1
+    },
+    {
+     "id": "tuist-updater",
+     "dir": "luft/crates/updater",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@tuist/handbook",
+     "dir": "handbook",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@tuist/server",
+     "dir": "server",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@tuist/status",
+     "dir": "status",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "atlas-browser-dependencies",
+     "dir": "atlas/assets",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "atlas-inbox-worker",
+     "dir": "atlas/workers/inbox",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "condukt_bashkit",
+     "dir": "condukt/native/condukt_bashkit",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "condukt_egress",
+     "dir": "condukt/native/condukt_egress",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "condukt_microsandbox",
+     "dir": "condukt/native/condukt_microsandbox",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/grafana-datasource",
+     "dir": "grafana-datasource",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/cloudflare-operator",
+     "dir": "infra/cloudflare-operator",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/cluster-api-provider-tuist",
+     "dir": "infra/cluster-api-provider-tuist",
+     "ecosystem": "go",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/egress-tree-agent",
+     "dir": "infra/egress-tree-agent",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/hetzner-robot-controller",
+     "dir": "infra/hetzner-robot-controller",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/kura-controller",
+     "dir": "infra/kura-controller",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/kura-volumes-csi",
+     "dir": "infra/kura-volumes-csi",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/linux-runner-image",
+     "dir": "infra/linux-runner-image",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/macos-host-sensors",
+     "dir": "infra/macos-host-sensors",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/macos-log-shipper",
+     "dir": "infra/macos-log-shipper",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/mdm/enroller",
+     "dir": "infra/mdm/enroller",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/rack-switch-controller",
+     "dir": "infra/rack-switch-controller",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/rack-switch-fleet/edge/tor-console",
+     "dir": "infra/rack-switch-fleet/edge/tor-console",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/runner-image",
+     "dir": "infra/runner-image",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/runners-controller",
+     "dir": "infra/runners-controller",
+     "ecosystem": "go",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/sandbox-image",
+     "dir": "infra/sandbox-image",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/stable-egress-controller",
+     "dir": "infra/stable-egress-controller",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/tuist/tuist/infra/tart-kubelet",
+     "dir": "infra/tart-kubelet",
+     "ecosystem": "go",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "github.com/tuist/tuist/kube-impersonator",
+     "dir": "kube-impersonator",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "kura",
+     "dir": "kura",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 0,
+     "depth": 3
+    },
+    {
+     "id": "luft-gpui-web",
+     "dir": "luft/gpui-web",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "luft-runner",
+     "dir": "luft/crates/runner",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "luft-web",
+     "dir": "luft/crates/web",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "luft-web",
+     "dir": "luft/web",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "luft/Cargo.toml",
+     "dir": "luft",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "noora",
+     "dir": "noora",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "package.json",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "pulse/Cargo.toml",
+     "dir": "pulse",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "registry-router",
+     "dir": "infra/registry-router",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "tests-fuzz",
+     "dir": "pulse/tests-fuzz",
+     "ecosystem": "cargo",
+     "dependencies": 12,
+     "dependents": 0,
+     "depth": 4
+    },
+    {
+     "id": "tests-integration",
+     "dir": "pulse/tests-integration",
+     "ecosystem": "cargo",
+     "dependencies": 47,
+     "dependents": 0,
+     "depth": 9
+    },
+    {
+     "id": "tuist-cas-plugin",
+     "dir": "cas-plugin",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "tuist-codebase-search",
+     "dir": "codebase-search",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "tuist-desktop",
+     "dir": "luft/gpui",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 0,
+     "depth": 3
+    },
+    {
+     "id": "tuist-metrics-datasource",
+     "dir": "grafana-datasource",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "github.com/tuist/tuist/infra/cluster-api-provider-tuist",
+     "to": "github.com/tuist/tuist/infra/macos-host-bootstrap",
+     "ecosystem": "go"
+    },
+    {
+     "from": "github.com/tuist/tuist/infra/runners-controller",
+     "to": "github.com/tuist/tuist/infra/runner-cache",
+     "ecosystem": "go"
+    },
+    {
+     "from": "github.com/tuist/tuist/infra/sandboxd",
+     "to": "github.com/tuist/tuist/infra/runner-cache",
+     "ecosystem": "go"
+    },
+    {
+     "from": "github.com/tuist/tuist/infra/tart-kubelet",
+     "to": "github.com/tuist/tuist/infra/runner-cache",
+     "ecosystem": "go"
+    },
+    {
+     "from": "github.com/tuist/tuist/infra/tart-kubelet",
+     "to": "github.com/tuist/tuist/infra/sandboxd",
+     "ecosystem": "go"
+    },
+    {
+     "from": "kura",
+     "to": "kura-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "kura",
+     "to": "kura-node",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "kura",
+     "to": "kura-reapi",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "kura-node",
+     "to": "kura-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "kura-reapi",
+     "to": "kura-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "kura-reapi",
+     "to": "kura-node",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tuist-app-core",
+     "to": "tuist-jwt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tuist-app-core",
+     "to": "tuist-oauth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tuist-navigation",
+     "to": "tuist-app-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tuist-session",
+     "to": "tuist-credentials",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tuist-session",
+     "to": "tuist-jwt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tuist-session",
+     "to": "tuist-oauth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "luft-web",
+     "to": "tuist-app-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "luft-gpui-web",
+     "to": "tuist-app-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tuist-desktop",
+     "to": "tuist-app-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tuist-desktop",
+     "to": "tuist-credentials",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tuist-desktop",
+     "to": "tuist-navigation",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tuist-desktop",
+     "to": "tuist-session",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tuist-desktop",
+     "to": "tuist-updater",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "api",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "api",
+     "to": "common-decimal",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "api",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "api",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "api",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "api",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "auth",
+     "to": "api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "auth",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "auth",
+     "to": "common-config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "auth",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "auth",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "auth",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "auth",
+     "to": "common-test-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "auth",
+     "to": "sql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cache",
+     "to": "catalog",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cache",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cache",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cache",
+     "to": "common-meta",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cache",
+     "to": "partition",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "cache",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-catalog",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-event-recorder",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-frontend",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-meta",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-procedure",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-query",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-recordbatch",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-runtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-version",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "common-workload",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "meta-client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "partition",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "session",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "sql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "store-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "catalog",
+     "to": "table",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "cache",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-catalog",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-datasource",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-grpc",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-meta",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-procedure",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-runtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-test-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "common-wal",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "meta-client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "meta-srv",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "operator",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "partition",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "query",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "servers",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "sql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "standalone",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "store-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli",
+     "to": "table",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "common-catalog",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "common-grpc",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "common-meta",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "common-query",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "common-recordbatch",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "common-runtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "query",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "store-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "client",
+     "to": "substrait",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "auth",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "cache",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "catalog",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "cli",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-catalog",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-datasource",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-grpc",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-mem-prof",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-meta",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-options",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-procedure",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-query",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-runtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-stat",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-test-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-version",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "common-wal",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "datanode",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "file-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "flow",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "frontend",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "log-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "meta-client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "meta-srv",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "metric-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "mito-codec",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "mito2",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "plugins",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "query",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "servers",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "standalone",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmd",
+     "to": "store-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-base",
+     "to": "common-test-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-config",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-config",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-config",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-config",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-config",
+     "to": "common-test-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-config",
+     "to": "common-wal",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-config",
+     "to": "datanode",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-config",
+     "to": "meta-client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-config",
+     "to": "object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-datasource",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-datasource",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-datasource",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-datasource",
+     "to": "common-recordbatch",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-datasource",
+     "to": "common-runtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-datasource",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-datasource",
+     "to": "common-test-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-datasource",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-datasource",
+     "to": "object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-decimal",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-decimal",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-error",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-event-recorder",
+     "to": "api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-event-recorder",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-event-recorder",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-event-recorder",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-event-recorder",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-event-recorder",
+     "to": "store-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-frontend",
+     "to": "api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-frontend",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-frontend",
+     "to": "common-event-recorder",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-frontend",
+     "to": "common-grpc",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-frontend",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-frontend",
+     "to": "common-meta",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-frontend",
+     "to": "meta-client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "catalog",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "common-catalog",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "common-meta",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "common-query",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "common-version",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "mito-codec",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "session",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "sql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "store-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-function",
+     "to": "table",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc-expr",
+     "to": "api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc-expr",
+     "to": "common-catalog",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc-expr",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc-expr",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc-expr",
+     "to": "common-query",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc-expr",
+     "to": "common-sql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc-expr",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc-expr",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc-expr",
+     "to": "store-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc-expr",
+     "to": "table",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc",
+     "to": "api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc",
+     "to": "common-config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc",
+     "to": "common-recordbatch",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc",
+     "to": "common-runtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-grpc",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-mem-prof",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-mem-prof",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-memory-manager",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-memory-manager",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-catalog",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-event-recorder",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-grpc-expr",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-procedure",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-procedure-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-query",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-recordbatch",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-runtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-test-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-wal",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "common-workload",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "store-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-meta",
+     "to": "table",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-options",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-options",
+     "to": "common-grpc",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-pprof",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-pprof",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-procedure-test",
+     "to": "common-procedure",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-procedure",
+     "to": "api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-procedure",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-procedure",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-procedure",
+     "to": "common-event-recorder",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-procedure",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-procedure",
+     "to": "common-runtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-procedure",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-procedure",
+     "to": "common-test-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-procedure",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-procedure",
+     "to": "object-store",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-pulse-telemetry",
+     "to": "common-runtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-pulse-telemetry",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-pulse-telemetry",
+     "to": "common-test-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-pulse-telemetry",
+     "to": "common-version",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-query",
+     "to": "api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-query",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-query",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-query",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-query",
+     "to": "common-recordbatch",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-query",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-query",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-query",
+     "to": "store-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-recordbatch",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-recordbatch",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-recordbatch",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-recordbatch",
+     "to": "common-memory-manager",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-recordbatch",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-recordbatch",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-recordbatch",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-runtime",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-runtime",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-runtime",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-sql",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-sql",
+     "to": "common-decimal",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-sql",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-sql",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-sql",
+     "to": "common-time",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-sql",
+     "to": "datatypes",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-stat",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-stat",
+     "to": "common-runtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-stat",
+     "to": "common-telemetry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "substrait",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "substrait",
+     "to": "common-function",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "substrait",
+     "to": "common-macro",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "substrait",
+     "to": "promql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-telemetry",
+     "to": "common-base",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "common-telemetry",
+     "to": "common-error",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "package-cycle",
+     "subject": "api ↔ auth ↔ cache ↔ catalog ↔ client ↔ common-base ↔ common-config ↔ common-datasource ↔ common-event-recorder ↔ common-frontend ↔ common-function ↔ common-grpc ↔ common-grpc-expr ↔ common-meta ↔ common-options ↔ common-procedure ↔ common-procedure-test ↔ common-pulse-telemetry ↔ common-query ↔ common-recordbatch ↔ common-runtime ↔ common-sql ↔ common-stat ↔ common-telemetry ↔ common-test-util ↔ common-wal ↔ common-workload ↔ datanode ↔ datatypes ↔ file-engine ↔ index ↔ log-query ↔ log-store ↔ meta-client ↔ meta-srv ↔ metric-engine ↔ mito-codec ↔ mito2 ↔ object-store ↔ operator ↔ partition ↔ pipeline ↔ promql ↔ puffin ↔ query ↔ servers ↔ session ↔ sql ↔ store-api ↔ substrait ↔ table",
+     "numbers": {
+      "packages": 51,
+      "packagesOf": 125
+     },
+     "threshold": null,
+     "detail": "cargo manifest dependencies"
+    }
+   ],
+   "flagCounts": {
+    "package-cycle": 1
+   },
+   "depth": 9,
+   "chain": [
+    "tests-integration",
+    "cmd",
+    "plugins",
+    "cli",
+    "standalone",
+    "flow",
+    "api + auth + cache + catalog + client + common-base + common-config + common-datasource + common-event-recorder + common-frontend + common-function + common-grpc + common-grpc-expr + common-meta + common-options + common-procedure + common-procedure-test + common-pulse-telemetry + common-query + common-recordbatch + common-runtime + common-sql + common-stat + common-telemetry + common-test-util + common-wal + common-workload + datanode + datatypes + file-engine + index + log-query + log-store + meta-client + meta-srv + metric-engine + mito-codec + mito2 + object-store + operator + partition + pipeline + promql + puffin + query + servers + session + sql + store-api + substrait + table",
+    "common-decimal",
+    "common-error",
+    "common-macro"
+   ],
+   "topFanIn": [
+    {
+     "name": "common-error",
+     "ecosystem": "cargo",
+     "dependents": 57
+    },
+    {
+     "name": "common-macro",
+     "ecosystem": "cargo",
+     "dependents": 55
+    },
+    {
+     "name": "common-base",
+     "ecosystem": "cargo",
+     "dependents": 43
+    },
+    {
+     "name": "common-telemetry",
+     "ecosystem": "cargo",
+     "dependents": 42
+    },
+    {
+     "name": "common-time",
+     "ecosystem": "cargo",
+     "dependents": 36
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 4,
+    "edges": 0,
+    "packages": 10,
+    "packagesWithEntries": 1,
+    "filesRead": 1,
+    "undecided": 4
+   },
+   "nodes": [
+    {
+     "id": "noora#.",
+     "pkg": "noora",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "noora#./fonts.css",
+     "pkg": "noora",
+     "key": "./fonts.css",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "noora#./noora.css",
+     "pkg": "noora",
+     "key": "./noora.css",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "noora#./tokens.css",
+     "pkg": "noora",
+     "key": "./tokens.css",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "4 entries of 4 unknown, such as noora#.: every target is build output that isn't in the tree, with no source beside it"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 38,
+    "edges": 3,
+    "cached": 0,
+    "trackedFiles": 30043
+   },
+   "nodes": [
+    {
+     "id": "@tuist/handbook#build",
+     "pkg": "@tuist/handbook",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@tuist/handbook#deploy",
+     "pkg": "@tuist/handbook",
+     "name": "deploy",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@tuist/handbook#dev",
+     "pkg": "@tuist/handbook",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@tuist/handbook#preview",
+     "pkg": "@tuist/handbook",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@tuist/status#build",
+     "pkg": "@tuist/status",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@tuist/status#deploy",
+     "pkg": "@tuist/status",
+     "name": "deploy",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@tuist/status#dev",
+     "pkg": "@tuist/status",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@tuist/status#format",
+     "pkg": "@tuist/status",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@tuist/status#format:check",
+     "pkg": "@tuist/status",
+     "name": "format:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@tuist/status#test",
+     "pkg": "@tuist/status",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@tuist/status#test:watch",
+     "pkg": "@tuist/status",
+     "name": "test:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@tuist/status#typecheck",
+     "pkg": "@tuist/status",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "atlas-browser-dependencies#build:labels",
+     "pkg": "atlas-browser-dependencies",
+     "name": "build:labels",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "atlas-inbox-worker#check",
+     "pkg": "atlas-inbox-worker",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "atlas-inbox-worker#deploy",
+     "pkg": "atlas-inbox-worker",
+     "name": "deploy",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "atlas-inbox-worker#dev",
+     "pkg": "atlas-inbox-worker",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "atlas-inbox-worker#test",
+     "pkg": "atlas-inbox-worker",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "luft-web#build",
+     "pkg": "luft-web",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "luft-web#check",
+     "pkg": "luft-web",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "luft-web#dev",
+     "pkg": "luft-web",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "luft-web#preview",
+     "pkg": "luft-web",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "noora#build",
+     "pkg": "noora",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "noora#build:css",
+     "pkg": "noora",
+     "name": "build:css",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "noora#build:fonts",
+     "pkg": "noora",
+     "name": "build:fonts",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "noora#build:js",
+     "pkg": "noora",
+     "name": "build:js",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "noora#build:tokens",
+     "pkg": "noora",
+     "name": "build:tokens",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "noora#test",
+     "pkg": "noora",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "tuist-metrics-datasource#build",
+     "pkg": "tuist-metrics-datasource",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "tuist-metrics-datasource#dev",
+     "pkg": "tuist-metrics-datasource",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "tuist-metrics-datasource#e2e",
+     "pkg": "tuist-metrics-datasource",
+     "name": "e2e",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "tuist-metrics-datasource#ensure:changelog",
+     "pkg": "tuist-metrics-datasource",
+     "name": "ensure:changelog",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "tuist-metrics-datasource#lint",
+     "pkg": "tuist-metrics-datasource",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "tuist-metrics-datasource#lint:fix",
+     "pkg": "tuist-metrics-datasource",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "tuist-metrics-datasource#server",
+     "pkg": "tuist-metrics-datasource",
+     "name": "server",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "tuist-metrics-datasource#sign",
+     "pkg": "tuist-metrics-datasource",
+     "name": "sign",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "tuist-metrics-datasource#test",
+     "pkg": "tuist-metrics-datasource",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "tuist-metrics-datasource#test:ci",
+     "pkg": "tuist-metrics-datasource",
+     "name": "test:ci",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "tuist-metrics-datasource#typecheck",
+     "pkg": "tuist-metrics-datasource",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "tuist-metrics-datasource#build",
+     "to": "tuist-metrics-datasource#ensure:changelog",
+     "how": "calls"
+    },
+    {
+     "from": "tuist-metrics-datasource#dev",
+     "to": "tuist-metrics-datasource#ensure:changelog",
+     "how": "calls"
+    },
+    {
+     "from": "tuist-metrics-datasource#lint:fix",
+     "to": "tuist-metrics-datasource#lint",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "tuist-metrics-datasource#build",
+    "tuist-metrics-datasource#ensure:changelog"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": null,
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 1,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Packages depend on each other in a cycle, api ↔ auth ↔ cache ↔ catalog ↔ client ↔ common-base ↔ common-config ↔ common-datasource ↔ common-event-recorder ↔ common-frontend ↔ common-function ↔ common-grpc ↔ common-grpc-expr ↔ common-meta ↔ common-options ↔ common-procedure ↔ common-procedure-test ↔ common-pulse-telemetry ↔ common-query ↔ common-recordbatch ↔ common-runtime ↔ common-sql ↔ common-stat ↔ common-telemetry ↔ common-test-util ↔ common-wal ↔ common-workload ↔ datanode ↔ datatypes ↔ file-engine ↔ index ↔ log-query ↔ log-store ↔ meta-client ↔ meta-srv ↔ metric-engine ↔ mito-codec ↔ mito2 ↔ object-store ↔ operator ↔ partition ↔ pipeline ↔ promql ↔ puffin ↔ query ↔ servers ↔ session ↔ sql ↔ store-api ↔ substrait ↔ table: break it, so an edit to one stops reaching the rest",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Elixir it applies the principles, without a Elixir-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 70,
+ "read": {
+  "calls": 70,
+  "fromCache": 0
+ }
+}

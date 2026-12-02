@@ -1505,6 +1505,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -1514,6 +1516,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": false,
   "agentsMd": [
    "AGENTS.md",
@@ -1530,6 +1533,7 @@
    "mergeQueue": ".github/workflows/build-test.chip.yml",
    "scheduled": ".github/workflows/build-test.chip.yml",
    "depCache": ".github/actions/prepare-webtests/action.yml",
+   "stableCacheKeys": ".github/actions/prepare-webtests/action.yml",
    "frozenInstall": ".github/workflows/chip-cert-tests.yml",
    "shardsConfigured": ".github/workflows/chip-cert-tests.yml",
    "timeouts": ".github/workflows/chip-cert-tests.yml",
@@ -6260,7 +6264,9 @@
  "fixes": [
   {
    "text": "A blocker most jobs wait on: \"check-and-lint\" holds up 10 of 11 jobs, 16.7 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [],
@@ -6268,5 +6274,6 @@
  "read": {
   "calls": 63,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

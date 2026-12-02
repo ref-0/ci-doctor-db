@@ -2983,6 +2983,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": null,
+  "stableCacheKeys": null,
+  "dockerLayerCache": true,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -2992,6 +2994,7 @@
   "eslint": false,
   "testRunner": "vitest",
   "testResults": null,
+  "artifactRetention": false,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md"
@@ -3016,6 +3019,7 @@
    "mergeQueue": ".github/workflows/ci.yml",
    "scheduled": ".github/workflows/ci.yml",
    "depCache": ".github/workflows/browser-vendor-windows.yml",
+   "dockerLayerCache": ".github/workflows/connector-release.yml",
    "frozenInstall": ".github/workflows/browser-vendor-windows.yml",
    "shardsConfigured": ".github/workflows/ci.yml",
    "timeouts": ".github/workflows/browser-vendor-windows.yml",
@@ -5111,23 +5115,33 @@
  "fixes": [
   {
    "text": "143 test files take over 10 s; the slowest, server/delta-context.e2e.test.ts, takes 477 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "6% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A blocker most jobs wait on: \"preflight\" holds up 18 of 19 jobs, 63.3 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "p90 is 2.5× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Jobs wait 1040 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [],
@@ -5135,5 +5149,6 @@
  "read": {
   "calls": 171,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

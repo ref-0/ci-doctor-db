@@ -1,0 +1,3950 @@
+{
+ "repo": "rustls/rustls",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 10.6,
+  "stars": 7840,
+  "forks": 963,
+  "languages": [
+   [
+    "Rust",
+    98
+   ],
+   [
+    "HTML",
+    1
+   ],
+   [
+    "Shell",
+    0
+   ],
+   [
+    "Python",
+    0
+   ]
+  ],
+  "linesOfCode": 99635,
+  "files": 1072,
+  "sourceFiles": 173,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 80391,
+   "tests": 19099,
+   "integration": 145,
+   "support": 0
+  },
+  "testShare": 0.19314315422801018,
+  "packages": {
+   "npm": 0,
+   "cargo": 15,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 31.8,
+  "commitsPerWeekYear": 24.3,
+  "pace": 0.9,
+  "activeAuthors28d": 10,
+  "prsOpenedPerWeek": 15,
+  "prsMergedPerWeek": 9.4,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 19.8,
+   "p90": 337.2,
+   "n": 10
+  },
+  "prRunsPerDay": 10.2,
+  "runsPerMergedPr": 7.6
+ },
+ "window": {
+  "days": 7.5,
+  "runs": 76,
+  "runsInPeriod": 76,
+  "truncated": false,
+  "mainDays": 7.5
+ },
+ "size": "small",
+ "headsPerWeek": 27,
+ "score": 67,
+ "grade": "C",
+ "band": "ok",
+ "parts": {
+  "speed": 66,
+  "reliability": 58,
+  "efficiency": 81
+ },
+ "detail": {
+  "speed": {
+   "wait": 68,
+   "forSize": 60,
+   "tail": 73
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 0
+  },
+  "efficiency": {
+   "minutesPerPr": 52,
+   "runsPerPr": 83,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 75
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 288.4,
+  "prBilledMinutesPerDay": 336.4,
+  "jobMinutesPerMergedPr": 215,
+  "prVcpuMinutesPerDay": 1137,
+  "vcpuMinutesPerMergedPr": 847.6,
+  "expectedVcpuMinutesPerMergedPr": 619.3,
+  "sizedShare": 0.71,
+  "usdPerMergedPr": 1.56,
+  "pricedShare": 0.71,
+  "standardRunnersFree": true,
+  "roundingShare": 0.12,
+  "cancelledShare": 0.06,
+  "failedShare": 0.18,
+  "osMatrix": {
+   "minutesShare": 0.19,
+   "jobs": [
+    "Build+test"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "rustls",
+    "job": "cross-target testing",
+    "step": "Run cross test --package rustls --target thumbv7neon-linux-androideabi",
+    "runs": 1,
+    "p50Sec": 533,
+    "p90Sec": 533
+   },
+   {
+    "workflow": "rustls",
+    "job": "cross-target testing",
+    "step": "Run cross test --package rustls --target i686-linux-android",
+    "runs": 1,
+    "p50Sec": 483,
+    "p90Sec": 483
+   },
+   {
+    "workflow": "rustls",
+    "job": "cross-target testing",
+    "step": "Run cross test --package rustls --target s390x-unknown-linux-gnu",
+    "runs": 1,
+    "p50Sec": 423,
+    "p90Sec": 423
+   },
+   {
+    "workflow": "rustls",
+    "job": "cross-target testing",
+    "step": "Run cross test --package rustls --target armv7-linux-androideabi",
+    "runs": 1,
+    "p50Sec": 417,
+    "p90Sec": 417
+   },
+   {
+    "workflow": "rustls",
+    "job": "cross-target testing",
+    "step": "Run cross test --package rustls --target riscv64gc-unknown-linux-gnu",
+    "runs": 1,
+    "p50Sec": 384,
+    "p90Sec": 384
+   },
+   {
+    "workflow": "rustls",
+    "job": "Measure coverage",
+    "step": "Measure coverage",
+    "runs": 3,
+    "p50Sec": 364,
+    "p90Sec": 433
+   },
+   {
+    "workflow": "rustls",
+    "job": "Run benchmarks",
+    "step": "Run micro-benchmarks",
+    "runs": 3,
+    "p50Sec": 218,
+    "p90Sec": 259
+   },
+   {
+    "workflow": "rustls",
+    "job": "Clippy",
+    "step": "Run ./admin/clippy -- --deny warnings",
+    "runs": 3,
+    "p50Sec": 205,
+    "p90Sec": 206
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 48,
+    "minutesShare": 0.71,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 2,
+    "setupMinPerJob": 0.23
+   },
+   {
+    "name": "GitHub larger",
+    "label": "ubuntu-24.04-arm64-8x",
+    "jobs": 34,
+    "minutesShare": 0.29,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 55,
+    "queueP90Sec": 72,
+    "setupMinPerJob": 0.26
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 154.8,
+  "expectedWait": 11.8,
+  "workflowsOnPrs": 3
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "19 pushes were timed, under 20"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 29,
+  "ranHeads": 28,
+  "timed": 19,
+  "p50": 11.116666666666667,
+  "p75": 12.966666666666667,
+  "p90": 15.983333333333333,
+  "redRate": 0.17857142857142858,
+  "rerunRate": 0.17857142857142858,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.10714285714285714,
+  "botHeads": 1,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 1,
+  "bots": [
+   [
+    "renovate-bot",
+    1
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "rustls",
+    17
+   ],
+   [
+    "CIFuzz",
+    2
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/build.yml",
+  "redBy": [
+   [
+    "rustls",
+    5
+   ],
+   [
+    "CIFuzz",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "rustls"
+  ],
+  "allPushesP50": 11.116666666666667
+ },
+ "main": {
+  "heads": 6,
+  "p50": null,
+  "p90": null,
+  "redRate": 1,
+  "redBy": [
+   [
+    "documentation",
+    6
+   ]
+  ]
+ },
+ "botRunShare": 0.13636363636363635,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 28,
+  "spanMin": 12.216666666666667,
+  "jobMinutes": 123.46666666666667,
+  "billedMinutes": 141,
+  "subMinuteJobs": 6,
+  "queueP50Sec": 2,
+  "queueP90Sec": 3,
+  "setupShare": 0.05362974127103743,
+  "setupMinPerJob": 0.2534722222222222,
+  "critical": {
+   "name": "Build+test (stable, windows-latest)",
+   "minutes": 12.2,
+   "shareOfSpan": 0.9978331527627302
+  },
+  "longest": {
+   "name": "Build+test (stable, windows-latest)",
+   "minutes": 12.2
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    126
+   ],
+   [
+    "GitHub larger",
+    34
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 2,
+  "runsLeftOut": 4,
+  "leftOutBecause": [
+   {
+    "why": "a job the YAML doesn't name, or could name two ways",
+    "runs": 4
+   }
+  ],
+  "workflows": [
+   ".github/workflows/build.yml"
+  ],
+  "jobs": 17,
+  "edges": 0,
+  "matrixJobs": 1,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Build+test (stable, windows-latest)",
+    "runs": 2
+   }
+  ],
+  "chain": [
+   {
+    "name": "Build+test (stable, windows-latest)",
+    "minutes": 9.1,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 9.1,
+    "setupMin": 0.6
+   }
+  ],
+  "chainRuns": 2,
+  "pathJobsP50": 1,
+  "pathMinP50": 9.1,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 0,
+  "workMinP50": 9.1,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [
+   "cross-target testing (i586-unknown-linux-gnu)",
+   "cross-target testing (s390x-unknown-linux-gnu)",
+   "cross-target testing (riscv64gc-unknown-linux-gnu)",
+   "cross-target testing (i686-linux-android)",
+   "cross-target testing (thumbv7neon-linux-androideabi)"
+  ],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46512985027,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 16,
+    "path": [
+     "Build+test (stable, windows-latest)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Run benchmarks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "BoGo test suite",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Measure coverage",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke-test fuzzing targets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "MSRV",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Clippy",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check for documentation errors",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Validate external types appearing in public API",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Features",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "audit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 10.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.7,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build+test (beta, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 16,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 15.9,
+      "setupMin": 0.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (nightly, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check semver compatibility",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run openssl-tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Format",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (i586-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Format (unstable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (s390x-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (riscv64gc-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (i686-linux-android)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 10.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (thumbv7neon-linux-androideabi)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (aarch64-linux-android)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check minimum versions of direct dependencies",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (i686-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (armv7-linux-androideabi)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46486975148,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.1,
+    "path": [
+     "Build+test (stable, windows-latest)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "BoGo test suite",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Features",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Smoke-test fuzzing targets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.2,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.2,
+      "workMin": 2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Check semver compatibility",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check minimum versions of direct dependencies",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.3,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Run benchmarks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 8.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 6.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Build+test (stable, windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.1,
+      "setupMin": 0.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, ubuntu-24.04-arm64-8x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 2.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Clippy (Nightly)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 4.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Build+test (beta, ubuntu-24.04-arm64-8x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 2.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Format",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Check for documentation errors",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.3,
+      "endMin": 3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 1.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Format (unstable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Measure coverage",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 4.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "MSRV",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "audit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.9,
+      "setupMin": 0.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Validate external types appearing in public API",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Build+test (nightly, ubuntu-24.04-arm64-8x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 2.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Build+test (beta, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run openssl-tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 2.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 1.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Build+test (nightly, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Clippy",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46442651775,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 10.3,
+    "path": [
+     "cross-target testing (i686-linux-android)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "MSRV",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (s390x-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (aarch64-linux-android)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check for documentation errors",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "BoGo test suite",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check semver compatibility",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check minimum versions of direct dependencies",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke-test fuzzing targets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Features",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Format",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run benchmarks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "audit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Measure coverage",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.3,
+      "setupMin": 0.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (riscv64gc-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run openssl-tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (beta, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (i686-linux-android)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 10.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.2,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Format (unstable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Validate external types appearing in public API",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (nightly, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Clippy",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (i586-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (thumbv7neon-linux-androideabi)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (armv7-linux-androideabi)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (i686-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46441809695,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 13,
+    "path": [
+     "Build+test (stable, macos-latest)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Check for documentation errors",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Format",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Clippy",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run benchmarks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Features",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check minimum versions of direct dependencies",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Format (unstable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "BoGo test suite",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "audit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Measure coverage",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check semver compatibility",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "MSRV",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Validate external types appearing in public API",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (i686-linux-android)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 10.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run openssl-tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (riscv64gc-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (s390x-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke-test fuzzing targets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (armv7-linux-androideabi)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (i686-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (thumbv7neon-linux-androideabi)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (aarch64-linux-android)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (i586-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (nightly, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (beta, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 12.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 12,
+      "setupMin": 0.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 13,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.9,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build+test (stable, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46436150801,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 15.4,
+    "path": [
+     "Build+test (stable, windows-latest)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Features",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke-test fuzzing targets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Measure coverage",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run benchmarks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Format (unstable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check for documentation errors",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Clippy",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (i686-linux-android)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (beta, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check semver compatibility",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "BoGo test suite",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check minimum versions of direct dependencies",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 15.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 15.4,
+      "setupMin": 0.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run openssl-tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "audit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "MSRV",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (thumbv7neon-linux-androideabi)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (armv7-linux-androideabi)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (riscv64gc-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (nightly, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.5,
+      "setupMin": 0.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "cross-target testing (i686-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (i586-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (aarch64-linux-android)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Format",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Validate external types appearing in public API",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-target testing (s390x-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46434485998,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 12.2,
+    "path": [
+     "Build+test (stable, windows-latest)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Check for documentation errors",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Smoke-test fuzzing targets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "BoGo test suite",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Measure coverage",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "MSRV",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Features",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Build+test (stable, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.1,
+      "setupMin": 0.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Run benchmarks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Check minimum versions of direct dependencies",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Clippy",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Format",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Build+test (stable, ubuntu-24.04-arm64-8x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Build+test (beta, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Format (unstable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Clippy (Nightly)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Build+test (nightly, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "audit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Validate external types appearing in public API",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Run openssl-tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Check semver compatibility",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (stable, windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 12.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 12.2,
+      "setupMin": 0.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build+test (beta, ubuntu-24.04-arm64-8x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     },
+     {
+      "name": "Build+test (nightly, ubuntu-24.04-arm64-8x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm64-8x",
+      "vcpus": null
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 5,
+  "cancelInProgress": true,
+  "pathFilters": false,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/build.yml",
+   "mergeQueue": ".github/workflows/build.yml",
+   "scheduled": ".github/workflows/build.yml",
+   "depCache": ".github/workflows/build.yml",
+   "stableCacheKeys": ".github/workflows/build.yml",
+   "frozenInstall": ".github/workflows/build.yml",
+   "depBotsBatched": ".github/renovate.json"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    98
+   ],
+   [
+    "HTML",
+    1
+   ],
+   [
+    "Shell",
+    0
+   ],
+   [
+    "Python",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Cargo"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 15,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "cargo test"
+  ],
+  "lintFormat": [
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "rustls-pki-types",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "rustls-webpki",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "subtle",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "tracing",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "tracing-subscriber",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "webpki-roots",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "zeroize",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "base64",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "bencher",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "clap",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "hex",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "name",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "num-bigint",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "path",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "rcgen",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "ring",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "anyhow",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "asn1",
+    "ecosystem": "cargo",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    126
+   ],
+   [
+    "GitHub larger",
+    34
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "bogo",
+     "path": "bogo/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls",
+      "rustls-aws-lc-rs",
+      "rustls-ring"
+     ]
+    },
+    {
+     "name": "rustls-ci-bench",
+     "path": "ci-bench/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls",
+      "rustls-aws-lc-rs",
+      "rustls-fuzzing-provider",
+      "rustls-ring",
+      "rustls-test"
+     ]
+    },
+    {
+     "name": "rustls-connect-tests",
+     "path": "connect-tests/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls"
+     ]
+    },
+    {
+     "name": "rustls-fuzz",
+     "path": "fuzz/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls",
+      "rustls-fuzzing-provider"
+     ]
+    },
+    {
+     "name": "rustls-openssl-tests",
+     "path": "openssl-tests/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls",
+      "rustls-aws-lc-rs",
+      "rustls-util"
+     ]
+    },
+    {
+     "name": "rustls-aws-lc-rs",
+     "path": "rustls-aws-lc-rs/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls",
+      "rustls-test"
+     ]
+    },
+    {
+     "name": "rustls-bench",
+     "path": "rustls-bench/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls",
+      "rustls-aws-lc-rs",
+      "rustls-ring",
+      "rustls-test"
+     ]
+    },
+    {
+     "name": "rustls-fuzzing-provider",
+     "path": "rustls-fuzzing-provider/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls"
+     ]
+    },
+    {
+     "name": "rustls-post-quantum",
+     "path": "rustls-post-quantum/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls",
+      "rustls-aws-lc-rs"
+     ]
+    },
+    {
+     "name": "rustls-provider-test",
+     "path": "rustls-provider-test/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls",
+      "rustls-aws-lc-rs"
+     ]
+    },
+    {
+     "name": "rustls-ring",
+     "path": "rustls-ring/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls"
+     ]
+    },
+    {
+     "name": "rustls-test",
+     "path": "rustls-test/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls",
+      "rustls-aws-lc-rs",
+      "rustls-ring",
+      "rustls-util"
+     ]
+    },
+    {
+     "name": "rustls-util",
+     "path": "rustls-util/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls"
+     ]
+    },
+    {
+     "name": "rustls",
+     "path": "rustls/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "rustls-test"
+     ]
+    }
+   ],
+   "count": 15,
+   "edges": 32,
+   "cycles": [
+    {
+     "ecosystem": "cargo",
+     "packages": [
+      "rustls",
+      "rustls-aws-lc-rs",
+      "rustls-ring",
+      "rustls-test",
+      "rustls-util"
+     ]
+    }
+   ],
+   "maxDepth": 2,
+   "topFanIn": [
+    {
+     "name": "rustls",
+     "ecosystem": "cargo",
+     "dependents": 13
+    },
+    {
+     "name": "rustls-aws-lc-rs",
+     "ecosystem": "cargo",
+     "dependents": 7
+    },
+    {
+     "name": "rustls-ring",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "rustls-test",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "rustls-fuzzing-provider",
+     "ecosystem": "cargo",
+     "dependents": 2
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 15,
+    "edges": 32
+   },
+   "nodes": [
+    {
+     "id": "rustls",
+     "dir": "rustls",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 13,
+     "depth": 0
+    },
+    {
+     "id": "rustls-aws-lc-rs",
+     "dir": "rustls-aws-lc-rs",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 7,
+     "depth": 0
+    },
+    {
+     "id": "rustls-ring",
+     "dir": "rustls-ring",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "rustls-test",
+     "dir": "rustls-test",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "rustls-fuzzing-provider",
+     "dir": "rustls-fuzzing-provider",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "rustls-util",
+     "dir": "rustls-util",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "bogo",
+     "dir": "bogo",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "rustls-bench",
+     "dir": "rustls-bench",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "rustls-ci-bench",
+     "dir": "ci-bench",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "rustls-connect-tests",
+     "dir": "connect-tests",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "rustls-fuzz",
+     "dir": "fuzz",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "rustls-openssl-tests",
+     "dir": "openssl-tests",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "rustls-post-quantum",
+     "dir": "rustls-post-quantum",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "rustls-provider-test",
+     "dir": "rustls-provider-test",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "bogo",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bogo",
+     "to": "rustls-aws-lc-rs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bogo",
+     "to": "rustls-ring",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-ci-bench",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-ci-bench",
+     "to": "rustls-aws-lc-rs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-ci-bench",
+     "to": "rustls-fuzzing-provider",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-ci-bench",
+     "to": "rustls-ring",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-ci-bench",
+     "to": "rustls-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-connect-tests",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-fuzz",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-fuzz",
+     "to": "rustls-fuzzing-provider",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-openssl-tests",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-openssl-tests",
+     "to": "rustls-aws-lc-rs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-openssl-tests",
+     "to": "rustls-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-aws-lc-rs",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-aws-lc-rs",
+     "to": "rustls-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-bench",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-bench",
+     "to": "rustls-aws-lc-rs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-bench",
+     "to": "rustls-ring",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-bench",
+     "to": "rustls-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-fuzzing-provider",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-post-quantum",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-post-quantum",
+     "to": "rustls-aws-lc-rs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-provider-test",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-provider-test",
+     "to": "rustls-aws-lc-rs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-ring",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-test",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-test",
+     "to": "rustls-aws-lc-rs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-test",
+     "to": "rustls-ring",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-test",
+     "to": "rustls-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls-util",
+     "to": "rustls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rustls",
+     "to": "rustls-test",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "package-cycle",
+     "subject": "rustls ↔ rustls-aws-lc-rs ↔ rustls-ring ↔ rustls-test ↔ rustls-util",
+     "numbers": {
+      "packages": 5,
+      "packagesOf": 15
+     },
+     "threshold": null,
+     "detail": "cargo manifest dependencies"
+    }
+   ],
+   "flagCounts": {
+    "package-cycle": 1
+   },
+   "depth": 2,
+   "chain": [
+    "rustls-ci-bench",
+    "rustls-fuzzing-provider",
+    "rustls + rustls-aws-lc-rs + rustls-ring + rustls-test + rustls-util"
+   ],
+   "topFanIn": [
+    {
+     "name": "rustls",
+     "ecosystem": "cargo",
+     "dependents": 13
+    },
+    {
+     "name": "rustls-aws-lc-rs",
+     "ecosystem": "cargo",
+     "dependents": 7
+    },
+    {
+     "name": "rustls-ring",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "rustls-test",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "rustls-fuzzing-provider",
+     "ecosystem": "cargo",
+     "dependents": 2
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 1072
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 17,
+    "edges": 0,
+    "runs": 2,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "BoGo test suite",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.7,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Features",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.9,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Smoke-test fuzzing targets",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.2,
+     "workMin": 2,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Check semver compatibility",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Check minimum versions of direct dependencies",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.3,
+     "workMin": 0.5,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Run benchmarks",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.4,
+     "workMin": 6.8,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Build+test (stable, windows-latest)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 9.1,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build+test (stable, ubuntu-24.04-arm64-8x)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.4,
+     "workMin": 2.8,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Clippy (Nightly)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.4,
+     "workMin": 4.5,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Build+test (beta, ubuntu-24.04-arm64-8x)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.4,
+     "workMin": 2.6,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Format",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Check for documentation errors",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.3,
+     "workMin": 1.7,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Format (unstable)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Measure coverage",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.4,
+     "workMin": 4.6,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "MSRV",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.4,
+     "workMin": 0.4,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "audit",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build+test (stable, macos-latest)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 2.9,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Validate external types appearing in public API",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.4,
+     "workMin": 0.4,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Build+test (nightly, ubuntu-24.04-arm64-8x)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.4,
+     "workMin": 2.4,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Build+test (beta, ubuntu-latest)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 5.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Run openssl-tests",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.4,
+     "workMin": 1.5,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    },
+    {
+     "id": "Build+test (nightly, ubuntu-latest)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 4.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build+test (stable, ubuntu-latest)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 5.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Clippy",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.4,
+     "workMin": 4,
+     "runner": "ubuntu-24.04-arm64-8x",
+     "vcpus": null
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "Build+test (stable, windows-latest)"
+   ],
+   "pathMinP50": 9.1,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Run only what a change can reach: no path filters or affected-only selection on PR workflows",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "\"Build+test (stable, windows-latest)\" runs 12 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "Packages depend on each other in a cycle, rustls ↔ rustls-aws-lc-rs ↔ rustls-ring ↔ rustls-test ↔ rustls-util: break it, so an edit to one stops reaching the rest",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  }
+ ],
+ "apiCalls": 51,
+ "read": {
+  "calls": 51,
+  "fromCache": 0
+ }
+}

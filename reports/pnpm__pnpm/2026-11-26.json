@@ -445,6 +445,8 @@
   "depCache": true,
   "remoteCache": null,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
   "frozenInstall": true,
   "shardsConfigured": null,
   "timeouts": true,
@@ -454,6 +456,7 @@
   "eslint": true,
   "testRunner": "nextest",
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
@@ -480,8 +483,9 @@
    "scheduled": ".github/workflows/cancel-unapproved-workflows.yml",
    "depCache": ".github/workflows/pacquet-ci.yml",
    "compilerCache": ".github/workflows/pacquet-ci.yml",
+   "stableCacheKeys": ".github/workflows/pacquet-ci.yml",
    "frozenInstall": ".github/workflows/docs.yml",
-   "timeouts": ".github/workflows/cancel-unapproved-workflows.yml",
+   "timeouts": ".github/workflows/assign-issues.yml",
    "eslint": "package.json",
    "depBotsBatched": "renovate.json",
    "agentRules": ".agents/skills/defect-hotspots/SKILL.md"
@@ -6442,12 +6446,22 @@
  },
  "fixes": [
   {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
    "text": "Packages depend on each other in a cycle, pnpm-deps-restorer ↔ pnpm-package-manager ↔ pnpm-pnpr-client ↔ pnpm-testing-utils-registry ↔ pnpr: break it, so an edit to one stops reaching the rest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Lint with Oxlint or Biome",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -6455,5 +6469,6 @@
  "read": {
   "calls": 104,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

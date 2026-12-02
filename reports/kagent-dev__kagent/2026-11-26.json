@@ -2739,6 +2739,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -2748,6 +2750,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
@@ -2772,6 +2775,8 @@
    "mergeQueue": ".github/workflows/ci.yaml",
    "scheduled": ".github/workflows/image-scan.yaml",
    "depCache": ".github/workflows/ci.yaml",
+   "stableCacheKeys": ".github/workflows/ci.yaml",
+   "dockerLayerCache": ".github/workflows/ci.yaml",
    "frozenInstall": ".github/workflows/ci.yaml",
    "timeouts": ".github/workflows/ci.yaml",
    "depBotsBatched": ".github/dependabot.yml",
@@ -3951,15 +3956,21 @@
  "fixes": [
   {
    "text": "\"test-e2e (microvm)\" runs 22 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   },
   {
    "text": "1 test file takes over 10 s; the slowest, github.com/kagent-dev/kagent/go/core/test/e2e, takes 1278 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "5% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -3972,5 +3983,6 @@
  "read": {
   "calls": 102,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

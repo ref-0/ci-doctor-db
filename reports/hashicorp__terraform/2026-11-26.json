@@ -828,6 +828,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": false,
   "shardsConfigured": false,
   "timeouts": false,
@@ -837,6 +839,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [],
   "agentRules": false,
@@ -854,6 +857,7 @@
    "draftSkip": ".github/workflows/changelog-validation.yml",
    "scheduled": ".github/workflows/lock.yml",
    "depCache": ".github/workflows/build.yml",
+   "stableCacheKeys": ".github/workflows/build.yml",
    "depBotsBatched": ".github/dependabot.yml"
   },
   "unknown": [
@@ -1543,15 +1547,21 @@
  "fixes": [
   {
    "text": "3 test files take over 10 s; the slowest, github.com/hashicorp/terraform/internal/command/e2etest, takes 90 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Packages depend on each other in a cycle, github.com/hashicorp/terraform ↔ github.com/hashicorp/terraform/internal/backend/remote-state/azure ↔ github.com/hashicorp/terraform/internal/backend/remote-state/consul ↔ github.com/hashicorp/terraform/internal/backend/remote-state/cos ↔ github.com/hashicorp/terraform/internal/backend/remote-state/gcs ↔ github.com/hashicorp/terraform/internal/backend/remote-state/kubernetes ↔ github.com/hashicorp/terraform/internal/backend/remote-state/oci ↔ github.com/hashicorp/terraform/internal/backend/remote-state/oss ↔ github.com/hashicorp/terraform/internal/backend/remote-state/pg ↔ github.com/hashicorp/terraform/internal/backend/remote-state/s3 ↔ github.com/hashicorp/terraform/internal/legacy: break it, so an edit to one stops reaching the rest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Set timeout-minutes on jobs",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -1568,5 +1578,6 @@
  "read": {
   "calls": 53,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

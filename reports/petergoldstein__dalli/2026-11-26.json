@@ -436,6 +436,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": false,
   "frozenInstall": false,
   "shardsConfigured": false,
   "timeouts": true,
@@ -445,6 +447,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "CLAUDE.md"
@@ -701,7 +704,15 @@
  "fixes": [
   {
    "text": "10% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -714,5 +725,6 @@
  "read": {
   "calls": 56,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

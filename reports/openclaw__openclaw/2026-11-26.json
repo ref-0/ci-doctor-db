@@ -3338,7 +3338,9 @@
   "scheduled": true,
   "depCache": true,
   "remoteCache": null,
-  "compilerCache": null,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -3348,19 +3350,14 @@
   "eslint": null,
   "testRunner": "vitest",
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
   ],
   "agentRules": true,
   "preCommit": true,
-  "hints": [
-   {
-    "practice": "compilerCache",
-    "path": ".github/workflows/ci.yml",
-    "kind": "word"
-   }
-  ],
+  "hints": [],
   "where": {
    "cancelInProgress": ".github/workflows/apple-node-native.yml",
    "pathFilters": ".github/workflows/apple-node-native.yml",
@@ -3368,19 +3365,20 @@
    "draftSkip": ".github/workflows/apple-node-native.yml",
    "scheduled": ".github/workflows/android-store-release.yml",
    "depCache": ".github/workflows/ci-build-artifacts-testbox.yml",
+   "compilerCache": ".github/workflows/iroh-ffi.yml",
+   "stableCacheKeys": ".github/workflows/ci-build-artifacts-testbox.yml",
+   "dockerLayerCache": ".github/workflows/openclaw-live-and-e2e-checks-reusable.yml",
    "frozenInstall": ".github/workflows/android-release-e2e.yml",
    "shardsConfigured": ".github/workflows/ci.yml",
    "timeouts": ".github/workflows/android-emulator-diagnostic.yml",
    "fastLint": ".oxlintrc.json",
    "testResults": ".github/workflows/ci.yml",
    "depBotsBatched": ".github/dependabot.yml",
-   "agentRules": ".agents/skills/agent-transcript/SKILL.md",
+   "agentRules": ".agents/skills/AGENTS.md",
    "preCommit": ".pre-commit-config.yaml"
   },
   "unknown": [
-   "GitHub cut the file tree short, so a file past the cut can't be checked",
-   "Read the first 40 of 133 workflow files",
-   "compilerCache: .github/workflows/ci.yml hints at it, in a form the scorer doesn't check (word)"
+   "GitHub cut the file tree short, so a file past the cut can't be checked"
   ]
  },
  "stack": {
@@ -21229,23 +21227,33 @@
  "fixes": [
   {
    "text": "Each job spends 1.2 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "\"checks-ui-e2e (#)\": the slowest shard takes 1.34× the median, 19% idle; balance shards by measured time",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Setup on the critical path: 1.6 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "A blocker most jobs wait on: \"preflight\" holds up 2 of 4 jobs, 3.0 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "@openclaw/normalization-core#. is a root barrel with `export *` that other packages import: export by name, and split it by area",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -21253,5 +21261,6 @@
  "read": {
   "calls": 162,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

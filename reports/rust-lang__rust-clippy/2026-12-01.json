@@ -1,0 +1,1369 @@
+{
+ "repo": "rust-lang/rust-clippy",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 12,
+  "stars": 13717,
+  "forks": 2407,
+  "languages": [
+   [
+    "Rust",
+    100
+   ],
+   [
+    "HTML",
+    0
+   ],
+   [
+    "CSS",
+    0
+   ],
+   [
+    "JavaScript",
+    0
+   ]
+  ],
+  "linesOfCode": 311517,
+  "files": 4707,
+  "sourceFiles": 2386,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 208242,
+   "tests": 103160,
+   "integration": 114,
+   "support": 0
+  },
+  "testShare": 0.3315214454527371,
+  "packages": {
+   "npm": 0,
+   "cargo": 10,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 58.5,
+  "commitsPerWeekYear": 46.3,
+  "pace": 1.1,
+  "activeAuthors28d": 53,
+  "prsOpenedPerWeek": 31.9,
+  "prsMergedPerWeek": 10.3,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 29.5,
+   "p90": 2481.4,
+   "n": 11
+  },
+  "prRunsPerDay": 110.3,
+  "runsPerMergedPr": 74.7
+ },
+ "window": {
+  "days": 7.5,
+  "runs": 822,
+  "runsInPeriod": 822,
+  "truncated": false,
+  "mainDays": 7.5
+ },
+ "size": "medium",
+ "headsPerWeek": 118,
+ "score": 89,
+ "grade": "B+",
+ "band": "fast",
+ "parts": {
+  "speed": 90,
+  "reliability": 100,
+  "efficiency": 75
+ },
+ "detail": {
+  "speed": {
+   "wait": 82,
+   "forSize": 100,
+   "tail": 90
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": null
+  },
+  "efficiency": {
+   "minutesPerPr": 69,
+   "runsPerPr": 0,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 314.6,
+  "prBilledMinutesPerDay": 476.5,
+  "jobMinutesPerMergedPr": 213.1,
+  "prVcpuMinutesPerDay": 1258.3,
+  "vcpuMinutesPerMergedPr": 852.4,
+  "expectedVcpuMinutesPerMergedPr": 902.1,
+  "sizedShare": 1,
+  "usdPerMergedPr": 1.94,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.34,
+  "cancelledShare": 0.08,
+  "failedShare": 0.11,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Lintcheck",
+    "job": "head",
+    "step": "Run lintcheck",
+    "runs": 3,
+    "p50Sec": 355,
+    "p90Sec": 401
+   },
+   {
+    "workflow": "Lintcheck",
+    "job": "base",
+    "step": "Run lintcheck",
+    "runs": 3,
+    "p50Sec": 315,
+    "p90Sec": 397
+   },
+   {
+    "workflow": "Clippy Test",
+    "job": "base",
+    "step": "Test",
+    "runs": 3,
+    "p50Sec": 111,
+    "p90Sec": 114
+   },
+   {
+    "workflow": "Clippy Test",
+    "job": "base",
+    "step": "Build",
+    "runs": 3,
+    "p50Sec": 53,
+    "p90Sec": 53
+   },
+   {
+    "workflow": "Clippy Test",
+    "job": "base",
+    "step": "Test clippy_lints",
+    "runs": 3,
+    "p50Sec": 32,
+    "p90Sec": 35
+   },
+   {
+    "workflow": "Remark",
+    "job": "remark",
+    "step": "Linkcheck book",
+    "runs": 3,
+    "p50Sec": 30,
+    "p90Sec": 30
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 42,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 2,
+    "setupMinPerJob": 0.09
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 225.5,
+  "expectedWait": 15.3,
+  "workflowsOnPrs": 6
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "the default branch's red rate couldn't be measured"
+  ],
+  "measured": 0.92,
+  "missing": [
+   "reliability.mainRed"
+  ],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 126,
+  "ranHeads": 126,
+  "timed": 77,
+  "p50": 7.35,
+  "p75": 7.683333333333334,
+  "p90": 8,
+  "redRate": 0.31746031746031744,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.38095238095238093,
+  "botHeads": 0,
+  "lightHeads": 1,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Lintcheck",
+    71
+   ],
+   [
+    "Clippy Test",
+    4
+   ],
+   [
+    "Clippy changelog check",
+    1
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/lintcheck.yml",
+  "redBy": [
+   [
+    "Clippy Test",
+    25
+   ],
+   [
+    "Remark",
+    10
+   ],
+   [
+    "Lintcheck",
+    9
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Lintcheck",
+   "Clippy Test"
+  ],
+  "allPushesP50": 7.3
+ },
+ "main": {
+  "heads": 0,
+  "p50": null,
+  "p90": null,
+  "redRate": null,
+  "redBy": []
+ },
+ "botRunShare": 0.013205282112845138,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 3,
+  "spanMin": 7.316666666666666,
+  "jobMinutes": 7.433333333333334,
+  "billedMinutes": 9,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 2,
+  "queueP90Sec": 2,
+  "setupShare": 0.019851116625310174,
+  "setupMinPerJob": 0.08333333333333333,
+  "critical": {
+   "name": "diff",
+   "minutes": 0.3333333333333333,
+   "shareOfSpan": 0.04477611940298507
+  },
+  "longest": {
+   "name": "head",
+   "minutes": 5.583333333333333
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    18
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/lintcheck.yml"
+  ],
+  "jobs": 3,
+  "edges": 2,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "diff",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "head",
+    "minutes": 5.6,
+    "share": 0.94,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 5.6,
+    "setupMin": 0.1
+   },
+   {
+    "name": "diff",
+    "minutes": 0.4,
+    "share": 0.05,
+    "blockedMin": 5.6,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.3,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 2,
+  "pathMinP50": 7.3,
+  "blockedMinP50": 7,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 7.3,
+  "setupInPathMinP50": 0.1,
+  "topBlockers": [
+   {
+    "name": "head",
+    "runs": 4,
+    "heldJobs": 1,
+    "jobs": 3,
+    "tookMin": 5.6,
+    "heldJobMin": 4.7
+   },
+   {
+    "name": "base",
+    "runs": 2,
+    "heldJobs": 1,
+    "jobs": 3,
+    "tookMin": 7.2,
+    "heldJobMin": 0.6
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46590928954,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.6,
+    "path": [
+     "base",
+     "diff"
+    ],
+    "topBlocker": "base",
+    "jobs": [
+     {
+      "name": "head",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "base",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "diff",
+      "needs": [
+       "base",
+       "head"
+      ],
+      "readyMin": 7.3,
+      "createdMin": 7.3,
+      "startMin": 7.3,
+      "endMin": 7.6,
+      "blockedMin": 7.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46589558200,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.3,
+    "path": [
+     "head",
+     "diff"
+    ],
+    "topBlocker": "head",
+    "jobs": [
+     {
+      "name": "base",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "head",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "diff",
+      "needs": [
+       "base",
+       "head"
+      ],
+      "readyMin": 7,
+      "createdMin": 7,
+      "startMin": 7,
+      "endMin": 7.3,
+      "blockedMin": 7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46588634311,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 6,
+    "path": [
+     "head",
+     "diff"
+    ],
+    "topBlocker": "head",
+    "jobs": [
+     {
+      "name": "head",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "base",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "diff",
+      "needs": [
+       "base",
+       "head"
+      ],
+      "readyMin": 5.6,
+      "createdMin": 5.6,
+      "startMin": 5.6,
+      "endMin": 6,
+      "blockedMin": 5.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46586603722,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.6,
+    "path": [
+     "base",
+     "diff"
+    ],
+    "topBlocker": "base",
+    "jobs": [
+     {
+      "name": "base",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "head",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "diff",
+      "needs": [
+       "base",
+       "head"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 7.6,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46574552762,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.8,
+    "path": [
+     "head",
+     "diff"
+    ],
+    "topBlocker": "head",
+    "jobs": [
+     {
+      "name": "head",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "base",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "diff",
+      "needs": [
+       "base",
+       "head"
+      ],
+      "readyMin": 7.4,
+      "createdMin": 7.4,
+      "startMin": 7.5,
+      "endMin": 7.8,
+      "blockedMin": 7.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46568028032,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.3,
+    "path": [
+     "head",
+     "diff"
+    ],
+    "topBlocker": "head",
+    "jobs": [
+     {
+      "name": "head",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "base",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "diff",
+      "needs": [
+       "base",
+       "head"
+      ],
+      "readyMin": 5,
+      "createdMin": 5,
+      "startMin": 5,
+      "endMin": 5.3,
+      "blockedMin": 5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 9,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": true,
+  "scheduled": false,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/clippy_changelog.yml",
+   "pathFilters": ".github/workflows/lintcheck.yml",
+   "mergeQueue": ".github/workflows/clippy_changelog.yml",
+   "depCache": ".github/workflows/deploy.yml",
+   "compilerCache": ".github/workflows/deploy.yml",
+   "stableCacheKeys": ".github/workflows/lintcheck.yml",
+   "frozenInstall": ".github/workflows/remark.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    100
+   ],
+   [
+    "HTML",
+    0
+   ],
+   [
+    "CSS",
+    0
+   ],
+   [
+    "JavaScript",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Cargo"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 10,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "cargo test"
+  ],
+  "lintFormat": [
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "itertools",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "toml",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "walkdir",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "arrayvec",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "cargo_metadata",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "regex",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "anstream",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "clap",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "memchr",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "annotate-snippets",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "askama",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "chrono",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "color-print",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "crossbeam-channel",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "diff",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "flate2",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "futures",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "indoc",
+    "ecosystem": "cargo",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    18
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [
+    {
+     "name": "clippy",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clippy_config",
+      "clippy_lints",
+      "clippy_lints_internal",
+      "clippy_utils",
+      "declare_clippy_lint"
+     ]
+    },
+    {
+     "name": "clippy_config",
+     "path": "clippy_config/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clippy_utils"
+     ]
+    },
+    {
+     "name": "clippy-dev",
+     "path": "clippy_dev/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "clippy_dummy",
+     "path": "clippy_dummy/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "clippy_lints",
+     "path": "clippy_lints/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clippy_config",
+      "clippy_utils",
+      "declare_clippy_lint"
+     ]
+    },
+    {
+     "name": "clippy_lints_internal",
+     "path": "clippy_lints_internal/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clippy_utils"
+     ]
+    },
+    {
+     "name": "clippy-test-deps",
+     "path": "clippy_test_deps/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "clippy_utils",
+     "path": "clippy_utils/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "declare_clippy_lint",
+     "path": "declare_clippy_lint/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "lintcheck",
+     "path": "lintcheck/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    }
+   ],
+   "count": 10,
+   "edges": 10,
+   "cycles": [],
+   "maxDepth": 3,
+   "topFanIn": [
+    {
+     "name": "clippy_utils",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "clippy_config",
+     "ecosystem": "cargo",
+     "dependents": 2
+    },
+    {
+     "name": "declare_clippy_lint",
+     "ecosystem": "cargo",
+     "dependents": 2
+    },
+    {
+     "name": "clippy_lints",
+     "ecosystem": "cargo",
+     "dependents": 1
+    },
+    {
+     "name": "clippy_lints_internal",
+     "ecosystem": "cargo",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 10,
+    "edges": 10
+   },
+   "nodes": [
+    {
+     "id": "clippy_utils",
+     "dir": "clippy_utils",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "clippy_config",
+     "dir": "clippy_config",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "declare_clippy_lint",
+     "dir": "declare_clippy_lint",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "clippy_lints",
+     "dir": "clippy_lints",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 1,
+     "depth": 2
+    },
+    {
+     "id": "clippy_lints_internal",
+     "dir": "clippy_lints_internal",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 1
+    },
+    {
+     "id": "clippy",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 0,
+     "depth": 3
+    },
+    {
+     "id": "clippy_dummy",
+     "dir": "clippy_dummy",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "clippy-dev",
+     "dir": "clippy_dev",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "clippy-test-deps",
+     "dir": "clippy_test_deps",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "lintcheck",
+     "dir": "lintcheck",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "clippy",
+     "to": "clippy_config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clippy",
+     "to": "clippy_lints",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clippy",
+     "to": "clippy_lints_internal",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clippy",
+     "to": "clippy_utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clippy",
+     "to": "declare_clippy_lint",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clippy_config",
+     "to": "clippy_utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clippy_lints",
+     "to": "clippy_config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clippy_lints",
+     "to": "clippy_utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clippy_lints",
+     "to": "declare_clippy_lint",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clippy_lints_internal",
+     "to": "clippy_utils",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 3,
+   "chain": [
+    "clippy",
+    "clippy_lints",
+    "clippy_config",
+    "clippy_utils"
+   ],
+   "topFanIn": [
+    {
+     "name": "clippy_utils",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "clippy_config",
+     "ecosystem": "cargo",
+     "dependents": 2
+    },
+    {
+     "name": "declare_clippy_lint",
+     "ecosystem": "cargo",
+     "dependents": 2
+    },
+    {
+     "name": "clippy_lints",
+     "ecosystem": "cargo",
+     "dependents": 1
+    },
+    {
+     "name": "clippy_lints_internal",
+     "ecosystem": "cargo",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 4707
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 3,
+    "edges": 2,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "head",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 6.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "base",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 7.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "diff",
+     "needs": [
+      "base",
+      "head"
+     ],
+     "onPath": true,
+     "blockedMin": 7.3,
+     "queueMin": 0,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "diff",
+     "to": "base"
+    },
+    {
+     "from": "diff",
+     "to": "head"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "head",
+    "diff"
+   ],
+   "pathMinP50": 7.3,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Move broad checks to a scheduled sweep",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  }
+ ],
+ "apiCalls": 54,
+ "read": {
+  "calls": 54,
+  "fromCache": 0
+ }
+}

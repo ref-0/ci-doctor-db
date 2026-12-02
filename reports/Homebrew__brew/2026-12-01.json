@@ -1,0 +1,4479 @@
+{
+ "repo": "Homebrew/brew",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 10.7,
+  "stars": 50491,
+  "forks": 11459,
+  "languages": [
+   [
+    "Ruby",
+    95
+   ],
+   [
+    "Shell",
+    3
+   ],
+   [
+    "Roff",
+    1
+   ],
+   [
+    "HTML",
+    0
+   ]
+  ],
+  "linesOfCode": 436227,
+  "files": 3550,
+  "sourceFiles": 2086,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 204026,
+   "tests": 228981,
+   "integration": 578,
+   "support": 2642
+  },
+  "testShare": 0.5322947094106941,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 1
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 133.6,
+  "pace": 1.5,
+  "activeAuthors28d": "≥24",
+  "prsOpenedPerWeek": 77,
+  "prsMergedPerWeek": 69.4,
+  "botShareOfMergedPrs": 4.1,
+  "openToMergeHours": {
+   "p50": 5.4,
+   "p90": 36,
+   "n": 70
+  },
+  "prRunsPerDay": 228.3,
+  "runsPerMergedPr": 23
+ },
+ "window": {
+  "days": 4.7,
+  "runs": 1000,
+  "runsInPeriod": 1628,
+  "truncated": true,
+  "mainDays": 6
+ },
+ "size": "medium",
+ "headsPerWeek": 199,
+ "score": 64,
+ "grade": "C",
+ "band": "ok",
+ "parts": {
+  "speed": 68,
+  "reliability": 52,
+  "efficiency": 62
+ },
+ "detail": {
+  "speed": {
+   "wait": 64,
+   "forSize": 71,
+   "tail": 76
+  },
+  "reliability": {
+   "flakes": 89,
+   "mainRed": 0
+  },
+  "efficiency": {
+   "minutesPerPr": 30,
+   "runsPerPr": 39,
+   "setup": 75,
+   "queue": 100,
+   "shardIdle": 100,
+   "path": 67,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 5756.7,
+  "prBilledMinutesPerDay": 6439.8,
+  "jobMinutesPerMergedPr": 580.3,
+  "prVcpuMinutesPerDay": 21641.4,
+  "vcpuMinutesPerMergedPr": 2181.7,
+  "expectedVcpuMinutesPerMergedPr": 1008.1,
+  "sizedShare": 1,
+  "usdPerMergedPr": 12.58,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.1,
+  "cancelledShare": 0.08,
+  "failedShare": 0.12,
+  "osMatrix": {
+   "minutesShare": 0.22,
+   "jobs": [
+    "tests",
+    "test-bot",
+    "analytics"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "tests",
+    "step": "Run brew tests",
+    "runs": 33,
+    "p50Sec": 439,
+    "p90Sec": 572
+   },
+   {
+    "workflow": "Documentation",
+    "job": "docs",
+    "step": "Rebuild the site with YARD",
+    "runs": 3,
+    "p50Sec": 359,
+    "p90Sec": 361
+   },
+   {
+    "workflow": "Docker",
+    "job": "docker",
+    "step": "Build Docker image",
+    "runs": 12,
+    "p50Sec": 276,
+    "p90Sec": 387
+   },
+   {
+    "workflow": "CI",
+    "job": "tap syntax",
+    "step": "Run brew style on official taps",
+    "runs": 3,
+    "p50Sec": 217,
+    "p90Sec": 231
+   },
+   {
+    "workflow": "CI",
+    "job": "analytics",
+    "step": "Run brew generate-analytics-api --influx",
+    "runs": 6,
+    "p50Sec": 185,
+    "p90Sec": 219
+   },
+   {
+    "workflow": "CI",
+    "job": "test-bot",
+    "step": "Run brew test-bot formulae",
+    "runs": 27,
+    "p50Sec": 161,
+    "p90Sec": 206
+   },
+   {
+    "workflow": "CI",
+    "job": "formula audit",
+    "step": "Generate formula API",
+    "runs": 3,
+    "p50Sec": 157,
+    "p90Sec": 182
+   },
+   {
+    "workflow": "CI",
+    "job": "bundle and services",
+    "step": "Run brew bundle and brew services integration tests",
+    "runs": 6,
+    "p50Sec": 116,
+    "p90Sec": 199
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 153,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 5,
+    "setupMinPerJob": 0.64
+   },
+   {
+    "name": "27-arm64-46065446567",
+    "label": "27-arm64-46065446567",
+    "jobs": 1,
+    "minutesShare": 0,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 106,
+    "queueP90Sec": 106,
+    "setupMinPerJob": 0.55
+   },
+   {
+    "name": "26-arm64-45884886389",
+    "label": "26-arm64-45884886389",
+    "jobs": 1,
+    "minutesShare": 0,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 90,
+    "queueP90Sec": 90,
+    "setupMinPerJob": 0.3
+   },
+   {
+    "name": "26-arm64-46065446567",
+    "label": "26-arm64-46065446567",
+    "jobs": 1,
+    "minutesShare": 0,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 81,
+    "queueP90Sec": 81,
+    "setupMinPerJob": 0.28
+   },
+   {
+    "name": "27-arm64-45884886389",
+    "label": "27-arm64-45884886389",
+    "jobs": 1,
+    "minutesShare": 0,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 86,
+    "queueP90Sec": 86,
+    "setupMinPerJob": 0.3
+   },
+   {
+    "name": "15-arm64-46065446567",
+    "label": "15-arm64-46065446567",
+    "jobs": 1,
+    "minutesShare": 0,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 75,
+    "queueP90Sec": 75,
+    "setupMinPerJob": 0.23
+   },
+   {
+    "name": "26-arm64-45986583401",
+    "label": "26-arm64-45986583401",
+    "jobs": 1,
+    "minutesShare": 0,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 173,
+    "queueP90Sec": 173,
+    "setupMinPerJob": 0.23
+   },
+   {
+    "name": "27-arm64-45986583401",
+    "label": "27-arm64-45986583401",
+    "jobs": 1,
+    "minutesShare": 0,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 52,
+    "queueP90Sec": 52,
+    "setupMinPerJob": 0.22
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 252,
+  "expectedWait": 15.3,
+  "workflowsOnPrs": 14
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 135,
+  "ranHeads": 134,
+  "timed": 99,
+  "p50": 12.166666666666666,
+  "p75": 12.916666666666666,
+  "p90": 14.55,
+  "redRate": 0.1865671641791045,
+  "rerunRate": 0.03731343283582089,
+  "passedOnRerunRate": 0.022388059701492536,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.19402985074626866,
+  "botHeads": 3,
+  "lightHeads": 1,
+  "neverRan": 0,
+  "botPushes": 5,
+  "bots": [
+   [
+    "dependabot[bot]",
+    3
+   ],
+   [
+    "github-actions[bot]",
+    2
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CI",
+    57
+   ],
+   [
+    "Docker",
+    39
+   ],
+   [
+    "brew doctor",
+    3
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/tests.yml",
+  "redBy": [
+   [
+    "CI",
+    24
+   ],
+   [
+    "Documentation",
+    3
+   ],
+   [
+    "Docker",
+    2
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "CI",
+   "Docker"
+  ],
+  "allPushesP50": 12.133333333333333
+ },
+ "main": {
+  "heads": 46,
+  "p50": null,
+  "p90": null,
+  "redRate": 0.4782608695652174,
+  "redBy": [
+   [
+    "Docker",
+    21
+   ],
+   [
+    "CI",
+    3
+   ],
+   [
+    "Update sponsors, maintainers, manpage and completions",
+    1
+   ]
+  ]
+ },
+ "botRunShare": 0.24855491329479767,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 32,
+  "spanMin": 12.083333333333334,
+  "jobMinutes": 161.18333333333337,
+  "billedMinutes": 174,
+  "subMinuteJobs": 3,
+  "queueP50Sec": 3,
+  "queueP90Sec": 7,
+  "setupShare": 0.1706808466270462,
+  "setupMinPerJob": 0.846875,
+  "critical": {
+   "name": "tests (macOS, 1/2)",
+   "minutes": 12.5,
+   "shareOfSpan": 0.8865248226950355
+  },
+  "longest": {
+   "name": "tests (macOS, 1/2)",
+   "minutes": 12.5
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    192
+   ]
+  ],
+  "shard": {
+   "name": "tests (macOS, #)",
+   "shards": 2,
+   "medianMin": 9.183333333333334,
+   "maxMin": 11.066666666666666,
+   "maxOverMedian": 1.1412911084043849,
+   "idleTail": 0.06189967982924227
+  }
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/tests.yml"
+  ],
+  "jobs": 10,
+  "edges": 8,
+  "matrixJobs": 6,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "tests (macOS, 1/2)",
+    "runs": 2
+   },
+   {
+    "name": "tests (no Sorbet)",
+    "runs": 2
+   },
+   {
+    "name": "tests (macOS, 2/2)",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "tests (macOS, 1/2)",
+    "minutes": 12.1,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 12,
+    "setupMin": 1.3
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 12.1,
+  "blockedMinP50": 0,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 12,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "syntax",
+    "runs": 6,
+    "heldJobs": 20,
+    "jobs": 32,
+    "tookMin": 1.9,
+    "heldJobMin": 38
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46511339237,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 21.4,
+    "path": [
+     "tests (macOS, 1/2)"
+    ],
+    "topBlocker": "syntax",
+    "jobs": [
+     {
+      "name": "syntax",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (macOS, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 21.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 21.3,
+      "setupMin": 1.2,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (macOS, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 16.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 16.6,
+      "setupMin": 1.3,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (generic OS, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.8,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (no Sorbet)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.7,
+      "setupMin": 1.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (load-only macOS)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.4,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (online, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.4,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (load-only Linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (Linux, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.6,
+      "setupMin": 1.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (generic OS, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.2,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (Linux, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.9,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (online, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.7,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "formula audit",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 8.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vendored gems",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 3.1,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "update-test (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 2.7,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "update-test (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 2.5,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cask audit (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.5,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.4,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tap syntax",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 5.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.1,
+      "setupMin": 0.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "analytics (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 6.1,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "bundle and services (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 11.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 9.2,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "bundle and services (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.5,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "analytics (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 5.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cask audit (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 8.9,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.8,
+      "setupMin": 0.7,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (Linux arm64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 5.9,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux Homebrew glibc)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 7,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.8,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (no Sorbet)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 6.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (macOS arm64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 7.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 1.9,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (Linux x86_64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 5.3,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux containerless)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 8.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.1,
+      "setupMin": 3.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux x86_64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 5.6,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (macOS arm64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 10.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.2,
+      "setupMin": 3.6,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (Linux arm64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 6.5,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46440596776,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 11.8,
+    "path": [
+     "tests (no Sorbet)"
+    ],
+    "topBlocker": "syntax",
+    "jobs": [
+     {
+      "name": "syntax",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (generic OS, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.2,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (macOS, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 10,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10,
+      "setupMin": 1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (online, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.5,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (macOS, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.6,
+      "setupMin": 0.8,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (Linux, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (generic OS, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.5,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (online, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.9,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (no Sorbet)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 11.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.7,
+      "setupMin": 1.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (Linux, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.1,
+      "setupMin": 1.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (load-only macOS)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.9,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (load-only Linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "cask audit (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 3.5,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "analytics (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 4,
+      "endMin": 8.3,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 3.1,
+      "workMin": 4.3,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "tap syntax",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 3.1,
+      "endMin": 4.1,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 2.2,
+      "workMin": 1,
+      "setupMin": 0.6,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "bundle and services (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 4.5,
+      "endMin": 9.1,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 4.6,
+      "setupMin": 0.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "formula audit",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 6.1,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "update-test (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 5,
+      "endMin": 5.4,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "analytics (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 5,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vendored gems",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 1.9,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "update-test (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 1.5,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux Homebrew glibc)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 6.3,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "bundle and services (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 3,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cask audit (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 5.2,
+      "endMin": 8.7,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 4.3,
+      "workMin": 3.4,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (Linux arm64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 4.9,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (macOS arm64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 4.2,
+      "endMin": 8,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 3.3,
+      "workMin": 3.7,
+      "setupMin": 1.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (no Sorbet)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 4.8,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux arm64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 4.8,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux x86_64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 4.9,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux containerless)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 7.1,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.1,
+      "setupMin": 3.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (macOS arm64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 5.4,
+      "endMin": 7.3,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 4.5,
+      "workMin": 1.8,
+      "setupMin": 0.7,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (Linux x86_64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 5,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46416037830,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 15.7,
+    "path": [
+     "tests (macOS, 2/2)"
+    ],
+    "topBlocker": "syntax",
+    "jobs": [
+     {
+      "name": "syntax",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (generic OS, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.5,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (Linux, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.7,
+      "setupMin": 1.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (online, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.9,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (Linux, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (load-only Linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (generic OS, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.9,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (load-only macOS)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.6,
+      "setupMin": 0.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (no Sorbet)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.3,
+      "setupMin": 1.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (macOS, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 15.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 15.6,
+      "setupMin": 1.3,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (online, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.8,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (macOS, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 13.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13.7,
+      "setupMin": 1.3,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "formula audit",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 6.2,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vendored gems",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 2.7,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "bundle and services (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 6.5,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.6,
+      "setupMin": 0.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "analytics (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 5.4,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.6,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "cask audit (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 3.7,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "analytics (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 5.2,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "bundle and services (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 3.8,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "update-test (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 2.2,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "update-test (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 2.3,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cask audit (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 6.9,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tap syntax",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 5,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.2,
+      "setupMin": 0.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (Linux arm64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 5.6,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (no Sorbet)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 5.2,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux x86_64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 5.8,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux arm64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 5.7,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux x86_64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 5.4,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux containerless)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 10.1,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.2,
+      "setupMin": 4.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (macOS arm64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 5.2,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 1.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (Linux Homebrew glibc)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 6.5,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.6,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (macOS arm64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 4.5,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.6,
+      "setupMin": 1,
+      "runner": "macos-26",
+      "vcpus": 3
+     }
+    ]
+   },
+   {
+    "id": 46382617594,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 14.1,
+    "path": [
+     "tests (macOS, 1/2)"
+    ],
+    "topBlocker": "syntax",
+    "jobs": [
+     {
+      "name": "syntax",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (Linux, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.9,
+      "setupMin": 1.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (online, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.9,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (Linux, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.7,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (online, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.2,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (no Sorbet)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 10,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.9,
+      "setupMin": 1.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (load-only Linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (macOS, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.6,
+      "endMin": 14.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.6,
+      "workMin": 12.5,
+      "setupMin": 1.2,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (generic OS, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.9,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (macOS, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.5,
+      "endMin": 13,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 11.5,
+      "setupMin": 1.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (generic OS, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.1,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (load-only macOS)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2,
+      "endMin": 8.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2,
+      "workMin": 6.3,
+      "setupMin": 0.6,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "bundle and services (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 3.7,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "bundle and services (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2.2,
+      "endMin": 5.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 3.7,
+      "setupMin": 0.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "update-test (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 2.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "update-test (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2.3,
+      "endMin": 3.1,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 0.8,
+      "setupMin": 0.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "vendored gems",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 2.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cask audit (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2.9,
+      "endMin": 6.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 4,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "cask audit (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 4.2,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "analytics (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 5.2,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux containerless)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 10.1,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.2,
+      "setupMin": 4.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "analytics (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2.9,
+      "endMin": 6.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 3.6,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "formula audit",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 7.1,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tap syntax",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 3,
+      "endMin": 7.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 4.9,
+      "setupMin": 0.7,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (macOS arm64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 3,
+      "endMin": 5.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 2.9,
+      "setupMin": 1.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (no Sorbet)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 5.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux arm64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 5.8,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux x86_64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 5.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux x86_64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 5.8,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (macOS arm64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 3.1,
+      "endMin": 6.7,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 1.2,
+      "workMin": 3.6,
+      "setupMin": 1.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (Linux arm64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 5.8,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux Homebrew glibc)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 7.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.7,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46344219930,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9,
+    "path": [
+     "tests (online, 1/2)"
+    ],
+    "topBlocker": "syntax",
+    "jobs": [
+     {
+      "name": "syntax",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (macOS, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.9,
+      "setupMin": 0.9,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (online, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (no Sorbet)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.9,
+      "setupMin": 1.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (generic OS, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.2,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (macOS, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.9,
+      "setupMin": 0.9,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (Linux, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.5,
+      "setupMin": 1.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (generic OS, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.9,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (Linux, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.8,
+      "setupMin": 1.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (online, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.9,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (load-only macOS)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.5,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (load-only Linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vendored gems",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 3.1,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cask audit (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 4.3,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cask audit (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 5.7,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tap syntax",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 6.6,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 0.7,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "formula audit",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 8.1,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "analytics (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 6.1,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.7,
+      "setupMin": 0.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "analytics (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 6,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "update-test (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 2.8,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "update-test (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 3.1,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "bundle and services (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 4.4,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux arm64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 6.3,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "bundle and services (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 5.4,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (Linux containerless)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 7.9,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.5,
+      "setupMin": 3.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (macOS arm64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 5.2,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 1.2,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (no Sorbet)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 5.2,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux arm64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 7.2,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux x86_64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 5.9,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (macOS arm64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 5.3,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.9,
+      "setupMin": 1.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (Linux Homebrew glibc)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 8.3,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.9,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux x86_64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 5.5,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46299064042,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 12.1,
+    "path": [
+     "tests (no Sorbet)"
+    ],
+    "topBlocker": "syntax",
+    "jobs": [
+     {
+      "name": "syntax",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (generic OS, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.8,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (macOS, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.2,
+      "setupMin": 0.9,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (load-only Linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (online, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (Linux, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.4,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (no Sorbet)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 12.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12,
+      "setupMin": 1.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (online, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.6,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (macOS, 2/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 11.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11.1,
+      "setupMin": 1.2,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (load-only macOS)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.2,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "tests (Linux, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.8,
+      "setupMin": 1.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tests (generic OS, 1/2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 10.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "bundle and services (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 4.3,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cask audit (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 4.1,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "formula audit",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 6.3,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tap syntax",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 0.7,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "analytics (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 5.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "analytics (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 4.8,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vendored gems",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 2.7,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "update-test (Linux)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 2.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "bundle and services (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 6.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.7,
+      "setupMin": 0.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "update-test (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 2.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (macOS arm64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 5.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.6,
+      "setupMin": 1.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (Linux arm64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 5.7,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux x86_64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 6.3,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux Homebrew glibc)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 7.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.4,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux arm64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 5.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux x86_64, padded prefix)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 5.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (macOS arm64)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 5.2,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.2,
+      "setupMin": 1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "cask audit (macOS)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 4.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "test-bot (no Sorbet)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 4.7,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-bot (Linux containerless)",
+      "needs": [
+       "syntax"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 9.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8,
+      "setupMin": 4.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 23,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
+  "frozenInstall": false,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/actionlint.yml",
+   "pathFilters": ".github/workflows/autogenerated-files.yml",
+   "mergeQueue": ".github/workflows/actionlint.yml",
+   "scheduled": ".github/workflows/approve-stale-lead-maintainer-prs.yml",
+   "depCache": ".github/workflows/autogenerated-files.yml",
+   "stableCacheKeys": ".github/workflows/autogenerated-files.yml",
+   "dockerLayerCache": ".github/workflows/docker.yml",
+   "shardsConfigured": ".github/workflows/tests.yml",
+   "timeouts": ".github/workflows/docs.yml",
+   "testResults": ".github/workflows/tests.yml",
+   "depBotsBatched": ".github/dependabot.yml"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "Ruby",
+    95
+   ],
+   [
+    "Shell",
+    3
+   ],
+   [
+    "Roff",
+    1
+   ],
+   [
+    "HTML",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "uv",
+    "Bundler"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 1
+  },
+  "testRunners": [
+   "RSpec",
+   "Minitest"
+  ],
+  "lintFormat": [
+   "RuboCop"
+  ],
+  "libraries": [
+   {
+    "name": "yard",
+    "ecosystem": "ruby",
+    "packages": 2
+   },
+   {
+    "name": "yard-sorbet",
+    "ecosystem": "ruby",
+    "packages": 2
+   },
+   {
+    "name": "influxdb3-python",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "concurrent-ruby",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "csv",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "html-proofer",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "irb",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "jekyll",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "jekyll-optional-front-matter",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "jekyll-redirect-from",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "jekyll-relative-links",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "jekyll-seo-tag",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "jekyll-sitemap",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "jekyll-titles-from-headings",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "json_schemer",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "kramdown",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "mdl",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "parallel_tests",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "patchelf",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "plist",
+    "ecosystem": "ruby",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    192
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "formula-analytics",
+     "path": "Library/Homebrew/formula-analytics/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    }
+   ],
+   "count": 1,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 1,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "formula-analytics",
+     "dir": "Library/Homebrew/formula-analytics",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "formula-analytics"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 3550
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 10,
+    "edges": 8,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "syntax",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "tests (macOS, 1/2)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 21.3,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "tests (macOS, 2/2)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 16.6,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "tests (generic OS, 1/2)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 5.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "tests (no Sorbet)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 9.7,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "tests (load-only macOS)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 5.4,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "tests (online, 2/2)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 9.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "tests (load-only Linux)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 3.5,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "tests (Linux, 1/2)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 5.6,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "tests (generic OS, 2/2)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 8.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "tests (Linux, 2/2)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 6.9,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "tests (online, 1/2)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 5.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "formula audit",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 6.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "vendored gems",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "update-test (macOS)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 0.5,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "update-test (Linux)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 0.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "cask audit (Linux)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "tap syntax",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 3.1,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "analytics (macOS)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 4,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "bundle and services (macOS)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.2,
+     "workMin": 9.2,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "bundle and services (Linux)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "analytics (Linux)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 3.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "cask audit (macOS)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 6.8,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "test-bot (Linux arm64)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 3.8,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "test-bot (Linux Homebrew glibc)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 4.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test-bot (no Sorbet)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 4.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test-bot (macOS arm64)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 5.3,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "test-bot (Linux x86_64, padded prefix)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 3.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test-bot (Linux containerless)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 6.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test-bot (Linux x86_64)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 3.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test-bot (macOS arm64, padded prefix)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 8.2,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "test-bot (Linux arm64, padded prefix)",
+     "needs": [
+      "syntax"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 4.3,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "formula audit",
+     "to": "syntax"
+    },
+    {
+     "from": "vendored gems",
+     "to": "syntax"
+    },
+    {
+     "from": "update-test (macOS)",
+     "to": "syntax"
+    },
+    {
+     "from": "update-test (Linux)",
+     "to": "syntax"
+    },
+    {
+     "from": "cask audit (Linux)",
+     "to": "syntax"
+    },
+    {
+     "from": "tap syntax",
+     "to": "syntax"
+    },
+    {
+     "from": "analytics (macOS)",
+     "to": "syntax"
+    },
+    {
+     "from": "bundle and services (macOS)",
+     "to": "syntax"
+    },
+    {
+     "from": "bundle and services (Linux)",
+     "to": "syntax"
+    },
+    {
+     "from": "analytics (Linux)",
+     "to": "syntax"
+    },
+    {
+     "from": "cask audit (macOS)",
+     "to": "syntax"
+    },
+    {
+     "from": "test-bot (Linux arm64)",
+     "to": "syntax"
+    },
+    {
+     "from": "test-bot (Linux Homebrew glibc)",
+     "to": "syntax"
+    },
+    {
+     "from": "test-bot (no Sorbet)",
+     "to": "syntax"
+    },
+    {
+     "from": "test-bot (macOS arm64)",
+     "to": "syntax"
+    },
+    {
+     "from": "test-bot (Linux x86_64, padded prefix)",
+     "to": "syntax"
+    },
+    {
+     "from": "test-bot (Linux containerless)",
+     "to": "syntax"
+    },
+    {
+     "from": "test-bot (Linux x86_64)",
+     "to": "syntax"
+    },
+    {
+     "from": "test-bot (macOS arm64, padded prefix)",
+     "to": "syntax"
+    },
+    {
+     "from": "test-bot (Linux arm64, padded prefix)",
+     "to": "syntax"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "top-blocker",
+     "subject": "syntax",
+     "numbers": {
+      "heldJobs": 20,
+      "jobs": 32,
+      "heldJobMin": 38,
+      "runs": 6,
+      "runsOf": 6
+     },
+     "threshold": null
+    }
+   ],
+   "chain": [
+    "tests (macOS, 1/2)"
+   ],
+   "pathMinP50": 12.1,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "A blocker most jobs wait on: \"syntax\" holds up 20 of 32 jobs, 38.0 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Ruby it applies the principles, without a Ruby-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 91,
+ "read": {
+  "calls": 91,
+  "fromCache": 0
+ }
+}

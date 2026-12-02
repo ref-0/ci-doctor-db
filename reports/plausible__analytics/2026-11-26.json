@@ -456,6 +456,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
   "frozenInstall": false,
   "shardsConfigured": true,
   "timeouts": true,
@@ -465,6 +467,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": null,
+  "artifactRetention": true,
   "depBotsBatched": true,
   "agentsMd": [],
   "agentRules": false,
@@ -482,8 +485,11 @@
    "mergeQueue": ".github/workflows/all-checks-pass.yml",
    "scheduled": ".github/workflows/hex-audit.yml",
    "depCache": ".github/workflows/elixir.yml",
+   "stableCacheKeys": ".github/workflows/elixir.yml",
+   "dockerLayerCache": ".github/workflows/build-private-images-ghcr.yml",
    "shardsConfigured": ".github/workflows/elixir.yml",
    "timeouts": ".github/workflows/elixir.yml",
+   "artifactRetention": ".github/workflows/build-public-images-ghcr.yml",
    "depBotsBatched": ".github/dependabot.yml",
    "preCommit": ".pre-commit-config.yaml"
   },
@@ -1164,7 +1170,9 @@
  "fixes": [
   {
    "text": "3% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -1181,5 +1189,6 @@
  "read": {
   "calls": 70,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

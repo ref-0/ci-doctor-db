@@ -723,7 +723,7 @@
   "top": []
  },
  "practices": {
-  "workflows": 62,
+  "workflows": 57,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
@@ -731,8 +731,10 @@
   "mergeQueue": true,
   "scheduled": true,
   "depCache": true,
-  "remoteCache": null,
+  "remoteCache": false,
   "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -740,8 +742,9 @@
   "packageManager": false,
   "fastLint": false,
   "eslint": false,
-  "testRunner": null,
+  "testRunner": false,
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -760,21 +763,22 @@
   "where": {
    "cancelInProgress": ".github/workflows/ci-pr.yml",
    "pathFilters": ".github/workflows/harness-integrity.yml",
-   "affected": ".github/workflows/ci-merge-queue.yml",
+   "affected": ".github/workflows/playwright-sso-login-nightly.yml",
    "draftSkip": ".github/workflows/ci-pr.yml",
    "mergeQueue": ".github/workflows/ci-merge-queue.yml",
    "scheduled": ".github/workflows/ci-builder-images.yml",
    "depCache": ".github/workflows/docker-openmetadata-server.yml",
+   "stableCacheKeys": ".github/workflows/java-playwright-nightly.yml",
+   "dockerLayerCache": ".github/workflows/java-playwright-nightly.yml",
    "frozenInstall": ".github/workflows/playwright-postgresql-e2e.yml",
    "shardsConfigured": ".github/workflows/java-playwright-nightly.yml",
    "timeouts": ".github/workflows/auto-revert-release.yml",
-   "testResults": ".github/actions/python-unit/action.yml",
+   "testResults": ".github/workflows/reusable-playwright-e2e.yml",
    "depBotsBatched": ".github/dependabot.yml",
    "agentRules": ".agents/skills/code-review",
    "preCommit": ".pre-commit-config.yaml"
   },
   "unknown": [
-   "Read the first 40 of 62 workflow files",
    "compilerCache: .github/workflows/ci-builder-images.yml hints at it, in a form the scorer doesn't check (word)"
   ]
  },
@@ -2929,7 +2933,9 @@
  "fixes": [
   {
    "text": "p90 is 2.8× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [],
@@ -2937,5 +2943,6 @@
  "read": {
   "calls": 122,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

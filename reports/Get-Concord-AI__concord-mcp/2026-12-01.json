@@ -1,0 +1,1812 @@
+{
+ "repo": "Get-Concord-AI/concord-mcp",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.4,
+  "stars": 1716,
+  "forks": 100,
+  "languages": [
+   [
+    "TypeScript",
+    98
+   ],
+   [
+    "JavaScript",
+    1
+   ],
+   [
+    "Shell",
+    1
+   ],
+   [
+    "Python",
+    0
+   ]
+  ],
+  "linesOfCode": 72984,
+  "files": 457,
+  "sourceFiles": 374,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 35940,
+   "tests": 31262,
+   "integration": 5692,
+   "support": 89
+  },
+  "testShare": 0.5075564921434405,
+  "packages": {
+   "npm": 2,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 26.5,
+  "commitsPerWeekYear": 13.9,
+  "pace": 1.9,
+  "activeAuthors28d": 25,
+  "prsOpenedPerWeek": 25.7,
+  "prsMergedPerWeek": 20,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 37.6,
+   "p90": 146.9,
+   "n": 21
+  },
+  "prRunsPerDay": 19.9,
+  "runsPerMergedPr": 7
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 146,
+  "runsInPeriod": 146,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "medium",
+ "headsPerWeek": 139,
+ "score": 81,
+ "grade": "B",
+ "band": "fast",
+ "parts": {
+  "speed": 73,
+  "reliability": 100,
+  "efficiency": 85
+ },
+ "detail": {
+  "speed": {
+   "wait": 78,
+   "forSize": 66,
+   "tail": 76
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 67,
+   "runsPerPr": 86,
+   "setup": 78,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 413,
+  "prBilledMinutesPerDay": 510.7,
+  "jobMinutesPerMergedPr": 144.6,
+  "prVcpuMinutesPerDay": 1593.7,
+  "vcpuMinutesPerMergedPr": 558.1,
+  "expectedVcpuMinutesPerMergedPr": 558.8,
+  "sizedShare": 1,
+  "usdPerMergedPr": 2.6,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.17,
+  "cancelledShare": 0.03,
+  "failedShare": 0.22,
+  "osMatrix": {
+   "minutesShare": 0.36,
+   "jobs": [
+    "Verify",
+    "Cross-harness e2e"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "Real-harness e#e",
+    "step": "Real harnesses against a fake model",
+    "runs": 3,
+    "p50Sec": 375,
+    "p90Sec": 379
+   },
+   {
+    "workflow": "CI",
+    "job": "Cross-harness e#e",
+    "step": "Cross-harness e2e",
+    "runs": 6,
+    "p50Sec": 121,
+    "p90Sec": 172
+   },
+   {
+    "workflow": "CI",
+    "job": "Real-harness e#e",
+    "step": "Install pinned harness CLIs",
+    "runs": 3,
+    "p50Sec": 103,
+    "p90Sec": 115
+   },
+   {
+    "workflow": "CI",
+    "job": "* install smoke",
+    "step": "Pack, install, and launch through the npm shim",
+    "runs": 3,
+    "p50Sec": 100,
+    "p90Sec": 139
+   },
+   {
+    "workflow": "CI",
+    "job": "Verify",
+    "step": "Test",
+    "runs": 12,
+    "p50Sec": 33,
+    "p90Sec": 84
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 24,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 4,
+    "setupMinPerJob": 0.86
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 139.7,
+  "expectedWait": 9.7,
+  "workflowsOnPrs": 1
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 146,
+  "ranHeads": 133,
+  "timed": 106,
+  "p50": 8.416666666666666,
+  "p75": 8.783333333333333,
+  "p90": 14.333333333333334,
+  "redRate": 0.20300751879699247,
+  "rerunRate": 0.12781954887218044,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.06766917293233082,
+  "botHeads": 1,
+  "lightHeads": 0,
+  "neverRan": 1,
+  "botPushes": 1,
+  "bots": [
+   [
+    "dependabot[bot]",
+    1
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CI",
+    106
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "CI",
+    27
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 8.416666666666666
+ },
+ "main": {
+  "heads": 21,
+  "p50": 8.416666666666666,
+  "p90": 8.883333333333333,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.005988023952095809,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 8,
+  "spanMin": 7.883333333333334,
+  "jobMinutes": 23.866666666666664,
+  "billedMinutes": 29,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 2,
+  "queueP90Sec": 4,
+  "setupShare": 0.26454293628808867,
+  "setupMinPerJob": 0.7958333333333333,
+  "critical": {
+   "name": "Real-harness e2e (fake model)",
+   "minutes": 7.316666666666666,
+   "shareOfSpan": 0.9954441913439636
+  },
+  "longest": {
+   "name": "Real-harness e2e (fake model)",
+   "minutes": 7.316666666666666
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    48
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 4,
+  "edges": 0,
+  "matrixJobs": 2,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Real-harness e2e (fake model)",
+    "runs": 4
+   },
+   {
+    "name": "Cross-harness e2e (macos-latest)",
+    "runs": 2
+   }
+  ],
+  "chain": [
+   {
+    "name": "Real-harness e2e (fake model)",
+    "minutes": 7.4,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 7.3,
+    "setupMin": 1.6
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 1,
+  "pathMinP50": 7.9,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 0,
+  "workMinP50": 7.3,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46514849639,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 8.1,
+    "path": [
+     "Cross-harness e2e (macos-latest)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Real-harness e2e (fake model)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.2,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Cross-harness e2e (macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.1,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 3,
+      "setupMin": 0.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Cross-harness e2e (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows install smoke",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.2,
+      "setupMin": 2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (ubuntu-latest, Node 22.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (windows-latest, Node 24.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.4,
+      "setupMin": 0.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (windows-latest, Node 22.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.3,
+      "setupMin": 0.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (ubuntu-latest, Node 24.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46513769070,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.9,
+    "path": [
+     "Real-harness e2e (fake model)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Windows install smoke",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2,
+      "setupMin": 1.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (ubuntu-latest, Node 24.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Cross-harness e2e (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (ubuntu-latest, Node 22.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (windows-latest, Node 24.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3,
+      "setupMin": 0.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Cross-harness e2e (macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Verify (windows-latest, Node 22.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.1,
+      "setupMin": 0.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Real-harness e2e (fake model)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.8,
+      "setupMin": 2.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46506027672,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.3,
+    "path": [
+     "Real-harness e2e (fake model)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Cross-harness e2e (macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5,
+      "endMin": 7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5,
+      "workMin": 2,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Real-harness e2e (fake model)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.3,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows install smoke",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 1.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (ubuntu-latest, Node 24.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (windows-latest, Node 24.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 0.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (ubuntu-latest, Node 22.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Cross-harness e2e (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (windows-latest, Node 22.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 0.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46501269034,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.4,
+    "path": [
+     "Real-harness e2e (fake model)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Real-harness e2e (fake model)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.3,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (windows-latest, Node 24.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.2,
+      "setupMin": 0.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Cross-harness e2e (macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Cross-harness e2e (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (ubuntu-latest, Node 22.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows install smoke",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 1.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (ubuntu-latest, Node 24.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (windows-latest, Node 22.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.4,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46499101419,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 13.3,
+    "path": [
+     "Cross-harness e2e (macos-latest)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Real-harness e2e (fake model)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.3,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows install smoke",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 2.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (ubuntu-latest, Node 22.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Cross-harness e2e (macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 10,
+      "endMin": 13.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 10,
+      "workMin": 3.3,
+      "setupMin": 0.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Verify (ubuntu-latest, Node 24.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Cross-harness e2e (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (windows-latest, Node 22.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (windows-latest, Node 24.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.1,
+      "setupMin": 0.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46497436425,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9,
+    "path": [
+     "Real-harness e2e (fake model)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Windows install smoke",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.2,
+      "setupMin": 2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Cross-harness e2e (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (windows-latest, Node 22.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Real-harness e2e (fake model)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9,
+      "setupMin": 2.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Cross-harness e2e (macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.4,
+      "setupMin": 0.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Verify (ubuntu-latest, Node 22.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (windows-latest, Node 24.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 0.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify (ubuntu-latest, Node 24.x)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 141,
+  "over10s": 4,
+  "top": [
+   {
+    "file": "test/e2e/real/real-harness.e2e.test.ts",
+    "sec": 322.634,
+    "job": "Real-harness e2e (fake model)"
+   },
+   {
+    "file": "test/cli/work.test.ts",
+    "sec": 52.449,
+    "job": "Verify (windows-latest, Node 22.x)"
+   },
+   {
+    "file": "test/tools/workflow.test.ts",
+    "sec": 24.796,
+    "job": "Verify (windows-latest, Node 22.x)"
+   },
+   {
+    "file": "test/db/connection.test.ts",
+    "sec": 14.695,
+    "job": "Verify (windows-latest, Node 22.x)"
+   },
+   {
+    "file": "test/cli/inbox-receipts.test.ts",
+    "sec": 8.678,
+    "job": "Verify (windows-latest, Node 22.x)"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 2,
+  "cancelInProgress": true,
+  "pathFilters": false,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": false,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": "pnpm",
+  "fastLint": false,
+  "eslint": true,
+  "testRunner": "vitest",
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "CLAUDE.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/ci.yml",
+   "depCache": ".github/workflows/ci.yml",
+   "frozenInstall": ".github/workflows/ci.yml",
+   "eslint": "package.json",
+   "depBotsBatched": ".github/dependabot.yml"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "TypeScript",
+    98
+   ],
+   [
+    "JavaScript",
+    1
+   ],
+   [
+    "Shell",
+    1
+   ],
+   [
+    "Python",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pnpm"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 2,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "Vitest"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Prettier"
+  ],
+  "libraries": [
+   {
+    "name": "@commander-js/extra-typings",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@eslint/js",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@modelcontextprotocol/sdk",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@vitest/coverage-v8",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "better-sqlite3",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "commander",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "globals",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "ink",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "ink-testing-library",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "js-yaml",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "json5",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "react",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "typescript-eslint",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "ws",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "yaml",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "zod",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    48
+   ]
+  ],
+  "agentFiles": [
+   "CLAUDE.md",
+   "GEMINI.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "@concord-ai/concord-mcp",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "concord-relay",
+     "path": "plugin/cursor/concord-relay/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 2,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 2,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "@concord-ai/concord-mcp",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "concord-relay",
+     "dir": "plugin/cursor/concord-relay",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "@concord-ai/concord-mcp"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "packages": 2,
+    "packagesWithEntries": 1,
+    "filesRead": 1,
+    "undecided": 0
+   },
+   "nodes": [
+    {
+     "id": "concord-relay#.",
+     "pkg": "concord-relay",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "plugin/cursor/concord-relay/extension.js",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 14,
+    "edges": 2,
+    "cached": 0,
+    "trackedFiles": 457
+   },
+   "nodes": [
+    {
+     "id": "@concord-ai/concord-mcp#build",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@concord-ai/concord-mcp#demo",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "demo",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@concord-ai/concord-mcp#demo:stop",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "demo:stop",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@concord-ai/concord-mcp#e2e",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "e2e",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@concord-ai/concord-mcp#format",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@concord-ai/concord-mcp#format:check",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "format:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@concord-ai/concord-mcp#lint",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@concord-ai/concord-mcp#lint:fix",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@concord-ai/concord-mcp#prepublishOnly",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@concord-ai/concord-mcp#smoke:windows",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "smoke:windows",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@concord-ai/concord-mcp#test",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@concord-ai/concord-mcp#test:watch",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "test:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@concord-ai/concord-mcp#typecheck",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@concord-ai/concord-mcp#version",
+     "pkg": "@concord-ai/concord-mcp",
+     "name": "version",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "@concord-ai/concord-mcp#demo",
+     "to": "@concord-ai/concord-mcp#build",
+     "how": "calls"
+    },
+    {
+     "from": "@concord-ai/concord-mcp#prepublishOnly",
+     "to": "@concord-ai/concord-mcp#build",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "@concord-ai/concord-mcp#demo",
+    "@concord-ai/concord-mcp#build"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 4,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Real-harness e2e (fake model)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 7.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Cross-harness e2e (macos-latest)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 5.1,
+     "workMin": 3,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Cross-harness e2e (ubuntu-latest)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 2.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Windows install smoke",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 2.2,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Verify (ubuntu-latest, Node 22.x)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Verify (windows-latest, Node 24.x)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 2.4,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Verify (windows-latest, Node 22.x)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 3.3,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Verify (ubuntu-latest, Node 24.x)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "Real-harness e2e (fake model)"
+   ],
+   "pathMinP50": 7.9,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 1,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Run only what a change can reach: no path filters or affected-only selection on PR workflows",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "4 test files take over 10 s; the slowest, test/e2e/real/real-harness.e2e.test.ts, takes 323 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Move broad checks to a scheduled sweep",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  },
+  {
+   "text": "Lint with Oxlint or Biome",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 49,
+ "read": {
+  "calls": 49,
+  "fromCache": 0
+ }
+}

@@ -378,6 +378,8 @@
   "depCache": false,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
   "frozenInstall": false,
   "shardsConfigured": false,
   "timeouts": false,
@@ -387,6 +389,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": null,
   "depBotsBatched": null,
   "agentsMd": [],
   "agentRules": false,
@@ -569,23 +572,33 @@
  "fixes": [
   {
    "text": "Run only what a change can reach: no path filters or affected-only selection on PR workflows",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "p90 is 4.6× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
   },
   {
    "text": "Move broad checks to a scheduled sweep",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Set timeout-minutes on jobs",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -603,5 +616,5 @@
   "calls": 25,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

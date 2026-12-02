@@ -2323,8 +2323,10 @@
   "mergeQueue": true,
   "scheduled": true,
   "depCache": true,
-  "remoteCache": null,
-  "compilerCache": null,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": false,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -2332,8 +2334,9 @@
   "packageManager": false,
   "fastLint": false,
   "eslint": false,
-  "testRunner": null,
+  "testRunner": false,
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -2356,9 +2359,7 @@
    "testResults": ".github/workflows/build-and-test-arm.yml",
    "depBotsBatched": "renovate.json"
   },
-  "unknown": [
-   "Read the first 40 of 42 workflow files"
-  ]
+  "unknown": []
  },
  "stack": {
   "languages": [
@@ -9977,19 +9978,33 @@
  "fixes": [
   {
    "text": "Each job spends 2.4 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "1 test file takes over 10 s; the slowest, github.com/open-telemetry/opentelemetry-collector-contrib/processor/k8sattributesprocessor, takes 929 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A blocker most jobs wait on: \"docker-build\" holds up 15 of 19 jobs, 183.5 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Packages depend on each other in a cycle, github.com/open-telemetry/opentelemetry-collector-contrib/exporter/otelarrowexporter ↔ github.com/open-telemetry/opentelemetry-collector-contrib/internal/otelarrow ↔ github.com/open-telemetry/opentelemetry-collector-contrib/receiver/otelarrowreceiver: break it, so an edit to one stops reaching the rest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -10002,5 +10017,6 @@
  "read": {
   "calls": 140,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

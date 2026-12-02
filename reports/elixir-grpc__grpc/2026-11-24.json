@@ -440,6 +440,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": false,
   "shardsConfigured": false,
   "timeouts": false,
@@ -449,13 +451,15 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": null,
   "depBotsBatched": null,
   "agentsMd": [],
   "agentRules": false,
   "preCommit": false,
   "hints": [],
   "where": {
-   "depCache": ".github/workflows/ci.yml"
+   "depCache": ".github/workflows/ci.yml",
+   "stableCacheKeys": ".github/workflows/ci.yml"
   },
   "unknown": [
    "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
@@ -663,15 +667,21 @@
  "fixes": [
   {
    "text": "p90 is 10.3× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
   },
   {
    "text": "Set timeout-minutes on jobs",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -689,5 +699,5 @@
   "calls": 22,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

@@ -2388,6 +2388,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": false,
   "shardsConfigured": false,
   "timeouts": true,
@@ -2397,6 +2399,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": true,
   "depBotsBatched": null,
   "agentsMd": [],
   "agentRules": false,
@@ -2413,7 +2416,9 @@
    "pathFilters": ".github/workflows/linux_builds.yml",
    "mergeQueue": ".github/workflows/runner.yml",
    "depCache": ".github/actions/godot-cache-restore/action.yml",
+   "stableCacheKeys": ".github/actions/godot-cache-restore/action.yml",
    "timeouts": ".github/workflows/android_builds.yml",
+   "artifactRetention": ".github/actions/upload-artifact/action.yml",
    "preCommit": ".pre-commit-config.yaml"
   },
   "unknown": [
@@ -3023,27 +3028,39 @@
  "fixes": [
   {
    "text": "Each job spends 1.9 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "\"🐧 Linux / Editor with doubles and GCC sanitizers (target=editor, dev_build=yes, scu_build=yes, precision=double, use_asan=yes, use_ubsan=yes, linker=mold)\" runs 16 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   },
   {
    "text": "4% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Setup on the critical path: 2.1 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "p90 is 2.3× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Move broad checks to a scheduled sweep",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -3060,5 +3077,6 @@
  "read": {
   "calls": 70,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

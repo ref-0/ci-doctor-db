@@ -444,6 +444,8 @@
   "depCache": null,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -453,6 +455,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": null,
   "depBotsBatched": null,
   "agentsMd": [],
   "agentRules": false,
@@ -1037,15 +1040,21 @@
  "fixes": [
   {
    "text": "6 test files take over 10 s; the slowest, src/rules/no-test-doubles.test.ts, takes 43 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "3 cached tasks declare no inputs, such as @interfere/landmines#build: declare each one's inputs, so an edit it doesn't read keeps its cache",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "@interfere/landmines#build's inputs cover 105 of 121 files: narrow them to what it reads",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -1058,5 +1067,6 @@
  "read": {
   "calls": 49,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

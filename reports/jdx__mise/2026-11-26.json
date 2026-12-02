@@ -1503,7 +1503,7 @@
   ]
  },
  "practices": {
-  "workflows": 37,
+  "workflows": 39,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
@@ -1513,6 +1513,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": true,
+  "stableCacheKeys": null,
+  "dockerLayerCache": false,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -1522,6 +1524,7 @@
   "eslint": true,
   "testRunner": "nextest",
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -2753,15 +2756,27 @@
  "fixes": [
   {
    "text": "\"trusted / unit-macos\" runs 16 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   },
   {
    "text": "Jobs wait 196 s for a runner at p90",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Lint with Oxlint or Biome",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -2769,5 +2784,6 @@
  "read": {
   "calls": 116,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

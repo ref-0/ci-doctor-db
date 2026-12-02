@@ -1830,13 +1830,15 @@
   "pathFilters": true,
   "affected": true,
   "draftSkip": true,
-  "mergeQueue": null,
+  "mergeQueue": false,
   "scheduled": true,
   "depCache": true,
-  "remoteCache": null,
-  "compilerCache": null,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
-  "shardsConfigured": null,
+  "shardsConfigured": true,
   "timeouts": true,
   "taskRunner": false,
   "packageManager": "npm",
@@ -1844,6 +1846,7 @@
   "eslint": true,
   "testRunner": "vitest",
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -1851,13 +1854,7 @@
   ],
   "agentRules": false,
   "preCommit": true,
-  "hints": [
-   {
-    "practice": "shardsConfigured",
-    "path": ".github/workflows/phpunit-mysql.yml",
-    "kind": "word"
-   }
-  ],
+  "hints": [],
   "where": {
    "cancelInProgress": ".github/workflows/ai-policy.yml",
    "pathFilters": ".github/workflows/phpunit-32bits.yml",
@@ -1865,17 +1862,16 @@
    "draftSkip": ".github/workflows/block-merge-freeze.yml",
    "scheduled": ".github/workflows/codeql.yml",
    "depCache": ".github/workflows/command-compile.yml",
+   "stableCacheKeys": ".github/workflows/command-compile.yml",
    "frozenInstall": ".github/workflows/command-compile.yml",
+   "shardsConfigured": ".github/workflows/playwright.yml",
    "timeouts": ".github/workflows/autocheckers.yml",
    "eslint": "package.json",
    "testResults": ".github/workflows/files-external.yml",
    "depBotsBatched": ".github/dependabot.yml",
    "preCommit": ".pre-commit-config.yaml"
   },
-  "unknown": [
-   "Read the first 40 of 51 workflow files",
-   "shardsConfigured: .github/workflows/phpunit-mysql.yml hints at it, in a form the scorer doesn't check (word)"
-  ]
+  "unknown": []
  },
  "stack": {
   "languages": [
@@ -2725,23 +2721,33 @@
  "fixes": [
   {
    "text": "\"Playwright tests #\": the slowest shard takes 1.45× the median, 26% idle; balance shards by measured time",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "6% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Setup on the critical path: 4.3 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "A blocker most jobs wait on: \"Playwright setup\" holds up 11 of 13 jobs, 50.2 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Lint with Oxlint or Biome",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -2754,5 +2760,6 @@
  "read": {
   "calls": 122,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

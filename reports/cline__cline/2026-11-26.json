@@ -706,6 +706,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": null,
   "timeouts": true,
@@ -715,6 +717,7 @@
   "eslint": false,
   "testRunner": "vitest",
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -736,6 +739,7 @@
    "draftSkip": ".github/workflows/ext-vscode-test-e2e.yml",
    "scheduled": ".github/workflows/repo-stale-issues.yml",
    "depCache": ".github/workflows/ext-vscode-test-e2e.yml",
+   "stableCacheKeys": ".github/workflows/ext-vscode-test-e2e.yml",
    "frozenInstall": ".github/workflows/ext-vscode-ab-package.yml",
    "timeouts": ".github/workflows/desktop-publish.yml",
    "fastLint": "biome.json",
@@ -5658,27 +5662,39 @@
  "fixes": [
   {
    "text": "Each job spends 1.2 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "16 test files take over 10 s; the slowest, src/services/cloud-handoff/git-preparation.test.ts, takes 74 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Setup on the critical path: 2.7 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "A blocker most jobs wait on: \"Quality Checks\" holds up 2 of 3 jobs, 4.7 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Split @cline/core#.: it re-exports 304 modules to at least 3 packages, so an edit to any of them reaches all of those packages' checks; give each area its own entry, listed by name, not `export *`",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A chain of 7 tasks runs one after another on a cache miss: cut the `dependsOn` edges a task doesn't need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -5687,5 +5703,5 @@
   "calls": 72,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

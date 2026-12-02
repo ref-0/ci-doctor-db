@@ -1,0 +1,2686 @@
+{
+ "repo": "grafana/loki",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 8.6,
+  "stars": 29310,
+  "forks": 4216,
+  "languages": [
+   [
+    "Go",
+    98
+   ],
+   [
+    "Jsonnet",
+    1
+   ],
+   [
+    "Go Template",
+    0
+   ],
+   [
+    "Ruby",
+    0
+   ]
+  ],
+  "linesOfCode": 796782,
+  "files": 16890,
+  "sourceFiles": 2623,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 351341,
+   "tests": 424024,
+   "integration": 11311,
+   "support": 10105
+  },
+  "testShare": 0.5590495168399023,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 2,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 103.3,
+  "commitsPerWeekYear": 69.5,
+  "pace": 1.5,
+  "activeAuthors28d": 42,
+  "prsOpenedPerWeek": 138.9,
+  "prsMergedPerWeek": 135.1,
+  "botShareOfMergedPrs": 33,
+  "openToMergeHours": {
+   "p50": 15.6,
+   "p90": 243.9,
+   "n": 67
+  },
+  "prRunsPerDay": 816.9,
+  "runsPerMergedPr": 42.3
+ },
+ "window": {
+  "days": 1.3,
+  "runs": 1000,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 7.4
+ },
+ "size": "large",
+ "headsPerWeek": 466,
+ "score": 82,
+ "grade": "B",
+ "band": "fast",
+ "parts": {
+  "speed": 80,
+  "reliability": 99,
+  "efficiency": 74
+ },
+ "detail": {
+  "speed": {
+   "wait": 74,
+   "forSize": 91,
+   "tail": 69
+  },
+  "reliability": {
+   "flakes": 98,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 70,
+   "runsPerPr": 14,
+   "setup": 99,
+   "queue": 100,
+   "shardIdle": null,
+   "path": null,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 5546.8,
+  "prBilledMinutesPerDay": 6637.4,
+  "jobMinutesPerMergedPr": 287.3,
+  "prVcpuMinutesPerDay": 22187.1,
+  "vcpuMinutesPerMergedPr": 1149.4,
+  "expectedVcpuMinutesPerMergedPr": 1229.8,
+  "sizedShare": 0.21,
+  "usdPerMergedPr": 0.5,
+  "pricedShare": 0.21,
+  "standardRunnersFree": true,
+  "roundingShare": 0.29,
+  "cancelledShare": 0.05,
+  "failedShare": 0.09,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "check",
+    "job": "check / integration",
+    "step": "integration",
+    "runs": 3,
+    "p50Sec": 512,
+    "p90Sec": 526
+   },
+   {
+    "workflow": "Lint And Build Nix Flake",
+    "job": "packages",
+    "step": "Run nix build --print-build-logs .#logcli",
+    "runs": 3,
+    "p50Sec": 326,
+    "p90Sec": 336
+   },
+   {
+    "workflow": "check",
+    "job": "check / faillint",
+    "step": "faillint",
+    "runs": 1,
+    "p50Sec": 308,
+    "p90Sec": 308
+   },
+   {
+    "workflow": "check",
+    "job": "check / golangciLint",
+    "step": "golangci-lint",
+    "runs": 3,
+    "p50Sec": 296,
+    "p90Sec": 378
+   },
+   {
+    "workflow": "check",
+    "job": "check / testPackages",
+    "step": "test pkg/querier",
+    "runs": 1,
+    "p50Sec": 252,
+    "p90Sec": 252
+   },
+   {
+    "workflow": "check",
+    "job": "check / testPackages",
+    "step": "test pkg/storage",
+    "runs": 1,
+    "p50Sec": 232,
+    "p90Sec": 232
+   },
+   {
+    "workflow": "check",
+    "job": "check / testPackages",
+    "step": "test clients/pkg",
+    "runs": 1,
+    "p50Sec": 231,
+    "p90Sec": 231
+   },
+   {
+    "workflow": "check",
+    "job": "check / testPackages",
+    "step": "test pkg/logql",
+    "runs": 1,
+    "p50Sec": 230,
+    "p90Sec": 230
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-x64",
+    "jobs": 160,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 0.16,
+    "queueP50Sec": 2,
+    "queueP90Sec": 109,
+    "setupMinPerJob": 0.43
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 307.4,
+  "expectedWait": 16.5,
+  "workflowsOnPrs": 11
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "how the jobs are wired couldn't be measured",
+   "the runners' sizes are known for 21% of job minutes, and the rest count as standard runners"
+  ],
+  "measured": 0.97,
+  "missing": [
+   "efficiency.path"
+  ],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 85,
+  "ranHeads": 85,
+  "timed": 47,
+  "p50": 9.5,
+  "p75": 9.816666666666666,
+  "p90": 17.666666666666668,
+  "redRate": 0.10588235294117647,
+  "rerunRate": 0.023529411764705882,
+  "passedOnRerunRate": 0.011764705882352941,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.10588235294117647,
+  "botHeads": 13,
+  "lightHeads": 14,
+  "neverRan": 0,
+  "botPushes": 14,
+  "bots": [
+   [
+    "renovate-sh-app[bot]",
+    7
+   ],
+   [
+    "loki-gh-app[bot]",
+    7
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "check",
+    47
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/check.yml",
+  "redBy": [
+   [
+    "check",
+    9
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Verify release workflow updates",
+   "Deploy pr preview",
+   "Pull Request Labeler",
+   "Backport for feat(kafka): Support configurable SASL mechanism [release-4.0.0] (#26847)",
+   "Claude Code Review",
+   "Backport for feat(logql): Enforce max_query_intermediate_series (#26841)",
+   "Backport for chore(deps): Update golang:1.27.4 Docker digest to 6c84d96 [SECURITY] (main) (#26840)",
+   "Backport for test(logqlbench): Add high-cardinality query shapes and report their intermediate series peak (#26561)",
+   "Backport PR Creator",
+   "Backport for docs: Manual Backport to 4.0 (#26839)",
+   "Backport for docs: Backport Kafka updates 4.0 (#26837)",
+   "Backport for fix(deps): Update aws-sdk-go-v2 (main) (#26836)",
+   "Backport for fix(deps): Update module github.com/aws/smithy-go to v1.28.11 (main) (#26792)",
+   "Backport for docs: Copy schema config before migrating off loki-distributed (#26755)",
+   "Backport for docs: Update deprecated otlphttp exporter (#26831)",
+   "Backport for chore(deps): Update ruby:4.0.10 Docker digest to 810d9fa (main) (#26799)",
+   "Backport for feat(chunk-builder): Checkpoint the consumed offsets with snapshots of the open chunks (#26835)",
+   "Backport for chore(docs): Update release docs for major releases [release-4.0.0] (#26830)",
+   "Backport for chore(deps): Update cachix/install-nix-action action to v32 (main) - autoclosed (#26682)",
+   "Backport for chore(deps): Update grafana/loki Docker tag to v3.7.11 (main) (#26834)",
+   "Backport for feat(dataobj): Make the over-read factor and minimum split interval configurable (#26827)",
+   "Backport for perf(tsdb): Read large postings lists through a bounded window in the stream reader (#26833)",
+   "Backport for fix(deps): Update module github.com/redis/go-redis/v9 to v9.24.1 (main) (#26825)",
+   "Backport for feat(chunk-builder): Index uploaded chunks in a TSDB head and stage its files (#26828)",
+   "Backport for docs(kafka): Correct outdated PLAIN-only authentication guidance (#26806)",
+   "Backport for docs: Update filesystem [release-4.0.0] (#26829)",
+   "Backport for perf(dataobj): Read the metastore sections as columnar record batches (#26785)",
+   "Backport for docs: Update filesystem (#26690)",
+   "Backport for feat(chunk-builder): Register each partition in a partition ring of its own (#26821)",
+   "Backport for feat(dataobj-builder): Build late and in-time logs into separate data objects (#26768)",
+   "Backport for docs: Update RN for 3.6.23 (#26794)",
+   "Backport for docs: Update RN for 3.6.23 [release-4.0.0] (#26819)",
+   "Backport for docs: Update RN for 3.7.11 [release-4.0.0] (#26818)",
+   "Backport for chore(dataobj-compactor): Remove the v1 compaction planner (#26820)",
+   "Backport for docs: Update RN for 3.7.11 (#26793)",
+   "Backport for feat(chunk-builder): Build chunks from the consumed streams and upload them (#26814)",
+   "Backport for feat(dataobj-compactor): Set the compaction lookback as a duration (#26786)",
+   "Backport for chore(mixin): Clarify Loki read-path panel titles (#26774)",
+   "Backport for chore(engine): Log one meaningful component for each part of dataobj compaction (#26784)",
+   "Backport for chore(docs): Update release docs for major releases (#26809)",
+   "Backport for feat(dataobj-compactor): Run the merges of newer windows first (#26788)",
+   "Backport for chore(deps): Update fluent/fluentd:v1.20-debian-1 Docker digest to 5d2b498 (main) (#26801)",
+   "Backport for chore(deps): Update amannn/action-semantic-pull-request action to v6.1.4 (main) (#26779)",
+   "Backport for chore(deps): Update grafana/grafana Docker tag to v13.3.2 (main) (#26790)",
+   "Backport for fix(deps): Update module github.com/redis/go-redis/v9 to v9.24.0 (main) (#26780)",
+   "Backport for fix(deps): Update module go.opentelemetry.io/collector/pdata to v1.72.0 (main) (#26746)",
+   "Backport for fix(deps): Update module github.com/parquet-go/bitpack to v1.1.1 (main) (#26795)",
+   "Backport for chore(deps): Update anthropics/claude-code-action action to v1.0.290 (main) (#26800)",
+   "Backport for chore(deps): Update prom/alertmanager Docker tag to v0.35.1 (main) (#26797)",
+   "Backport for chore(deps): Update fluent/fluent-bit Docker tag to v5.2.1 (main) (#26789)",
+   "Backport for fix(deps): Update module github.com/alicebob/miniredis/v2 to v2.41.0 (main) (#26802)",
+   "Backport for fix(deps): Update module k8s.io/apimachinery to v0.37.3 (main) (#26804)",
+   "Backport for fix(deps): Update aws-sdk-go-v2 (main) (#26805)",
+   "Backport for fix(deps): Update module cloud.google.com/go/storage to v1.71.1 (main) (#26808)",
+   "Backport for chore(deps): Update logstash Docker tag to v9.5.7 (main) (#26807)",
+   "Backport for feat(dataobj): Prototype a resolver service for index runs (#26812)",
+   "Backport for chore: Bump upcoming 4.0.0-rc.7 version (#26803)"
+  ],
+  "heavyWorkflows": [
+   "check",
+   "Test Build Loki Binaries"
+  ],
+  "allPushesP50": 9.283333333333333
+ },
+ "main": {
+  "heads": 98,
+  "p50": 9.083333333333334,
+  "p90": 9.866666666666667,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.1534431137724551,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 18,
+  "spanMin": 9.4,
+  "jobMinutes": 76.81666666666663,
+  "billedMinutes": 85,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 1,
+  "queueP90Sec": 1,
+  "setupShare": 0.12167894619334672,
+  "setupMinPerJob": 0.512962962962963,
+  "critical": {
+   "name": "check / check",
+   "minutes": 0.08333333333333333,
+   "shareOfSpan": 0.008833922261484098
+  },
+  "longest": {
+   "name": "check / integration",
+   "minutes": 9.283333333333333
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    108
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/check.yml"
+  ],
+  "jobs": 1,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 1,
+  "gateEnd": [
+   {
+    "name": "check / check",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "check / check",
+    "minutes": 9.4,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 9.3,
+    "queueMin": 0,
+    "workMin": 0.1,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 9.4,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 9.3,
+  "workMinP50": 0.1,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [
+   "\"check\" calls grafana/loki-release/.github/workflows/check.yml, in another repo, so the jobs inside it are taken as one"
+  ],
+  "perRun": [
+   {
+    "id": 46590384071,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.4,
+    "path": [
+     "check / check"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "check / integration",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (1)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / checkFiles",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.7,
+      "setupMin": 1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (3)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / lintFiles",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3,
+      "setupMin": 1.1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / golangciLint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.2,
+      "setupMin": 1.2,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (11)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (12)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (8)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPushPackage",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (6)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (4)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (5)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (7)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (10)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (9)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 9.4,
+      "blockedMin": 0,
+      "hiddenMin": 9.3,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-x64-small",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46566478447,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.4,
+    "path": [
+     "check / check"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "check / golangciLint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6,
+      "setupMin": 1.3,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / lintFiles",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.9,
+      "setupMin": 1.1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (4)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / integration",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPushPackage",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (11)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / checkFiles",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (5)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (3)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (6)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (8)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (7)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (9)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (12)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (10)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (1)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 9.3,
+      "startMin": 9.4,
+      "endMin": 9.4,
+      "blockedMin": 0,
+      "hiddenMin": 9.3,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-x64-small",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46565785413,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.6,
+    "path": [
+     "check / check"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "check / checkFiles",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.8,
+      "setupMin": 1.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (8)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / golangciLint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.4,
+      "setupMin": 1.3,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPushPackage",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / lintFiles",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3,
+      "setupMin": 1.2,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (7)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (4)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / integration",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (1)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (5)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (12)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (9)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (10)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (6)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (11)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (3)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 9.5,
+      "startMin": 9.6,
+      "endMin": 9.6,
+      "blockedMin": 0,
+      "hiddenMin": 9.5,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-x64-small",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46554233651,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9,
+    "path": [
+     "check / check"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "check / checkFiles",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.1,
+      "setupMin": 1.2,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / integration",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / lintFiles",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.9,
+      "setupMin": 1.1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPushPackage",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (4)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (7)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (12)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (1)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (10)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (3)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (6)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (8)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (5)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (9)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (11)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / golangciLint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6,
+      "setupMin": 1.2,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 8.9,
+      "startMin": 8.9,
+      "endMin": 9,
+      "blockedMin": 0,
+      "hiddenMin": 8.9,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-x64-small",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46551610842,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 8.9,
+    "path": [
+     "check / check"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "check / lintFiles",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3,
+      "setupMin": 1.2,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (1)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / integration",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPushPackage",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / golangciLint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6,
+      "setupMin": 1.3,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / checkFiles",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.6,
+      "setupMin": 1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (7)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (8)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (10)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (4)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (6)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (5)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (3)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (12)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (11)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (9)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 8.8,
+      "startMin": 8.9,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 8.8,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-x64-small",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46551348680,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.9,
+    "path": [
+     "check / check"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "check / golangciLint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.8,
+      "setupMin": 1.2,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / integration",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (5)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / lintFiles",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.2,
+      "setupMin": 1.1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (9)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / checkFiles",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.9,
+      "setupMin": 1,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPushPackage",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (4)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (6)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (11)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (10)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (8)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (3)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (2)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (7)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (1)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / testPackages (12)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-x64",
+      "vcpus": null
+     },
+     {
+      "name": "check / check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 9.8,
+      "startMin": 9.8,
+      "endMin": 9.9,
+      "blockedMin": 0,
+      "hiddenMin": 9.8,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-x64-small",
+      "vcpus": null
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 1,
+  "over10s": 1,
+  "top": [
+   {
+    "file": "github.com/grafana/loki/v3/integration",
+    "sec": 299.921,
+    "job": "check / integration"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 26,
+  "cancelInProgress": null,
+  "pathFilters": true,
+  "affected": null,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": null,
+  "remoteCache": null,
+  "compilerCache": null,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": null,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": null,
+  "testResults": null,
+  "artifactRetention": true,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "depCache",
+    "path": ".github/workflows/build-loki-binary.yml",
+    "kind": "word"
+   },
+   {
+    "practice": "compilerCache",
+    "path": ".github/workflows/nix-ci.yaml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "pathFilters": ".github/workflows/claude-code-review.yml",
+   "scheduled": ".github/workflows/relyance.yml",
+   "timeouts": ".github/workflows/govulncheck.yml",
+   "artifactRetention": ".github/workflows/helm-diff-ci.yml",
+   "depBotsBatched": ".github/renovate.json5"
+  },
+  "unknown": [
+   ".github/workflows/release.yml calls a local action that isn't in the tree",
+   "depCache: .github/workflows/build-loki-binary.yml hints at it, in a form the scorer doesn't check (word)",
+   "compilerCache: .github/workflows/nix-ci.yaml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Go",
+    98
+   ],
+   [
+    "Jsonnet",
+    1
+   ],
+   [
+    "Go Template",
+    0
+   ],
+   [
+    "Ruby",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Go modules",
+    "Bundler"
+   ],
+   "tools": [
+    "Make"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 2,
+   "python": 0
+  },
+  "testRunners": [
+   "go test",
+   "RSpec"
+  ],
+  "lintFormat": [
+   "golangci-lint",
+   "RuboCop"
+  ],
+  "libraries": [
+   {
+    "name": "github.com/gogo/protobuf",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "github.com/stretchr/testify",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "google.golang.org/grpc",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "cloud.google.com/go/storage",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "dario.cat/mergo",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/alecthomas/chroma/v2",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/alecthomas/kingpin/v2",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/alicebob/miniredis/v2",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aliyun/aliyun-oss-go-sdk",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aliyun/credentials-go",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/apache/arrow-go/v18",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aws/aws-sdk-go-v2",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aws/aws-sdk-go-v2/config",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aws/aws-sdk-go-v2/credentials",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aws/aws-sdk-go-v2/service/s3",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aws/smithy-go",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/axiomhq/hyperloglog",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/Azure/azure-sdk-for-go/sdk/azcore",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/Azure/azure-sdk-for-go/sdk/azidentity",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/Azure/azure-sdk-for-go/sdk/storage/azblob",
+    "ecosystem": "go",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    108
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "github.com/grafana/loki/v3",
+     "path": "go.mod",
+     "ecosystem": "go",
+     "internal": [
+      "github.com/grafana/loki/pkg/push"
+     ]
+    },
+    {
+     "name": "github.com/grafana/loki/pkg/push",
+     "path": "pkg/push/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    }
+   ],
+   "count": 2,
+   "edges": 1,
+   "cycles": [],
+   "maxDepth": 1,
+   "topFanIn": [
+    {
+     "name": "github.com/grafana/loki/pkg/push",
+     "ecosystem": "go",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 2,
+    "edges": 1
+   },
+   "nodes": [
+    {
+     "id": "github.com/grafana/loki/pkg/push",
+     "dir": "pkg/push",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "github.com/grafana/loki/v3",
+     "dir": "",
+     "ecosystem": "go",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "github.com/grafana/loki/v3",
+     "to": "github.com/grafana/loki/pkg/push",
+     "ecosystem": "go"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "github.com/grafana/loki/v3",
+    "github.com/grafana/loki/pkg/push"
+   ],
+   "topFanIn": [
+    {
+     "name": "github.com/grafana/loki/pkg/push",
+     "ecosystem": "go",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 16890
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "check / integration",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 9.3,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPackages (1)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 4,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / checkFiles",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 5.7,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPackages (3)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 3.7,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / lintFiles",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 3,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / golangciLint",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 6.2,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPackages (11)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 3.9,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPackages (12)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 5,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPackages (8)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 4.9,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPushPackage",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.3,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPackages (6)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 6.5,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPackages (4)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 5.2,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPackages (5)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 4.2,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPackages (7)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 3.4,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPackages (10)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 2.8,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPackages (2)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 3.8,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / testPackages (9)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 3.9,
+     "runner": "ubuntu-x64",
+     "vcpus": null
+    },
+    {
+     "id": "check / check",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-x64-small",
+     "vcpus": null
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "check / check"
+   ],
+   "pathMinP50": 9.4,
+   "unknown": [
+    "\"check\" calls grafana/loki-release/.github/workflows/check.yml, in another repo, so the jobs inside it are taken as one"
+   ]
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "1 test file takes over 10 s; the slowest, github.com/grafana/loki/v3/integration, takes 300 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Go it applies the principles, without a Go-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 83,
+ "read": {
+  "calls": 83,
+  "fromCache": 0
+ }
+}

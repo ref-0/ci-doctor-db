@@ -1321,6 +1321,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": false,
   "shardsConfigured": false,
   "timeouts": true,
@@ -1330,6 +1332,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": true,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md"
@@ -1343,7 +1346,9 @@
    "scheduled": ".github/workflows/close-needs-feedback.yml",
    "depCache": ".github/workflows/test.yml",
    "compilerCache": ".github/workflows/test-suite.yml",
-   "timeouts": ".github/workflows/test-suite.yml"
+   "stableCacheKeys": ".github/workflows/test.yml",
+   "timeouts": ".github/workflows/test-suite.yml",
+   "artifactRetention": ".github/workflows/real-time-benchmark.yml"
   },
   "unknown": [
    "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
@@ -1635,11 +1640,15 @@
  "fixes": [
   {
    "text": "\"Suite / LINUX_X64_ASAN_DEBUG_ZTS\" runs 44 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   },
   {
    "text": "Jobs wait 450 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [
@@ -1652,5 +1661,6 @@
  "read": {
   "calls": 73,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

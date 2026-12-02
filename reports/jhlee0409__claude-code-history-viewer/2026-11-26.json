@@ -653,6 +653,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": true,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -662,6 +664,7 @@
   "eslint": true,
   "testRunner": "vitest",
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": null,
   "agentsMd": [
    "CLAUDE.md"
@@ -1242,11 +1245,15 @@
  "fixes": [
   {
    "text": "Jobs wait 878 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Lint with Oxlint or Biome",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -1254,5 +1261,6 @@
  "read": {
   "calls": 61,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

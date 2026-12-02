@@ -2078,6 +2078,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -2087,6 +2089,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": true,
   "depBotsBatched": null,
   "agentsMd": [],
   "agentRules": false,
@@ -2103,9 +2106,11 @@
    "affected": ".github/workflows/ci.yml",
    "scheduled": ".github/workflows/agents.yml",
    "depCache": ".github/workflows/agents.yml",
+   "stableCacheKeys": ".github/workflows/release.yml",
    "frozenInstall": ".github/workflows/agents.yml",
    "shardsConfigured": ".github/workflows/test-os.yml",
-   "timeouts": ".github/workflows/agents.yml"
+   "timeouts": ".github/workflows/agents.yml",
+   "artifactRetention": ".github/workflows/desktop.yml"
   },
   "unknown": [
    "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
@@ -3543,19 +3548,27 @@
  "fixes": [
   {
    "text": "Each job spends 1.4 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "\"windows / #/3\": the slowest shard takes 1.32× the median, 22% idle; balance shards by measured time",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "11% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Jobs wait 744 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [
@@ -3568,5 +3581,6 @@
  "read": {
   "calls": 40,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

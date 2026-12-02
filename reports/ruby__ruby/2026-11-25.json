@@ -745,6 +745,8 @@
   "depCache": true,
   "remoteCache": null,
   "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": null,
   "shardsConfigured": true,
   "timeouts": true,
@@ -754,6 +756,7 @@
   "eslint": false,
   "testRunner": null,
   "testResults": null,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [],
   "agentRules": false,
@@ -778,12 +781,12 @@
    "mergeQueue": ".github/workflows/annocheck.yml",
    "scheduled": ".github/workflows/bundled_gems.yml",
    "depCache": ".github/workflows/tarball-windows.yml",
+   "stableCacheKeys": ".github/workflows/tarball-windows.yml",
    "shardsConfigured": ".github/workflows/compilers.yml",
    "timeouts": ".github/workflows/bundled_gems.yml",
    "depBotsBatched": ".github/dependabot.yml"
   },
   "unknown": [
-   "Read the first 40 of 42 workflow files",
    ".github/workflows/mingw.yml calls a local action that isn't in the tree",
    "remoteCache: .github/actions/crashdumps/action.yml hints at it, in a form the scorer doesn't check (word)",
    "testResults: .github/actions/launchable/setup/action.yml hints at it, in a form the scorer doesn't check (word)"
@@ -1231,15 +1234,21 @@
  "fixes": [
   {
    "text": "Each job spends 2.1 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "5% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Jobs wait 917 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [
@@ -1257,5 +1266,5 @@
   "calls": 129,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

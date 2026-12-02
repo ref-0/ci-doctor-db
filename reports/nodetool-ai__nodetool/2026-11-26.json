@@ -1997,18 +1997,20 @@
   ]
  },
  "practices": {
-  "workflows": 70,
+  "workflows": 71,
   "cancelInProgress": true,
   "pathFilters": true,
-  "affected": null,
-  "draftSkip": null,
-  "mergeQueue": null,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": true,
   "scheduled": true,
   "depCache": true,
   "remoteCache": null,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
   "frozenInstall": true,
-  "shardsConfigured": null,
+  "shardsConfigured": true,
   "timeouts": true,
   "taskRunner": "turbo.json",
   "packageManager": "npm",
@@ -2016,6 +2018,7 @@
   "eslint": true,
   "testRunner": "vitest",
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -2026,28 +2029,23 @@
   "preCommit": false,
   "hints": [
    {
-    "practice": "affected",
-    "path": ".github/workflows/docs-correctness.yaml",
-    "kind": "word"
-   },
-   {
     "practice": "remoteCache",
     "path": ".github/actions/native-compiler-cache/action.yml",
-    "kind": "word"
-   },
-   {
-    "practice": "shardsConfigured",
-    "path": ".github/workflows/abstraction-improver.yaml",
     "kind": "word"
    }
   ],
   "where": {
    "cancelInProgress": ".github/workflows/account-helper.yml",
    "pathFilters": ".github/workflows/account-helper.yml",
+   "affected": ".github/workflows/quality-checks.yml",
+   "mergeQueue": ".github/workflows/test.yml",
    "scheduled": ".github/workflows/abstraction-improver.yaml",
    "depCache": ".github/workflows/app-build-eval.yml",
    "compilerCache": ".github/workflows/acestep-build.yml",
+   "stableCacheKeys": ".github/workflows/e2e-runner.yml",
+   "dockerLayerCache": ".github/workflows/docker.yml",
    "frozenInstall": ".github/workflows/abstraction-improver.yaml",
+   "shardsConfigured": ".github/workflows/code-health.yml",
    "timeouts": ".github/workflows/acestep-build.yml",
    "fastLint": ".oxlintrc.json",
    "eslint": "package.json",
@@ -2056,10 +2054,7 @@
    "agentRules": ".agents/commands/onboard.md"
   },
   "unknown": [
-   "Read the first 40 of 70 workflow files",
-   "affected: .github/workflows/docs-correctness.yaml hints at it, in a form the scorer doesn't check (word)",
-   "remoteCache: .github/actions/native-compiler-cache/action.yml hints at it, in a form the scorer doesn't check (word)",
-   "shardsConfigured: .github/workflows/abstraction-improver.yaml hints at it, in a form the scorer doesn't check (word)"
+   "remoteCache: .github/actions/native-compiler-cache/action.yml hints at it, in a form the scorer doesn't check (word)"
   ]
  },
  "stack": {
@@ -22098,35 +22093,51 @@
  "fixes": [
   {
    "text": "Each job spends 2.8 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "\"Quality Gate (npm run check) / test-packages-agents (#)\": the slowest shard takes 1.30× the median, 18% idle; balance shards by measured time",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "27 test files take over 10 s; the slowest, tests/example-apps-e2e.test.ts, takes 191 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "4% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "p90 is 2.4× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Jobs wait 868 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Split @nodetool-ai/execution#.: it re-exports 47 modules to at least 3 packages, so an edit to any of them reaches all of those packages' checks; give each area its own entry, listed by name, not `export *`",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A chain of 21 tasks runs one after another on a cache miss: cut the `dependsOn` edges a task doesn't need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -22134,5 +22145,6 @@
  "read": {
   "calls": 156,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

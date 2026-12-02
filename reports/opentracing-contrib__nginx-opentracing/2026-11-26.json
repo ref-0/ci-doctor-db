@@ -536,6 +536,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": true,
   "frozenInstall": false,
   "shardsConfigured": false,
   "timeouts": true,
@@ -545,6 +547,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
@@ -556,6 +559,7 @@
    "cancelInProgress": ".github/workflows/ci.yml",
    "scheduled": ".github/workflows/codeql-analysis.yml",
    "depCache": ".github/workflows/system-testing.yml",
+   "dockerLayerCache": ".github/workflows/ci.yml",
    "timeouts": ".github/workflows/ci.yml",
    "depBotsBatched": "renovate.json"
   },
@@ -729,15 +733,21 @@
  "fixes": [
   {
    "text": "Run only what a change can reach: no path filters or affected-only selection on PR workflows",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "\"Build Docker Image (alpine)\" runs 19 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   },
   {
    "text": "Jobs wait 125 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [
@@ -750,5 +760,6 @@
  "read": {
   "calls": 49,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

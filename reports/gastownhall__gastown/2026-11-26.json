@@ -788,6 +788,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
   "frozenInstall": false,
   "shardsConfigured": false,
   "timeouts": true,
@@ -797,6 +799,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": true,
+  "artifactRetention": null,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
@@ -813,6 +816,7 @@
   "where": {
    "scheduled": ".github/workflows/close-stale-needs.yml",
    "depCache": ".github/workflows/windows-ci.yml",
+   "stableCacheKeys": ".github/workflows/windows-ci.yml",
    "timeouts": ".github/workflows/e2e.yml",
    "testResults": ".github/workflows/ci.yml",
    "depBotsBatched": "renovate.json",
@@ -1296,15 +1300,27 @@
  "fixes": [
   {
    "text": "Run only what a change can reach: no path filters or affected-only selection on PR workflows",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "\"Test\" runs 12 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -1317,5 +1333,6 @@
  "read": {
   "calls": 46,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

@@ -17933,12 +17933,14 @@
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
-  "draftSkip": null,
-  "mergeQueue": null,
+  "draftSkip": true,
+  "mergeQueue": false,
   "scheduled": true,
   "depCache": true,
   "remoteCache": null,
   "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": null,
   "timeouts": true,
@@ -17948,6 +17950,7 @@
   "eslint": false,
   "testRunner": null,
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
@@ -17970,8 +17973,10 @@
    "cancelInProgress": ".github/workflows/ci.yml",
    "pathFilters": ".github/workflows/copilot-setup-steps.yml",
    "affected": ".github/workflows/ci.yml",
+   "draftSkip": ".github/workflows/release-update-support-mdx.lock.yml",
    "scheduled": ".github/workflows/auto-sec.lock.yml",
    "depCache": ".github/workflows/agentics-maintenance-microsoft-aspire.dev.yml",
+   "stableCacheKeys": ".github/workflows/agentics-maintenance-microsoft-aspire.dev.yml",
    "frozenInstall": ".github/workflows/extension-e2e-tests.yml",
    "timeouts": ".github/workflows/agentics-maintenance-microsoft-aspire.dev.yml",
    "testResults": ".github/workflows/deployment-tests.yml",
@@ -17979,7 +17984,6 @@
    "agentRules": ".agents/skills/api-review/SKILL.md"
   },
   "unknown": [
-   "Read the first 40 of 67 workflow files",
    ".github/workflows/locker.yml calls a local action that isn't in the tree",
    "remoteCache: .github/workflows/build-cli-e2e-image.yml hints at it, in a form the scorer doesn't check (word)",
    "shardsConfigured: .github/workflows/apply-test-attributes.yml hints at it, in a form the scorer doesn't check (word)"
@@ -18977,7 +18981,9 @@
  "fixes": [
   {
    "text": "23% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -18990,5 +18996,6 @@
  "read": {
   "calls": 156,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

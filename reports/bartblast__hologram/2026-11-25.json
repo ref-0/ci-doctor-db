@@ -2930,6 +2930,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": false,
   "shardsConfigured": true,
   "timeouts": false,
@@ -2939,6 +2941,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "CLAUDE.md"
@@ -2951,6 +2954,7 @@
    "pathFilters": ".github/workflows/fix-dependabot-lockfile.yml",
    "draftSkip": ".github/workflows/ci.yml",
    "depCache": ".github/workflows/ci.yml",
+   "stableCacheKeys": ".github/workflows/ci.yml",
    "shardsConfigured": ".github/workflows/ci.yml",
    "depBotsBatched": ".github/dependabot.yml",
    "preCommit": "lefthook.yml"
@@ -3493,11 +3497,15 @@
  "fixes": [
   {
    "text": "Move broad checks to a scheduled sweep",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Set timeout-minutes on jobs",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -3511,5 +3519,5 @@
   "calls": 37,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

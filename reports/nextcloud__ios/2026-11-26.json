@@ -555,18 +555,20 @@
   "top": []
  },
  "practices": {
-  "workflows": 4,
+  "workflows": 6,
   "cancelInProgress": true,
   "pathFilters": false,
-  "affected": false,
+  "affected": null,
   "draftSkip": true,
   "mergeQueue": false,
-  "scheduled": false,
-  "depCache": false,
+  "scheduled": true,
+  "depCache": null,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
   "frozenInstall": false,
-  "shardsConfigured": false,
+  "shardsConfigured": null,
   "timeouts": true,
   "taskRunner": false,
   "packageManager": false,
@@ -574,20 +576,42 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
   ],
   "agentRules": false,
   "preCommit": false,
-  "hints": [],
+  "hints": [
+   {
+    "practice": "affected",
+    "path": ".github/workflows/issue-triage.lock.yml",
+    "kind": "job"
+   },
+   {
+    "practice": "depCache",
+    "path": ".github/workflows/issue-triage.lock.yml",
+    "kind": "word"
+   },
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/issue-lifecycle.yml",
+    "kind": "word"
+   }
+  ],
   "where": {
    "cancelInProgress": ".github/workflows/additional-targets.yml",
    "draftSkip": ".github/workflows/additional-targets.yml",
-   "timeouts": ".github/workflows/xcode.yml",
+   "scheduled": ".github/workflows/issue-lifecycle.yml",
+   "timeouts": ".github/workflows/issue-triage.lock.yml",
    "depBotsBatched": ".github/dependabot.yml"
   },
-  "unknown": []
+  "unknown": [
+   "affected: .github/workflows/issue-triage.lock.yml hints at it, in a form the scorer doesn't check (job)",
+   "depCache: .github/workflows/issue-triage.lock.yml hints at it, in a form the scorer doesn't check (word)",
+   "shardsConfigured: .github/workflows/issue-lifecycle.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
  },
  "stack": {
   "languages": [
@@ -773,24 +797,16 @@
  },
  "fixes": [
   {
-   "text": "Run only what a change can reach: no path filters or affected-only selection on PR workflows",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md"
-  },
-  {
-   "text": "\"Build\" runs 15 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
-  },
-  {
    "text": "A blocker most jobs wait on: \"Build\" holds up 1 of 2 jobs, 15.3 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Jobs wait 300 s for a runner at p90",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
-  },
-  {
-   "text": "Move broad checks to a scheduled sweep",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [
@@ -803,5 +819,6 @@
  "read": {
   "calls": 48,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

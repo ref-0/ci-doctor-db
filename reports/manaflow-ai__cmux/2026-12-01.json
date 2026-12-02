@@ -1,0 +1,3587 @@
+{
+ "repo": "manaflow-ai/cmux",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.8,
+  "stars": 29037,
+  "forks": 2720,
+  "languages": [
+   [
+    "Swift",
+    58
+   ],
+   [
+    "Python",
+    12
+   ],
+   [
+    "Rust",
+    11
+   ],
+   [
+    "TypeScript",
+    10
+   ]
+  ],
+  "linesOfCode": 6508477,
+  "files": 23081,
+  "sourceFiles": 19470,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 4970453,
+   "tests": 1520541,
+   "integration": 14745,
+   "support": 2738
+  },
+  "testShare": 0.23631089274471073,
+  "packages": {
+   "npm": 12,
+   "cargo": 30,
+   "go": 3,
+   "python": 2
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 423.5,
+  "pace": 0.6,
+  "activeAuthors28d": "≥10",
+  "prsOpenedPerWeek": 16656.1,
+  "prsMergedPerWeek": 10927.5,
+  "botShareOfMergedPrs": 67,
+  "openToMergeHours": {
+   "p50": 1.5,
+   "p90": 28.3,
+   "n": 33
+  },
+  "prRunsPerDay": 2420,
+  "runsPerMergedPr": 1.6
+ },
+ "window": {
+  "days": 0,
+  "runs": 925,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 0.7
+ },
+ "size": "large",
+ "headsPerWeek": 1204,
+ "score": 94,
+ "grade": "A+",
+ "band": "excellent",
+ "parts": {
+  "speed": 100,
+  "reliability": 79,
+  "efficiency": 89
+ },
+ "detail": {
+  "speed": {
+   "wait": 100,
+   "forSize": 100,
+   "tail": 100
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 51
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 100,
+   "setup": 100,
+   "queue": 25,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 381.5,
+  "prBilledMinutesPerDay": 806,
+  "jobMinutesPerMergedPr": 0.2,
+  "prVcpuMinutesPerDay": 1526.1,
+  "vcpuMinutesPerMergedPr": 1,
+  "expectedVcpuMinutesPerMergedPr": 2459.5,
+  "sizedShare": 0.02,
+  "usdPerMergedPr": 0,
+  "pricedShare": 0.02,
+  "standardRunnersFree": true,
+  "roundingShare": 0.93,
+  "cancelledShare": 0.03,
+  "failedShare": 0.12,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "cmux-next · 049dc5d8ca7c1f3a1a3e1777d2f0dc572ce5acad",
+    "job": "cmux-next path routing",
+    "step": "Classify pull request paths",
+    "runs": 3,
+    "p50Sec": 130,
+    "p90Sec": 134
+   },
+   {
+    "workflow": "pr router",
+    "job": "pr router",
+    "step": "Hand the advisory report to the base tip",
+    "runs": 3,
+    "p50Sec": 123,
+    "p90Sec": 123
+   },
+   {
+    "workflow": "pr router",
+    "job": "pr pipeline / *",
+    "step": "Run the routed linux steps (ci/steps.toml)",
+    "runs": 1,
+    "p50Sec": 44,
+    "p90Sec": 44
+   },
+   {
+    "workflow": "pr router",
+    "job": "cmux-next fast gates / static checks",
+    "step": "Run the checks job's guards the change reaches",
+    "runs": 1,
+    "p50Sec": 32,
+    "p90Sec": 32
+   },
+   {
+    "workflow": "cmux-next guards",
+    "job": "spec checks",
+    "step": "Spec inventory, SDK schema, resource boundary, generated bindings",
+    "runs": 1,
+    "p50Sec": 30,
+    "p90Sec": 30
+   }
+  ],
+  "runners": [
+   {
+    "name": "cmux-linux",
+    "label": "cmux-linux",
+    "jobs": 40,
+    "minutesShare": 0.9,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 1,
+    "queueP90Sec": 2,
+    "setupMinPerJob": 0.15
+   },
+   {
+    "name": "cmux-gcp-pr-control-jit-x64",
+    "label": "cmux-gcp-pr-control-jit-x64",
+    "jobs": 3,
+    "minutesShare": 0.08,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 155,
+    "queueP90Sec": 165,
+    "setupMinPerJob": 0.08
+   },
+   {
+    "name": "Blacksmith",
+    "label": "blacksmith-4vcpu-ubuntu-2404",
+    "jobs": 3,
+    "minutesShare": 0.02,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 4,
+    "queueP90Sec": 4,
+    "setupMinPerJob": 0.02
+   },
+   {
+    "name": "cmux-gcp-secret-jit-x64",
+    "label": "cmux-gcp-secret-jit-x64",
+    "jobs": 3,
+    "minutesShare": 0,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 73,
+    "queueP90Sec": 107,
+    "setupMinPerJob": 0.01
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 614.9,
+  "expectedWait": 30.5,
+  "workflowsOnPrs": 22
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "checks from outside GitHub Actions couldn't be read on 1 of 3 sampled pushes",
+   "the runners' sizes are known for 2% of job minutes, and the rest count as standard runners"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 2,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 86,
+  "ranHeads": 71,
+  "timed": 32,
+  "p50": 2.8,
+  "p75": 3.75,
+  "p90": 4.433333333333334,
+  "redRate": 0.09859154929577464,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.1267605633802817,
+  "botHeads": 11,
+  "lightHeads": 19,
+  "neverRan": 0,
+  "botPushes": 32,
+  "bots": [
+   [
+    "cmux-agents-lander[bot]",
+    11
+   ],
+   [
+    "quota-goblin-9000[bot]",
+    8
+   ],
+   [
+    "yap-goblin-9000[bot]",
+    4
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "risk tier",
+    15
+   ],
+   [
+    "cmux-next · 2f22027fbbead0f5f11d34c73d0afe35e97fe55e",
+    6
+   ],
+   [
+    "pr router",
+    4
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/risk-tier.yml",
+  "redBy": [
+   [
+    "pr router",
+    4
+   ],
+   [
+    ".github/workflows/pr-router.yml",
+    1
+   ],
+   [
+    ".github/workflows/ci.yml",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "v1;sha=4074a72203010aede215fd5b7f767763353c5309;ref=lane/t12-cloud-cmm-memory;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=3dd11f575f2450a352dcb73c5c6c8142351fcfd9;ref=lane/csm-phone-owner-chat-trust;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=441203f5e940b489b76533764f3ca62ca4e1cc8a;ref=lane/gateway-mode-priority-n0e052;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=779c8d7c6a5168e7b85c3512b8a884a1bb1fac0e;ref=lane/rfd-0213-mobile-slice3;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=362f5b45df6eacc46ec6f571a7bc30a00dfe3fdb;ref=lane/session-info-summary-first;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=ad3a25f6a6fffc7d09d651878fa3bce71cd63d99;ref=mobile-ffi-repin;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=2b2b551647abd4aa08b1cdb068e7192ce5db6763;ref=perf/cloud-chat-fast-load;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=dc96180b82dfdd766a38357eae2a0699512fc759;ref=cu-duress-suite;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=4e89b844038005feecf153bdfa01506575f25d1c;ref=lane/wireguard-loopback-repair;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=a11820d9aac2f02638780e3b5b2c4a1c3c0044d7;ref=lane/agent-config-format-preserving;cache=r2;release=arm64;coverage=compile-only",
+   "Agent settings: a save from a stale read never overwrites a newer edit (compare-and-set)",
+   "#50973 synchronize (draft): Agent settings: a save from a stale read never overwrites a newer edit (compare-and-set)",
+   "v1;sha=aad0f4c34f341a0f44d3c846d454a84248a6742e;ref=lane/ask-ledger-next-slice;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=4a9b568cbdea38b974b71c34798eedde7144dfa2;ref=lane/long-chat-token-cut3;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=814a0dba7ee212aa1937716e4b078034cd246c74;ref=lane/folder-project-concept;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=bf9d6d45d7ca51d9c3d64d7d2b0438db0300f4a5;ref=lane/ssf-sidebar-assist-2;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=73e758ac90c95a53dae6bd22f666d96e1ae59e73;ref=lane/acpmux-queue-closing-shard-gate;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=ba086d7ff59c6cc874eb6e828d122eb6fe5b21ab;ref=lane/shed-marker-reset;cache=r2;release=arm64;coverage=compile-only",
+   "acpmux: Codex device code sign-in names why it stopped (off, declined, expired)",
+   "v1;sha=eee6c7b934cba0eb258d6992756dccb773bcc9cb;ref=lane/resume-reads-assignments;cache=r2;release=arm64;coverage=compile-only",
+   "Auto mode: a resumed machine reads its assignments at once",
+   "v1;sha=68640f1d981153e59268ff53a3b4b5f8c5f1eebd;ref=lane/ci-result-key-crates-app;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=bf8326c3249ec5fa90d4d90499bbf649cea64d57;ref=lane/idle-layout-callers;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=995262e0ceb988f9eb8f12ae0e4a21e32a013c91;ref=lane/observedmap-sparse-test-compile;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=20ce77bb6f51ea7721734c6931ba4b5689d136ab;ref=lane/codex-resilience-ci-shed-fix;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=7d00ea5a9812888ecbcf51dd0a254312a2f9fbe9;ref=lane/key-glass-parse;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=4cf02595388b3bcc1bec143b988647abe8076be8;ref=lane/ios-resize-reflow;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=2070f72ee9014b472ee0d7956c39b6b0bb059b1c;ref=lane/rfd0224-p2-ios-link;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=1050ca305fd5f88dcd508e312e1ab97bca33a4a2;ref=lane/visible-only-macos-swiftui-lists;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=f1866e4494e751682c673187c3279804f8711500;ref=lane/backend-push-paths-1677;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=def15af740aa0cca9b7531e89c92f9b5db014ebb;ref=lane/hub-forward-cancel-v2;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=44f283ed9a71764f0eb3381597a47886d2fff784;ref=lane/hang-6d9d678297-lanestore-cow;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=05e141338e9fd03e22cd68722f13eee3e9439b99;ref=lane/wpa-prodlogs-adopt-msg;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=9ed13cbfbd48b70edcc65082bfea7e26d1bc10a9;ref=lane/cu-success-infra-retry;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=bbbdb8a11441b92215fab129b0bb71af158d3f2f;ref=lane/lifecycle-p4-delete-answer;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=0db4c0b9d37613bb1144e69769f798587b502adf;ref=lane/acpmux-redirect-under-disk-floor;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=e1ca4e095aae93292f370e09b613dddf0e6cec5d;ref=lane/fix-dataloss-a-journal;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=9c273a6d601322376b30212a9783f62a62b0c119;ref=fix-new-chat-inherits-pick;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=a55ac4abd688aaac2f3a780c2c43cf1f74766c5c;ref=lane/ci217-shard4-composer-growth;cache=r2;release=arm64;coverage=compile-only",
+   "screen share: a Linux host's virtual display takes the viewer pane's size",
+   "v1;sha=f92018764ecbfe1409a4ce469d629fb5125b8215;ref=lane/screen-share-resolution-fit;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=f4f165ee829b92933e6f574876c8a7661a37502d;ref=lane/sync-two-way-files-2-n9e1d2;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=8a9608fdccdb9e6d4bb16ba537a5631f256e6ab5;ref=lane/ci-pool-unlogged-steps;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=4dea631e3567805b13107fb2307000e0538b1d17;ref=lane/cloud-journey-own-failures;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=4253cd499c3e186dabc43b7dae09f8fb82ea3818;ref=lane/ssf-sidebar-drag-look;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=b6c66e4f3cd4860bc8ce9df6bcfe01275ea5de79;ref=lane/visible-only-cmux-tui-rails-v2;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=0aa7fc3cf60c80eb672d24bb41448f44cd666a31;ref=lane/chat-cap-recency;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=f309372354c05cdbd41a75a696bda389131a9277;ref=lane/lifecycle-p2-accounts-walk;cache=r2;release=arm64;coverage=compile-only",
+   "v1;sha=1f530d8b9ec57b78e9be12b745253761c5fd70fd;ref=lane/acpmux-punch-off-net;cache=r2;release=arm64;coverage=compile-only",
+   "thunderdome label",
+   "CLA Assistant",
+   "CLA policy guard",
+   "Contributor welcome"
+  ],
+  "heavyWorkflows": [
+   "cmux-next · 049dc5d8ca7c1f3a1a3e1777d2f0dc572ce5acad",
+   "pr router",
+   "cmux-next guards",
+   "risk tier",
+   "chore(next): pin CmuxMobileFFIFFI to cmux-mobile-ffi-4b3afcf85b5c004a4492981e2a035b063c2f4120",
+   "rust workspaces"
+  ],
+  "allPushesP50": 2.5166666666666666
+ },
+ "main": {
+  "heads": 45,
+  "p50": null,
+  "p90": null,
+  "redRate": 0.2222222222222222,
+  "redBy": [
+   [
+    "CI fast guards",
+    5
+   ],
+   [
+    "iOS App Review readiness",
+    2
+   ],
+   [
+    "Seed DerivedData",
+    2
+   ]
+  ]
+ },
+ "botRunShare": 0.5119521912350598,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 1,
+  "spanMin": 2.216666666666667,
+  "jobMinutes": 0.4166666666666667,
+  "billedMinutes": 1,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 108,
+  "queueP90Sec": 128,
+  "setupShare": 0.21739130434782608,
+  "setupMinPerJob": 0.08333333333333333,
+  "critical": {
+   "name": "risk evidence",
+   "minutes": 0.4166666666666667,
+   "shareOfSpan": 0.18796992481203006
+  },
+  "longest": {
+   "name": "risk evidence",
+   "minutes": 0.4166666666666667
+  },
+  "providers": [
+   [
+    "cmux-gcp-pr-control-jit-x64",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/risk-tier.yml"
+  ],
+  "jobs": 2,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "risk evidence",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "risk evidence",
+    "minutes": 2.2,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 1.8,
+    "workMin": 0.4,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 2.2,
+  "blockedMinP50": 0,
+  "queueMinP50": 1.8,
+  "hiddenMinP50": 0,
+  "workMinP50": 0.4,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46614306992,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.2,
+    "path": [
+     "risk evidence"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "risk evidence",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.8,
+      "endMin": 2.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "cmux-gcp-pr-control-jit-x64",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46614302215,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.1,
+    "path": [
+     "risk evidence"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "risk evidence",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.8,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "cmux-gcp-pr-control-jit-x64",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46614298574,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.2,
+    "path": [
+     "risk evidence"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "risk evidence",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.8,
+      "endMin": 2.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "cmux-gcp-pr-control-jit-x64",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46614241509,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.6,
+    "path": [
+     "risk evidence"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "risk evidence",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.1,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "cmux-gcp-pr-control-jit-x64",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46614234967,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.7,
+    "path": [
+     "risk evidence"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "risk evidence",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.1,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "cmux-gcp-pr-control-jit-x64",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46614229293,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.7,
+    "path": [
+     "risk evidence"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "risk evidence",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.1,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 0.6,
+      "setupMin": 0.1,
+      "runner": "cmux-gcp-pr-control-jit-x64",
+      "vcpus": null
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 249,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": null,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "bun",
+  "fastLint": true,
+  "eslint": false,
+  "testRunner": "nextest",
+  "testResults": true,
+  "artifactRetention": true,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "remoteCache",
+    "path": ".github/workflows/ci-guards.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/auth-refresh-tests.yml",
+   "pathFilters": ".github/workflows/auth-refresh-tests.yml",
+   "affected": ".github/workflows/auth-refresh-tests.yml",
+   "draftSkip": ".github/workflows/backend-migrations.yml",
+   "mergeQueue": ".github/workflows/backend-migrations.yml",
+   "scheduled": ".github/workflows/billing-nightly.yml",
+   "depCache": ".github/workflows/app-host-test-rerun.yml",
+   "compilerCache": ".github/workflows/ci-guards.yml",
+   "stableCacheKeys": ".github/workflows/billing-nightly.yml",
+   "frozenInstall": ".github/workflows/auto-resume-nightly-notarization.yml",
+   "shardsConfigured": ".github/workflows/ci-macos.yml",
+   "timeouts": ".github/workflows/app-host-test-rerun.yml",
+   "fastLint": "biome.json",
+   "testResults": ".github/workflows/ci-web.yml",
+   "artifactRetention": ".github/workflows/app-host-test-rerun.yml",
+   "depBotsBatched": ".github/dependabot.yml",
+   "agentRules": ".claude/commands/cleanup-builds.md"
+  },
+  "unknown": [
+   "Read the first 200 of 249 workflow files",
+   "remoteCache: .github/workflows/ci-guards.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Swift",
+    58
+   ],
+   [
+    "Python",
+    12
+   ],
+   [
+    "Rust",
+    11
+   ],
+   [
+    "TypeScript",
+    10
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Bun",
+    "pip",
+    "Cargo",
+    "Go modules"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 12,
+   "cargo": 30,
+   "go": 3,
+   "python": 2
+  },
+  "testRunners": [
+   "Vitest",
+   "Playwright",
+   "node:test",
+   "Bun test",
+   "cargo nextest",
+   "cargo test",
+   "go test"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Oxlint",
+   "Biome",
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 20
+   },
+   {
+    "name": "base64",
+    "ecosystem": "cargo",
+    "packages": 16
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 16
+   },
+   {
+    "name": "tokio",
+    "ecosystem": "cargo",
+    "packages": 10
+   },
+   {
+    "name": "sha2",
+    "ecosystem": "cargo",
+    "packages": 9
+   },
+   {
+    "name": "zeroize",
+    "ecosystem": "cargo",
+    "packages": 9
+   },
+   {
+    "name": "getrandom",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "libc",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "anyhow",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "bytes",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "url",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "futures-util",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "uuid",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "react",
+    "ecosystem": "npm",
+    "packages": 5
+   },
+   {
+    "name": "react-dom",
+    "ecosystem": "npm",
+    "packages": 5
+   },
+   {
+    "name": "async-trait",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "hmac",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "iroh",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "reqwest",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "rustls",
+    "ecosystem": "cargo",
+    "packages": 4
+   }
+  ],
+  "runners": [
+   [
+    "cmux-gcp-pr-control-jit-x64",
+    6
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".claude/skills",
+   ".claude/commands"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "cmux-command-palette-nucleo-ffi",
+     "path": "Native/CommandPaletteNucleoFFI/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-diff-sidecar",
+     "path": "Native/DiffSidecar/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-agent-chat",
+     "path": "agent-chat/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "cmux-tui-source-watch",
+     "path": "cmux-tui/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-sdk",
+     "path": "cmux-tui/bindings/bootstrap/rust-sdk/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-sidebar",
+     "path": "cmux-tui/bindings/bootstrap/rust-sidebar/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-resource-conformance-rust",
+     "path": "cmux-tui/bindings/conformance/adapters/rust/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cmux-sdk"
+     ]
+    },
+    {
+     "name": "cmux-conformance-rust",
+     "path": "cmux-tui/bindings/conformance/raw/adapters/rust/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cmux-sdk"
+     ]
+    },
+    {
+     "name": "github.com/manaflow-ai/cmux/cmux-tui/bindings/go",
+     "path": "cmux-tui/bindings/go/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "cmux-sdk",
+     "path": "cmux-tui/bindings/python/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "cmux-sidebar",
+     "path": "cmux-tui/bindings/rust-sidebar/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cmux-sdk"
+     ]
+    },
+    {
+     "name": "cmux-sdk",
+     "path": "cmux-tui/bindings/rust/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-sdk",
+     "path": "cmux-tui/bindings/typescript/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 4,
+      "root": true
+     }
+    },
+    {
+     "name": "chatmux-relay",
+     "path": "cmux-tui/crates/chatmux-relay/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cmux-pty"
+     ]
+    },
+    {
+     "name": "cmux-cloud-cli",
+     "path": "cmux-tui/crates/cmux-cloud-cli/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-pty",
+     "path": "cmux-tui/crates/cmux-pty/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-relay",
+     "path": "cmux-tui/crates/cmux-relay/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cmux-remote-protocol"
+     ]
+    },
+    {
+     "name": "cmux-remote-protocol",
+     "path": "cmux-tui/crates/cmux-remote-protocol/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-remote",
+     "path": "cmux-tui/crates/cmux-remote/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cmux-pty",
+      "cmux-relay",
+      "cmux-remote-protocol",
+      "cmux-test-exec",
+      "cmux-tui-core",
+      "cmux-tui-source-watch",
+      "cmux-wg",
+      "ghostty-vt"
+     ]
+    },
+    {
+     "name": "cmux-terminal-client",
+     "path": "cmux-tui/crates/cmux-terminal-client/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cmux-remote",
+      "cmux-remote-protocol",
+      "cmux-tui-core",
+      "cmux-wg",
+      "ghostty-vt"
+     ]
+    },
+    {
+     "name": "cmux-test-exec",
+     "path": "cmux-tui/crates/cmux-test-exec/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-tui-cdp",
+     "path": "cmux-tui/crates/cmux-tui-cdp/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-tui-core",
+     "path": "cmux-tui/crates/cmux-tui-core/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cmux-pty",
+      "cmux-remote-protocol",
+      "cmux-tui-cdp",
+      "ghostty-vt"
+     ]
+    },
+    {
+     "name": "cmux-tui-machine-agent-protocol",
+     "path": "cmux-tui/crates/cmux-tui-machine-agent-protocol/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-tui-machine-protocol",
+     "path": "cmux-tui/crates/cmux-tui-machine-protocol/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-tui",
+     "path": "cmux-tui/crates/cmux-tui/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cmux-pty",
+      "cmux-remote",
+      "cmux-remote-protocol",
+      "cmux-test-exec",
+      "cmux-tui-cdp",
+      "cmux-tui-core",
+      "cmux-tui-machine-agent-protocol",
+      "cmux-tui-machine-protocol",
+      "cmux-wg",
+      "ghostty-vt"
+     ]
+    },
+    {
+     "name": "cmux-wg",
+     "path": "cmux-tui/crates/cmux-wg/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "ghostty-vt-sys",
+     "path": "cmux-tui/crates/ghostty-vt-sys/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "ghostty-vt",
+     "path": "cmux-tui/crates/ghostty-vt/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "ghostty-vt-sys"
+     ]
+    },
+    {
+     "name": "cmux-tui-web",
+     "path": "cmux-tui/frontends/web/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "cmux-sdk"
+     ],
+     "exports": false
+    },
+    {
+     "name": "cmux-cloudflare-relay",
+     "path": "cmux-tui/relays/cloudflare-do/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cmux-remote-protocol"
+     ]
+    },
+    {
+     "name": "cmux-cloudflare-relay",
+     "path": "cmux-tui/relays/cloudflare-do/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "coderouter",
+     "path": "coderouter/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "coderouter",
+     "path": "coderouter/npm/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "coderouter",
+     "path": "coderouter/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "github.com/manaflow-ai/cmux/daemon/remote",
+     "path": "daemon/remote/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "cmux-iroh-byte-transport",
+     "path": "experiments/iroh-byte-transport/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cmux-iroh-ffi",
+     "path": "experiments/iroh-swift-ffi-spike/rust/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "package.json",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "cmux-iroh-relay-minter",
+     "path": "services/iroh-relay-minter/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "github.com/manaflow-ai/cmux/vault",
+     "path": "vault/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "web",
+     "path": "web/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@cmux/webviews",
+     "path": "webviews/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@cmux/ci-artifacts",
+     "path": "workers/ci-artifacts/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@cmux/fleet-artifacts",
+     "path": "workers/fleet-artifacts/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@cmux/iroh-v2",
+     "path": "workers/iroh-v2/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "cmux-presence-worker",
+     "path": "workers/presence/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 47,
+   "edges": 35,
+   "cycles": [],
+   "maxDepth": 4,
+   "topFanIn": [
+    {
+     "name": "cmux-remote-protocol",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "cmux-pty",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "ghostty-vt",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "cmux-sdk",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "cmux-tui-core",
+     "ecosystem": "cargo",
+     "dependents": 3
+    }
+   ]
+  },
+  "unknown": [
+   "Not every workflow file was read"
+  ]
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 47,
+    "edges": 35
+   },
+   "nodes": [
+    {
+     "id": "cmux-remote-protocol",
+     "dir": "cmux-tui/crates/cmux-remote-protocol",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 6,
+     "depth": 0
+    },
+    {
+     "id": "cmux-pty",
+     "dir": "cmux-tui/crates/cmux-pty",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "ghostty-vt",
+     "dir": "cmux-tui/crates/ghostty-vt",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 4,
+     "depth": 1
+    },
+    {
+     "id": "cmux-sdk",
+     "dir": "cmux-tui/bindings/bootstrap/rust-sdk",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "cmux-sdk",
+     "dir": "cmux-tui/bindings/rust",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "cmux-tui-core",
+     "dir": "cmux-tui/crates/cmux-tui-core",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 3,
+     "depth": 2
+    },
+    {
+     "id": "cmux-wg",
+     "dir": "cmux-tui/crates/cmux-wg",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "cmux-remote",
+     "dir": "cmux-tui/crates/cmux-remote",
+     "ecosystem": "cargo",
+     "dependencies": 8,
+     "dependents": 2,
+     "depth": 3
+    },
+    {
+     "id": "cmux-test-exec",
+     "dir": "cmux-tui/crates/cmux-test-exec",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "cmux-tui-cdp",
+     "dir": "cmux-tui/crates/cmux-tui-cdp",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "cmux-relay",
+     "dir": "cmux-tui/crates/cmux-relay",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 1
+    },
+    {
+     "id": "cmux-sdk",
+     "dir": "cmux-tui/bindings/typescript",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "cmux-tui-machine-agent-protocol",
+     "dir": "cmux-tui/crates/cmux-tui-machine-agent-protocol",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "cmux-tui-machine-protocol",
+     "dir": "cmux-tui/crates/cmux-tui-machine-protocol",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "cmux-tui-source-watch",
+     "dir": "cmux-tui",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "ghostty-vt-sys",
+     "dir": "cmux-tui/crates/ghostty-vt-sys",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@cmux/ci-artifacts",
+     "dir": "workers/ci-artifacts",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@cmux/fleet-artifacts",
+     "dir": "workers/fleet-artifacts",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2",
+     "dir": "workers/iroh-v2",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@cmux/webviews",
+     "dir": "webviews",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "chatmux-relay",
+     "dir": "cmux-tui/crates/chatmux-relay",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "cmux-agent-chat",
+     "dir": "agent-chat",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cmux-cloud-cli",
+     "dir": "cmux-tui/crates/cmux-cloud-cli",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cmux-cloudflare-relay",
+     "dir": "cmux-tui/relays/cloudflare-do",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "cmux-cloudflare-relay",
+     "dir": "cmux-tui/relays/cloudflare-do",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cmux-command-palette-nucleo-ffi",
+     "dir": "Native/CommandPaletteNucleoFFI",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cmux-conformance-rust",
+     "dir": "cmux-tui/bindings/conformance/raw/adapters/rust",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "cmux-diff-sidecar",
+     "dir": "Native/DiffSidecar",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cmux-iroh-byte-transport",
+     "dir": "experiments/iroh-byte-transport",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cmux-iroh-ffi",
+     "dir": "experiments/iroh-swift-ffi-spike/rust",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cmux-iroh-relay-minter",
+     "dir": "services/iroh-relay-minter",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cmux-presence-worker",
+     "dir": "workers/presence",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cmux-resource-conformance-rust",
+     "dir": "cmux-tui/bindings/conformance/adapters/rust",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "cmux-sdk",
+     "dir": "cmux-tui/bindings/python",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cmux-sidebar",
+     "dir": "cmux-tui/bindings/bootstrap/rust-sidebar",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "cmux-sidebar",
+     "dir": "cmux-tui/bindings/rust-sidebar",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "cmux-terminal-client",
+     "dir": "cmux-tui/crates/cmux-terminal-client",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 0,
+     "depth": 4
+    },
+    {
+     "id": "cmux-tui",
+     "dir": "cmux-tui/crates/cmux-tui",
+     "ecosystem": "cargo",
+     "dependencies": 10,
+     "dependents": 0,
+     "depth": 4
+    },
+    {
+     "id": "cmux-tui-web",
+     "dir": "cmux-tui/frontends/web",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "coderouter",
+     "dir": "coderouter",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "coderouter",
+     "dir": "coderouter/npm",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "coderouter",
+     "dir": "coderouter",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/manaflow-ai/cmux/cmux-tui/bindings/go",
+     "dir": "cmux-tui/bindings/go",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/manaflow-ai/cmux/daemon/remote",
+     "dir": "daemon/remote",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/manaflow-ai/cmux/vault",
+     "dir": "vault",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "package.json",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "web",
+     "dir": "web",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "cmux-resource-conformance-rust",
+     "to": "cmux-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-conformance-rust",
+     "to": "cmux-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-sidebar",
+     "to": "cmux-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "chatmux-relay",
+     "to": "cmux-pty",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-relay",
+     "to": "cmux-remote-protocol",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-remote",
+     "to": "cmux-pty",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-remote",
+     "to": "cmux-relay",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-remote",
+     "to": "cmux-remote-protocol",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-remote",
+     "to": "cmux-test-exec",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-remote",
+     "to": "cmux-tui-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-remote",
+     "to": "cmux-tui-source-watch",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-remote",
+     "to": "cmux-wg",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-remote",
+     "to": "ghostty-vt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-terminal-client",
+     "to": "cmux-remote",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-terminal-client",
+     "to": "cmux-remote-protocol",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-terminal-client",
+     "to": "cmux-tui-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-terminal-client",
+     "to": "cmux-wg",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-terminal-client",
+     "to": "ghostty-vt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui-core",
+     "to": "cmux-pty",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui-core",
+     "to": "cmux-remote-protocol",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui-core",
+     "to": "cmux-tui-cdp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui-core",
+     "to": "ghostty-vt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui",
+     "to": "cmux-pty",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui",
+     "to": "cmux-remote",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui",
+     "to": "cmux-remote-protocol",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui",
+     "to": "cmux-test-exec",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui",
+     "to": "cmux-tui-cdp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui",
+     "to": "cmux-tui-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui",
+     "to": "cmux-tui-machine-agent-protocol",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui",
+     "to": "cmux-tui-machine-protocol",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui",
+     "to": "cmux-wg",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui",
+     "to": "ghostty-vt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ghostty-vt",
+     "to": "ghostty-vt-sys",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cmux-tui-web",
+     "to": "cmux-sdk",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "cmux-cloudflare-relay",
+     "to": "cmux-remote-protocol",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 4,
+   "chain": [
+    "cmux-terminal-client",
+    "cmux-remote",
+    "cmux-tui-core",
+    "ghostty-vt",
+    "ghostty-vt-sys"
+   ],
+   "topFanIn": [
+    {
+     "name": "cmux-remote-protocol",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "cmux-pty",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "ghostty-vt",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "cmux-sdk",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "cmux-tui-core",
+     "ecosystem": "cargo",
+     "dependents": 3
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 4,
+    "edges": 1,
+    "packages": 12,
+    "packagesWithEntries": 1,
+    "filesRead": 2,
+    "undecided": 4
+   },
+   "nodes": [
+    {
+     "id": "cmux-sdk#.",
+     "pkg": "cmux-sdk",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "cmux-sdk#./browser",
+     "pkg": "cmux-sdk",
+     "key": "./browser",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "cmux-sdk#./node",
+     "pkg": "cmux-sdk",
+     "key": "./node",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "cmux-sdk#./raw",
+     "pkg": "cmux-sdk",
+     "key": "./raw",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    }
+   ],
+   "edges": [
+    {
+     "from": "cmux-tui-web",
+     "to": "cmux-sdk",
+     "files": null
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "4 entries of 4 unknown, such as cmux-sdk#.: every target is build output that isn't in the tree, with no source beside it"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 104,
+    "edges": 18,
+    "cached": 0,
+    "trackedFiles": 23081
+   },
+   "nodes": [
+    {
+     "id": "(root)#agent-session-web:build",
+     "pkg": "(root)",
+     "name": "agent-session-web:build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "(root)#agent-session-web:test",
+     "pkg": "(root)",
+     "name": "agent-session-web:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "(root)#biome:check",
+     "pkg": "(root)",
+     "name": "biome:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "(root)#feed-tui",
+     "pkg": "(root)",
+     "name": "feed-tui",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "(root)#iroh:relay-catalog:check",
+     "pkg": "(root)",
+     "name": "iroh:relay-catalog:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "(root)#iroh:relay-catalog:generate",
+     "pkg": "(root)",
+     "name": "iroh:relay-catalog:generate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/ci-artifacts#build:test",
+     "pkg": "@cmux/ci-artifacts",
+     "name": "build:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/ci-artifacts#check",
+     "pkg": "@cmux/ci-artifacts",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@cmux/ci-artifacts#test",
+     "pkg": "@cmux/ci-artifacts",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@cmux/ci-artifacts#typecheck",
+     "pkg": "@cmux/ci-artifacts",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/ci-artifacts#types:generate",
+     "pkg": "@cmux/ci-artifacts",
+     "name": "types:generate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/fleet-artifacts#test",
+     "pkg": "@cmux/fleet-artifacts",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2#boundary:check",
+     "pkg": "@cmux/iroh-v2",
+     "name": "boundary:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2#check",
+     "pkg": "@cmux/iroh-v2",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@cmux/iroh-v2#contracts:check",
+     "pkg": "@cmux/iroh-v2",
+     "name": "contracts:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2#contracts:generate",
+     "pkg": "@cmux/iroh-v2",
+     "name": "contracts:generate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2#deploy:production",
+     "pkg": "@cmux/iroh-v2",
+     "name": "deploy:production",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2#deploy:staging",
+     "pkg": "@cmux/iroh-v2",
+     "name": "deploy:staging",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2#dev",
+     "pkg": "@cmux/iroh-v2",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2#drift:check",
+     "pkg": "@cmux/iroh-v2",
+     "name": "drift:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2#test",
+     "pkg": "@cmux/iroh-v2",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2#test:runtime",
+     "pkg": "@cmux/iroh-v2",
+     "name": "test:runtime",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2#typecheck",
+     "pkg": "@cmux/iroh-v2",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2#types:check",
+     "pkg": "@cmux/iroh-v2",
+     "name": "types:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/iroh-v2#types:generate",
+     "pkg": "@cmux/iroh-v2",
+     "name": "types:generate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/webviews#benchmark",
+     "pkg": "@cmux/webviews",
+     "name": "benchmark",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/webviews#build",
+     "pkg": "@cmux/webviews",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@cmux/webviews#lint",
+     "pkg": "@cmux/webviews",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/webviews#lint:ci",
+     "pkg": "@cmux/webviews",
+     "name": "lint:ci",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/webviews#lint:fix",
+     "pkg": "@cmux/webviews",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/webviews#react-doctor",
+     "pkg": "@cmux/webviews",
+     "name": "react-doctor",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/webviews#react-doctor:ci",
+     "pkg": "@cmux/webviews",
+     "name": "react-doctor:ci",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/webviews#test",
+     "pkg": "@cmux/webviews",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/webviews#typecheck",
+     "pkg": "@cmux/webviews",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@cmux/webviews#verify:tanstack-router",
+     "pkg": "@cmux/webviews",
+     "name": "verify:tanstack-router",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-agent-chat#build",
+     "pkg": "cmux-agent-chat",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-agent-chat#check",
+     "pkg": "cmux-agent-chat",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "cmux-agent-chat#start",
+     "pkg": "cmux-agent-chat",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-agent-chat#test",
+     "pkg": "cmux-agent-chat",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-cloudflare-relay#build",
+     "pkg": "cmux-cloudflare-relay",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-cloudflare-relay#deploy",
+     "pkg": "cmux-cloudflare-relay",
+     "name": "deploy",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-cloudflare-relay#dev",
+     "pkg": "cmux-cloudflare-relay",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-presence-worker#check",
+     "pkg": "cmux-presence-worker",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "cmux-presence-worker#deploy",
+     "pkg": "cmux-presence-worker",
+     "name": "deploy",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-presence-worker#dev",
+     "pkg": "cmux-presence-worker",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-presence-worker#relay-catalog:check",
+     "pkg": "cmux-presence-worker",
+     "name": "relay-catalog:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-presence-worker#test",
+     "pkg": "cmux-presence-worker",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-presence-worker#typecheck",
+     "pkg": "cmux-presence-worker",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-sdk#build",
+     "pkg": "cmux-sdk",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-sdk#check:generated",
+     "pkg": "cmux-sdk",
+     "name": "check:generated",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-sdk#e2e",
+     "pkg": "cmux-sdk",
+     "name": "e2e",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "cmux-sdk#generate",
+     "pkg": "cmux-sdk",
+     "name": "generate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-sdk#test",
+     "pkg": "cmux-sdk",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "cmux-sdk#verify:package",
+     "pkg": "cmux-sdk",
+     "name": "verify:package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-tui-web#build",
+     "pkg": "cmux-tui-web",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-tui-web#dev",
+     "pkg": "cmux-tui-web",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cmux-tui-web#test",
+     "pkg": "cmux-tui-web",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#billing:backfill-founders-lockout",
+     "pkg": "web",
+     "name": "billing:backfill-founders-lockout",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#build",
+     "pkg": "web",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#clickhouse:migrate",
+     "pkg": "web",
+     "name": "clickhouse:migrate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#cloud-vm:cleanup-iroh",
+     "pkg": "web",
+     "name": "cloud-vm:cleanup-iroh",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#cloud-vm:dogfood",
+     "pkg": "web",
+     "name": "cloud-vm:dogfood",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#cloud-vm:env:audit",
+     "pkg": "web",
+     "name": "cloud-vm:env:audit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#cloud-vm:migrate",
+     "pkg": "web",
+     "name": "cloud-vm:migrate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#cloud-vm:preflight",
+     "pkg": "web",
+     "name": "cloud-vm:preflight",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#cloud-vm:smoke",
+     "pkg": "web",
+     "name": "cloud-vm:smoke",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#cloud-vm:stress",
+     "pkg": "web",
+     "name": "cloud-vm:stress",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#coderouter:benchmark",
+     "pkg": "web",
+     "name": "coderouter:benchmark",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#coderouter:migrate-encrypted-credentials",
+     "pkg": "web",
+     "name": "coderouter:migrate-encrypted-credentials",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#coderouter:reconcile-billing",
+     "pkg": "web",
+     "name": "coderouter:reconcile-billing",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#db:check",
+     "pkg": "web",
+     "name": "db:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#db:down",
+     "pkg": "web",
+     "name": "db:down",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#db:generate",
+     "pkg": "web",
+     "name": "db:generate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#db:migrate",
+     "pkg": "web",
+     "name": "db:migrate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#db:migrate:planetscale",
+     "pkg": "web",
+     "name": "db:migrate:planetscale",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#db:ready",
+     "pkg": "web",
+     "name": "db:ready",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#db:reset",
+     "pkg": "web",
+     "name": "db:reset",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#db:status",
+     "pkg": "web",
+     "name": "db:status",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#db:test",
+     "pkg": "web",
+     "name": "db:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#db:up",
+     "pkg": "web",
+     "name": "db:up",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#db:url",
+     "pkg": "web",
+     "name": "db:url",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#dev",
+     "pkg": "web",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#devbox:bake:freestyle",
+     "pkg": "web",
+     "name": "devbox:bake:freestyle",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#devbox:manifest:check",
+     "pkg": "web",
+     "name": "devbox:manifest:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#devbox:pins:check",
+     "pkg": "web",
+     "name": "devbox:pins:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#devbox:probe:busybox",
+     "pkg": "web",
+     "name": "devbox:probe:busybox",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#devbox:promote",
+     "pkg": "web",
+     "name": "devbox:promote",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#devbox:verify",
+     "pkg": "web",
+     "name": "devbox:verify",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#devbox:verify:private-link",
+     "pkg": "web",
+     "name": "devbox:verify:private-link",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#hexclave:backfill-mirror",
+     "pkg": "web",
+     "name": "hexclave:backfill-mirror",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#lint",
+     "pkg": "web",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#lint:complexity",
+     "pkg": "web",
+     "name": "lint:complexity",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#search:index",
+     "pkg": "web",
+     "name": "search:index",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#start",
+     "pkg": "web",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#stripe:backfill-subscriptions",
+     "pkg": "web",
+     "name": "stripe:backfill-subscriptions",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#subrouter:migrate-legacy",
+     "pkg": "web",
+     "name": "subrouter:migrate-legacy",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#test",
+     "pkg": "web",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#test:db:behavior",
+     "pkg": "web",
+     "name": "test:db:behavior",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#test:e2e:dashboard",
+     "pkg": "web",
+     "name": "test:e2e:dashboard",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#test:instant",
+     "pkg": "web",
+     "name": "test:instant",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#test:social-images",
+     "pkg": "web",
+     "name": "test:social-images",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#testflight:backfill-legacy-ownership",
+     "pkg": "web",
+     "name": "testflight:backfill-legacy-ownership",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#typecheck",
+     "pkg": "web",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "web#vercel-build",
+     "pkg": "web",
+     "name": "vercel-build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "cmux-sdk#test",
+     "to": "cmux-sdk#check:generated",
+     "how": "calls"
+    },
+    {
+     "from": "cmux-sdk#test",
+     "to": "cmux-sdk#build",
+     "how": "calls"
+    },
+    {
+     "from": "cmux-sdk#test",
+     "to": "cmux-sdk#verify:package",
+     "how": "calls"
+    },
+    {
+     "from": "cmux-sdk#e2e",
+     "to": "cmux-sdk#build",
+     "how": "calls"
+    },
+    {
+     "from": "@cmux/ci-artifacts#test",
+     "to": "@cmux/ci-artifacts#build:test",
+     "how": "calls"
+    },
+    {
+     "from": "@cmux/ci-artifacts#check",
+     "to": "@cmux/ci-artifacts#typecheck",
+     "how": "calls"
+    },
+    {
+     "from": "@cmux/ci-artifacts#check",
+     "to": "@cmux/ci-artifacts#test",
+     "how": "calls"
+    },
+    {
+     "from": "cmux-presence-worker#check",
+     "to": "cmux-presence-worker#relay-catalog:check",
+     "how": "calls"
+    },
+    {
+     "from": "cmux-presence-worker#check",
+     "to": "cmux-presence-worker#typecheck",
+     "how": "calls"
+    },
+    {
+     "from": "cmux-presence-worker#check",
+     "to": "cmux-presence-worker#test",
+     "how": "calls"
+    },
+    {
+     "from": "@cmux/iroh-v2#check",
+     "to": "@cmux/iroh-v2#boundary:check",
+     "how": "calls"
+    },
+    {
+     "from": "@cmux/iroh-v2#check",
+     "to": "@cmux/iroh-v2#contracts:check",
+     "how": "calls"
+    },
+    {
+     "from": "@cmux/iroh-v2#check",
+     "to": "@cmux/iroh-v2#types:check",
+     "how": "calls"
+    },
+    {
+     "from": "@cmux/iroh-v2#check",
+     "to": "@cmux/iroh-v2#typecheck",
+     "how": "calls"
+    },
+    {
+     "from": "@cmux/iroh-v2#check",
+     "to": "@cmux/iroh-v2#test",
+     "how": "calls"
+    },
+    {
+     "from": "cmux-agent-chat#check",
+     "to": "cmux-agent-chat#test",
+     "how": "calls"
+    },
+    {
+     "from": "@cmux/webviews#build",
+     "to": "@cmux/webviews#verify:tanstack-router",
+     "how": "calls"
+    },
+    {
+     "from": "@cmux/webviews#build",
+     "to": "@cmux/webviews#typecheck",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 3,
+   "chain": [
+    "@cmux/ci-artifacts#check",
+    "@cmux/ci-artifacts#test",
+    "@cmux/ci-artifacts#build:test"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 2,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "risk evidence",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 1.8,
+     "workMin": 0.4,
+     "runner": "cmux-gcp-pr-control-jit-x64",
+     "vcpus": null
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "risk evidence"
+   ],
+   "pathMinP50": 2.2,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 2,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Jobs wait 128 s for a runner at p90",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "1 of 1 jobs finish in under a minute but bill a whole one: merge them",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Swift it applies the principles, without a Swift-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 87,
+ "read": {
+  "calls": 87,
+  "fromCache": 0
+ }
+}

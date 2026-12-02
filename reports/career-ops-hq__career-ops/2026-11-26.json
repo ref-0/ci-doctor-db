@@ -1449,6 +1449,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": false,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -1458,7 +1460,8 @@
   "eslint": false,
   "testRunner": false,
   "testResults": true,
-  "depBotsBatched": true,
+  "artifactRetention": false,
+  "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md",
    "CLAUDE.md",
@@ -1479,10 +1482,11 @@
    "shardsConfigured": ".github/workflows/test.yml",
    "timeouts": ".github/workflows/hol-plugin-scanner.yml",
    "testResults": ".github/workflows/test.yml",
-   "depBotsBatched": "renovate.json",
    "agentRules": ".agents/skills/career-ops/SKILL.md"
   },
-  "unknown": []
+  "unknown": [
+   "The window's merged pull requests run past one page of search, so a bot's grouped update may be on a page not read"
+  ]
  },
  "stack": {
   "languages": [
@@ -3296,7 +3300,15 @@
  "fixes": [
   {
    "text": "2 test files take over 10 s; the slowest, github.com/santifer/career-ops/dashboard, takes 45 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -3305,5 +3317,5 @@
   "calls": 139,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

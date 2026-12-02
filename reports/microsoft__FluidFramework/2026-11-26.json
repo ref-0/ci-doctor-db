@@ -816,6 +816,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -825,6 +827,7 @@
   "eslint": true,
   "testRunner": "jest",
   "testResults": false,
+  "artifactRetention": true,
   "depBotsBatched": true,
   "agentsMd": [
    ".github/copilot-instructions.md"
@@ -847,6 +850,7 @@
    "timeouts": ".github/workflows/pr-review-fleet.yml",
    "fastLint": "biome.jsonc",
    "eslint": "package.json",
+   "artifactRetention": ".github/workflows/pr-check-changeset.yml",
    "depBotsBatched": ".github/dependabot.yml"
   },
   "unknown": [
@@ -20036,27 +20040,39 @@
  "fixes": [
   {
    "text": "\"Build site\" runs 10 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   },
   {
    "text": "A blocker most jobs wait on: \"Build site\" holds up 2 of 4 jobs, 20.5 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Split @fluidframework/server-services-core#.: it re-exports 23 modules to at least 16 packages, so an edit to any of them reaches all of those packages' checks; give each area its own entry, listed by name, not `export *`",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Packages depend on each other in a cycle, @fluid-tools/version-tools ↔ @fluidframework/build-tools: break it, so an edit to one stops reaching the rest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A chain of 8 tasks runs one after another on a cache miss: cut the `dependsOn` edges a task doesn't need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Jest: consider Vitest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -20064,5 +20080,6 @@
  "read": {
   "calls": 68,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

@@ -1457,6 +1457,8 @@
   "depCache": true,
   "remoteCache": true,
   "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -1466,6 +1468,7 @@
   "eslint": false,
   "testRunner": "vitest",
   "testResults": null,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -1493,6 +1496,7 @@
    "scheduled": ".github/workflows/e2e-project-cleanup.yml",
    "depCache": ".github/workflows/semgrep.yml",
    "remoteCache": ".github/workflows/c3-e2e.yml",
+   "stableCacheKeys": ".github/workflows/semgrep.yml",
    "frozenInstall": ".github/workflows/c3-e2e.yml",
    "shardsConfigured": ".github/workflows/c3-e2e.yml",
    "timeouts": ".github/workflows/bonk-pr-review.yml",
@@ -11359,31 +11363,45 @@
  "fixes": [
   {
    "text": "Each job spends 2.3 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "\"Wrangler E2E (macOS, #/4)\": the slowest shard takes 1.38× the median, 18% idle; balance shards by measured time",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "6% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Split miniflare#.: it re-exports 96 modules to at least 5 packages, so an edit to any of them reaches all of those packages' checks; give each area its own entry, listed by name, not `export *`",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "81 cached tasks declare no inputs, such as @cloudflare/autoconfig#check:type: declare each one's inputs, so an edit it doesn't read keeps its cache",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Packages depend on each other in a cycle, @cloudflare/build-output-utils ↔ @cloudflare/cli-shared-helpers ↔ @cloudflare/config ↔ @cloudflare/containers-shared ↔ @cloudflare/deploy-helpers ↔ @cloudflare/dev-helpers ↔ @cloudflare/kv-asset-handler ↔ @cloudflare/local-explorer-ui ↔ @cloudflare/mock-npm-registry ↔ @cloudflare/pages-shared ↔ @cloudflare/remote-bindings ↔ @cloudflare/runtime-types ↔ @cloudflare/vitest-plugin ↔ @cloudflare/workers-auth ↔ @cloudflare/workers-shared ↔ @cloudflare/workers-utils ↔ @cloudflare/workflows-shared ↔ miniflare: break it, so an edit to one stops reaching the rest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A chain of 7 tasks runs one after another on a cache miss: cut the `dependsOn` edges a task doesn't need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -11392,5 +11410,5 @@
   "calls": 134,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

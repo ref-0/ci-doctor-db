@@ -2135,7 +2135,7 @@
   ]
  },
  "practices": {
-  "workflows": 26,
+  "workflows": 27,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
@@ -2145,6 +2145,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -2154,6 +2156,7 @@
   "eslint": false,
   "testRunner": "vitest",
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
@@ -2174,6 +2177,7 @@
    "draftSkip": ".github/workflows/norbiai-review.yml",
    "scheduled": ".github/workflows/contribution-policy.yml",
    "depCache": ".github/workflows/release-health.yml",
+   "stableCacheKeys": ".github/workflows/release-health.yml",
    "frozenInstall": ".github/workflows/ci.yml",
    "shardsConfigured": ".github/workflows/ci.yml",
    "timeouts": ".github/workflows/changelog.yml",
@@ -14662,15 +14666,27 @@
  "fixes": [
   {
    "text": "\"Tests (desktop #)\": the slowest shard takes 2.16× the median, 27% idle; balance shards by measured time",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "1 test file takes over 10 s; the slowest, src/backend/released-schema-upgrade-migration.test.ts, takes 19 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "13% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -14678,5 +14694,6 @@
  "read": {
   "calls": 127,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

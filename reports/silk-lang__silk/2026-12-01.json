@@ -1,0 +1,2009 @@
+{
+ "repo": "silk-lang/silk",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.3,
+  "stars": 114,
+  "forks": 3,
+  "languages": [
+   [
+    "C",
+    51
+   ],
+   [
+    "TypeScript",
+    21
+   ],
+   [
+    "JavaScript",
+    18
+   ],
+   [
+    "Python",
+    6
+   ]
+  ],
+  "linesOfCode": 119888,
+  "files": 6387,
+  "sourceFiles": 153,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 102143,
+   "tests": 6401,
+   "integration": 7257,
+   "support": 4087
+  },
+  "testShare": 0.1480166677371075,
+  "packages": {
+   "npm": 1,
+   "cargo": 1,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 200.5,
+  "pace": 1,
+  "activeAuthors28d": "≥2",
+  "prsOpenedPerWeek": 33.8,
+  "prsMergedPerWeek": 31,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 3.9,
+   "p90": 12.7,
+   "n": 33
+  },
+  "prRunsPerDay": 36.2,
+  "runsPerMergedPr": 8.2
+ },
+ "window": {
+  "days": 7.5,
+  "runs": 270,
+  "runsInPeriod": 270,
+  "truncated": false,
+  "mainDays": 7.5
+ },
+ "size": "medium",
+ "headsPerWeek": 128,
+ "score": 39,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 7,
+  "reliability": 100,
+  "efficiency": 73
+ },
+ "detail": {
+  "speed": {
+   "wait": 10,
+   "forSize": 0,
+   "tail": 18
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 9,
+   "runsPerPr": 80,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 2461.6,
+  "prBilledMinutesPerDay": 2550.6,
+  "jobMinutesPerMergedPr": 556.6,
+  "prVcpuMinutesPerDay": 9575.3,
+  "vcpuMinutesPerMergedPr": 2165,
+  "expectedVcpuMinutesPerMergedPr": 658.2,
+  "sizedShare": 1,
+  "usdPerMergedPr": 10.18,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.02,
+  "cancelledShare": 0.3,
+  "failedShare": 0.19,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Selfhost Silk",
+    "job": "release-cross / Check the archive natively / x#_#-pc-*",
+    "step": "Run the native corpus with the release compiler",
+    "runs": 3,
+    "p50Sec": 1369,
+    "p90Sec": 1409
+   },
+   {
+    "workflow": "Selfhost Silk",
+    "job": "release-cross / Check the archive natively / aarch#-apple-*",
+    "step": "Run the native corpus with the release compiler",
+    "runs": 3,
+    "p50Sec": 886,
+    "p90Sec": 889
+   },
+   {
+    "workflow": "Selfhost Silk",
+    "job": "Selfhost native corpus",
+    "step": "Run native corpus with N1",
+    "runs": 3,
+    "p50Sec": 766,
+    "p90Sec": 1072
+   },
+   {
+    "workflow": "Selfhost Silk",
+    "job": "release-cross / Check the archive natively / aarch#-unknown-*",
+    "step": "Run the native corpus with the release compiler",
+    "runs": 3,
+    "p50Sec": 612,
+    "p90Sec": 632
+   },
+   {
+    "workflow": "Selfhost Silk",
+    "job": "release-cross / Cross-build the release archive on * / x#_#-unknown-*",
+    "step": "Pack the playground archive",
+    "runs": 3,
+    "p50Sec": 565,
+    "p90Sec": 571
+   },
+   {
+    "workflow": "Selfhost Silk",
+    "job": "release-cross / Check the archive natively / x#_#-apple-*",
+    "step": "Take the archive down every path of the flow machines",
+    "runs": 3,
+    "p50Sec": 537,
+    "p90Sec": 573
+   },
+   {
+    "workflow": "Selfhost Silk",
+    "job": "release-cross / Cross-build the release archive on * / aarch#-unknown-*",
+    "step": "Build the compiler and tool from the exact immutable inputs and pack the archive",
+    "runs": 3,
+    "p50Sec": 473,
+    "p90Sec": 474
+   },
+   {
+    "workflow": "Selfhost Silk",
+    "job": "Native N# from pinned seed",
+    "step": "Build N1 with the seed and smoke it",
+    "runs": 3,
+    "p50Sec": 459,
+    "p90Sec": 476
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04",
+    "jobs": 51,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 3,
+    "setupMinPerJob": 1.17
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 164.6,
+  "expectedWait": 18.6,
+  "workflowsOnPrs": 3
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 136,
+  "ranHeads": 108,
+  "timed": 53,
+  "p50": 62.18333333333333,
+  "p75": 69.26666666666667,
+  "p90": 72.13333333333334,
+  "redRate": 0.14814814814814814,
+  "rerunRate": 0.046296296296296294,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.46296296296296297,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 28,
+  "bots": [
+   [
+    "github-actions[bot]",
+    28
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "Selfhost Silk",
+    53
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/selfhost.yml",
+  "redBy": [
+   [
+    "Selfhost Silk",
+    16
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Selfhost Silk"
+  ],
+  "allPushesP50": 62.18333333333333
+ },
+ "main": {
+  "heads": 33,
+  "p50": 0.5166666666666667,
+  "p90": 33.4,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.16666666666666666,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 7,
+  "spanMin": 19.633333333333333,
+  "jobMinutes": 44.31666666666667,
+  "billedMinutes": 49,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 2,
+  "queueP90Sec": 3,
+  "setupShare": 0.056338028169014086,
+  "setupMinPerJob": 0.36428571428571427,
+  "critical": {
+   "name": "Focused Linux Silk",
+   "minutes": 0.05,
+   "shareOfSpan": 0.001697792869269949
+  },
+  "longest": {
+   "name": "Incremental replay budgets and the playground compiler",
+   "minutes": 12.966666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    50
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 1,
+  "runsLeftOut": 5,
+  "leftOutBecause": [
+   {
+    "why": "a job the YAML doesn't name, or could name two ways",
+    "runs": 5
+   },
+   {
+    "why": "a job GitHub created as another finished, a need the YAML lacks",
+    "runs": 1
+   }
+  ],
+  "workflows": [
+   ".github/workflows/selfhost.yml"
+  ],
+  "jobs": 13,
+  "edges": 25,
+  "matrixJobs": 2,
+  "reusableCalls": 1,
+  "gateEnd": [
+   {
+    "name": "Focused Linux Silk",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "Native N1 from pinned seed",
+    "minutes": 10,
+    "share": 0.15,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 9.9,
+    "setupMin": 1.6
+   },
+   {
+    "name": "release-cross / Cross-build the release archive on Linux / x86_64-unknown-linux-gnu",
+    "minutes": 23.8,
+    "share": 0.35,
+    "blockedMin": 10,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 23.7,
+    "setupMin": 1.5
+   },
+   {
+    "name": "release-cross / Check the archive natively / aarch64-apple-darwin",
+    "minutes": 33.2,
+    "share": 0.5,
+    "blockedMin": 33.7,
+    "hiddenMin": 0,
+    "queueMin": 6.1,
+    "workMin": 27.1,
+    "setupMin": 3.3
+   },
+   {
+    "name": "Focused Linux Silk",
+    "minutes": 0.1,
+    "share": 0,
+    "blockedMin": 66.9,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 1,
+  "pathJobsP50": 4,
+  "pathMinP50": 67,
+  "blockedMinP50": 66.9,
+  "queueMinP50": 6.2,
+  "hiddenMinP50": 0,
+  "workMinP50": 60.8,
+  "setupInPathMinP50": 4.8,
+  "topBlockers": [
+   {
+    "name": "release-cross / Cross-build the release archive on Linux / …",
+    "runs": 1,
+    "heldJobs": 5,
+    "jobs": 15,
+    "tookMin": 23.8,
+    "heldJobMin": 98.7
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [
+   "Preflight",
+   "Incremental replay budgets and the playground compiler"
+  ],
+  "ambiguous": [],
+  "skippedP50": 3,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46565614318,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 17.2,
+    "path": [
+     "Native N1 from pinned seed",
+     "Native N1 tool and runtime checks",
+     "Focused Linux Silk"
+    ],
+    "topBlocker": "Native N1 from pinned seed",
+    "jobs": [
+     {
+      "name": "Preflight",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native N1 from pinned seed",
+      "needs": [
+       "release-plan"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native N1 tool and runtime checks",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 5.4,
+      "createdMin": 5.4,
+      "startMin": 5.5,
+      "endMin": 15.6,
+      "blockedMin": 5.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Incremental replay budgets and the playground compiler",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.4,
+      "startMin": 5.5,
+      "endMin": 17.1,
+      "blockedMin": 0,
+      "hiddenMin": 5.4,
+      "queueMin": 0.1,
+      "workMin": 11.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Selfhost native corpus",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 5.4,
+      "createdMin": 5.4,
+      "startMin": 5.5,
+      "endMin": 12.7,
+      "blockedMin": 5.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native selfhost cases",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 5.4,
+      "createdMin": 5.4,
+      "startMin": 5.5,
+      "endMin": 13.5,
+      "blockedMin": 5.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Focused Linux Silk",
+      "needs": [
+       "native-n1",
+       "n1-checks",
+       "corpus",
+       "incremental",
+       "native-cases",
+       "release-cross"
+      ],
+      "readyMin": 15.6,
+      "createdMin": 17.1,
+      "startMin": 17.1,
+      "endMin": 17.2,
+      "blockedMin": 15.6,
+      "hiddenMin": 1.4,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46560275720,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 67,
+    "path": [
+     "Native N1 from pinned seed",
+     "release-cross / Cross-build the release archive on Linux / x86_64-unknown-linux-gnu",
+     "release-cross / Check the archive natively / aarch64-apple-darwin",
+     "Focused Linux Silk"
+    ],
+    "topBlocker": "release-cross / Cross-build the release archive on Linux / …",
+    "jobs": [
+     {
+      "name": "Native N1 from pinned seed",
+      "needs": [
+       "release-plan"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 10,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.9,
+      "setupMin": 1.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Selfhost native corpus",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 10,
+      "createdMin": 10,
+      "startMin": 10,
+      "endMin": 38.1,
+      "blockedMin": 10,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 28.1,
+      "setupMin": 1.9,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native selfhost cases",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 10,
+      "createdMin": 10,
+      "startMin": 10,
+      "endMin": 16.7,
+      "blockedMin": 10,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native N1 tool and runtime checks",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 10,
+      "createdMin": 10,
+      "startMin": 10,
+      "endMin": 30.2,
+      "blockedMin": 10,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 20.2,
+      "setupMin": 1.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Incremental replay budgets",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 10,
+      "createdMin": 10,
+      "startMin": 10,
+      "endMin": 14.3,
+      "blockedMin": 10,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "release-cross / Cross-build the release archive on Linux / aarch64-apple-darwin",
+      "needs": [
+       "release-plan",
+       "native-n1",
+       "compiler-profile"
+      ],
+      "readyMin": 10,
+      "createdMin": 10,
+      "startMin": 10,
+      "endMin": 17.2,
+      "blockedMin": 10,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.2,
+      "setupMin": 1.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "release-cross / Cross-build the release archive on Linux / aarch64-unknown-linux-gnu",
+      "needs": [
+       "release-plan",
+       "native-n1",
+       "compiler-profile"
+      ],
+      "readyMin": 10,
+      "createdMin": 10,
+      "startMin": 10,
+      "endMin": 17.6,
+      "blockedMin": 10,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.6,
+      "setupMin": 1.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "release-cross / Cross-build the release archive on Linux / x86_64-unknown-linux-gnu",
+      "needs": [
+       "release-plan",
+       "native-n1",
+       "compiler-profile"
+      ],
+      "readyMin": 10,
+      "createdMin": 10,
+      "startMin": 10,
+      "endMin": 33.7,
+      "blockedMin": 10,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 23.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "release-cross / Cross-build the release archive on Linux / x86_64-pc-windows-msvc",
+      "needs": [
+       "release-plan",
+       "native-n1",
+       "compiler-profile"
+      ],
+      "readyMin": 10,
+      "createdMin": 10,
+      "startMin": 10,
+      "endMin": 18.2,
+      "blockedMin": 10,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.1,
+      "setupMin": 1.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "release-cross / Cross-build the release archive on Linux / x86_64-apple-darwin",
+      "needs": [
+       "release-plan",
+       "native-n1",
+       "compiler-profile"
+      ],
+      "readyMin": 10,
+      "createdMin": 10,
+      "startMin": 10,
+      "endMin": 23.1,
+      "blockedMin": 10,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 13.1,
+      "setupMin": 1.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "release-cross / Check the archive natively / aarch64-unknown-linux-gnu",
+      "needs": [
+       "release-cross/cross@release-cross"
+      ],
+      "readyMin": 33.7,
+      "createdMin": 33.7,
+      "startMin": 33.8,
+      "endMin": 55.4,
+      "blockedMin": 33.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 21.6,
+      "setupMin": 2.7,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "release-cross / Check the archive natively / x86_64-pc-windows-msvc",
+      "needs": [
+       "release-cross/cross@release-cross"
+      ],
+      "readyMin": 33.7,
+      "createdMin": 33.7,
+      "startMin": 33.8,
+      "endMin": 63.3,
+      "blockedMin": 33.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 29.5,
+      "setupMin": 5.2,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "release-cross / Check the archive natively / aarch64-apple-darwin",
+      "needs": [
+       "release-cross/cross@release-cross"
+      ],
+      "readyMin": 33.7,
+      "createdMin": 33.7,
+      "startMin": 39.8,
+      "endMin": 66.9,
+      "blockedMin": 33.7,
+      "hiddenMin": 0,
+      "queueMin": 6.1,
+      "workMin": 27.1,
+      "setupMin": 3.3,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "release-cross / Check the archive natively / x86_64-apple-darwin",
+      "needs": [
+       "release-cross/cross@release-cross"
+      ],
+      "readyMin": 33.7,
+      "createdMin": 33.7,
+      "startMin": 33.8,
+      "endMin": 56,
+      "blockedMin": 33.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 22.3,
+      "setupMin": 1.8,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "Focused Linux Silk",
+      "needs": [
+       "native-n1",
+       "n1-checks",
+       "corpus",
+       "incremental",
+       "native-cases",
+       "release-cross"
+      ],
+      "readyMin": 66.9,
+      "createdMin": 66.9,
+      "startMin": 67,
+      "endMin": 67,
+      "blockedMin": 66.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46556808649,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways",
+     "a job GitHub created as another finished, a need the YAML lacks"
+    ],
+    "spanMin": 19.6,
+    "path": [
+     "Native N1 from pinned seed",
+     "Native N1 tool and runtime checks",
+     "Focused Linux Silk"
+    ],
+    "topBlocker": "Native N1 from pinned seed",
+    "jobs": [
+     {
+      "name": "Native N1 from pinned seed",
+      "needs": [
+       "release-plan"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Preflight",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Selfhost native corpus",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 6.6,
+      "createdMin": 6.6,
+      "startMin": 6.6,
+      "endMin": 8,
+      "blockedMin": 6.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native N1 tool and runtime checks",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 6.6,
+      "createdMin": 6.6,
+      "startMin": 6.6,
+      "endMin": 16.5,
+      "blockedMin": 6.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native selfhost cases",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 6.6,
+      "createdMin": 6.6,
+      "startMin": 6.6,
+      "endMin": 14.7,
+      "blockedMin": 6.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Incremental replay budgets and the playground compiler",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 6.6,
+      "endMin": 19.6,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 0,
+      "workMin": 13,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Focused Linux Silk",
+      "needs": [
+       "native-n1",
+       "n1-checks",
+       "corpus",
+       "incremental",
+       "native-cases",
+       "release-cross"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 19.6,
+      "startMin": 19.6,
+      "endMin": 19.6,
+      "blockedMin": 16.5,
+      "hiddenMin": 3.1,
+      "queueMin": 0,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46553536895,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 16.6,
+    "path": [
+     "Native N1 from pinned seed",
+     "Native N1 tool and runtime checks",
+     "Focused Linux Silk"
+    ],
+    "topBlocker": "Native N1 from pinned seed",
+    "jobs": [
+     {
+      "name": "Native N1 from pinned seed",
+      "needs": [
+       "release-plan"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Preflight",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Incremental replay budgets and the playground compiler",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.4,
+      "startMin": 5.4,
+      "endMin": 15.4,
+      "blockedMin": 0,
+      "hiddenMin": 5.4,
+      "queueMin": 0,
+      "workMin": 10,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Selfhost native corpus",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 5.4,
+      "createdMin": 5.4,
+      "startMin": 5.4,
+      "endMin": 12.9,
+      "blockedMin": 5.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native selfhost cases",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 5.4,
+      "createdMin": 5.4,
+      "startMin": 5.4,
+      "endMin": 12.7,
+      "blockedMin": 5.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native N1 tool and runtime checks",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 5.4,
+      "createdMin": 5.4,
+      "startMin": 5.4,
+      "endMin": 16.5,
+      "blockedMin": 5.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.1,
+      "setupMin": 0.9,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Focused Linux Silk",
+      "needs": [
+       "native-n1",
+       "n1-checks",
+       "corpus",
+       "incremental",
+       "native-cases",
+       "release-cross"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 16.5,
+      "endMin": 16.6,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46548492363,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 21.6,
+    "path": [
+     "Native N1 from pinned seed",
+     "Native N1 tool and runtime checks",
+     "Focused Linux Silk"
+    ],
+    "topBlocker": "Native N1 from pinned seed",
+    "jobs": [
+     {
+      "name": "Preflight",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native N1 from pinned seed",
+      "needs": [
+       "release-plan"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native selfhost cases",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.3,
+      "startMin": 5.4,
+      "endMin": 13.6,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native N1 tool and runtime checks",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.3,
+      "startMin": 5.4,
+      "endMin": 20.2,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Selfhost native corpus",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.3,
+      "startMin": 5.4,
+      "endMin": 19.8,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Incremental replay budgets and the playground compiler",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.3,
+      "startMin": 5.4,
+      "endMin": 21.5,
+      "blockedMin": 0,
+      "hiddenMin": 5.3,
+      "queueMin": 0,
+      "workMin": 16.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Focused Linux Silk",
+      "needs": [
+       "native-n1",
+       "n1-checks",
+       "corpus",
+       "incremental",
+       "native-cases",
+       "release-cross"
+      ],
+      "readyMin": 20.2,
+      "createdMin": 21.5,
+      "startMin": 21.5,
+      "endMin": 21.6,
+      "blockedMin": 20.2,
+      "hiddenMin": 1.3,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46540829411,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 21.1,
+    "path": [
+     "Native N1 from pinned seed",
+     "Selfhost native corpus",
+     "Focused Linux Silk"
+    ],
+    "topBlocker": "Native N1 from pinned seed",
+    "jobs": [
+     {
+      "name": "Preflight",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native N1 from pinned seed",
+      "needs": [
+       "release-plan"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native N1 tool and runtime checks",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 5.7,
+      "createdMin": 5.7,
+      "startMin": 5.7,
+      "endMin": 16.7,
+      "blockedMin": 5.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Incremental replay budgets and the playground compiler",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.7,
+      "startMin": 5.7,
+      "endMin": 21,
+      "blockedMin": 0,
+      "hiddenMin": 5.7,
+      "queueMin": 0.1,
+      "workMin": 15.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Selfhost native corpus",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 5.7,
+      "createdMin": 5.7,
+      "startMin": 5.7,
+      "endMin": 19.8,
+      "blockedMin": 5.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Native selfhost cases",
+      "needs": [
+       "native-n1"
+      ],
+      "readyMin": 5.7,
+      "createdMin": 5.7,
+      "startMin": 5.7,
+      "endMin": 13.9,
+      "blockedMin": 5.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Focused Linux Silk",
+      "needs": [
+       "native-n1",
+       "n1-checks",
+       "corpus",
+       "incremental",
+       "native-cases",
+       "release-cross"
+      ],
+      "readyMin": 19.8,
+      "createdMin": 21,
+      "startMin": 21.1,
+      "endMin": 21.1,
+      "blockedMin": 19.8,
+      "hiddenMin": 1.2,
+      "queueMin": 0.1,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 6,
+  "cancelInProgress": null,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "pnpm",
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "cancelInProgress",
+    "path": ".github/workflows/supersede-pr-runs.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "pathFilters": ".github/workflows/llvm-bundle.yml",
+   "scheduled": ".github/workflows/selfhost.yml",
+   "depCache": ".github/workflows/native-seed-hop-drill.yml",
+   "stableCacheKeys": ".github/actions/setup-linux-llvm/action.yml",
+   "frozenInstall": ".github/workflows/native-seed-hop-drill.yml",
+   "timeouts": ".github/workflows/llvm-bundle.yml",
+   "agentRules": ".agents/skills/.openspec-target"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "cancelInProgress: .github/workflows/supersede-pr-runs.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C",
+    51
+   ],
+   [
+    "TypeScript",
+    21
+   ],
+   [
+    "JavaScript",
+    18
+   ],
+   [
+    "Python",
+    6
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pnpm",
+    "Cargo"
+   ],
+   "tools": [
+    "pnpm workspaces"
+   ]
+  },
+  "packages": {
+   "npm": 1,
+   "cargo": 1,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "node:test"
+  ],
+  "lintFormat": [],
+  "libraries": [
+   {
+    "name": "bytes",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "futures-util",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "http-body-util",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "hyper",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "hyper-util",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "tokio",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "@effect/platform-node",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "effect",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "esbuild",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    50
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   ".claude/skills",
+   ".agents/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "effect-http-hyper",
+     "path": "compiler/profiling/effect-combinators/http/hyper/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "silklang",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 2,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 2,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "effect-http-hyper",
+     "dir": "compiler/profiling/effect-combinators/http/hyper",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "silklang",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "effect-http-hyper"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 1,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 6387
+   },
+   "nodes": [
+    {
+     "id": "silklang#test:scripts",
+     "pkg": "silklang",
+     "name": "test:scripts",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "silklang#test:scripts"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 13,
+    "edges": 25,
+    "runs": 1,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Native N1 from pinned seed",
+     "needs": [
+      "release-plan"
+     ],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 9.9,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "Selfhost native corpus",
+     "needs": [
+      "native-n1"
+     ],
+     "onPath": false,
+     "blockedMin": 10,
+     "queueMin": 0,
+     "workMin": 28.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "Native selfhost cases",
+     "needs": [
+      "native-n1"
+     ],
+     "onPath": false,
+     "blockedMin": 10,
+     "queueMin": 0,
+     "workMin": 6.7,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "Native N1 tool and runtime checks",
+     "needs": [
+      "native-n1"
+     ],
+     "onPath": false,
+     "blockedMin": 10,
+     "queueMin": 0,
+     "workMin": 20.2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "Incremental replay budgets",
+     "needs": [
+      "native-n1"
+     ],
+     "onPath": false,
+     "blockedMin": 10,
+     "queueMin": 0,
+     "workMin": 4.3,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "release-cross / Cross-build the release archive on Linux / aarch64-apple-darwin",
+     "needs": [
+      "release-plan",
+      "native-n1",
+      "compiler-profile"
+     ],
+     "onPath": false,
+     "blockedMin": 10,
+     "queueMin": 0,
+     "workMin": 7.2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "release-cross / Cross-build the release archive on Linux / aarch64-unknown-linux-gnu",
+     "needs": [
+      "release-plan",
+      "native-n1",
+      "compiler-profile"
+     ],
+     "onPath": false,
+     "blockedMin": 10,
+     "queueMin": 0,
+     "workMin": 7.6,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "release-cross / Cross-build the release archive on Linux / x86_64-unknown-linux-gnu",
+     "needs": [
+      "release-plan",
+      "native-n1",
+      "compiler-profile"
+     ],
+     "onPath": true,
+     "blockedMin": 10,
+     "queueMin": 0,
+     "workMin": 23.7,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "release-cross / Cross-build the release archive on Linux / x86_64-pc-windows-msvc",
+     "needs": [
+      "release-plan",
+      "native-n1",
+      "compiler-profile"
+     ],
+     "onPath": false,
+     "blockedMin": 10,
+     "queueMin": 0,
+     "workMin": 8.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "release-cross / Cross-build the release archive on Linux / x86_64-apple-darwin",
+     "needs": [
+      "release-plan",
+      "native-n1",
+      "compiler-profile"
+     ],
+     "onPath": false,
+     "blockedMin": 10,
+     "queueMin": 0,
+     "workMin": 13.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "release-cross / Check the archive natively / aarch64-unknown-linux-gnu",
+     "needs": [
+      "release-cross/cross@release-cross"
+     ],
+     "onPath": false,
+     "blockedMin": 33.7,
+     "queueMin": 0.1,
+     "workMin": 21.6,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "release-cross / Check the archive natively / x86_64-pc-windows-msvc",
+     "needs": [
+      "release-cross/cross@release-cross"
+     ],
+     "onPath": false,
+     "blockedMin": 33.7,
+     "queueMin": 0,
+     "workMin": 29.5,
+     "runner": "windows-2025",
+     "vcpus": 4
+    },
+    {
+     "id": "release-cross / Check the archive natively / aarch64-apple-darwin",
+     "needs": [
+      "release-cross/cross@release-cross"
+     ],
+     "onPath": true,
+     "blockedMin": 33.7,
+     "queueMin": 6.1,
+     "workMin": 27.1,
+     "runner": "macos-15",
+     "vcpus": 3
+    },
+    {
+     "id": "release-cross / Check the archive natively / x86_64-apple-darwin",
+     "needs": [
+      "release-cross/cross@release-cross"
+     ],
+     "onPath": false,
+     "blockedMin": 33.7,
+     "queueMin": 0,
+     "workMin": 22.3,
+     "runner": "macos-15-intel",
+     "vcpus": 4
+    },
+    {
+     "id": "Focused Linux Silk",
+     "needs": [
+      "native-n1",
+      "n1-checks",
+      "corpus",
+      "incremental",
+      "native-cases",
+      "release-cross"
+     ],
+     "onPath": true,
+     "blockedMin": 66.9,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Native N1 from pinned seed",
+     "to": "release-plan"
+    },
+    {
+     "from": "Selfhost native corpus",
+     "to": "native-n1"
+    },
+    {
+     "from": "Native selfhost cases",
+     "to": "native-n1"
+    },
+    {
+     "from": "Native N1 tool and runtime checks",
+     "to": "native-n1"
+    },
+    {
+     "from": "Incremental replay budgets",
+     "to": "native-n1"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / aarch64-apple-darwin",
+     "to": "release-plan"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / aarch64-apple-darwin",
+     "to": "native-n1"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / aarch64-apple-darwin",
+     "to": "compiler-profile"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / aarch64-unknown-linux-gnu",
+     "to": "release-plan"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / aarch64-unknown-linux-gnu",
+     "to": "native-n1"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / aarch64-unknown-linux-gnu",
+     "to": "compiler-profile"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / x86_64-unknown-linux-gnu",
+     "to": "release-plan"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / x86_64-unknown-linux-gnu",
+     "to": "native-n1"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / x86_64-unknown-linux-gnu",
+     "to": "compiler-profile"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / x86_64-pc-windows-msvc",
+     "to": "release-plan"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / x86_64-pc-windows-msvc",
+     "to": "native-n1"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / x86_64-pc-windows-msvc",
+     "to": "compiler-profile"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / x86_64-apple-darwin",
+     "to": "release-plan"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / x86_64-apple-darwin",
+     "to": "native-n1"
+    },
+    {
+     "from": "release-cross / Cross-build the release archive on Linux / x86_64-apple-darwin",
+     "to": "compiler-profile"
+    },
+    {
+     "from": "release-cross / Check the archive natively / aarch64-unknown-linux-gnu",
+     "to": "release-cross/cross@release-cross"
+    },
+    {
+     "from": "release-cross / Check the archive natively / x86_64-pc-windows-msvc",
+     "to": "release-cross/cross@release-cross"
+    },
+    {
+     "from": "release-cross / Check the archive natively / aarch64-apple-darwin",
+     "to": "release-cross/cross@release-cross"
+    },
+    {
+     "from": "release-cross / Check the archive natively / x86_64-apple-darwin",
+     "to": "release-cross/cross@release-cross"
+    },
+    {
+     "from": "Focused Linux Silk",
+     "to": "native-n1"
+    },
+    {
+     "from": "Focused Linux Silk",
+     "to": "n1-checks"
+    },
+    {
+     "from": "Focused Linux Silk",
+     "to": "corpus"
+    },
+    {
+     "from": "Focused Linux Silk",
+     "to": "incremental"
+    },
+    {
+     "from": "Focused Linux Silk",
+     "to": "native-cases"
+    },
+    {
+     "from": "Focused Linux Silk",
+     "to": "release-cross"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "Native N1 from pinned seed",
+    "release-cross / Cross-build the release archive on Linux / x86_64-unknown-linux-gnu",
+    "release-cross / Check the archive natively / aarch64-apple-darwin",
+    "Focused Linux Silk"
+   ],
+   "pathMinP50": 67,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"Incremental replay budgets and the playground compiler\" runs 13 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C it applies the principles, without a C-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 52,
+ "read": {
+  "calls": 52,
+  "fromCache": 0
+ }
+}

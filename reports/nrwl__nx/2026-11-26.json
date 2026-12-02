@@ -548,6 +548,8 @@
   "depCache": true,
   "remoteCache": true,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -557,6 +559,7 @@
   "eslint": true,
   "testRunner": "vitest",
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": false,
   "agentsMd": [
    "AGENTS.md",
@@ -571,6 +574,7 @@
    "scheduled": ".github/workflows/banner-monitor.yml",
    "depCache": ".github/workflows/banner-monitor.yml",
    "remoteCache": ".github/workflows/ci.yml",
+   "stableCacheKeys": ".github/workflows/banner-monitor.yml",
    "frozenInstall": ".github/workflows/ci.yml",
    "timeouts": ".github/workflows/ci.yml",
    "fastLint": ".oxlintrc.json",
@@ -19825,23 +19829,33 @@
  "fixes": [
   {
    "text": "\"main-linux\" runs 15 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   },
   {
    "text": "10% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Split @nx/nx-dev-ui-icons#.: it re-exports 143 modules to at least 3 packages, so an edit to any of them reaches all of those packages' checks; give each area its own entry, listed by name, not `export *`",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "@nx/nx-source#e2e's inputs cover 10892 of 10917 files: narrow them to what it reads",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Packages depend on each other in a cycle, @nx/esbuild ↔ @nx/eslint ↔ @nx/eslint-plugin ↔ @nx/jest ↔ @nx/js ↔ @nx/oxlint ↔ @nx/rollup ↔ @nx/vite ↔ @nx/vitest: break it, so an edit to one stops reaching the rest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -19849,5 +19863,6 @@
  "read": {
   "calls": 103,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

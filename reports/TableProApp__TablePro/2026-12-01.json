@@ -1,0 +1,2990 @@
+{
+ "repo": "TableProApp/TablePro",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 1,
+  "stars": 6573,
+  "forks": 454,
+  "languages": [
+   [
+    "Swift",
+    66
+   ],
+   [
+    "Rust",
+    26
+   ],
+   [
+    "C#",
+    5
+   ],
+   [
+    "Shell",
+    2
+   ]
+  ],
+  "linesOfCode": 3646652,
+  "files": 16284,
+  "sourceFiles": 13913,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 3191773,
+   "tests": 399179,
+   "integration": 44301,
+   "support": 11399
+  },
+  "testShare": 0.12473880952858232,
+  "packages": {
+   "npm": 0,
+   "cargo": 34,
+   "go": 1,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 117,
+  "pace": 1.3,
+  "activeAuthors28d": "≥5",
+  "prsOpenedPerWeek": 255.6,
+  "prsMergedPerWeek": 257.4,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 0.1,
+   "p90": 5.9,
+   "n": 100
+  },
+  "prRunsPerDay": 185.3,
+  "runsPerMergedPr": 5
+ },
+ "window": {
+  "days": 5.4,
+  "runs": 1000,
+  "runsInPeriod": 1660,
+  "truncated": true,
+  "mainDays": 7.5
+ },
+ "size": "large",
+ "headsPerWeek": 572,
+ "score": 36,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 0,
+  "reliability": 99,
+  "efficiency": 79
+ },
+ "detail": {
+  "speed": {
+   "wait": 0,
+   "forSize": 0,
+   "tail": 0
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 96
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 100,
+   "setup": 100,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 67,
+   "graphs": 75
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 8878.8,
+  "prBilledMinutesPerDay": 9174.5,
+  "jobMinutesPerMergedPr": 241.4,
+  "prVcpuMinutesPerDay": 35515.2,
+  "vcpuMinutesPerMergedPr": 965.7,
+  "expectedVcpuMinutesPerMergedPr": 2031.5,
+  "sizedShare": 0.51,
+  "usdPerMergedPr": 0.07,
+  "pricedShare": 0.51,
+  "standardRunnersFree": true,
+  "roundingShare": 0.57,
+  "cancelledShare": 0.63,
+  "failedShare": 0.24,
+  "osMatrix": {
+   "minutesShare": 0,
+   "jobs": [
+    "* / *",
+    "core / Core"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "* / * Tests",
+    "step": "Build for testing",
+    "runs": 3,
+    "p50Sec": 2899,
+    "p90Sec": 2941
+   },
+   {
+    "workflow": "CI",
+    "job": "* / * live servers",
+    "step": "Live-server tests",
+    "runs": 1,
+    "p50Sec": 2313,
+    "p90Sec": 2313
+   },
+   {
+    "workflow": "CI",
+    "job": "* / *",
+    "step": "Test the interop library",
+    "runs": 3,
+    "p50Sec": 1892,
+    "p90Sec": 2324
+   },
+   {
+    "workflow": "CI",
+    "job": "* / Flatpak Devel",
+    "step": "Run flatpak/flatpak-github-actions/flatpak-builder@79327416609af08178ad73b352877",
+    "runs": 1,
+    "p50Sec": 1412,
+    "p90Sec": 1412
+   },
+   {
+    "workflow": "CI",
+    "job": "* / *",
+    "step": "UI tests",
+    "runs": 3,
+    "p50Sec": 1380,
+    "p90Sec": 1579
+   },
+   {
+    "workflow": "CI",
+    "job": "* / * Tests",
+    "step": "Run ./.github/actions/prepare-build",
+    "runs": 3,
+    "p50Sec": 1188,
+    "p90Sec": 1712
+   },
+   {
+    "workflow": "CI",
+    "job": "ios / iOS and Package Tests",
+    "step": "Build the shared core",
+    "runs": 2,
+    "p50Sec": 1182,
+    "p90Sec": 1260
+   },
+   {
+    "workflow": "CI",
+    "job": "* / * Tests",
+    "step": "Run the UI test plan",
+    "runs": 3,
+    "p50Sec": 1034,
+    "p90Sec": 1198
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04",
+    "jobs": 38,
+    "minutesShare": 0.51,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3921,
+    "queueP90Sec": 14854,
+    "setupMinPerJob": 0.96
+   },
+   {
+    "name": "xcode-27",
+    "label": "xcode-27",
+    "jobs": 5,
+    "minutesShare": 0.49,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 17925,
+    "queueP90Sec": 19616,
+    "setupMinPerJob": 2.77
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 507.9,
+  "expectedWait": 26.7,
+  "workflowsOnPrs": 2
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 441,
+  "ranHeads": 441,
+  "timed": 71,
+  "p50": 438.1,
+  "p75": 745.3833333333333,
+  "p90": 1235.75,
+  "redRate": 0.14965986394557823,
+  "rerunRate": 0.018140589569160998,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.8208616780045351,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 1,
+  "bots": [
+   [
+    "dependabot[bot]",
+    1
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CI",
+    71
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "CI",
+    66
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 438.1
+ },
+ "main": {
+  "heads": 257,
+  "p50": 185.6,
+  "p90": 631.7333333333333,
+  "redRate": 0.0622568093385214,
+  "redBy": [
+   [
+    "CI",
+    16
+   ]
+  ]
+ },
+ "botRunShare": 0.001589825119236884,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 4,
+  "spanMin": 27.75,
+  "jobMinutes": 2.8666666666666663,
+  "billedMinutes": 6,
+  "subMinuteJobs": 2,
+  "queueP50Sec": 819,
+  "queueP90Sec": 6563,
+  "setupShare": 0.3484848484848485,
+  "setupMinPerJob": 0.325,
+  "critical": {
+   "name": "CI",
+   "minutes": 0.05,
+   "shareOfSpan": 0.000985545335085414
+  },
+  "longest": {
+   "name": "lint / Lint",
+   "minutes": 1.8666666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    27
+   ],
+   [
+    "xcode-27",
+    3
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 30,
+  "edges": 67,
+  "matrixJobs": 10,
+  "reusableCalls": 7,
+  "gateEnd": [
+   {
+    "name": "CI",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "Plan",
+    "minutes": 9.9,
+    "share": 0.36,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 9.4,
+    "workMin": 0.4,
+    "setupMin": 0.3
+   },
+   {
+    "name": "lint / Lint",
+    "minutes": 15.5,
+    "share": 0.56,
+    "blockedMin": 9.9,
+    "hiddenMin": 0,
+    "queueMin": 13.7,
+    "workMin": 2,
+    "setupMin": 0.6
+   },
+   {
+    "name": "CI",
+    "minutes": 2.4,
+    "share": 0.06,
+    "blockedMin": 25.4,
+    "hiddenMin": 0,
+    "queueMin": 2.3,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 3,
+  "pathJobsP50": 3,
+  "pathMinP50": 27.8,
+  "blockedMinP50": 26,
+  "queueMinP50": 25.9,
+  "hiddenMinP50": 0,
+  "workMinP50": 2.5,
+  "setupInPathMinP50": 0.6,
+  "topBlockers": [
+   {
+    "name": "Plan",
+    "runs": 5,
+    "heldJobs": 3,
+    "jobs": 4,
+    "tookMin": 9.9,
+    "heldJobMin": 22.7
+   },
+   {
+    "name": "macos / macOS Tests",
+    "runs": 1,
+    "heldJobs": 1,
+    "jobs": 5,
+    "tookMin": 153.8,
+    "heldJobMin": 122.9
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 26,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46458399621,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 50.7,
+    "path": [
+     "Plan",
+     "lint / Lint",
+     "CI"
+    ],
+    "topBlocker": "Plan",
+    "jobs": [
+     {
+      "name": "Plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9.4,
+      "endMin": 9.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9.4,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "lint / Lint",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 9.9,
+      "createdMin": 9.9,
+      "startMin": 45.5,
+      "endMin": 47.5,
+      "blockedMin": 9.9,
+      "hiddenMin": 0,
+      "queueMin": 35.6,
+      "workMin": 2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "lint / SwiftLint",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 9.9,
+      "createdMin": 9.9,
+      "startMin": 37.2,
+      "endMin": 38.2,
+      "blockedMin": 9.9,
+      "hiddenMin": 0,
+      "queueMin": 27.3,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI",
+      "needs": [
+       "plan",
+       "lint",
+       "macos",
+       "ios",
+       "linux",
+       "packages",
+       "core",
+       "windows"
+      ],
+      "readyMin": 47.5,
+      "createdMin": 47.5,
+      "startMin": 50.7,
+      "endMin": 50.7,
+      "blockedMin": 47.5,
+      "hiddenMin": 0,
+      "queueMin": 3.2,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46449111588,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 4.1,
+    "path": [
+     "Plan",
+     "lint / Lint",
+     "CI"
+    ],
+    "topBlocker": "Plan",
+    "jobs": [
+     {
+      "name": "Plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "lint / Lint",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 4,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "linux / Documentation links",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 2.2,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "CI",
+      "needs": [
+       "plan",
+       "lint",
+       "macos",
+       "ios",
+       "linux",
+       "packages",
+       "core",
+       "windows"
+      ],
+      "readyMin": 4,
+      "createdMin": 4,
+      "startMin": 4.1,
+      "endMin": 4.1,
+      "blockedMin": 4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46400613860,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 26.6,
+    "path": [
+     "Plan",
+     "linux / Documentation links",
+     "CI"
+    ],
+    "topBlocker": "Plan",
+    "jobs": [
+     {
+      "name": "Plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 10.2,
+      "endMin": 10.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 10.2,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "linux / Documentation links",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 10.6,
+      "createdMin": 10.6,
+      "startMin": 25.7,
+      "endMin": 26,
+      "blockedMin": 10.6,
+      "hiddenMin": 0,
+      "queueMin": 15.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "lint / Lint",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 10.6,
+      "createdMin": 10.6,
+      "startMin": 22.6,
+      "endMin": 24.5,
+      "blockedMin": 10.6,
+      "hiddenMin": 0,
+      "queueMin": 12,
+      "workMin": 1.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "CI",
+      "needs": [
+       "plan",
+       "lint",
+       "macos",
+       "ios",
+       "linux",
+       "packages",
+       "core",
+       "windows"
+      ],
+      "readyMin": 26,
+      "createdMin": 26,
+      "startMin": 26.5,
+      "endMin": 26.6,
+      "blockedMin": 26,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46395993144,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 27.8,
+    "path": [
+     "Plan",
+     "lint / Lint",
+     "CI"
+    ],
+    "topBlocker": "Plan",
+    "jobs": [
+     {
+      "name": "Plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9.5,
+      "endMin": 9.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9.5,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "lint / Lint",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 9.9,
+      "createdMin": 9.9,
+      "startMin": 23.6,
+      "endMin": 25.4,
+      "blockedMin": 9.9,
+      "hiddenMin": 0,
+      "queueMin": 13.7,
+      "workMin": 1.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "CI",
+      "needs": [
+       "plan",
+       "lint",
+       "macos",
+       "ios",
+       "linux",
+       "packages",
+       "core",
+       "windows"
+      ],
+      "readyMin": 25.4,
+      "createdMin": 25.4,
+      "startMin": 27.7,
+      "endMin": 27.8,
+      "blockedMin": 25.4,
+      "hiddenMin": 0,
+      "queueMin": 2.3,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46386747672,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 194.4,
+    "path": [
+     "Plan",
+     "macos / macOS Tests",
+     "CI"
+    ],
+    "topBlocker": "macos / macOS Tests",
+    "jobs": [
+     {
+      "name": "Plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9,
+      "endMin": 9.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / macOS Tests",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 9.4,
+      "createdMin": 9.4,
+      "startMin": 25.6,
+      "endMin": 163.2,
+      "blockedMin": 9.4,
+      "hiddenMin": 0,
+      "queueMin": 16.2,
+      "workMin": 137.6,
+      "setupMin": 0.9,
+      "runner": "xcode-27",
+      "vcpus": null
+     },
+     {
+      "name": "lint / Lint",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 9.4,
+      "createdMin": 9.4,
+      "startMin": 38,
+      "endMin": 40.3,
+      "blockedMin": 9.4,
+      "hiddenMin": 0,
+      "queueMin": 28.6,
+      "workMin": 2.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "lint / SwiftLint",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 9.4,
+      "createdMin": 9.4,
+      "startMin": 18,
+      "endMin": 19.2,
+      "blockedMin": 9.4,
+      "hiddenMin": 0,
+      "queueMin": 8.6,
+      "workMin": 1.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI",
+      "needs": [
+       "plan",
+       "lint",
+       "macos",
+       "ios",
+       "linux",
+       "packages",
+       "core",
+       "windows"
+      ],
+      "readyMin": 163.2,
+      "createdMin": 163.2,
+      "startMin": 194.4,
+      "endMin": 194.4,
+      "blockedMin": 163.2,
+      "hiddenMin": 0,
+      "queueMin": 31.2,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46364138113,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 701.1,
+    "path": [
+     "Plan",
+     "core / Core (macOS)",
+     "CI"
+    ],
+    "topBlocker": "Plan",
+    "jobs": [
+     {
+      "name": "Plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 75.5,
+      "endMin": 75.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 75.5,
+      "workMin": 0.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "core / SQL Server integrated login (Windows x64)",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 75.8,
+      "createdMin": 75.8,
+      "startMin": 182.8,
+      "endMin": 191.9,
+      "blockedMin": 75.8,
+      "hiddenMin": 0,
+      "queueMin": 107,
+      "workMin": 9.1,
+      "setupMin": 5.7,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / macOS Tests",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 75.8,
+      "createdMin": 75.8,
+      "startMin": 405.3,
+      "endMin": 539.4,
+      "blockedMin": 75.8,
+      "hiddenMin": 0,
+      "queueMin": 329.5,
+      "workMin": 134,
+      "setupMin": 0.7,
+      "runner": "xcode-27",
+      "vcpus": null
+     },
+     {
+      "name": "ios / iOS and Package Tests",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 75.8,
+      "createdMin": 75.8,
+      "startMin": 313.7,
+      "endMin": 381,
+      "blockedMin": 75.8,
+      "hiddenMin": 0,
+      "queueMin": 237.9,
+      "workMin": 67.3,
+      "setupMin": 5.6,
+      "runner": "xcode-27",
+      "vcpus": null
+     },
+     {
+      "name": "core / Core (Windows Arm64)",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 75.8,
+      "createdMin": 75.8,
+      "startMin": 98.2,
+      "endMin": 112.1,
+      "blockedMin": 75.8,
+      "hiddenMin": 0,
+      "queueMin": 22.4,
+      "workMin": 13.9,
+      "setupMin": 4,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "lint / SwiftLint",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 75.8,
+      "createdMin": 75.8,
+      "startMin": 132.8,
+      "endMin": 134.3,
+      "blockedMin": 75.8,
+      "hiddenMin": 0,
+      "queueMin": 57,
+      "workMin": 1.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "core / Core (macOS)",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 75.8,
+      "createdMin": 75.8,
+      "startMin": 618.6,
+      "endMin": 697.6,
+      "blockedMin": 75.8,
+      "hiddenMin": 0,
+      "queueMin": 542.8,
+      "workMin": 79,
+      "setupMin": 0.5,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "lint / Lint",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 75.8,
+      "createdMin": 75.8,
+      "startMin": 93.4,
+      "endMin": 95.7,
+      "blockedMin": 75.8,
+      "hiddenMin": 0,
+      "queueMin": 17.6,
+      "workMin": 2.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "core / Core (Windows x64)",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 75.8,
+      "createdMin": 75.8,
+      "startMin": 185.2,
+      "endMin": 241.9,
+      "blockedMin": 75.8,
+      "hiddenMin": 0,
+      "queueMin": 109.4,
+      "workMin": 56.7,
+      "setupMin": 0.8,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "CI",
+      "needs": [
+       "plan",
+       "lint",
+       "macos",
+       "ios",
+       "linux",
+       "packages",
+       "core",
+       "windows"
+      ],
+      "readyMin": 697.6,
+      "createdMin": 697.6,
+      "startMin": 701,
+      "endMin": 701.1,
+      "blockedMin": 697.6,
+      "hiddenMin": 0,
+      "queueMin": 3.4,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 17,
+  "cancelInProgress": true,
+  "pathFilters": false,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": "nextest",
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/actions/apple-signing/action.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/ci.yml",
+   "affected": ".github/workflows/ci.yml",
+   "scheduled": ".github/workflows/nightly.yml",
+   "depCache": ".github/workflows/build-linux.yml",
+   "compilerCache": ".github/workflows/build-linux.yml",
+   "stableCacheKeys": ".github/workflows/ios-tests.yml",
+   "frozenInstall": ".github/workflows/build-linux.yml",
+   "timeouts": ".github/workflows/ai-models.yml",
+   "testResults": ".github/workflows/build-linux.yml",
+   "depBotsBatched": ".github/dependabot.yml",
+   "agentRules": ".agents/skills/fix-issue"
+  },
+  "unknown": [
+   "shardsConfigured: .github/actions/apple-signing/action.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Swift",
+    66
+   ],
+   [
+    "Rust",
+    26
+   ],
+   [
+    "C#",
+    5
+   ],
+   [
+    "Shell",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pip",
+    "Cargo",
+    "Go modules"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 34,
+   "go": 1,
+   "python": 0
+  },
+  "testRunners": [
+   "cargo nextest",
+   "cargo test",
+   "go test"
+  ],
+  "lintFormat": [
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "tokio",
+    "ecosystem": "cargo",
+    "packages": 28
+   },
+   {
+    "name": "async-trait",
+    "ecosystem": "cargo",
+    "packages": 25
+   },
+   {
+    "name": "secrecy",
+    "ecosystem": "cargo",
+    "packages": 25
+   },
+   {
+    "name": "uuid",
+    "ecosystem": "cargo",
+    "packages": 25
+   },
+   {
+    "name": "tempfile",
+    "ecosystem": "cargo",
+    "packages": 22
+   },
+   {
+    "name": "tracing",
+    "ecosystem": "cargo",
+    "packages": 22
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 21
+   },
+   {
+    "name": "tokio-util",
+    "ecosystem": "cargo",
+    "packages": 21
+   },
+   {
+    "name": "thiserror",
+    "ecosystem": "cargo",
+    "packages": 20
+   },
+   {
+    "name": "chrono",
+    "ecosystem": "cargo",
+    "packages": 16
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 15
+   },
+   {
+    "name": "futures",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "http",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "rustix",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "rustls",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "sha2",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "hex",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "hyper-util",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "rustls-pki-types",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "zeroize",
+    "ecosystem": "cargo",
+    "packages": 6
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    27
+   ],
+   [
+    "xcode-27",
+    3
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".claude/skills",
+   ".agents/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "tablepro-dameng-bridge",
+     "path": "apple/Native/DamengBridge/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "github.com/TableProApp/TablePro/Native/HanaBridge",
+     "path": "apple/Native/HanaBridge/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "tablepro-account",
+     "path": "core/crates/account/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-cloud-api",
+      "tablepro-core",
+      "tablepro-storage"
+     ]
+    },
+    {
+     "name": "tablepro-ai",
+     "path": "core/crates/ai/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-net"
+     ]
+    },
+    {
+     "name": "tablepro-bindgen",
+     "path": "core/crates/bindgen/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "tablepro-cli",
+     "path": "core/crates/cli/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-driver-sqlite",
+      "tablepro-mcp",
+      "tablepro-session",
+      "tablepro-ssh",
+      "tablepro-storage"
+     ]
+    },
+    {
+     "name": "tablepro-cloud-api",
+     "path": "core/crates/cloud-api/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "tablepro-core",
+     "path": "core/crates/core/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-driver-cassandra",
+     "path": "core/crates/drivers/cassandra/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-net",
+      "tablepro-test-fixtures",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-driver-clickhouse",
+     "path": "core/crates/drivers/clickhouse/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-net",
+      "tablepro-test-fixtures",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-driver-duckdb",
+     "path": "core/crates/drivers/duckdb/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-driver-mongodb",
+     "path": "core/crates/drivers/mongodb/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-net",
+      "tablepro-test-fixtures",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-driver-mssql",
+     "path": "core/crates/drivers/mssql/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-net",
+      "tablepro-test-fixtures",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-driver-mysql",
+     "path": "core/crates/drivers/mysql/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-net",
+      "tablepro-test-fixtures",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-driver-postgres",
+     "path": "core/crates/drivers/postgres/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-net",
+      "tablepro-test-fixtures",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-driver-redis",
+     "path": "core/crates/drivers/redis/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-net",
+      "tablepro-test-fixtures",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-driver-sqlite",
+     "path": "core/crates/drivers/sqlite/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-ffi",
+     "path": "core/crates/ffi/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-account",
+      "tablepro-ai",
+      "tablepro-cli",
+      "tablepro-core",
+      "tablepro-driver-cassandra",
+      "tablepro-driver-clickhouse",
+      "tablepro-driver-duckdb",
+      "tablepro-driver-mongodb",
+      "tablepro-driver-mssql",
+      "tablepro-driver-mysql",
+      "tablepro-driver-postgres",
+      "tablepro-driver-redis",
+      "tablepro-driver-sqlite",
+      "tablepro-foreign-import",
+      "tablepro-keys",
+      "tablepro-mcp",
+      "tablepro-net",
+      "tablepro-records",
+      "tablepro-session",
+      "tablepro-ssh",
+      "tablepro-storage",
+      "tablepro-sync",
+      "tablepro-sync-host",
+      "tablepro-sync-testing",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-foreign-import",
+     "path": "core/crates/foreign-import/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-storage"
+     ]
+    },
+    {
+     "name": "tablepro-keys",
+     "path": "core/crates/keys/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "tablepro-keys-fuzz",
+     "path": "core/crates/keys/fuzz/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-keys"
+     ]
+    },
+    {
+     "name": "tablepro-mcp",
+     "path": "core/crates/mcp/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-driver-sqlite",
+      "tablepro-net",
+      "tablepro-session",
+      "tablepro-ssh",
+      "tablepro-storage"
+     ]
+    },
+    {
+     "name": "tablepro-net",
+     "path": "core/crates/net/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core"
+     ]
+    },
+    {
+     "name": "tablepro-records",
+     "path": "core/crates/records/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-storage"
+     ]
+    },
+    {
+     "name": "tablepro-session",
+     "path": "core/crates/session/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-driver-mongodb",
+      "tablepro-driver-postgres",
+      "tablepro-driver-redis",
+      "tablepro-net",
+      "tablepro-ssh",
+      "tablepro-storage",
+      "tablepro-test-fixtures",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-ssh",
+     "path": "core/crates/ssh/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-net",
+      "tablepro-test-fixtures",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-storage",
+     "path": "core/crates/storage/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core"
+     ]
+    },
+    {
+     "name": "tablepro-sync-host",
+     "path": "core/crates/sync-host/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-account",
+      "tablepro-core",
+      "tablepro-keys",
+      "tablepro-records",
+      "tablepro-session",
+      "tablepro-ssh",
+      "tablepro-storage",
+      "tablepro-sync",
+      "tablepro-sync-testing"
+     ]
+    },
+    {
+     "name": "tablepro-sync",
+     "path": "core/crates/sync/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-account",
+      "tablepro-cloud-api",
+      "tablepro-core",
+      "tablepro-keys",
+      "tablepro-records",
+      "tablepro-storage",
+      "tablepro-sync-testing"
+     ]
+    },
+    {
+     "name": "tablepro-sync-testing",
+     "path": "core/crates/sync/testing/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-keys",
+      "tablepro-records",
+      "tablepro-storage",
+      "tablepro-sync"
+     ]
+    },
+    {
+     "name": "tablepro-test-fixtures",
+     "path": "core/crates/test-fixtures/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-test-support",
+     "path": "core/crates/test-support/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-core",
+      "tablepro-net"
+     ]
+    },
+    {
+     "name": "tablepro",
+     "path": "linux/crates/app/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-account",
+      "tablepro-ai",
+      "tablepro-cli",
+      "tablepro-core",
+      "tablepro-driver-cassandra",
+      "tablepro-driver-clickhouse",
+      "tablepro-driver-duckdb",
+      "tablepro-driver-mongodb",
+      "tablepro-driver-mssql",
+      "tablepro-driver-mysql",
+      "tablepro-driver-postgres",
+      "tablepro-driver-redis",
+      "tablepro-driver-sqlite",
+      "tablepro-foreign-import",
+      "tablepro-linux-platform",
+      "tablepro-mcp",
+      "tablepro-net",
+      "tablepro-session",
+      "tablepro-ssh",
+      "tablepro-storage",
+      "tablepro-test-fixtures",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "name": "tablepro-linux-platform",
+     "path": "linux/crates/platform/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "tablepro-account",
+      "tablepro-core",
+      "tablepro-foreign-import",
+      "tablepro-storage"
+     ]
+    }
+   ],
+   "count": 35,
+   "edges": 144,
+   "cycles": [
+    {
+     "ecosystem": "cargo",
+     "packages": [
+      "tablepro-core",
+      "tablepro-net",
+      "tablepro-test-support"
+     ]
+    },
+    {
+     "ecosystem": "cargo",
+     "packages": [
+      "tablepro-sync",
+      "tablepro-sync-testing"
+     ]
+    }
+   ],
+   "maxDepth": 6,
+   "topFanIn": [
+    {
+     "name": "tablepro-core",
+     "ecosystem": "cargo",
+     "dependents": 25
+    },
+    {
+     "name": "tablepro-test-support",
+     "ecosystem": "cargo",
+     "dependents": 15
+    },
+    {
+     "name": "tablepro-net",
+     "ecosystem": "cargo",
+     "dependents": 14
+    },
+    {
+     "name": "tablepro-storage",
+     "ecosystem": "cargo",
+     "dependents": 12
+    },
+    {
+     "name": "tablepro-test-fixtures",
+     "ecosystem": "cargo",
+     "dependents": 10
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 35,
+    "edges": 144
+   },
+   "nodes": [
+    {
+     "id": "tablepro-core",
+     "dir": "core/crates/core",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 25,
+     "depth": 0
+    },
+    {
+     "id": "tablepro-test-support",
+     "dir": "core/crates/test-support",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 15,
+     "depth": 0
+    },
+    {
+     "id": "tablepro-net",
+     "dir": "core/crates/net",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 14,
+     "depth": 0
+    },
+    {
+     "id": "tablepro-storage",
+     "dir": "core/crates/storage",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 12,
+     "depth": 1
+    },
+    {
+     "id": "tablepro-test-fixtures",
+     "dir": "core/crates/test-fixtures",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 10,
+     "depth": 1
+    },
+    {
+     "id": "tablepro-ssh",
+     "dir": "core/crates/ssh",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 6,
+     "depth": 2
+    },
+    {
+     "id": "tablepro-account",
+     "dir": "core/crates/account",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 5,
+     "depth": 2
+    },
+    {
+     "id": "tablepro-keys",
+     "dir": "core/crates/keys",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 5,
+     "depth": 0
+    },
+    {
+     "id": "tablepro-session",
+     "dir": "core/crates/session",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 5,
+     "depth": 3
+    },
+    {
+     "id": "tablepro-driver-sqlite",
+     "dir": "core/crates/drivers/sqlite",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 4,
+     "depth": 1
+    },
+    {
+     "id": "tablepro-records",
+     "dir": "core/crates/records",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 4,
+     "depth": 2
+    },
+    {
+     "id": "tablepro-driver-mongodb",
+     "dir": "core/crates/drivers/mongodb",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 3,
+     "depth": 2
+    },
+    {
+     "id": "tablepro-driver-postgres",
+     "dir": "core/crates/drivers/postgres",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 3,
+     "depth": 2
+    },
+    {
+     "id": "tablepro-driver-redis",
+     "dir": "core/crates/drivers/redis",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 3,
+     "depth": 2
+    },
+    {
+     "id": "tablepro-foreign-import",
+     "dir": "core/crates/foreign-import",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 3,
+     "depth": 2
+    },
+    {
+     "id": "tablepro-mcp",
+     "dir": "core/crates/mcp",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 3,
+     "depth": 4
+    },
+    {
+     "id": "tablepro-sync",
+     "dir": "core/crates/sync",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 3,
+     "depth": 3
+    },
+    {
+     "id": "tablepro-sync-testing",
+     "dir": "core/crates/sync/testing",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 3,
+     "depth": 3
+    },
+    {
+     "id": "tablepro-ai",
+     "dir": "core/crates/ai",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "tablepro-cli",
+     "dir": "core/crates/cli",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 2,
+     "depth": 5
+    },
+    {
+     "id": "tablepro-cloud-api",
+     "dir": "core/crates/cloud-api",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "tablepro-driver-cassandra",
+     "dir": "core/crates/drivers/cassandra",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "tablepro-driver-clickhouse",
+     "dir": "core/crates/drivers/clickhouse",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "tablepro-driver-duckdb",
+     "dir": "core/crates/drivers/duckdb",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "tablepro-driver-mssql",
+     "dir": "core/crates/drivers/mssql",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "tablepro-driver-mysql",
+     "dir": "core/crates/drivers/mysql",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "tablepro-linux-platform",
+     "dir": "linux/crates/platform",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 1,
+     "depth": 3
+    },
+    {
+     "id": "tablepro-sync-host",
+     "dir": "core/crates/sync-host",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 1,
+     "depth": 4
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/TableProApp/TablePro/Native/HanaBridge",
+     "dir": "apple/Native/HanaBridge",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "tablepro",
+     "dir": "linux/crates/app",
+     "ecosystem": "cargo",
+     "dependencies": 22,
+     "dependents": 0,
+     "depth": 6
+    },
+    {
+     "id": "tablepro-bindgen",
+     "dir": "core/crates/bindgen",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "tablepro-dameng-bridge",
+     "dir": "apple/Native/DamengBridge",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "tablepro-ffi",
+     "dir": "core/crates/ffi",
+     "ecosystem": "cargo",
+     "dependencies": 25,
+     "dependents": 0,
+     "depth": 6
+    },
+    {
+     "id": "tablepro-keys-fuzz",
+     "dir": "core/crates/keys/fuzz",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "tablepro-account",
+     "to": "tablepro-cloud-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-account",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-account",
+     "to": "tablepro-storage",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ai",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ai",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-cli",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-cli",
+     "to": "tablepro-driver-sqlite",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-cli",
+     "to": "tablepro-mcp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-cli",
+     "to": "tablepro-session",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-cli",
+     "to": "tablepro-ssh",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-cli",
+     "to": "tablepro-storage",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-core",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-cassandra",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-cassandra",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-cassandra",
+     "to": "tablepro-test-fixtures",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-cassandra",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-clickhouse",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-clickhouse",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-clickhouse",
+     "to": "tablepro-test-fixtures",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-clickhouse",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-duckdb",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-duckdb",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-mongodb",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-mongodb",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-mongodb",
+     "to": "tablepro-test-fixtures",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-mongodb",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-mssql",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-mssql",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-mssql",
+     "to": "tablepro-test-fixtures",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-mssql",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-mysql",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-mysql",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-mysql",
+     "to": "tablepro-test-fixtures",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-mysql",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-postgres",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-postgres",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-postgres",
+     "to": "tablepro-test-fixtures",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-postgres",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-redis",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-redis",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-redis",
+     "to": "tablepro-test-fixtures",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-redis",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-sqlite",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-driver-sqlite",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-account",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-ai",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-cli",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-driver-cassandra",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-driver-clickhouse",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-driver-duckdb",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-driver-mongodb",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-driver-mssql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-driver-mysql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-driver-postgres",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-driver-redis",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-driver-sqlite",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-foreign-import",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-keys",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-mcp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-records",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-session",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-ssh",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-storage",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-sync-host",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-sync-testing",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ffi",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-foreign-import",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-foreign-import",
+     "to": "tablepro-storage",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-keys-fuzz",
+     "to": "tablepro-keys",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-mcp",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-mcp",
+     "to": "tablepro-driver-sqlite",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-mcp",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-mcp",
+     "to": "tablepro-session",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-mcp",
+     "to": "tablepro-ssh",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-mcp",
+     "to": "tablepro-storage",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-net",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-records",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-records",
+     "to": "tablepro-storage",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-session",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-session",
+     "to": "tablepro-driver-mongodb",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-session",
+     "to": "tablepro-driver-postgres",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-session",
+     "to": "tablepro-driver-redis",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-session",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-session",
+     "to": "tablepro-ssh",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-session",
+     "to": "tablepro-storage",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-session",
+     "to": "tablepro-test-fixtures",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-session",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ssh",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ssh",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ssh",
+     "to": "tablepro-test-fixtures",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-ssh",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-storage",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-host",
+     "to": "tablepro-account",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-host",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-host",
+     "to": "tablepro-keys",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-host",
+     "to": "tablepro-records",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-host",
+     "to": "tablepro-session",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-host",
+     "to": "tablepro-ssh",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-host",
+     "to": "tablepro-storage",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-host",
+     "to": "tablepro-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-host",
+     "to": "tablepro-sync-testing",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync",
+     "to": "tablepro-account",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync",
+     "to": "tablepro-cloud-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync",
+     "to": "tablepro-keys",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync",
+     "to": "tablepro-records",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync",
+     "to": "tablepro-storage",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync",
+     "to": "tablepro-sync-testing",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-testing",
+     "to": "tablepro-keys",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-testing",
+     "to": "tablepro-records",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-testing",
+     "to": "tablepro-storage",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-sync-testing",
+     "to": "tablepro-sync",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-test-fixtures",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-test-support",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-test-support",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-account",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-ai",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-cli",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-driver-cassandra",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-driver-clickhouse",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-driver-duckdb",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-driver-mongodb",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-driver-mssql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-driver-mysql",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-driver-postgres",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-driver-redis",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-driver-sqlite",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-foreign-import",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-linux-platform",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-mcp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-net",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-session",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-ssh",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-storage",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-test-fixtures",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro",
+     "to": "tablepro-test-support",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-linux-platform",
+     "to": "tablepro-account",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-linux-platform",
+     "to": "tablepro-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-linux-platform",
+     "to": "tablepro-foreign-import",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tablepro-linux-platform",
+     "to": "tablepro-storage",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "package-cycle",
+     "subject": "tablepro-core ↔ tablepro-net ↔ tablepro-test-support",
+     "numbers": {
+      "packages": 3,
+      "packagesOf": 35
+     },
+     "threshold": null,
+     "detail": "cargo manifest dependencies"
+    },
+    {
+     "kind": "package-cycle",
+     "subject": "tablepro-sync ↔ tablepro-sync-testing",
+     "numbers": {
+      "packages": 2,
+      "packagesOf": 35
+     },
+     "threshold": null,
+     "detail": "cargo manifest dependencies"
+    }
+   ],
+   "flagCounts": {
+    "package-cycle": 2
+   },
+   "depth": 6,
+   "chain": [
+    "tablepro-ffi",
+    "tablepro-cli",
+    "tablepro-mcp",
+    "tablepro-session",
+    "tablepro-driver-mongodb",
+    "tablepro-test-fixtures",
+    "tablepro-core + tablepro-net + tablepro-test-support"
+   ],
+   "topFanIn": [
+    {
+     "name": "tablepro-core",
+     "ecosystem": "cargo",
+     "dependents": 25
+    },
+    {
+     "name": "tablepro-test-support",
+     "ecosystem": "cargo",
+     "dependents": 15
+    },
+    {
+     "name": "tablepro-net",
+     "ecosystem": "cargo",
+     "dependents": 14
+    },
+    {
+     "name": "tablepro-storage",
+     "ecosystem": "cargo",
+     "dependents": 12
+    },
+    {
+     "name": "tablepro-test-fixtures",
+     "ecosystem": "cargo",
+     "dependents": 10
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 16284
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 30,
+    "edges": 67,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Plan",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 9.4,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "lint / Lint",
+     "needs": [
+      "plan"
+     ],
+     "onPath": true,
+     "blockedMin": 9.9,
+     "queueMin": 35.6,
+     "workMin": 2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "lint / SwiftLint",
+     "needs": [
+      "plan"
+     ],
+     "onPath": false,
+     "blockedMin": 9.9,
+     "queueMin": 27.3,
+     "workMin": 1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "CI",
+     "needs": [
+      "plan",
+      "lint",
+      "macos",
+      "ios",
+      "linux",
+      "packages",
+      "core",
+      "windows"
+     ],
+     "onPath": true,
+     "blockedMin": 47.5,
+     "queueMin": 3.2,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "lint / Lint",
+     "to": "plan"
+    },
+    {
+     "from": "lint / SwiftLint",
+     "to": "plan"
+    },
+    {
+     "from": "CI",
+     "to": "plan"
+    },
+    {
+     "from": "CI",
+     "to": "lint"
+    },
+    {
+     "from": "CI",
+     "to": "macos"
+    },
+    {
+     "from": "CI",
+     "to": "ios"
+    },
+    {
+     "from": "CI",
+     "to": "linux"
+    },
+    {
+     "from": "CI",
+     "to": "packages"
+    },
+    {
+     "from": "CI",
+     "to": "core"
+    },
+    {
+     "from": "CI",
+     "to": "windows"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "top-blocker",
+     "subject": "Plan",
+     "numbers": {
+      "heldJobs": 3,
+      "jobs": 4,
+      "heldJobMin": 22.7,
+      "runs": 5,
+      "runsOf": 6
+     },
+     "threshold": null
+    }
+   ],
+   "chain": [
+    "Plan",
+    "lint / Lint",
+    "CI"
+   ],
+   "pathMinP50": 27.8,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "A blocker most jobs wait on: \"Plan\" holds up 3 of 4 jobs, 22.7 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "p90 is 2.8× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 6563 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Packages depend on each other in a cycle, tablepro-core ↔ tablepro-net ↔ tablepro-test-support: break it, so an edit to one stops reaching the rest",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Swift it applies the principles, without a Swift-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 108,
+ "read": {
+  "calls": 108,
+  "fromCache": 0
+ }
+}

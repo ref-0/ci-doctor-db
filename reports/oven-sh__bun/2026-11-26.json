@@ -742,6 +742,8 @@
   "depCache": true,
   "remoteCache": null,
   "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": null,
   "timeouts": true,
@@ -751,6 +753,7 @@
   "eslint": null,
   "testRunner": null,
   "testResults": null,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -771,6 +774,7 @@
    "mergeQueue": ".github/workflows/format.yml",
    "scheduled": ".github/workflows/close-stale-robobun-prs.yml",
    "depCache": ".github/workflows/rust-lints.yml",
+   "stableCacheKeys": ".github/workflows/rust-lints.yml",
    "frozenInstall": ".github/workflows/lint.yml",
    "timeouts": ".github/workflows/bun-types.yml",
    "depBotsBatched": ".github/dependabot.yml",
@@ -6848,7 +6852,9 @@
  "fixes": [
   {
    "text": "Each job spends 1.1 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -6856,5 +6862,6 @@
  "read": {
   "calls": 97,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

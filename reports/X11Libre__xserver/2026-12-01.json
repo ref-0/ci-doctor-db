@@ -1,0 +1,4186 @@
+{
+ "repo": "X11Libre/xserver",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 1.8,
+  "stars": 4833,
+  "forks": 253,
+  "languages": [
+   [
+    "C",
+    94
+   ],
+   [
+    "Python",
+    2
+   ],
+   [
+    "Roff",
+    1
+   ],
+   [
+    "Objective-C",
+    1
+   ]
+  ],
+  "linesOfCode": 529942,
+  "files": 1797,
+  "sourceFiles": 1321,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 507128,
+   "tests": 22814,
+   "integration": 0,
+   "support": 0
+  },
+  "testShare": 0.043049247474109896,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 21.8,
+  "commitsPerWeekYear": 36.9,
+  "pace": 0.5,
+  "activeAuthors28d": 7,
+  "prsOpenedPerWeek": 40,
+  "prsMergedPerWeek": 19.6,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 26.4,
+   "p90": 59,
+   "n": 21
+  },
+  "prRunsPerDay": 21.2,
+  "runsPerMergedPr": 7.6
+ },
+ "window": {
+  "days": 7.5,
+  "runs": 159,
+  "runsInPeriod": 159,
+  "truncated": false,
+  "mainDays": 7.5
+ },
+ "size": "medium",
+ "headsPerWeek": 137,
+ "score": 62,
+ "grade": "C",
+ "band": "ok",
+ "parts": {
+  "speed": 50,
+  "reliability": 98,
+  "efficiency": 63
+ },
+ "detail": {
+  "speed": {
+   "wait": 41,
+   "forSize": 67,
+   "tail": 32
+  },
+  "reliability": {
+   "flakes": 96,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 36,
+   "runsPerPr": 83,
+   "setup": 100,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 1422.6,
+  "prBilledMinutesPerDay": 1558.6,
+  "jobMinutesPerMergedPr": 509.3,
+  "prVcpuMinutesPerDay": 5650.1,
+  "vcpuMinutesPerMergedPr": 2022.7,
+  "expectedVcpuMinutesPerMergedPr": 1074.9,
+  "sizedShare": 1,
+  "usdPerMergedPr": 4.62,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.12,
+  "cancelledShare": 0.44,
+  "failedShare": 0.07,
+  "osMatrix": {
+   "minutesShare": 0.03,
+   "jobs": [
+    "xserver-build-*"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Build X servers",
+    "job": "xserver-build-hurd",
+    "step": "Boot GNU/Hurd VM and build (Xvfb + Xnest)",
+    "runs": 3,
+    "p50Sec": 806,
+    "p90Sec": 933
+   },
+   {
+    "workflow": "Build X servers",
+    "job": "xserver-build-netbsd",
+    "step": "run in netbsd VM (attempt 1)",
+    "runs": 3,
+    "p50Sec": 532,
+    "p90Sec": 686
+   },
+   {
+    "workflow": "Build X servers",
+    "job": "xserver-build-cygwin",
+    "step": "build",
+    "runs": 2,
+    "p50Sec": 511,
+    "p90Sec": 518
+   },
+   {
+    "workflow": "Build X servers",
+    "job": "xserver-build-solaris",
+    "step": "run in OpenIndiana (illumos) VM",
+    "runs": 3,
+    "p50Sec": 497,
+    "p90Sec": 531
+   },
+   {
+    "workflow": "Build X servers",
+    "job": "xserver-build-*-gbm",
+    "step": "build and test",
+    "runs": 3,
+    "p50Sec": 475,
+    "p90Sec": 497
+   },
+   {
+    "workflow": "Build X servers",
+    "job": "xserver-build-*",
+    "step": "build and test",
+    "runs": 6,
+    "p50Sec": 362,
+    "p90Sec": 618
+   },
+   {
+    "workflow": "ABI check",
+    "job": "abi-check",
+    "step": "ABI check against the base release",
+    "runs": 3,
+    "p50Sec": 269,
+    "p90Sec": 298
+   },
+   {
+    "workflow": "Build X servers",
+    "job": "xserver-build-mingw#-*",
+    "step": "cross prereq",
+    "runs": 3,
+    "p50Sec": 259,
+    "p90Sec": 315
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 123,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 396,
+    "queueP90Sec": 710,
+    "setupMinPerJob": 0.27
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 268.7,
+  "expectedWait": 26.2,
+  "workflowsOnPrs": 3
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 147,
+  "ranHeads": 143,
+  "timed": 51,
+  "p50": 22.15,
+  "p75": 36.46666666666667,
+  "p90": 49.583333333333336,
+  "redRate": 0.06293706293706294,
+  "rerunRate": 0.02097902097902098,
+  "passedOnRerunRate": 0.013986013986013986,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.6223776223776224,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Build X servers",
+    50
+   ],
+   [
+    "ABI check",
+    1
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/build-xserver.yml",
+  "redBy": [
+   [
+    "Build X servers",
+    9
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Build X servers"
+  ],
+  "allPushesP50": 22.15
+ },
+ "main": {
+  "heads": 18,
+  "p50": 109.51666666666667,
+  "p90": 193.96666666666667,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 19,
+  "spanMin": 20.05,
+  "jobMinutes": 85.81666666666668,
+  "billedMinutes": 97,
+  "subMinuteJobs": 2,
+  "queueP50Sec": 211,
+  "queueP90Sec": 522,
+  "setupShare": 0.1015378548895899,
+  "setupMinPerJob": 0.46491228070175444,
+  "critical": {
+   "name": "xserver-build-hurd",
+   "minutes": 13.4,
+   "shareOfSpan": 0.9617224880382775
+  },
+  "longest": {
+   "name": "xserver-build-hurd",
+   "minutes": 13.4
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    204
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 5,
+  "runsLeftOut": 1,
+  "leftOutBecause": [
+   {
+    "why": "a job the YAML doesn't name, or could name two ways",
+    "runs": 1
+   },
+   {
+    "why": "a job GitHub created as another finished, a need the YAML lacks",
+    "runs": 1
+   }
+  ],
+  "workflows": [
+   ".github/workflows/build-xserver.yml"
+  ],
+  "jobs": 25,
+  "edges": 18,
+  "matrixJobs": 2,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "xserver-build-hurd",
+    "runs": 3
+   },
+   {
+    "name": "drivers-build-ubuntu",
+    "runs": 1
+   },
+   {
+    "name": "xserver-build-ubuntu-no-gbm",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "xserver-build-hurd",
+    "minutes": 13.9,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.5,
+    "workMin": 13.4,
+    "setupMin": 0.4
+   }
+  ],
+  "chainRuns": 3,
+  "pathJobsP50": 1,
+  "pathMinP50": 20.1,
+  "blockedMinP50": 0,
+  "queueMinP50": 5.9,
+  "hiddenMinP50": 0,
+  "workMinP50": 13.4,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "gentoo-deps-image",
+    "runs": 3,
+    "heldJobs": 1,
+    "jobs": 19,
+    "tookMin": 2.7,
+    "heldJobMin": 2.7
+   },
+   {
+    "name": "abi-changes-check",
+    "runs": 1,
+    "heldJobs": 55,
+    "jobs": 74,
+    "tookMin": 5.9,
+    "heldJobMin": 92.3
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [
+   "drivers-prepare-ubuntu"
+  ],
+  "ambiguous": [],
+  "skippedP50": 7,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46584591814,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 24,
+    "path": [
+     "drivers-build-ubuntu"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "xserver-build-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.1,
+      "endMin": 10,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 7.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-macos",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.7,
+      "endMin": 8.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.7,
+      "workMin": 2.7,
+      "setupMin": 1.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "xserver-build-cygwin",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 11.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 11.4,
+      "setupMin": 2.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-dragonflybsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 7.1,
+      "endMin": 9.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 7.1,
+      "workMin": 2.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-netbsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 11.6,
+      "endMin": 15.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 11.6,
+      "workMin": 4.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-mingw32-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 11.7,
+      "endMin": 17.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 11.7,
+      "workMin": 5.4,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-freebsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9.5,
+      "endMin": 11.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9.5,
+      "workMin": 2.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 11.8,
+      "endMin": 24,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 11.8,
+      "workMin": 12.2,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46584497730,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways",
+     "a job GitHub created as another finished, a need the YAML lacks"
+    ],
+    "spanMin": 21.5,
+    "path": [
+     "drivers-build-ubuntu (video-suncg6:25.0.0)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "xserver-build-freebsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.3,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 2.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-mingw32-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.2,
+      "endMin": 9.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.2,
+      "workMin": 6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-macos",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.2,
+      "endMin": 8.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.2,
+      "workMin": 2.3,
+      "setupMin": 1.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "drivers-prepare-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9.3,
+      "endMin": 11.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9.3,
+      "workMin": 2.1,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-arch",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 7.2,
+      "endMin": 11.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 7.2,
+      "workMin": 4.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu-no-gbm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.9,
+      "endMin": 14.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.9,
+      "workMin": 7.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.8,
+      "endMin": 11,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 6.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-netbsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9.2,
+      "endMin": 20,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9.2,
+      "workMin": 10.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-alpine",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 10.1,
+      "endMin": 11.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 10.1,
+      "workMin": 1.2,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check Signed-Off-By",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.4,
+      "endMin": 8.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.4,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-dragonflybsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 10.4,
+      "endMin": 12.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 10.4,
+      "workMin": 2.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-cygwin",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 11.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 10.6,
+      "setupMin": 2.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-mach64:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 12.6,
+      "endMin": 13.4,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 1.2,
+      "workMin": 0.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-keyboard:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 15,
+      "endMin": 15.8,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 3.6,
+      "workMin": 0.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-i128:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 13.4,
+      "endMin": 14.2,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 2,
+      "workMin": 0.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-vmmouse:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 17.5,
+      "endMin": 18.4,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 6.1,
+      "workMin": 1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-elographics:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 17.1,
+      "endMin": 17.9,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 5.7,
+      "workMin": 0.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-synaptics:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 11.8,
+      "endMin": 12.6,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 0.5,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-dummy:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 17.1,
+      "endMin": 17.8,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 5.8,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-nested:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 20,
+      "endMin": 20.9,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 8.6,
+      "workMin": 0.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-evdev:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 13.1,
+      "endMin": 13.9,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 1.7,
+      "workMin": 0.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-freedreno:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 20.1,
+      "endMin": 21,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 8.7,
+      "workMin": 0.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-mga:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 17.3,
+      "endMin": 18.2,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 6,
+      "workMin": 0.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-fbdev:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 12.8,
+      "endMin": 13.4,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 1.4,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-mouse:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 15.6,
+      "endMin": 16.3,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 4.2,
+      "workMin": 0.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-neomagic:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 16.3,
+      "endMin": 17,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 4.9,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-void:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 18.7,
+      "endMin": 19.4,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 7.3,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-libinput:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 18.3,
+      "endMin": 19,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 6.9,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-amdgpu:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 17.9,
+      "endMin": 19.2,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 6.5,
+      "workMin": 1.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-joystick:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 18.5,
+      "endMin": 19.2,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 7.2,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-ark:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 15.7,
+      "endMin": 16.5,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 4.3,
+      "workMin": 0.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-ast:25.0.1)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 16.4,
+      "endMin": 17.5,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 5.1,
+      "workMin": 1.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-nv:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 14.2,
+      "endMin": 14.8,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 2.8,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-r128:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 15.3,
+      "endMin": 16.3,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 3.9,
+      "workMin": 1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-omap:25.0.1)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 20.1,
+      "endMin": 20.8,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 8.7,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-geode:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 15.7,
+      "endMin": 16.6,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 4.3,
+      "workMin": 0.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-siliconmotion:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 16.2,
+      "endMin": 16.9,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 4.8,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-intel:25.0.3)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 15.8,
+      "endMin": 16.8,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 4.4,
+      "workMin": 1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-ati:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 17,
+      "endMin": 17.9,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 5.7,
+      "workMin": 0.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-apm:25.0.1)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 17.8,
+      "endMin": 18.4,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 6.4,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-chips:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 17.8,
+      "endMin": 18.5,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 6.5,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-nouveau:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 17.2,
+      "endMin": 17.9,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 5.8,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-wacom:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 15.9,
+      "endMin": 17.6,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 4.5,
+      "workMin": 1.7,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-savage:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19.3,
+      "endMin": 20.1,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 7.9,
+      "workMin": 0.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-cirrus:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19.5,
+      "endMin": 20.1,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 8.1,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-qxl:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 18.2,
+      "endMin": 19.1,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 6.9,
+      "workMin": 0.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-s3virge:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 15.5,
+      "endMin": 16.2,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 4.1,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-rendition:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 17.5,
+      "endMin": 18.3,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 6.1,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-tdfx:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 18.5,
+      "endMin": 19.1,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 7.1,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-suncg6:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19.9,
+      "endMin": 21.5,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 8.5,
+      "workMin": 1.5,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-suncg3:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19.2,
+      "endMin": 19.7,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 7.8,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-sisusb:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19,
+      "endMin": 19.9,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 7.6,
+      "workMin": 0.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-sunleo:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 20.1,
+      "endMin": 21,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 8.8,
+      "workMin": 0.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-v4l:25.0.1)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19.1,
+      "endMin": 19.8,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 7.8,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-i740:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19.7,
+      "endMin": 20.6,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 8.4,
+      "workMin": 0.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-trident:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19.3,
+      "endMin": 20,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 7.9,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-suncg14:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 17.6,
+      "endMin": 19,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 6.2,
+      "workMin": 1.4,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-voodoo:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 18.4,
+      "endMin": 19.3,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 7,
+      "workMin": 0.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-vbox:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19.2,
+      "endMin": 20,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 7.8,
+      "workMin": 0.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-sis:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19.4,
+      "endMin": 20,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 8,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-vesa:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19.2,
+      "endMin": 19.9,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 7.8,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-suntcx:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19.4,
+      "endMin": 20,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 8,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-sunffb:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 18.2,
+      "endMin": 19.2,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 6.8,
+      "workMin": 1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-xgi:25.0.2)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 19.3,
+      "endMin": 20.2,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 8,
+      "workMin": 0.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-vmware:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 0,
+      "createdMin": 11.4,
+      "startMin": 20,
+      "endMin": 20.8,
+      "blockedMin": 0,
+      "hiddenMin": 11.4,
+      "queueMin": 8.6,
+      "workMin": 0.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46584314249,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 41.8,
+    "path": [
+     "xserver-build-hurd"
+    ],
+    "topBlocker": "gentoo-deps-image",
+    "jobs": [
+     {
+      "name": "xserver-unit-asan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.3,
+      "setupMin": 3.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check Signed-Off-By",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.8,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu-valgrind",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 4.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 4.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu-debug",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.8,
+      "endMin": 7.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.8,
+      "workMin": 6.4,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "abi-changes-check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 14.8,
+      "endMin": 20.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 14.8,
+      "workMin": 6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu-no-gbm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.1,
+      "endMin": 11.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 6.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.5,
+      "endMin": 9.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 7.8,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-mingw32-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6,
+      "endMin": 12.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6,
+      "workMin": 6.1,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-solaris",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 14.7,
+      "endMin": 24.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 14.7,
+      "workMin": 10.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-rhel (10)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 12,
+      "endMin": 13.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 12,
+      "workMin": 1.4,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-rhel (9)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 12.1,
+      "endMin": 14,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 12.1,
+      "workMin": 1.9,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-dragonflybsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9.3,
+      "endMin": 11.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9.3,
+      "workMin": 2.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-openbsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 11.8,
+      "endMin": 14,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 11.8,
+      "workMin": 2.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-freebsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 13.4,
+      "endMin": 15.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 13.4,
+      "workMin": 2.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gentoo-deps-image",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15,
+      "endMin": 15.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-netbsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.6,
+      "endMin": 26.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.6,
+      "workMin": 10.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-alpine",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.1,
+      "endMin": 16.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.1,
+      "workMin": 1.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-hurd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15,
+      "endMin": 41.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15,
+      "workMin": 26.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-gentoo",
+      "needs": [
+       "gentoo-deps-image"
+      ],
+      "readyMin": 15.1,
+      "createdMin": 15.1,
+      "startMin": 15.7,
+      "endMin": 18,
+      "blockedMin": 15.1,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 2.3,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46555556375,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 11.4,
+    "path": [
+     "xserver-build-hurd"
+    ],
+    "topBlocker": "gentoo-deps-image",
+    "jobs": [
+     {
+      "name": "xserver-build-ubuntu-debug",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 10,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 10.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.2,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-solaris",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-unit-asan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.4,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-freebsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-hurd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 11.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu-no-gbm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.3,
+      "endMin": 9.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 8.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu-valgrind",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1,
+      "endMin": 5.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 4.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-mingw32-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 6.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 6.1,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "abi-changes-check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.5,
+      "endMin": 6.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 4.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-openbsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check Signed-Off-By",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.4,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.4,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gentoo-deps-image",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.5,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-netbsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.7,
+      "endMin": 8.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.7,
+      "workMin": 5.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-rhel (10)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.6,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 1.3,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-alpine",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.5,
+      "endMin": 4.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 1.4,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-rhel (9)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.5,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 1.5,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-dragonflybsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.4,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.4,
+      "workMin": 2.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-gentoo",
+      "needs": [
+       "gentoo-deps-image"
+      ],
+      "readyMin": 2.7,
+      "createdMin": 2.7,
+      "startMin": 4,
+      "endMin": 6.5,
+      "blockedMin": 2.7,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 2.5,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46495291519,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 20.1,
+    "path": [
+     "xserver-build-ubuntu-no-gbm"
+    ],
+    "topBlocker": "abi-changes-check",
+    "jobs": [
+     {
+      "name": "xserver-build-mingw32-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-netbsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3,
+      "endMin": 14.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 11.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-openbsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.1,
+      "endMin": 8.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5,
+      "workMin": 3.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-freebsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 2.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 2.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-unit-asan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4,
+      "endMin": 7.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 3.8,
+      "setupMin": 3.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-solaris",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 8.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu-debug",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.6,
+      "endMin": 14.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.6,
+      "workMin": 7.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-dragonflybsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 2.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu-no-gbm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.9,
+      "endMin": 20.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.9,
+      "workMin": 14.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gentoo-deps-image",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.1,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-rhel (10)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.1,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 1.8,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check Signed-Off-By",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 0.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "abi-changes-check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 5.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-alpine",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.2,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.2,
+      "workMin": 1.2,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.5,
+      "endMin": 11.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.5,
+      "workMin": 5.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu-valgrind",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.4,
+      "endMin": 9.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.4,
+      "workMin": 3.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-rhel (9)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.6,
+      "endMin": 8.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.6,
+      "workMin": 2,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-hurd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.6,
+      "endMin": 17.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.6,
+      "workMin": 13.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-gentoo",
+      "needs": [
+       "gentoo-deps-image"
+      ],
+      "readyMin": 4.2,
+      "createdMin": 4.2,
+      "startMin": 7.4,
+      "endMin": 9.4,
+      "blockedMin": 4.2,
+      "hiddenMin": 0,
+      "queueMin": 3.2,
+      "workMin": 2.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-deps-image",
+      "needs": [
+       "abi-changes-check"
+      ],
+      "readyMin": 5.9,
+      "createdMin": 5.9,
+      "startMin": 7.4,
+      "endMin": 7.5,
+      "blockedMin": 5.9,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "build-sdk-image",
+      "needs": [
+       "abi-changes-check",
+       "ubuntu-deps-image"
+      ],
+      "readyMin": 7.5,
+      "createdMin": 7.5,
+      "startMin": 7.6,
+      "endMin": 9,
+      "blockedMin": 7.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-libinput:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 10.1,
+      "endMin": 10.7,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-mach64:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 9.4,
+      "endMin": 10.1,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-vmmouse:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 9.6,
+      "endMin": 10.3,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-ast:25.0.1)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 9.7,
+      "endMin": 10.4,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-chips:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 9.8,
+      "endMin": 10.4,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-cirrus:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 10.7,
+      "endMin": 11.3,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 1.6,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-joystick:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 11.9,
+      "endMin": 12.5,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 2.8,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-nested:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 9.2,
+      "endMin": 9.8,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-dummy:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 10.3,
+      "endMin": 10.9,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 1.2,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-synaptics:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.9,
+      "endMin": 13.5,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.8,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-apm:25.0.1)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 10.8,
+      "endMin": 11.4,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-evdev:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 10.3,
+      "endMin": 10.9,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-fbdev:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 13.5,
+      "endMin": 14.1,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 4.4,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-mouse:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 9.7,
+      "endMin": 10.4,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-mga:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 9.9,
+      "endMin": 10.6,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-void:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 9.3,
+      "endMin": 9.9,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-freedreno:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 10.3,
+      "endMin": 11.1,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 1.2,
+      "workMin": 0.8,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-keyboard:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 13.1,
+      "endMin": 13.7,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 4,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-geode:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.8,
+      "endMin": 13.4,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.7,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-elographics:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 9.7,
+      "endMin": 10.4,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-neomagic:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12,
+      "endMin": 12.5,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 0.5,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-intel:25.0.3)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 10,
+      "endMin": 10.9,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 0.9,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-ark:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 11.9,
+      "endMin": 12.5,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 2.9,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-i740:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 9.6,
+      "endMin": 10.2,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-amdgpu:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 13.4,
+      "endMin": 14.2,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 4.3,
+      "workMin": 0.8,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-ati:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.2,
+      "endMin": 13,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.1,
+      "workMin": 0.8,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-i128:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 13,
+      "endMin": 13.7,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (input-wacom:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 13.2,
+      "endMin": 13.8,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-trident:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 10.7,
+      "endMin": 11.4,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 1.6,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-tdfx:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 13,
+      "endMin": 13.7,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-vbox:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 10.1,
+      "endMin": 10.6,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-sunleo:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 11,
+      "endMin": 11.6,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-siliconmotion:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 11,
+      "endMin": 11.6,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-nouveau:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.9,
+      "endMin": 13.8,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 0.9,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-omap:25.0.1)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.3,
+      "endMin": 13,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.3,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-s3virge:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 13.2,
+      "endMin": 13.7,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-voodoo:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.4,
+      "endMin": 12.9,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.4,
+      "workMin": 0.5,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-vesa:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.9,
+      "endMin": 13.6,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.8,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-sunffb:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.7,
+      "endMin": 13.4,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.7,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-savage:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.3,
+      "endMin": 12.9,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.2,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-suncg3:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 11.6,
+      "endMin": 12.3,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-suntcx:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 13,
+      "endMin": 13.6,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-sisusb:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 11.2,
+      "endMin": 11.8,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-r128:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 13.2,
+      "endMin": 13.8,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-rendition:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.6,
+      "endMin": 13.1,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-sis:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 13.1,
+      "endMin": 13.8,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-vmware:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 11.7,
+      "endMin": 12.3,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-nv:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.5,
+      "endMin": 13.2,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-suncg14:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.5,
+      "endMin": 13.1,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.4,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-qxl:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 13,
+      "endMin": 13.7,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 0.8,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-xgi:25.0.2)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 11,
+      "endMin": 11.7,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 2,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-suncg6:25.0.0)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.5,
+      "endMin": 13.1,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 0.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "drivers-build-ubuntu (video-v4l:25.0.1)",
+      "needs": [
+       "build-sdk-image",
+       "abi-changes-check"
+      ],
+      "readyMin": 9,
+      "createdMin": 9.1,
+      "startMin": 12.9,
+      "endMin": 13.6,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 3.8,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46486118631,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 13.9,
+    "path": [
+     "xserver-build-hurd"
+    ],
+    "topBlocker": "gentoo-deps-image",
+    "jobs": [
+     {
+      "name": "abi-changes-check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu-debug",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-dragonflybsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu-valgrind",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.6,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.6,
+      "workMin": 7.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-rhel (10)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-ubuntu-no-gbm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-alpine",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-hurd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 13.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 13.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-rhel (9)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.8,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.8,
+      "workMin": 1.9,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gentoo-deps-image",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-unit-asan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.7,
+      "setupMin": 3.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-openbsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 2.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check Signed-Off-By",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.1,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-freebsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.8,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 1.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-mingw32-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 7.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 7.4,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-netbsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.8,
+      "endMin": 8.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 6.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-solaris",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.2,
+      "endMin": 9.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.2,
+      "workMin": 7.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "xserver-build-gentoo",
+      "needs": [
+       "gentoo-deps-image"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.3,
+      "endMin": 4.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 2.6,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 7,
+  "cancelInProgress": true,
+  "pathFilters": false,
+  "affected": null,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "affected",
+    "path": ".github/workflows/build-xserver.yml",
+    "kind": "job"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/build-xserver.yml",
+   "scheduled": ".github/workflows/prune-sdk-images.yml",
+   "depCache": ".github/workflows/build-qemu.yml",
+   "compilerCache": ".github/workflows/build-xserver.yml",
+   "stableCacheKeys": ".github/workflows/build-qemu.yml",
+   "timeouts": ".github/workflows/build-qemu.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "affected: .github/workflows/build-xserver.yml hints at it, in a form the scorer doesn't check (job)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C",
+    94
+   ],
+   [
+    "Python",
+    2
+   ],
+   [
+    "Roff",
+    1
+   ],
+   [
+    "Objective-C",
+    1
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "pytest"
+  ],
+  "lintFormat": [],
+  "libraries": [],
+  "runners": [
+   [
+    "GitHub-hosted",
+    204
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 1797
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 25,
+    "edges": 18,
+    "runs": 5,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "xserver-build-ubuntu",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.1,
+     "workMin": 7.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "xserver-build-macos",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 5.7,
+     "workMin": 2.7,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "xserver-build-cygwin",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.2,
+     "workMin": 11.4,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "xserver-build-dragonflybsd",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 7.1,
+     "workMin": 2.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "xserver-build-netbsd",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 11.6,
+     "workMin": 4.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "xserver-build-mingw32-ubuntu",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 11.7,
+     "workMin": 5.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "xserver-build-freebsd",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 9.5,
+     "workMin": 2.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "drivers-build-ubuntu",
+     "needs": [
+      "build-sdk-image",
+      "abi-changes-check"
+     ],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 11.8,
+     "workMin": 12.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "drivers-build-ubuntu",
+     "to": "build-sdk-image"
+    },
+    {
+     "from": "drivers-build-ubuntu",
+     "to": "abi-changes-check"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "xserver-build-hurd"
+   ],
+   "pathMinP50": 20.1,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"xserver-build-hurd\" runs 13 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "p90 is 2.2× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 522 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C it applies the principles, without a C-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 41,
+ "read": {
+  "calls": 41,
+  "fromCache": 0
+ }
+}

@@ -428,6 +428,8 @@
   "depCache": null,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": true,
   "frozenInstall": false,
   "shardsConfigured": false,
   "timeouts": true,
@@ -437,6 +439,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": true,
   "depBotsBatched": true,
   "agentsMd": [
    "CLAUDE.md"
@@ -454,7 +457,9 @@
    "cancelInProgress": ".github/workflows/codeql.yml",
    "pathFilters": ".github/workflows/container-scan.yaml",
    "scheduled": ".github/workflows/codeql.yml",
+   "dockerLayerCache": ".github/workflows/container-scan.yaml",
    "timeouts": ".github/workflows/codeql.yml",
+   "artifactRetention": ".github/workflows/container-scan.yaml",
    "depBotsBatched": "renovate.json5",
    "agentRules": ".claude/skills/netbox-mcp-testing/SKILL.md",
    "preCommit": ".pre-commit-config.yaml"
@@ -688,5 +693,6 @@
  "read": {
   "calls": 57,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

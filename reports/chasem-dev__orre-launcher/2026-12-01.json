@@ -1,0 +1,1596 @@
+{
+ "repo": "chasem-dev/orre-launcher",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.1,
+  "stars": 214,
+  "forks": 15,
+  "languages": [
+   [
+    "JavaScript",
+    86
+   ],
+   [
+    "Python",
+    6
+   ],
+   [
+    "CSS",
+    4
+   ],
+   [
+    "HTML",
+    3
+   ]
+  ],
+  "linesOfCode": 152382,
+  "files": 352,
+  "sourceFiles": 286,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 111626,
+   "tests": 40459,
+   "integration": 297,
+   "support": 0
+  },
+  "testShare": 0.26746105946942966,
+  "packages": {
+   "npm": 2,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 17.8,
+  "pace": 13,
+  "activeAuthors28d": "≥3",
+  "prsOpenedPerWeek": 117.7,
+  "prsMergedPerWeek": 85.3,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 0.3,
+   "p90": 8.7,
+   "n": 92
+  },
+  "prRunsPerDay": 74.2,
+  "runsPerMergedPr": 6.1
+ },
+ "window": {
+  "days": 7.6,
+  "runs": 465,
+  "runsInPeriod": 465,
+  "truncated": false,
+  "mainDays": 7.5
+ },
+ "size": "medium",
+ "headsPerWeek": 176,
+ "score": 69,
+ "grade": "C",
+ "band": "ok",
+ "parts": {
+  "speed": 54,
+  "reliability": 100,
+  "efficiency": 86
+ },
+ "detail": {
+  "speed": {
+   "wait": 64,
+   "forSize": 41,
+   "tail": 50
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 92,
+   "setup": 100,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 881.9,
+  "prBilledMinutesPerDay": 1015.8,
+  "jobMinutesPerMergedPr": 72.4,
+  "prVcpuMinutesPerDay": 3282.1,
+  "vcpuMinutesPerMergedPr": 269.4,
+  "expectedVcpuMinutesPerMergedPr": 712.5,
+  "sizedShare": 1,
+  "usdPerMergedPr": 3.61,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.09,
+  "cancelledShare": 0.28,
+  "failedShare": 0.11,
+  "osMatrix": {
+   "minutesShare": 0.91,
+   "jobs": [
+    "compile-port",
+    "package"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Game build",
+    "job": "compile-port",
+    "step": "Build and start the game with the private tools",
+    "runs": 24,
+    "p50Sec": 214,
+    "p90Sec": 513
+   },
+   {
+    "workflow": "Build launcher",
+    "job": "package",
+    "step": "Run npm run dist -- --mac --universal $MAC_SIGN_ARGS --publish never",
+    "runs": 3,
+    "p50Sec": 176,
+    "p90Sec": 181
+   },
+   {
+    "workflow": "Build launcher",
+    "job": "package",
+    "step": "Run npm run dist -- --win --x64 $MAC_SIGN_ARGS --publish never",
+    "runs": 3,
+    "p50Sec": 62,
+    "p90Sec": 66
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "macos-15-intel",
+    "jobs": 39,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 5,
+    "setupMinPerJob": 0.42
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 178.1,
+  "expectedWait": 9.5,
+  "workflowsOnPrs": 3
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 190,
+  "ranHeads": 186,
+  "timed": 99,
+  "p50": 12.25,
+  "p75": 18,
+  "p90": 29.783333333333335,
+  "redRate": 0.10752688172043011,
+  "rerunRate": 0.010752688172043012,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.44086021505376344,
+  "botHeads": 0,
+  "lightHeads": 3,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Game build",
+    89
+   ],
+   [
+    "Build launcher",
+    6
+   ],
+   [
+    "Cancel superseded runs",
+    4
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/game-build.yml",
+  "redBy": [
+   [
+    "Game build",
+    17
+   ],
+   [
+    "Build launcher",
+    4
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Remove pull request preview"
+  ],
+  "heavyWorkflows": [
+   "Game build"
+  ],
+  "allPushesP50": 11.833333333333334
+ },
+ "main": {
+  "heads": 94,
+  "p50": 12.283333333333333,
+  "p90": 17.3,
+  "redRate": 0.031914893617021274,
+  "redBy": [
+   [
+    "Refresh Beta",
+    3
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 8,
+  "spanMin": 41.3,
+  "jobMinutes": 41.45,
+  "billedMinutes": 44,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 3,
+  "queueP90Sec": 1946,
+  "setupShare": 0.09407526020816653,
+  "setupMinPerJob": 0.49583333333333335,
+  "critical": {
+   "name": "compile-port (colosseum, macos-15)",
+   "minutes": 8.3,
+   "shareOfSpan": 0.19814366424535917
+  },
+  "longest": {
+   "name": "compile-port (colosseum, macos-15-intel)",
+   "minutes": 9.983333333333333
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    48
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/game-build.yml"
+  ],
+  "jobs": 1,
+  "edges": 0,
+  "matrixJobs": 1,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "compile-port (colosseum, macos-15)",
+    "runs": 5
+   },
+   {
+    "name": "compile-port (xd, macos-15-intel)",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "compile-port (xd, macos-15-intel)",
+    "minutes": 41.3,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 33.1,
+    "workMin": 8.2,
+    "setupMin": 0.4
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 41.3,
+  "blockedMinP50": 0,
+  "queueMinP50": 33.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 8.2,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46634483382,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 8.1,
+    "path": [
+     "compile-port (xd, macos-15-intel)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "compile-port (xd, windows-2025)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.9,
+      "setupMin": 0.5,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, macos-15-intel)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.6,
+      "setupMin": 0.7,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, ubuntu-24.04)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, macos-15)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 6.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 6.4,
+      "setupMin": 0.4,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "compile-port (xd, ubuntu-24.04)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, macos-15-intel)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8,
+      "setupMin": 1.1,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, macos-15)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 6.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 5.7,
+      "setupMin": 0.2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "compile-port (colosseum, windows-2025)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 0.7,
+      "runner": "windows-2025",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46618233966,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 41.3,
+    "path": [
+     "compile-port (colosseum, macos-15)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "compile-port (colosseum, macos-15-intel)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 20.3,
+      "endMin": 32.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 20.3,
+      "workMin": 12.2,
+      "setupMin": 1.1,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, ubuntu-24.04)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, macos-15-intel)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 32.4,
+      "endMin": 38.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 32.4,
+      "workMin": 6,
+      "setupMin": 0.5,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, macos-15)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 27.6,
+      "endMin": 31.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 27.6,
+      "workMin": 3.7,
+      "setupMin": 0.2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "compile-port (xd, windows-2025)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.9,
+      "setupMin": 0.5,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, windows-2025)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.3,
+      "setupMin": 0.7,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, macos-15)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 33.1,
+      "endMin": 41.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 33.1,
+      "workMin": 8.2,
+      "setupMin": 0.4,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "compile-port (xd, ubuntu-24.04)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46618230092,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 46.2,
+    "path": [
+     "compile-port (colosseum, macos-15)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "compile-port (xd, windows-2025)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.9,
+      "setupMin": 0.5,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, macos-15)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 37.9,
+      "endMin": 46.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 37.9,
+      "workMin": 8.3,
+      "setupMin": 0.4,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "compile-port (colosseum, macos-15-intel)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 29,
+      "endMin": 37.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 29,
+      "workMin": 8.9,
+      "setupMin": 0.8,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, macos-15)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 26.4,
+      "endMin": 33.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 26.4,
+      "workMin": 6.7,
+      "setupMin": 0.5,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "compile-port (colosseum, ubuntu-24.04)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, ubuntu-24.04)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, windows-2025)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.5,
+      "setupMin": 0.6,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, macos-15-intel)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 31.4,
+      "endMin": 38.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 31.4,
+      "workMin": 6.7,
+      "setupMin": 0.8,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46616609932,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 26.3,
+    "path": [
+     "compile-port (colosseum, macos-15)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "compile-port (colosseum, ubuntu-24.04)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, ubuntu-24.04)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, macos-15-intel)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.6,
+      "endMin": 16.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.6,
+      "workMin": 10,
+      "setupMin": 0.7,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, windows-2025)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.1,
+      "setupMin": 0.8,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, macos-15)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 17.2,
+      "endMin": 26.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 17.2,
+      "workMin": 9.1,
+      "setupMin": 0.5,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "compile-port (xd, macos-15-intel)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.3,
+      "endMin": 11.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.3,
+      "workMin": 6.2,
+      "setupMin": 0.7,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, macos-15)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 13.8,
+      "endMin": 19.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 13.8,
+      "workMin": 5.3,
+      "setupMin": 0.3,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "compile-port (xd, windows-2025)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.8,
+      "setupMin": 0.4,
+      "runner": "windows-2025",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46615132388,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 44.7,
+    "path": [
+     "compile-port (colosseum, macos-15)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "compile-port (colosseum, ubuntu-24.04)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, macos-15)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 35.3,
+      "endMin": 44.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 35.3,
+      "workMin": 9.5,
+      "setupMin": 0.4,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "compile-port (xd, macos-15-intel)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.3,
+      "endMin": 9.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.3,
+      "workMin": 5.5,
+      "setupMin": 0.6,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, macos-15-intel)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.7,
+      "endMin": 15.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.7,
+      "workMin": 7.1,
+      "setupMin": 1.1,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, windows-2025)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.6,
+      "setupMin": 0.6,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, macos-15)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 21.5,
+      "endMin": 25.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 21.5,
+      "workMin": 4.2,
+      "setupMin": 0.2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "compile-port (xd, windows-2025)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.2,
+      "setupMin": 0.4,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, ubuntu-24.04)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46614846610,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 57.1,
+    "path": [
+     "compile-port (colosseum, macos-15)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "compile-port (xd, macos-15-intel)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.3,
+      "endMin": 10.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.3,
+      "workMin": 7.1,
+      "setupMin": 1,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, macos-15-intel)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5,
+      "endMin": 17.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5,
+      "workMin": 12.3,
+      "setupMin": 1,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, macos-15)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 49.1,
+      "endMin": 57.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 49.1,
+      "workMin": 8.1,
+      "setupMin": 0.4,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "compile-port (colosseum, ubuntu-24.04)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, macos-15)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 16.6,
+      "endMin": 23.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 16.6,
+      "workMin": 7.3,
+      "setupMin": 0.4,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "compile-port (xd, ubuntu-24.04)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (xd, windows-2025)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 0.7,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "compile-port (colosseum, windows-2025)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.1,
+      "setupMin": 0.7,
+      "runner": "windows-2025",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 8,
+  "cancelInProgress": true,
+  "pathFilters": false,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "npm",
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "compilerCache",
+    "path": ".github/workflows/game-build.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/build.yml",
+   "affected": ".github/workflows/refresh-beta.yml",
+   "scheduled": ".github/workflows/game-build.yml",
+   "depCache": ".github/workflows/build.yml",
+   "stableCacheKeys": ".github/workflows/game-build.yml",
+   "frozenInstall": ".github/workflows/build-tool-assets.yml",
+   "timeouts": ".github/workflows/build-tool-assets.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "compilerCache: .github/workflows/game-build.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "JavaScript",
+    86
+   ],
+   [
+    "Python",
+    6
+   ],
+   [
+    "CSS",
+    4
+   ],
+   [
+    "HTML",
+    3
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "npm"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 2,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "node:test"
+  ],
+  "lintFormat": [],
+  "libraries": [
+   {
+    "name": "@pkmn/dex",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "electron",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "electron-builder",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "electron-updater",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "tar",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "three",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "yaml",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    48
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "colosseum-launcher",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "generation-data",
+     "path": "scripts/generation-data/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 2,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 2,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "colosseum-launcher",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "generation-data",
+     "dir": "scripts/generation-data",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "colosseum-launcher"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "packages": 2,
+    "packagesWithEntries": 1,
+    "filesRead": 1,
+    "undecided": 0
+   },
+   "nodes": [
+    {
+     "id": "colosseum-launcher#.",
+     "pkg": "colosseum-launcher",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "src/main.js",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 5,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 352
+   },
+   "nodes": [
+    {
+     "id": "colosseum-launcher#dist",
+     "pkg": "colosseum-launcher",
+     "name": "dist",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "colosseum-launcher#release",
+     "pkg": "colosseum-launcher",
+     "name": "release",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "colosseum-launcher#start",
+     "pkg": "colosseum-launcher",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "colosseum-launcher#test",
+     "pkg": "colosseum-launcher",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "colosseum-launcher#update:game",
+     "pkg": "colosseum-launcher",
+     "name": "update:game",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "colosseum-launcher#start"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "compile-port (xd, windows-2025)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 2.9,
+     "runner": "windows-2025",
+     "vcpus": 4
+    },
+    {
+     "id": "compile-port (colosseum, macos-15-intel)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 6.6,
+     "runner": "macos-15-intel",
+     "vcpus": 4
+    },
+    {
+     "id": "compile-port (colosseum, ubuntu-24.04)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 2.5,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "compile-port (xd, macos-15)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.4,
+     "workMin": 6.4,
+     "runner": "macos-15",
+     "vcpus": 3
+    },
+    {
+     "id": "compile-port (xd, ubuntu-24.04)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.5,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "compile-port (xd, macos-15-intel)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 8,
+     "runner": "macos-15-intel",
+     "vcpus": 4
+    },
+    {
+     "id": "compile-port (colosseum, macos-15)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.4,
+     "workMin": 5.7,
+     "runner": "macos-15",
+     "vcpus": 3
+    },
+    {
+     "id": "compile-port (colosseum, windows-2025)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 4.6,
+     "runner": "windows-2025",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "compile-port (xd, macos-15-intel)"
+   ],
+   "pathMinP50": 41.3,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 1,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"compile-port (colosseum, macos-15-intel)\" runs 10 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "p90 is 2.4× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 1946 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 47,
+ "read": {
+  "calls": 47,
+  "fromCache": 0
+ }
+}

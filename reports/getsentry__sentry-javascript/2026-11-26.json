@@ -460,6 +460,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -469,6 +471,7 @@
   "eslint": false,
   "testRunner": "vitest",
   "testResults": true,
+  "artifactRetention": true,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
@@ -490,11 +493,13 @@
    "mergeQueue": ".github/workflows/build.yml",
    "scheduled": ".github/workflows/build.yml",
    "depCache": ".github/workflows/build.yml",
+   "stableCacheKeys": ".github/workflows/build.yml",
    "frozenInstall": ".github/workflows/build.yml",
    "shardsConfigured": ".github/workflows/build.yml",
    "timeouts": ".github/workflows/build.yml",
    "fastLint": ".oxlintrc.json",
    "testResults": ".github/workflows/build.yml",
+   "artifactRetention": ".github/workflows/build.yml",
    "depBotsBatched": ".github/dependabot.yml",
    "agentRules": ".agents/skills/add-ai-integration/SKILL.md"
   },
@@ -21119,23 +21124,33 @@
  "fixes": [
   {
    "text": "Share a remote cache for nx.json: it has none in CI",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "17% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "p90 is 2.6× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "sentry-javascript#build:bundle's inputs cover 11819 of 12022 files: narrow them to what it reads",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A chain of 11 tasks runs one after another on a cache miss: cut the `dependsOn` edges a task doesn't need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -21143,5 +21158,6 @@
  "read": {
   "calls": 145,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

@@ -2460,7 +2460,7 @@
   ]
  },
  "practices": {
-  "workflows": 26,
+  "workflows": 27,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": false,
@@ -2470,6 +2470,8 @@
   "depCache": true,
   "remoteCache": true,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -2479,6 +2481,7 @@
   "eslint": false,
   "testRunner": "vitest",
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md"
@@ -2494,6 +2497,7 @@
    "scheduled": ".github/workflows/audit-bump.yml",
    "depCache": ".github/workflows/audit-bump.yml",
    "remoteCache": ".github/actions/setup-validate/action.yml",
+   "stableCacheKeys": ".github/workflows/desktop-binaries.yml",
    "frozenInstall": ".github/workflows/audit-bump.yml",
    "shardsConfigured": ".github/workflows/validate.yml",
    "timeouts": ".github/workflows/agents-md-cap.yml",
@@ -7669,19 +7673,27 @@
  "fixes": [
   {
    "text": "\"🎭 E2E (#)\": the slowest shard takes 1.32× the median, 12% idle; balance shards by measured time",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "1 test file takes over 10 s; the slowest, tools/check-stale-local-migrations.node.test.ts, takes 24 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "4% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "@kody/api-docs-worker#test's inputs cover 8177 of 8177 files: narrow them to what it reads",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -7689,5 +7701,6 @@
  "read": {
   "calls": 105,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

@@ -1179,6 +1179,8 @@
   "depCache": true,
   "remoteCache": null,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
   "frozenInstall": true,
   "shardsConfigured": null,
   "timeouts": true,
@@ -1188,6 +1190,7 @@
   "eslint": false,
   "testRunner": null,
   "testResults": null,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "CLAUDE.md"
@@ -1201,6 +1204,8 @@
    "draftSkip": ".github/workflows/claude-code-review.yml",
    "depCache": ".github/workflows/bridge-tests.yml",
    "compilerCache": ".github/workflows/bridge-tests.yml",
+   "stableCacheKeys": ".github/workflows/bridge-tests.yml",
+   "dockerLayerCache": ".github/workflows/publish.yml",
    "frozenInstall": ".github/workflows/bridge-tests.yml",
    "timeouts": ".github/workflows/bridge-tests.yml",
    "fastLint": ".oxlintrc.json",
@@ -12801,15 +12806,21 @@
  "fixes": [
   {
    "text": "Each job spends 2.3 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Split @cubejs-backend/shared#.: it re-exports 30 modules to at least 15 packages, so an edit to any of them reaches all of those packages' checks; give each area its own entry, listed by name, not `export *`",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Move broad checks to a scheduled sweep",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -12818,5 +12829,5 @@
   "calls": 96,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

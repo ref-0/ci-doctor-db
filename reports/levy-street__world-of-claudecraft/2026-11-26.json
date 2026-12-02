@@ -1800,6 +1800,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -1809,6 +1811,7 @@
   "eslint": false,
   "testRunner": "vitest",
   "testResults": false,
+  "artifactRetention": true,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md",
@@ -1830,10 +1833,12 @@
    "mergeQueue": ".github/workflows/ci-stall-rerun.yml",
    "scheduled": ".github/workflows/audit.yml",
    "depCache": ".github/workflows/audit.yml",
+   "stableCacheKeys": ".github/workflows/ci.yml",
    "frozenInstall": ".github/workflows/audit.yml",
    "shardsConfigured": ".github/workflows/ci.yml",
    "timeouts": ".github/workflows/ci-stall-rerun.yml",
    "fastLint": "biome.json",
+   "artifactRetention": ".github/workflows/desktop-publish.yml",
    "agentRules": ".agents/skills/woc-codex-audit/SKILL.md"
   },
   "unknown": [
@@ -3834,19 +3839,27 @@
  "fixes": [
   {
    "text": "Share a remote cache for turbo.json: it has none in CI",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "101 test files take over 10 s; the slowest, tests/world_population_invariant.test.ts, takes 218 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "4% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A chain of 6 tasks runs one after another on a cache miss: cut the `dependsOn` edges a task doesn't need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -3854,5 +3867,6 @@
  "read": {
   "calls": 44,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

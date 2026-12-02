@@ -4915,8 +4915,10 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": true,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
   "frozenInstall": false,
-  "shardsConfigured": true,
+  "shardsConfigured": false,
   "timeouts": true,
   "taskRunner": false,
   "packageManager": false,
@@ -4924,6 +4926,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md",
@@ -4940,7 +4943,6 @@
    "mergeQueue": ".github/workflows/Main.yml",
    "depCache": ".github/workflows/Swift.yml",
    "compilerCache": ".github/workflows/ExtendedTests.yml",
-   "shardsConfigured": ".github/workflows/NightlyTests.yml",
    "timeouts": ".github/workflows/Main.yml"
   },
   "unknown": [
@@ -6117,8 +6119,16 @@
  },
  "fixes": [
   {
+   "text": "\"Linux Release (musl, arm64)\" runs 36 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
    "text": "Move broad checks to a scheduled sweep",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -6132,5 +6142,5 @@
   "calls": 159,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

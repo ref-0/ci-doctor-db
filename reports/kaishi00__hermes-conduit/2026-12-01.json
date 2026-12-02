@@ -1,0 +1,1106 @@
+{
+ "repo": "kaishi00/hermes-conduit",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.4,
+  "stars": 739,
+  "forks": 104,
+  "languages": [
+   [
+    "Swift",
+    96
+   ],
+   [
+    "Python",
+    3
+   ],
+   [
+    "HTML",
+    1
+   ],
+   [
+    "Shell",
+    0
+   ]
+  ],
+  "linesOfCode": 1170700,
+  "files": 1634,
+  "sourceFiles": 1363,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 1152726,
+   "tests": 17607,
+   "integration": 368,
+   "support": 0
+  },
+  "testShare": 0.015353800606708047,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 87.5,
+  "pace": 4.6,
+  "activeAuthors28d": "≥5",
+  "prsOpenedPerWeek": 334.3,
+  "prsMergedPerWeek": 326.7,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 0.8,
+   "p90": 2.3,
+   "n": 100
+  },
+  "prRunsPerDay": 882.2,
+  "runsPerMergedPr": 18.9
+ },
+ "window": {
+  "days": 2,
+  "runs": 999,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 6.2
+ },
+ "size": "large",
+ "headsPerWeek": 1329,
+ "score": 63,
+ "grade": "C",
+ "band": "ok",
+ "parts": {
+  "speed": 54,
+  "reliability": 73,
+  "efficiency": 79
+ },
+ "detail": {
+  "speed": {
+   "wait": 49,
+   "forSize": 64,
+   "tail": 43
+  },
+  "reliability": {
+   "flakes": 63,
+   "mainRed": 88
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 46,
+   "setup": 100,
+   "queue": 32,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 4122,
+  "prBilledMinutesPerDay": 4985.3,
+  "jobMinutesPerMergedPr": 88.3,
+  "prVcpuMinutesPerDay": 16488.2,
+  "vcpuMinutesPerMergedPr": 353.3,
+  "expectedVcpuMinutesPerMergedPr": 1396.3,
+  "sizedShare": 0.45,
+  "usdPerMergedPr": 0.34,
+  "pricedShare": 0.45,
+  "standardRunnersFree": true,
+  "roundingShare": 0.31,
+  "cancelledShare": 0.31,
+  "failedShare": 0.1,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "Smoke",
+    "step": "Build and boot the simulator in parallel",
+    "runs": 3,
+    "p50Sec": 715,
+    "p90Sec": 797
+   },
+   {
+    "workflow": "opencode-review",
+    "job": "review",
+    "step": "Run opencode review",
+    "runs": 5,
+    "p50Sec": 264,
+    "p90Sec": 492
+   },
+   {
+    "workflow": "CI",
+    "job": "Smoke",
+    "step": "Run the curated unit smoke classes",
+    "runs": 3,
+    "p50Sec": 156,
+    "p90Sec": 418
+   },
+   {
+    "workflow": "CI",
+    "job": "Validate & self-test",
+    "step": "Run CI tooling regression suites",
+    "runs": 3,
+    "p50Sec": 81,
+    "p90Sec": 109
+   },
+   {
+    "workflow": "opencode-review",
+    "job": "plan",
+    "step": "Debounce (wait for rapid commits to settle)",
+    "runs": 3,
+    "p50Sec": 60,
+    "p90Sec": 60
+   },
+   {
+    "workflow": "CI",
+    "job": "Validate & self-test",
+    "step": "Feature map paths exist",
+    "runs": 3,
+    "p50Sec": 46,
+    "p90Sec": 76
+   },
+   {
+    "workflow": "CI",
+    "job": "Smoke",
+    "step": "Save the build cache",
+    "runs": 3,
+    "p50Sec": 34,
+    "p90Sec": 40
+   }
+  ],
+  "runners": [
+   {
+    "name": "xcode-27",
+    "label": "xcode-27",
+    "jobs": 3,
+    "minutesShare": 0.55,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 3,
+    "queueP90Sec": 3,
+    "setupMinPerJob": 1.41
+   },
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 20,
+    "minutesShare": 0.45,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 2,
+    "setupMinPerJob": 0.09
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 349.1,
+  "expectedWait": 20.5,
+  "workflowsOnPrs": 3
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "the runners' sizes are known for 45% of job minutes, and the rest count as standard runners"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 372,
+  "ranHeads": 372,
+  "timed": 102,
+  "p50": 18.216666666666665,
+  "p75": 30.333333333333332,
+  "p90": 36.21666666666667,
+  "redRate": 0.16666666666666666,
+  "rerunRate": 0.07526881720430108,
+  "passedOnRerunRate": 0.051075268817204304,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.6505376344086021,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "CI",
+    62
+   ],
+   [
+    "opencode-review",
+    37
+   ],
+   [
+    "pr-desktop",
+    3
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "CI",
+    58
+   ],
+   [
+    "pr-desktop",
+    5
+   ],
+   [
+    "opencode-review",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "contributor-label"
+  ],
+  "heavyWorkflows": [
+   "CI",
+   "opencode-review"
+  ],
+  "allPushesP50": 18.216666666666665
+ },
+ "main": {
+  "heads": 299,
+  "p50": 34.5,
+  "p90": 57.13333333333333,
+  "redRate": 0.09364548494983277,
+  "redBy": [
+   [
+    "CI",
+    28
+   ]
+  ]
+ },
+ "botRunShare": 0.06018746916625555,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 3,
+  "spanMin": 4.25,
+  "jobMinutes": 4.383333333333334,
+  "billedMinutes": 7,
+  "subMinuteJobs": 2,
+  "queueP50Sec": 2,
+  "queueP90Sec": 102,
+  "setupShare": 0.07914438502673797,
+  "setupMinPerJob": 0.09999999999999999,
+  "critical": {
+   "name": "CI Gate",
+   "minutes": 0.13333333333333333,
+   "shareOfSpan": 0.009174311926605503
+  },
+  "longest": {
+   "name": "Validate & self-test",
+   "minutes": 2.783333333333333
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    18
+   ],
+   [
+    "xcode-27",
+    3
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 4,
+  "edges": 4,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "CI Gate",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "Validate & self-test",
+    "minutes": 2.8,
+    "share": 0.93,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 2.8,
+    "setupMin": 0.1
+   },
+   {
+    "name": "CI Gate",
+    "minutes": 0.2,
+    "share": 0.07,
+    "blockedMin": 2.8,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.2,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 3,
+  "pathJobsP50": 2,
+  "pathMinP50": 4.3,
+  "blockedMinP50": 4.1,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 4.2,
+  "setupInPathMinP50": 0.1,
+  "topBlockers": [
+   {
+    "name": "Validate & self-test",
+    "runs": 3,
+    "heldJobs": 1,
+    "jobs": 3,
+    "tookMin": 2.8,
+    "heldJobMin": 2.6
+   },
+   {
+    "name": "Smoke",
+    "runs": 3,
+    "heldJobs": 1,
+    "jobs": 4,
+    "tookMin": 29.2,
+    "heldJobMin": 25.5
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46603221842,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 4.3,
+    "path": [
+     "Validate & self-test",
+     "CI Gate"
+    ],
+    "topBlocker": "Validate & self-test",
+    "jobs": [
+     {
+      "name": "Plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Validate & self-test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI Gate",
+      "needs": [
+       "plan",
+       "smoke",
+       "self-test"
+      ],
+      "readyMin": 4.1,
+      "createdMin": 4.1,
+      "startMin": 4.1,
+      "endMin": 4.3,
+      "blockedMin": 4.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46599499877,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 36.2,
+    "path": [
+     "Plan",
+     "Smoke",
+     "CI Gate"
+    ],
+    "topBlocker": "Smoke",
+    "jobs": [
+     {
+      "name": "Plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Validate & self-test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 8.1,
+      "endMin": 36,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 7.7,
+      "workMin": 27.9,
+      "setupMin": 2.3,
+      "runner": "xcode-27",
+      "vcpus": null
+     },
+     {
+      "name": "CI Gate",
+      "needs": [
+       "plan",
+       "smoke",
+       "self-test"
+      ],
+      "readyMin": 36,
+      "createdMin": 36,
+      "startMin": 36,
+      "endMin": 36.2,
+      "blockedMin": 36,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46598339168,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 29.6,
+    "path": [
+     "Plan",
+     "Smoke",
+     "CI Gate"
+    ],
+    "topBlocker": "Smoke",
+    "jobs": [
+     {
+      "name": "Validate & self-test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.2,
+      "endMin": 29.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2,
+      "workMin": 27.2,
+      "setupMin": 2.2,
+      "runner": "xcode-27",
+      "vcpus": null
+     },
+     {
+      "name": "CI Gate",
+      "needs": [
+       "plan",
+       "smoke",
+       "self-test"
+      ],
+      "readyMin": 29.4,
+      "createdMin": 29.4,
+      "startMin": 29.4,
+      "endMin": 29.6,
+      "blockedMin": 29.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46595219642,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 3.1,
+    "path": [
+     "Validate & self-test",
+     "CI Gate"
+    ],
+    "topBlocker": "Validate & self-test",
+    "jobs": [
+     {
+      "name": "Plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Validate & self-test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI Gate",
+      "needs": [
+       "plan",
+       "smoke",
+       "self-test"
+      ],
+      "readyMin": 2.8,
+      "createdMin": 2.8,
+      "startMin": 2.9,
+      "endMin": 3.1,
+      "blockedMin": 2.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46594541566,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 18.2,
+    "path": [
+     "Plan",
+     "Smoke",
+     "CI Gate"
+    ],
+    "topBlocker": "Smoke",
+    "jobs": [
+     {
+      "name": "Validate & self-test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 2.1,
+      "endMin": 18,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 1.7,
+      "workMin": 15.9,
+      "setupMin": 1.1,
+      "runner": "xcode-27",
+      "vcpus": null
+     },
+     {
+      "name": "CI Gate",
+      "needs": [
+       "plan",
+       "smoke",
+       "self-test"
+      ],
+      "readyMin": 18,
+      "createdMin": 18,
+      "startMin": 18,
+      "endMin": 18.2,
+      "blockedMin": 18,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46590870397,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.9,
+    "path": [
+     "Validate & self-test",
+     "CI Gate"
+    ],
+    "topBlocker": "Validate & self-test",
+    "jobs": [
+     {
+      "name": "Plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Validate & self-test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI Gate",
+      "needs": [
+       "plan",
+       "smoke",
+       "self-test"
+      ],
+      "readyMin": 2.7,
+      "createdMin": 2.7,
+      "startMin": 2.7,
+      "endMin": 2.9,
+      "blockedMin": 2.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 9,
+  "cancelInProgress": true,
+  "pathFilters": null,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "CLAUDE.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "pathFilters",
+    "path": ".github/workflows/ci.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/ci.yml",
+   "affected": ".github/workflows/ci.yml",
+   "draftSkip": ".github/workflows/opencode-review.yml",
+   "scheduled": ".github/workflows/hermes-parity.yml",
+   "depCache": ".github/workflows/ci.yml",
+   "stableCacheKeys": ".github/workflows/ci.yml",
+   "shardsConfigured": ".github/workflows/nightly.yml",
+   "timeouts": ".github/workflows/app-store-screenshots.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "pathFilters: .github/workflows/ci.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Swift",
+    96
+   ],
+   [
+    "Python",
+    3
+   ],
+   [
+    "HTML",
+    1
+   ],
+   [
+    "Shell",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [],
+  "libraries": [],
+  "runners": [
+   [
+    "GitHub-hosted",
+    18
+   ],
+   [
+    "xcode-27",
+    3
+   ]
+  ],
+  "agentFiles": [
+   "CLAUDE.md"
+  ],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 1634
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 4,
+    "edges": 4,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Plan",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Validate & self-test",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 4.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "CI Gate",
+     "needs": [
+      "plan",
+      "smoke",
+      "self-test"
+     ],
+     "onPath": true,
+     "blockedMin": 4.1,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "CI Gate",
+     "to": "plan"
+    },
+    {
+     "from": "CI Gate",
+     "to": "smoke"
+    },
+    {
+     "from": "CI Gate",
+     "to": "self-test"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "Validate & self-test",
+    "CI Gate"
+   ],
+   "pathMinP50": 4.3,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "5% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Jobs wait 102 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Swift it applies the principles, without a Swift-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 77,
+ "read": {
+  "calls": 77,
+  "fromCache": 0
+ }
+}

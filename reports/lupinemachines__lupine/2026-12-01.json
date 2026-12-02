@@ -1,0 +1,2218 @@
+{
+ "repo": "lupinemachines/lupine",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 2.3,
+  "stars": 2478,
+  "forks": 143,
+  "languages": [
+   [
+    "C++",
+    53
+   ],
+   [
+    "Cuda",
+    23
+   ],
+   [
+    "Python",
+    12
+   ],
+   [
+    "C",
+    6
+   ]
+  ],
+  "linesOfCode": 111777,
+  "files": 379,
+  "sourceFiles": 167,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 106027,
+   "tests": 5653,
+   "integration": 0,
+   "support": 96
+  },
+  "testShare": 0.0514412514713114,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 2
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 31,
+  "commitsPerWeekYear": 13.9,
+  "pace": 2.1,
+  "activeAuthors28d": 1,
+  "prsOpenedPerWeek": 18.6,
+  "prsMergedPerWeek": 14.9,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 1.5,
+   "p90": 18.2,
+   "n": 16
+  },
+  "prRunsPerDay": 84.3,
+  "runsPerMergedPr": 39.7
+ },
+ "window": {
+  "days": 7.5,
+  "runs": 635,
+  "runsInPeriod": 636,
+  "truncated": false,
+  "mainDays": 7.5
+ },
+ "size": "small",
+ "headsPerWeek": 40,
+ "score": 16,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 11,
+  "reliability": 15,
+  "efficiency": 30
+ },
+ "detail": {
+  "speed": {
+   "wait": 17,
+   "forSize": 0,
+   "tail": 21
+  },
+  "reliability": {
+   "flakes": 0,
+   "mainRed": 35
+  },
+  "efficiency": {
+   "minutesPerPr": 0,
+   "runsPerPr": 17,
+   "setup": 39,
+   "queue": 92,
+   "shardIdle": null,
+   "path": 33,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 1705.9,
+  "prBilledMinutesPerDay": 1904.7,
+  "jobMinutesPerMergedPr": 803.2,
+  "prVcpuMinutesPerDay": 6661.4,
+  "vcpuMinutesPerMergedPr": 3136.6,
+  "expectedVcpuMinutesPerMergedPr": 643.2,
+  "sizedShare": 0.64,
+  "usdPerMergedPr": 11.25,
+  "pricedShare": 0.64,
+  "standardRunnersFree": true,
+  "roundingShare": 0.2,
+  "cancelledShare": 0.1,
+  "failedShare": 0.1,
+  "osMatrix": {
+   "minutesShare": 0.02,
+   "jobs": [
+    "CMake _test targets"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Python",
+    "job": "Build native clients / Prepare ARM# CUDA runtime",
+    "step": "Compile runtime into portable native inputs",
+    "runs": 3,
+    "p50Sec": 948,
+    "p90Sec": 965
+   },
+   {
+    "workflow": "Python",
+    "job": "Build native clients / Client / macosx-arm#",
+    "step": "Link converted CUDA runtime",
+    "runs": 3,
+    "p50Sec": 520,
+    "p90Sec": 618
+   },
+   {
+    "workflow": "Python",
+    "job": "Build native clients / Client / win-amd#",
+    "step": "Install build dependencies (Windows)",
+    "runs": 3,
+    "p50Sec": 422,
+    "p90Sec": 430
+   },
+   {
+    "workflow": "Build Windows Client",
+    "job": "* client / arm#",
+    "step": "Install build dependencies",
+    "runs": 3,
+    "p50Sec": 419,
+    "p90Sec": 425
+   },
+   {
+    "workflow": "Python",
+    "job": "Build native clients / Client / win-arm#",
+    "step": "Install build dependencies (Windows)",
+    "runs": 3,
+    "p50Sec": 413,
+    "p90Sec": 417
+   },
+   {
+    "workflow": "Build Windows Client",
+    "job": "* client / x#_#",
+    "step": "Install build dependencies",
+    "runs": 3,
+    "p50Sec": 408,
+    "p90Sec": 433
+   },
+   {
+    "workflow": "Build Windows Server EXE",
+    "job": "Build all native client variants / Client / win-arm#",
+    "step": "Install build dependencies (Windows)",
+    "runs": 3,
+    "p50Sec": 408,
+    "p90Sec": 430
+   },
+   {
+    "workflow": "Build CUDA Matrix",
+    "job": "Build all native client variants / Client / win-arm#",
+    "step": "Install build dependencies (Windows)",
+    "runs": 3,
+    "p50Sec": 407,
+    "p90Sec": 438
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 175,
+    "minutesShare": 0.94,
+    "usdShare": 1,
+    "pricedShare": 0.69,
+    "queueP50Sec": 4,
+    "queueP90Sec": 129,
+    "setupMinPerJob": 2
+   },
+   {
+    "name": "lupine",
+    "label": "lupine",
+    "jobs": 17,
+    "minutesShare": 0.06,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 10,
+    "queueP90Sec": 18,
+    "setupMinPerJob": 0.12
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 160.8,
+  "expectedWait": 16.7,
+  "workflowsOnPrs": 12
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "19 pushes were timed, under 20",
+   "1 rerun's first attempt wasn't read"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 43,
+  "ranHeads": 43,
+  "timed": 19,
+  "p50": 42.233333333333334,
+  "p75": 46.233333333333334,
+  "p90": 66.05,
+  "redRate": 0.6976744186046512,
+  "rerunRate": 0.3953488372093023,
+  "passedOnRerunRate": 0.3239202657807309,
+  "rerunsUnread": 1,
+  "cancelledRate": 0.16279069767441862,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Python",
+    13
+   ],
+   [
+    "GPU Integration on GCE",
+    3
+   ],
+   [
+    "Build Windows Server EXE",
+    3
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/python.yml",
+  "redBy": [
+   [
+    "GPU Integration on GCE",
+    19
+   ],
+   [
+    "Python",
+    8
+   ],
+   [
+    "Build CUDA Matrix",
+    8
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Publish Client Image",
+   "Publish Server Image"
+  ],
+  "heavyWorkflows": [
+   "Python",
+   "Build Windows Server EXE",
+   "Build CUDA Matrix",
+   "GPU Integration on GCE",
+   "Build HIP"
+  ],
+  "allPushesP50": 42.233333333333334
+ },
+ "main": {
+  "heads": 18,
+  "p50": 43.166666666666664,
+  "p90": 48.15,
+  "redRate": 0.2777777777777778,
+  "redBy": [
+   [
+    "Python",
+    2
+   ],
+   [
+    "Build Windows Server EXE",
+    1
+   ],
+   [
+    "GPU Integration on GCE",
+    1
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 11,
+  "spanMin": 43.8,
+  "jobMinutes": 66.85,
+  "billedMinutes": 73,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 5,
+  "queueP90Sec": 13,
+  "setupShare": 0.27838908450704225,
+  "setupMinPerJob": 1.793939393939394,
+  "critical": {
+   "name": "Package ARM64 macOS runtime wheel",
+   "minutes": 4.483333333333333,
+   "shareOfSpan": 0.09164507772020725
+  },
+  "longest": {
+   "name": "Build native clients / Client / macosx-arm64",
+   "minutes": 21.866666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    42
+   ],
+   [
+    "lupine",
+    24
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/python.yml"
+  ],
+  "jobs": 6,
+  "edges": 10,
+  "matrixJobs": 1,
+  "reusableCalls": 1,
+  "gateEnd": [
+   {
+    "name": "Package ARM64 macOS runtime wheel",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "Build native clients / Bootstrap ARM64 macOS driver interface",
+    "minutes": 1.5,
+    "share": 0.04,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 1.3,
+    "setupMin": 0.3
+   },
+   {
+    "name": "Build native clients / Prepare ARM64 CUDA runtime",
+    "minutes": 14.8,
+    "share": 0.35,
+    "blockedMin": 1.5,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 14.7,
+    "setupMin": 0.3
+   },
+   {
+    "name": "Build native clients / Client / macosx-arm64",
+    "minutes": 18.7,
+    "share": 0.47,
+    "blockedMin": 16.6,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 18.6,
+    "setupMin": 3.5
+   },
+   {
+    "name": "Build native clients / Client / macosx-universal2",
+    "minutes": 0.2,
+    "share": 0,
+    "blockedMin": 38.9,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.1,
+    "setupMin": 0.1
+   },
+   {
+    "name": "Package ARM64 macOS runtime wheel",
+    "minutes": 4.8,
+    "share": 0.11,
+    "blockedMin": 39.1,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 4.5,
+    "setupMin": 1.1
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 5,
+  "pathMinP50": 43.8,
+  "blockedMinP50": 39.1,
+  "queueMinP50": 0.6,
+  "hiddenMinP50": 0,
+  "workMinP50": 41.8,
+  "setupInPathMinP50": 5.3,
+  "topBlockers": [
+   {
+    "name": "Build native clients / Prepare ARM64 CUDA runtime",
+    "runs": 6,
+    "heldJobs": 9,
+    "jobs": 11,
+    "tookMin": 14.8,
+    "heldJobMin": 104.3
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46585757027,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 51.5,
+    "path": [
+     "Build native clients / Bootstrap ARM64 macOS driver interface",
+     "Build native clients / Prepare ARM64 CUDA runtime",
+     "Build native clients / Client / macosx-arm64",
+     "Build native clients / Client / macosx-universal2",
+     "Package ARM64 macOS runtime wheel"
+    ],
+    "topBlocker": "Build native clients / Prepare ARM64 CUDA runtime",
+    "jobs": [
+     {
+      "name": "Build native clients / Bootstrap ARM64 macOS driver interface",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.3,
+      "setupMin": 0.3,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Build native clients / Prepare ARM64 CUDA runtime",
+      "needs": [
+       "clients/macos-driver@Build native clients"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.6,
+      "endMin": 16,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 14.4,
+      "setupMin": 0.5,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / linux-aarch64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16,
+      "createdMin": 16,
+      "startMin": 16.1,
+      "endMin": 18.9,
+      "blockedMin": 16,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build native clients / Client / win-amd64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16,
+      "createdMin": 16,
+      "startMin": 16.1,
+      "endMin": 23.7,
+      "blockedMin": 16,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.7,
+      "setupMin": 5.8,
+      "runner": "windows-2025-vs2026",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / linux-x86_64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16,
+      "createdMin": 16,
+      "startMin": 16.1,
+      "endMin": 17.8,
+      "blockedMin": 16,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.6,
+      "setupMin": 0.1,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-arm64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16,
+      "createdMin": 16,
+      "startMin": 16.1,
+      "endMin": 46.3,
+      "blockedMin": 16,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 30.2,
+      "setupMin": 4.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Build native clients / Client / macosx-x86_64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16,
+      "createdMin": 16,
+      "startMin": 16.1,
+      "endMin": 17.3,
+      "blockedMin": 16,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.2,
+      "setupMin": 0.3,
+      "runner": "macos-26-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "Build native clients / Client / win-arm64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16,
+      "createdMin": 16,
+      "startMin": 16.1,
+      "endMin": 25.1,
+      "blockedMin": 16,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9,
+      "setupMin": 7.2,
+      "runner": "windows-11-vs2026-arm",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-universal2",
+      "needs": [
+       "clients/client@Build native clients"
+      ],
+      "readyMin": 46.3,
+      "createdMin": 46.3,
+      "startMin": 46.4,
+      "endMin": 46.6,
+      "blockedMin": 46.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Package ARM64 macOS runtime wheel",
+      "needs": [
+       "clients"
+      ],
+      "readyMin": 46.6,
+      "createdMin": 46.7,
+      "startMin": 46.8,
+      "endMin": 51.5,
+      "blockedMin": 46.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.7,
+      "setupMin": 1.4,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Assemble and test wheels",
+      "needs": [
+       "clients"
+      ],
+      "readyMin": 46.6,
+      "createdMin": 46.7,
+      "startMin": 46.8,
+      "endMin": 47.5,
+      "blockedMin": 46.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "lupine",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46569872618,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 43.8,
+    "path": [
+     "Build native clients / Bootstrap ARM64 macOS driver interface",
+     "Build native clients / Prepare ARM64 CUDA runtime",
+     "Build native clients / Client / macosx-arm64",
+     "Build native clients / Client / macosx-universal2",
+     "Package ARM64 macOS runtime wheel"
+    ],
+    "topBlocker": "Build native clients / Prepare ARM64 CUDA runtime",
+    "jobs": [
+     {
+      "name": "Build native clients / Bootstrap ARM64 macOS driver interface",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 1.3,
+      "setupMin": 0.3,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Build native clients / Prepare ARM64 CUDA runtime",
+      "needs": [
+       "clients/macos-driver@Build native clients"
+      ],
+      "readyMin": 1.6,
+      "createdMin": 1.6,
+      "startMin": 1.8,
+      "endMin": 20.8,
+      "blockedMin": 1.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 19,
+      "setupMin": 0.6,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-x86_64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 20.8,
+      "createdMin": 20.8,
+      "startMin": 20.9,
+      "endMin": 22.3,
+      "blockedMin": 20.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.4,
+      "setupMin": 0.5,
+      "runner": "macos-26-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "Build native clients / Client / win-amd64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 20.8,
+      "createdMin": 20.8,
+      "startMin": 20.9,
+      "endMin": 30.3,
+      "blockedMin": 20.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.4,
+      "setupMin": 7.3,
+      "runner": "windows-2025-vs2026",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / win-arm64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 20.8,
+      "createdMin": 20.8,
+      "startMin": 20.9,
+      "endMin": 30.2,
+      "blockedMin": 20.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.3,
+      "setupMin": 7.5,
+      "runner": "windows-11-vs2026-arm",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / linux-aarch64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 20.8,
+      "createdMin": 20.8,
+      "startMin": 20.9,
+      "endMin": 30.4,
+      "blockedMin": 20.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build native clients / Client / linux-x86_64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 20.8,
+      "createdMin": 20.8,
+      "startMin": 20.9,
+      "endMin": 22.7,
+      "blockedMin": 20.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.1,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-arm64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 20.8,
+      "createdMin": 20.8,
+      "startMin": 20.9,
+      "endMin": 39.5,
+      "blockedMin": 20.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 18.6,
+      "setupMin": 4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Build native clients / Client / macosx-universal2",
+      "needs": [
+       "clients/client@Build native clients"
+      ],
+      "readyMin": 39.5,
+      "createdMin": 39.5,
+      "startMin": 39.5,
+      "endMin": 39.7,
+      "blockedMin": 39.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Package ARM64 macOS runtime wheel",
+      "needs": [
+       "clients"
+      ],
+      "readyMin": 39.7,
+      "createdMin": 39.7,
+      "startMin": 39.8,
+      "endMin": 43.8,
+      "blockedMin": 39.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4,
+      "setupMin": 0.7,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Assemble and test wheels",
+      "needs": [
+       "clients"
+      ],
+      "readyMin": 39.7,
+      "createdMin": 39.7,
+      "startMin": 39.8,
+      "endMin": 41.6,
+      "blockedMin": 39.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.1,
+      "runner": "lupine",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46553077653,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 39.9,
+    "path": [
+     "Build native clients / Bootstrap ARM64 macOS driver interface",
+     "Build native clients / Prepare ARM64 CUDA runtime",
+     "Build native clients / Client / macosx-arm64",
+     "Build native clients / Client / macosx-universal2",
+     "Package ARM64 macOS runtime wheel"
+    ],
+    "topBlocker": "Build native clients / Prepare ARM64 CUDA runtime",
+    "jobs": [
+     {
+      "name": "Build native clients / Bootstrap ARM64 macOS driver interface",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.1,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Build native clients / Prepare ARM64 CUDA runtime",
+      "needs": [
+       "clients/macos-driver@Build native clients"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2.1,
+      "endMin": 16.5,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.4,
+      "setupMin": 0.3,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / win-arm64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 16.6,
+      "endMin": 26.1,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.6,
+      "setupMin": 7.6,
+      "runner": "windows-11-vs2026-arm",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-arm64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 16.5,
+      "endMin": 35.1,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 18.6,
+      "setupMin": 1.8,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Build native clients / Client / linux-aarch64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 16.6,
+      "endMin": 20.8,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build native clients / Client / win-amd64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 16.6,
+      "endMin": 25.3,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.7,
+      "setupMin": 7.1,
+      "runner": "windows-2025-vs2026",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-x86_64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 16.6,
+      "endMin": 19.5,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.9,
+      "setupMin": 1.3,
+      "runner": "macos-26-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "Build native clients / Client / linux-x86_64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 16.6,
+      "endMin": 18.4,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.1,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-universal2",
+      "needs": [
+       "clients/client@Build native clients"
+      ],
+      "readyMin": 35.1,
+      "createdMin": 35.1,
+      "startMin": 35.2,
+      "endMin": 35.3,
+      "blockedMin": 35.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Package ARM64 macOS runtime wheel",
+      "needs": [
+       "clients"
+      ],
+      "readyMin": 35.3,
+      "createdMin": 35.3,
+      "startMin": 35.4,
+      "endMin": 39.9,
+      "blockedMin": 35.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.5,
+      "setupMin": 1.1,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Assemble and test wheels",
+      "needs": [
+       "clients"
+      ],
+      "readyMin": 35.3,
+      "createdMin": 35.3,
+      "startMin": 35.4,
+      "endMin": 36.2,
+      "blockedMin": 35.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.1,
+      "runner": "lupine",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46534069580,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 36.9,
+    "path": [
+     "Build native clients / Bootstrap ARM64 macOS driver interface",
+     "Build native clients / Prepare ARM64 CUDA runtime",
+     "Build native clients / Client / macosx-arm64",
+     "Build native clients / Client / macosx-universal2",
+     "Package ARM64 macOS runtime wheel"
+    ],
+    "topBlocker": "Build native clients / Prepare ARM64 CUDA runtime",
+    "jobs": [
+     {
+      "name": "Build native clients / Bootstrap ARM64 macOS driver interface",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.5,
+      "setupMin": 0.3,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Build native clients / Prepare ARM64 CUDA runtime",
+      "needs": [
+       "clients/macos-driver@Build native clients"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.7,
+      "endMin": 16.6,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.9,
+      "setupMin": 0.3,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-x86_64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.6,
+      "createdMin": 16.6,
+      "startMin": 16.7,
+      "endMin": 18.3,
+      "blockedMin": 16.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.6,
+      "setupMin": 0.3,
+      "runner": "macos-26-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "Build native clients / Client / linux-x86_64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.6,
+      "createdMin": 16.6,
+      "startMin": 16.7,
+      "endMin": 18.4,
+      "blockedMin": 16.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.6,
+      "setupMin": 0.1,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-arm64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.6,
+      "createdMin": 16.6,
+      "startMin": 16.6,
+      "endMin": 31.8,
+      "blockedMin": 16.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 15.2,
+      "setupMin": 3.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Build native clients / Client / win-arm64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.6,
+      "createdMin": 16.6,
+      "startMin": 16.6,
+      "endMin": 25.9,
+      "blockedMin": 16.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.3,
+      "setupMin": 7.4,
+      "runner": "windows-11-vs2026-arm",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / linux-aarch64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.6,
+      "createdMin": 16.6,
+      "startMin": 16.7,
+      "endMin": 19.4,
+      "blockedMin": 16.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build native clients / Client / win-amd64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.6,
+      "createdMin": 16.6,
+      "startMin": 16.6,
+      "endMin": 23.1,
+      "blockedMin": 16.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.4,
+      "setupMin": 5.1,
+      "runner": "windows-2025-vs2026",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-universal2",
+      "needs": [
+       "clients/client@Build native clients"
+      ],
+      "readyMin": 31.8,
+      "createdMin": 31.8,
+      "startMin": 31.8,
+      "endMin": 32,
+      "blockedMin": 31.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Assemble and test wheels",
+      "needs": [
+       "clients"
+      ],
+      "readyMin": 32,
+      "createdMin": 32,
+      "startMin": 32.1,
+      "endMin": 32.9,
+      "blockedMin": 32,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.1,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Package ARM64 macOS runtime wheel",
+      "needs": [
+       "clients"
+      ],
+      "readyMin": 32,
+      "createdMin": 32,
+      "startMin": 32.1,
+      "endMin": 36.9,
+      "blockedMin": 32,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.8,
+      "setupMin": 1.4,
+      "runner": "lupine",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46520994185,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 44.6,
+    "path": [
+     "Build native clients / Bootstrap ARM64 macOS driver interface",
+     "Build native clients / Prepare ARM64 CUDA runtime",
+     "Build native clients / Client / macosx-arm64",
+     "Build native clients / Client / macosx-universal2",
+     "Package ARM64 macOS runtime wheel"
+    ],
+    "topBlocker": "Build native clients / Prepare ARM64 CUDA runtime",
+    "jobs": [
+     {
+      "name": "Build native clients / Bootstrap ARM64 macOS driver interface",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.3,
+      "setupMin": 0.3,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Build native clients / Prepare ARM64 CUDA runtime",
+      "needs": [
+       "clients/macos-driver@Build native clients"
+      ],
+      "readyMin": 1.4,
+      "createdMin": 1.4,
+      "startMin": 1.5,
+      "endMin": 17.2,
+      "blockedMin": 1.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 15.7,
+      "setupMin": 0.3,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-x86_64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 17.2,
+      "createdMin": 17.2,
+      "startMin": 17.3,
+      "endMin": 19.7,
+      "blockedMin": 17.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.5,
+      "setupMin": 0.4,
+      "runner": "macos-26-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "Build native clients / Client / macosx-arm64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 17.2,
+      "createdMin": 17.2,
+      "startMin": 17.2,
+      "endMin": 39.3,
+      "blockedMin": 17.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 22.1,
+      "setupMin": 7.3,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Build native clients / Client / linux-aarch64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 17.2,
+      "createdMin": 17.2,
+      "startMin": 17.3,
+      "endMin": 20.1,
+      "blockedMin": 17.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build native clients / Client / win-amd64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 17.2,
+      "createdMin": 17.2,
+      "startMin": 17.2,
+      "endMin": 23.9,
+      "blockedMin": 17.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.6,
+      "setupMin": 5.3,
+      "runner": "windows-2025-vs2026",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / win-arm64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 17.2,
+      "createdMin": 17.2,
+      "startMin": 17.2,
+      "endMin": 26.6,
+      "blockedMin": 17.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.4,
+      "setupMin": 7.5,
+      "runner": "windows-11-vs2026-arm",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / linux-x86_64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 17.2,
+      "createdMin": 17.2,
+      "startMin": 17.3,
+      "endMin": 19.1,
+      "blockedMin": 17.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.1,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-universal2",
+      "needs": [
+       "clients/client@Build native clients"
+      ],
+      "readyMin": 39.3,
+      "createdMin": 39.4,
+      "startMin": 39.4,
+      "endMin": 39.5,
+      "blockedMin": 39.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Assemble and test wheels",
+      "needs": [
+       "clients"
+      ],
+      "readyMin": 39.5,
+      "createdMin": 39.5,
+      "startMin": 39.6,
+      "endMin": 40.9,
+      "blockedMin": 39.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.2,
+      "setupMin": 0.1,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Package ARM64 macOS runtime wheel",
+      "needs": [
+       "clients"
+      ],
+      "readyMin": 39.5,
+      "createdMin": 39.5,
+      "startMin": 39.7,
+      "endMin": 44.6,
+      "blockedMin": 39.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.9,
+      "setupMin": 1.6,
+      "runner": "lupine",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46501896970,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 44.7,
+    "path": [
+     "Build native clients / Bootstrap ARM64 macOS driver interface",
+     "Build native clients / Prepare ARM64 CUDA runtime",
+     "Build native clients / Client / macosx-arm64",
+     "Build native clients / Client / macosx-universal2",
+     "Package ARM64 macOS runtime wheel"
+    ],
+    "topBlocker": "Build native clients / Prepare ARM64 CUDA runtime",
+    "jobs": [
+     {
+      "name": "Build native clients / Bootstrap ARM64 macOS driver interface",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.9,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 1.2,
+      "setupMin": 0.3,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Build native clients / Prepare ARM64 CUDA runtime",
+      "needs": [
+       "clients/macos-driver@Build native clients"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.3,
+      "endMin": 16.9,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.7,
+      "setupMin": 0.2,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / linux-aarch64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.9,
+      "createdMin": 16.9,
+      "startMin": 17,
+      "endMin": 20.2,
+      "blockedMin": 16.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build native clients / Client / macosx-arm64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.9,
+      "createdMin": 16.9,
+      "startMin": 17,
+      "endMin": 38.9,
+      "blockedMin": 16.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 21.9,
+      "setupMin": 2.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Build native clients / Client / linux-x86_64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.9,
+      "createdMin": 16.9,
+      "startMin": 17.1,
+      "endMin": 18.7,
+      "blockedMin": 16.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 0.1,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-x86_64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.9,
+      "createdMin": 16.9,
+      "startMin": 17,
+      "endMin": 19.1,
+      "blockedMin": 16.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.5,
+      "runner": "macos-26-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "Build native clients / Client / win-arm64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.9,
+      "createdMin": 16.9,
+      "startMin": 17,
+      "endMin": 26.3,
+      "blockedMin": 16.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.3,
+      "setupMin": 7.4,
+      "runner": "windows-11-vs2026-arm",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / win-amd64",
+      "needs": [
+       "clients/macos-driver@Build native clients",
+       "clients/macos-runtime-input@Build native clients"
+      ],
+      "readyMin": 16.9,
+      "createdMin": 16.9,
+      "startMin": 17,
+      "endMin": 24.5,
+      "blockedMin": 16.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.5,
+      "setupMin": 6,
+      "runner": "windows-2025-vs2026",
+      "vcpus": null
+     },
+     {
+      "name": "Build native clients / Client / macosx-universal2",
+      "needs": [
+       "clients/client@Build native clients"
+      ],
+      "readyMin": 38.9,
+      "createdMin": 38.9,
+      "startMin": 38.9,
+      "endMin": 39.1,
+      "blockedMin": 38.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Package ARM64 macOS runtime wheel",
+      "needs": [
+       "clients"
+      ],
+      "readyMin": 39.1,
+      "createdMin": 39.1,
+      "startMin": 40.8,
+      "endMin": 44.7,
+      "blockedMin": 39.1,
+      "hiddenMin": 0,
+      "queueMin": 1.7,
+      "workMin": 3.9,
+      "setupMin": 0.7,
+      "runner": "lupine",
+      "vcpus": null
+     },
+     {
+      "name": "Assemble and test wheels",
+      "needs": [
+       "clients"
+      ],
+      "readyMin": 39.1,
+      "createdMin": 39.1,
+      "startMin": 40.8,
+      "endMin": 42.1,
+      "blockedMin": 39.1,
+      "hiddenMin": 0,
+      "queueMin": 1.7,
+      "workMin": 1.3,
+      "setupMin": 0.1,
+      "runner": "lupine",
+      "vcpus": null
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 16,
+  "cancelInProgress": true,
+  "pathFilters": null,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": false,
+  "depCache": null,
+  "remoteCache": null,
+  "compilerCache": true,
+  "stableCacheKeys": null,
+  "dockerLayerCache": false,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "pathFilters",
+    "path": ".github/workflows/format.yml",
+    "kind": "word"
+   },
+   {
+    "practice": "depCache",
+    "path": ".github/workflows/build-lambda-client.yml",
+    "kind": "word"
+   },
+   {
+    "practice": "remoteCache",
+    "path": ".github/workflows/gpu-integration-gcloud.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/build-cuda-matrix.yml",
+   "compilerCache": ".github/workflows/gpu-integration-gcloud.yml",
+   "timeouts": ".github/workflows/build-cuda-matrix.yml",
+   "testResults": ".github/workflows/gpu-integration-gcloud.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "pathFilters: .github/workflows/format.yml hints at it, in a form the scorer doesn't check (word)",
+   "depCache: .github/workflows/build-lambda-client.yml hints at it, in a form the scorer doesn't check (word)",
+   "remoteCache: .github/workflows/gpu-integration-gcloud.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C++",
+    53
+   ],
+   [
+    "Cuda",
+    23
+   ],
+   [
+    "Python",
+    12
+   ],
+   [
+    "C",
+    6
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "uv"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 2
+  },
+  "testRunners": [
+   "pytest"
+  ],
+  "lintFormat": [],
+  "libraries": [
+   {
+    "name": "torch",
+    "ecosystem": "python",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    42
+   ],
+   [
+    "lupine",
+    24
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [
+    {
+     "name": "lupine",
+     "path": "python/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    }
+   ],
+   "count": 1,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 1,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "lupine",
+     "dir": "python",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "lupine"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 379
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 6,
+    "edges": 10,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Build native clients / Bootstrap ARM64 macOS driver interface",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 1.3,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "Build native clients / Prepare ARM64 CUDA runtime",
+     "needs": [
+      "clients/macos-driver@Build native clients"
+     ],
+     "onPath": true,
+     "blockedMin": 1.3,
+     "queueMin": 0.3,
+     "workMin": 14.4,
+     "runner": "lupine",
+     "vcpus": null
+    },
+    {
+     "id": "Build native clients / Client / linux-aarch64",
+     "needs": [
+      "clients/macos-driver@Build native clients",
+      "clients/macos-runtime-input@Build native clients"
+     ],
+     "onPath": false,
+     "blockedMin": 16,
+     "queueMin": 0.1,
+     "workMin": 2.8,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Build native clients / Client / win-amd64",
+     "needs": [
+      "clients/macos-driver@Build native clients",
+      "clients/macos-runtime-input@Build native clients"
+     ],
+     "onPath": false,
+     "blockedMin": 16,
+     "queueMin": 0,
+     "workMin": 7.7,
+     "runner": "windows-2025-vs2026",
+     "vcpus": null
+    },
+    {
+     "id": "Build native clients / Client / linux-x86_64",
+     "needs": [
+      "clients/macos-driver@Build native clients",
+      "clients/macos-runtime-input@Build native clients"
+     ],
+     "onPath": false,
+     "blockedMin": 16,
+     "queueMin": 0.1,
+     "workMin": 1.6,
+     "runner": "lupine",
+     "vcpus": null
+    },
+    {
+     "id": "Build native clients / Client / macosx-arm64",
+     "needs": [
+      "clients/macos-driver@Build native clients",
+      "clients/macos-runtime-input@Build native clients"
+     ],
+     "onPath": true,
+     "blockedMin": 16,
+     "queueMin": 0.1,
+     "workMin": 30.2,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "Build native clients / Client / macosx-x86_64",
+     "needs": [
+      "clients/macos-driver@Build native clients",
+      "clients/macos-runtime-input@Build native clients"
+     ],
+     "onPath": false,
+     "blockedMin": 16,
+     "queueMin": 0.1,
+     "workMin": 1.2,
+     "runner": "macos-26-intel",
+     "vcpus": 4
+    },
+    {
+     "id": "Build native clients / Client / win-arm64",
+     "needs": [
+      "clients/macos-driver@Build native clients",
+      "clients/macos-runtime-input@Build native clients"
+     ],
+     "onPath": false,
+     "blockedMin": 16,
+     "queueMin": 0,
+     "workMin": 9,
+     "runner": "windows-11-vs2026-arm",
+     "vcpus": null
+    },
+    {
+     "id": "Build native clients / Client / macosx-universal2",
+     "needs": [
+      "clients/client@Build native clients"
+     ],
+     "onPath": true,
+     "blockedMin": 46.3,
+     "queueMin": 0.1,
+     "workMin": 0.3,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "Package ARM64 macOS runtime wheel",
+     "needs": [
+      "clients"
+     ],
+     "onPath": true,
+     "blockedMin": 46.6,
+     "queueMin": 0.1,
+     "workMin": 4.7,
+     "runner": "lupine",
+     "vcpus": null
+    },
+    {
+     "id": "Assemble and test wheels",
+     "needs": [
+      "clients"
+     ],
+     "onPath": false,
+     "blockedMin": 46.6,
+     "queueMin": 0.1,
+     "workMin": 0.7,
+     "runner": "lupine",
+     "vcpus": null
+    }
+   ],
+   "edges": [
+    {
+     "from": "Build native clients / Prepare ARM64 CUDA runtime",
+     "to": "clients/macos-driver@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / linux-aarch64",
+     "to": "clients/macos-driver@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / linux-aarch64",
+     "to": "clients/macos-runtime-input@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / win-amd64",
+     "to": "clients/macos-driver@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / win-amd64",
+     "to": "clients/macos-runtime-input@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / linux-x86_64",
+     "to": "clients/macos-driver@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / linux-x86_64",
+     "to": "clients/macos-runtime-input@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / macosx-arm64",
+     "to": "clients/macos-driver@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / macosx-arm64",
+     "to": "clients/macos-runtime-input@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / macosx-x86_64",
+     "to": "clients/macos-driver@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / macosx-x86_64",
+     "to": "clients/macos-runtime-input@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / win-arm64",
+     "to": "clients/macos-driver@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / win-arm64",
+     "to": "clients/macos-runtime-input@Build native clients"
+    },
+    {
+     "from": "Build native clients / Client / macosx-universal2",
+     "to": "clients/client@Build native clients"
+    },
+    {
+     "from": "Package ARM64 macOS runtime wheel",
+     "to": "clients"
+    },
+    {
+     "from": "Assemble and test wheels",
+     "to": "clients"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "top-blocker",
+     "subject": "Build native clients / Prepare ARM64 CUDA runtime",
+     "numbers": {
+      "heldJobs": 9,
+      "jobs": 11,
+      "heldJobMin": 104.3,
+      "runs": 6,
+      "runsOf": 6
+     },
+     "threshold": null
+    },
+    {
+     "kind": "setup-in-path",
+     "subject": "Build native clients / Bootstrap ARM64 macOS driver interface → Build native clients / Prepare ARM64 CUDA runtime → Build native clients / Client / macosx-arm64 → Build native clients / Client / macosx-universal2 → Package ARM64 macOS runtime wheel",
+     "numbers": {
+      "setupMin": 5.3,
+      "pathMin": 43.8
+     },
+     "threshold": {
+      "setupMin": 1,
+      "shareOfPath": 0.1
+     }
+    }
+   ],
+   "chain": [
+    "Build native clients / Bootstrap ARM64 macOS driver interface",
+    "Build native clients / Prepare ARM64 CUDA runtime",
+    "Build native clients / Client / macosx-arm64",
+    "Build native clients / Client / macosx-universal2",
+    "Package ARM64 macOS runtime wheel"
+   ],
+   "pathMinP50": 43.8,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Each job spends 1.8 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "\"Build native clients / Client / macosx-arm64\" runs 22 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "32% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Setup on the critical path: 5.3 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "A blocker most jobs wait on: \"Build native clients / Prepare ARM64 CUDA runtime\" holds up 9 of 11 jobs, 104.3 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Move broad checks to a scheduled sweep",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C++ it applies the principles, without a C++-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 97,
+ "read": {
+  "calls": 97,
+  "fromCache": 0
+ }
+}

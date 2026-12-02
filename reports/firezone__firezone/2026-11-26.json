@@ -8629,7 +8629,7 @@
   "top": []
  },
  "practices": {
-  "workflows": 36,
+  "workflows": 37,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
@@ -8639,6 +8639,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -8648,6 +8650,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "CLAUDE.md",
@@ -8670,7 +8673,9 @@
    "scheduled": ".github/workflows/fuzz-cmin.yml",
    "depCache": ".github/workflows/_static-analysis.yml",
    "compilerCache": ".github/workflows/_gateway.yml",
-   "frozenInstall": ".github/workflows/_tauri.yml",
+   "stableCacheKeys": ".github/workflows/_static-analysis.yml",
+   "dockerLayerCache": ".github/workflows/_control-plane.yml",
+   "frozenInstall": ".github/workflows/_gui-client.yml",
    "timeouts": ".github/workflows/_codeql.yml",
    "testResults": ".github/workflows/_elixir.yml",
    "depBotsBatched": ".github/dependabot.yml"
@@ -12129,11 +12134,15 @@
  "fixes": [
   {
    "text": "Setup on the critical path: 1.6 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "p90 is 2.4× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [
@@ -12146,5 +12155,6 @@
  "read": {
   "calls": 106,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

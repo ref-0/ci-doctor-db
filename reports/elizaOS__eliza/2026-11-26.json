@@ -189,7 +189,7 @@
  },
  "botRunShare": 0.0012861736334405145,
  "practices": {
-  "workflows": 6,
+  "workflows": 8,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": false,
@@ -199,6 +199,8 @@
   "depCache": true,
   "remoteCache": true,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -208,6 +210,7 @@
   "eslint": true,
   "testRunner": "vitest",
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md"
@@ -220,8 +223,9 @@
    "pathFilters": ".github/workflows/android-node.yml",
    "scheduled": ".github/workflows/fuzz.yml",
    "depCache": ".github/workflows/android-node-build.yml",
-   "remoteCache": ".github/workflows/release.yml",
+   "remoteCache": ".github/workflows/ci.yml",
    "compilerCache": ".github/workflows/android-node-build.yml",
+   "stableCacheKeys": ".github/workflows/android-node-build.yml",
    "frozenInstall": ".github/actions/setup/action.yml",
    "shardsConfigured": ".github/workflows/ci.yml",
    "timeouts": ".github/workflows/android-node-build.yml",
@@ -12178,23 +12182,33 @@
  "fixes": [
   {
    "text": "p90 is 3.2× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "213 cached tasks declare no inputs, such as @elizaos/agent-host#build: declare each one's inputs, so an edit it doesn't read keeps its cache",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "vibestack#analyze's inputs cover 3103 of 3975 files: narrow them to what it reads",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A chain of 9 tasks runs one after another on a cache miss: cut the `dependsOn` edges a task doesn't need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Lint with Oxlint or Biome",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -12207,5 +12221,6 @@
  "read": {
   "calls": 115,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

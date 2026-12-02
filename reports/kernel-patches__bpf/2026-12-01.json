@@ -1,0 +1,5286 @@
+{
+ "repo": "kernel-patches/bpf",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "bpf-next_base",
+ "profile": {
+  "ageYears": 6.2,
+  "stars": 148,
+  "forks": 198,
+  "languages": [
+   [
+    "C",
+    98
+   ],
+   [
+    "Assembly",
+    1
+   ],
+   [
+    "Rust",
+    0
+   ],
+   [
+    "Shell",
+    0
+   ]
+  ],
+  "linesOfCode": 50631367,
+  "files": 67346,
+  "sourceFiles": 42231,
+  "treeTruncated": true,
+  "sourceLines": {
+   "implementation": 23675092,
+   "tests": 141845,
+   "integration": 3355,
+   "support": 581
+  },
+  "testShare": 0.00611985854567613,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "languages",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 1833.5,
+  "pace": 0.3,
+  "activeAuthors28d": "≥174",
+  "prsOpenedPerWeek": 102.5,
+  "prsMergedPerWeek": 0,
+  "botShareOfMergedPrs": null,
+  "openToMergeHours": {
+   "p50": null,
+   "p90": null,
+   "n": 0
+  },
+  "prRunsPerDay": 221,
+  "runsPerMergedPr": null
+ },
+ "window": {
+  "days": 4.5,
+  "runs": 1000,
+  "runsInPeriod": 2163,
+  "truncated": true,
+  "mainDays": 7.4
+ },
+ "size": "large",
+ "headsPerWeek": 743,
+ "score": 62,
+ "grade": "C",
+ "band": "ok",
+ "parts": {
+  "speed": 51,
+  "reliability": 100,
+  "efficiency": 55
+ },
+ "detail": {
+  "speed": {
+   "wait": 23,
+   "forSize": 100,
+   "tail": 18
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": null,
+   "runsPerPr": null,
+   "setup": 88,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 67,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 35480.7,
+  "prBilledMinutesPerDay": 37444.4,
+  "jobMinutesPerMergedPr": null,
+  "prVcpuMinutesPerDay": 141253.4,
+  "vcpuMinutesPerMergedPr": null,
+  "expectedVcpuMinutesPerMergedPr": 4840.1,
+  "sizedShare": 0.02,
+  "usdPerMergedPr": null,
+  "pricedShare": 0.02,
+  "standardRunnersFree": true,
+  "roundingShare": 0.13,
+  "cancelledShare": 0.16,
+  "failedShare": 0.15,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "bpf-ci",
+    "job": "aarch# gcc-# / test_progs with ASAN / test_progs ASAN",
+    "step": "Run selftests",
+    "runs": 3,
+    "p50Sec": 1210,
+    "p90Sec": 1219
+   },
+   {
+    "workflow": "bpf-ci",
+    "job": "s#x gcc-# / test (test_progs, false, #) / test_progs on s#x with gcc-#",
+    "step": "Run selftests",
+    "runs": 3,
+    "p50Sec": 1138,
+    "p90Sec": 1289
+   },
+   {
+    "workflow": "bpf-ci",
+    "job": "aarch# gcc-# / test (test_progs_cpuv#, false, #) / test_progs_cpuv# on aarch# with gcc-#",
+    "step": "Run selftests",
+    "runs": 3,
+    "p50Sec": 1135,
+    "p90Sec": 1137
+   },
+   {
+    "workflow": "bpf-ci",
+    "job": "aarch# gcc-# / test (test_progs_no_alu#, false, #) / test_progs_no_alu# on aarch# with gcc-#",
+    "step": "Run selftests",
+    "runs": 3,
+    "p50Sec": 1132,
+    "p90Sec": 1134
+   },
+   {
+    "workflow": "bpf-ci",
+    "job": "aarch# gcc-# / test (test_progs, false, #) / test_progs on aarch# with gcc-#",
+    "step": "Run selftests",
+    "runs": 3,
+    "p50Sec": 1129,
+    "p90Sec": 1131
+   },
+   {
+    "workflow": "bpf-ci",
+    "job": "x#_# llvm-# / test (test_progs_cpuv#, false, #) / test_progs_cpuv# on x#_# with llvm-#",
+    "step": "Run selftests",
+    "runs": 3,
+    "p50Sec": 1041,
+    "p90Sec": 1102
+   },
+   {
+    "workflow": "bpf-ci",
+    "job": "s#x gcc-# / test (test_progs_no_alu#, false, #) / test_progs_no_alu# on s#x with gcc-#",
+    "step": "Run selftests",
+    "runs": 3,
+    "p50Sec": 1032,
+    "p90Sec": 1331
+   },
+   {
+    "workflow": "bpf-ci",
+    "job": "s#x gcc-# / test (test_progs_cpuv#, false, #) / test_progs_cpuv# on s#x with gcc-#",
+    "step": "Run selftests",
+    "runs": 3,
+    "p50Sec": 979,
+    "p90Sec": 1171
+   }
+  ],
+  "runners": [
+   {
+    "name": "self-hosted",
+    "label": "docker-noble-main",
+    "jobs": 84,
+    "minutesShare": 0.87,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 1415,
+    "queueP90Sec": 3642,
+    "setupMinPerJob": 0.48
+   },
+   {
+    "name": "codebuild-bpf-ci-46584467848-1",
+    "label": "codebuild-bpf-ci-46584467848-1",
+    "jobs": 10,
+    "minutesShare": 0.04,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 71,
+    "queueP90Sec": 228,
+    "setupMinPerJob": 1.2
+   },
+   {
+    "name": "codebuild-bpf-ci-45952243481-1",
+    "label": "codebuild-bpf-ci-45952243481-1",
+    "jobs": 10,
+    "minutesShare": 0.04,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 90,
+    "queueP90Sec": 193,
+    "setupMinPerJob": 0.9
+   },
+   {
+    "name": "codebuild-bpf-ci-46333548888-1",
+    "label": "codebuild-bpf-ci-46333548888-1",
+    "jobs": 10,
+    "minutesShare": 0.03,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 15,
+    "queueP90Sec": 145,
+    "setupMinPerJob": 0.83
+   },
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 6,
+    "minutesShare": 0.02,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 155,
+    "queueP90Sec": 481,
+    "setupMinPerJob": 1.01
+   },
+   {
+    "name": "codebuild-bpf-ci-46230930101-1",
+    "label": "codebuild-bpf-ci-46230930101-1",
+    "jobs": 4,
+    "minutesShare": 0,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 174,
+    "queueP90Sec": 205,
+    "setupMinPerJob": 0.29
+   },
+   {
+    "name": "codebuild-bpf-ci-46358976677-1",
+    "label": "codebuild-bpf-ci-46358976677-1",
+    "jobs": 3,
+    "minutesShare": 0,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 179,
+    "queueP90Sec": 199,
+    "setupMinPerJob": 0.3
+   },
+   {
+    "name": "codebuild-bpf-ci-46364540992-1",
+    "label": "codebuild-bpf-ci-46364540992-1",
+    "jobs": 2,
+    "minutesShare": 0,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 174,
+    "queueP90Sec": 195,
+    "setupMinPerJob": 0.33
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 1210,
+  "expectedWait": 74.9,
+  "workflowsOnPrs": 2
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "vCPU-minutes per merged PR and runs per merged PR couldn't be measured"
+  ],
+  "measured": 0.9,
+  "missing": [
+   "efficiency.minutesPerPr",
+   "efficiency.runsPerPr"
+  ],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 480,
+  "ranHeads": 480,
+  "timed": 44,
+  "p50": 35.93333333333333,
+  "p75": 36.6,
+  "p90": 73,
+  "redRate": 0.18125,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.275,
+  "botHeads": 304,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 434,
+  "bots": [
+   [
+    "kernel-patches-daemon-bpf[bot]",
+    434
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "bpf-ci",
+    44
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/test.yml",
+  "redBy": [
+   [
+    "bpf-ci",
+    61
+   ],
+   [
+    "AI Code Review",
+    32
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "bpf-ci"
+  ],
+  "allPushesP50": 35.93333333333333
+ },
+ "main": {
+  "heads": 21,
+  "p50": null,
+  "p90": null,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.9059745347698335,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 40,
+  "spanMin": 137.63333333333333,
+  "jobMinutes": 378,
+  "billedMinutes": 394,
+  "subMinuteJobs": 2,
+  "queueP50Sec": 3610,
+  "queueP90Sec": 5660,
+  "setupShare": 0.06960340697364918,
+  "setupMinPerJob": 0.645,
+  "critical": {
+   "name": "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15",
+   "minutes": 10.633333333333333,
+   "shareOfSpan": 0.07559241706161138
+  },
+  "longest": {
+   "name": "s390x gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on s390x with gcc-15",
+   "minutes": 19.916666666666668
+  },
+  "providers": [
+   [
+    "self-hosted",
+    164
+   ],
+   [
+    "GitHub-hosted",
+    12
+   ],
+   [
+    "codebuild-bpf-ci-46585624611-1",
+    10
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/test.yml"
+  ],
+  "jobs": 11,
+  "edges": 27,
+  "matrixJobs": 0,
+  "reusableCalls": 10,
+  "gateEnd": [
+   {
+    "name": "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15",
+    "runs": 2
+   },
+   {
+    "name": "s390x gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on s390x with gcc-15",
+    "runs": 2
+   },
+   {
+    "name": "aarch64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "set-matrix",
+    "minutes": 10.4,
+    "share": 0.08,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 4.4,
+    "workMin": 6.5,
+    "setupMin": 0.3
+   },
+   {
+    "name": "x86_64 gcc-15 / build / build kernel and selftests",
+    "minutes": 7,
+    "share": 0.05,
+    "blockedMin": 10.4,
+    "hiddenMin": 0,
+    "queueMin": 0.8,
+    "workMin": 5.2,
+    "setupMin": 0.9
+   },
+   {
+    "name": "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15",
+    "minutes": 120.6,
+    "share": 0.88,
+    "blockedMin": 17.1,
+    "hiddenMin": 0,
+    "queueMin": 105.4,
+    "workMin": 19.9,
+    "setupMin": 0.3
+   }
+  ],
+  "chainRuns": 5,
+  "pathJobsP50": 3,
+  "pathMinP50": 137.6,
+  "blockedMinP50": 16.8,
+  "queueMinP50": 105.2,
+  "hiddenMinP50": 0,
+  "workMinP50": 27.7,
+  "setupInPathMinP50": 1.3,
+  "topBlockers": [
+   {
+    "name": "set-matrix",
+    "runs": 5,
+    "heldJobs": 38,
+    "jobs": 40,
+    "tookMin": 10.4,
+    "heldJobMin": 394.6
+   },
+   {
+    "name": "x86_64 gcc-15 / build / build kernel and selftests",
+    "runs": 1,
+    "heldJobs": 9,
+    "jobs": 33,
+    "tookMin": 8.9,
+    "heldJobMin": 80.4
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46605379371,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 37.5,
+    "path": [
+     "set-matrix",
+     "aarch64 gcc-15 / build / build kernel and selftests",
+     "aarch64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+     "aarch64 gcc-15 / test_progs with ASAN / test_progs ASAN"
+    ],
+    "topBlocker": "x86_64 gcc-15 / build / build kernel and selftests",
+    "jobs": [
+     {
+      "name": "set-matrix",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "Test build commands / bpftool / Test bpftool build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "x86_64 gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 3.5,
+      "endMin": 9.3,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 3.2,
+      "workMin": 5.8,
+      "setupMin": 0.7,
+      "runner": "codebuild-bpf-ci-46605379371-1",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 4.9,
+      "endMin": 10.9,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 4.5,
+      "workMin": 6,
+      "setupMin": 0.8,
+      "runner": "codebuild-bpf-ci-46605379371-1",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 3.6,
+      "endMin": 8.3,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 3.2,
+      "workMin": 4.7,
+      "setupMin": 0.9,
+      "runner": "codebuild-bpf-ci-46605379371-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 3.6,
+      "endMin": 9.8,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 3.2,
+      "workMin": 6.2,
+      "setupMin": 0.8,
+      "runner": "codebuild-bpf-ci-46605379371-1",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs, false, 360) / test_progs on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 8.3,
+      "createdMin": 8.3,
+      "startMin": 8.7,
+      "endMin": 29.5,
+      "blockedMin": 8.3,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 20.8,
+      "setupMin": 0.4,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 8.3,
+      "createdMin": 8.3,
+      "startMin": 14,
+      "endMin": 33.9,
+      "blockedMin": 8.3,
+      "hiddenMin": 0,
+      "queueMin": 5.7,
+      "workMin": 19.9,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_verifier, false, 360) / test_verifier on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 8.3,
+      "createdMin": 8.3,
+      "startMin": 14.5,
+      "endMin": 16.2,
+      "blockedMin": 8.3,
+      "hiddenMin": 0,
+      "queueMin": 6.2,
+      "workMin": 1.7,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 8.3,
+      "createdMin": 8.3,
+      "startMin": 10.3,
+      "endMin": 31,
+      "blockedMin": 8.3,
+      "hiddenMin": 0,
+      "queueMin": 2,
+      "workMin": 20.7,
+      "setupMin": 0.4,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.5,
+      "endMin": 11.8,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 2.3,
+      "setupMin": 1,
+      "runner": "codebuild-bpf-ci-46605379371-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 22.8,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 13.5,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_no_alu32_parallel, true, 30) / test_progs_no_alu32_parallel on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 15.6,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.3,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_maps, false, 360) / test_maps on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 13.9,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_verifier, false, 360) / test_verifier on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 10.5,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.2,
+      "setupMin": 0.7,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs, false, 360) / test_progs on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 22.8,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13.5,
+      "setupMin": 0.7,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 22.6,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 13.3,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_parallel, true, 30) / test_progs_parallel on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 15.7,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.4,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 9.8,
+      "createdMin": 9.8,
+      "startMin": 10,
+      "endMin": 12.3,
+      "blockedMin": 9.8,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 2.3,
+      "setupMin": 1,
+      "runner": "codebuild-bpf-ci-46605379371-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 9.8,
+      "createdMin": 9.8,
+      "startMin": 9.8,
+      "endMin": 23.8,
+      "blockedMin": 9.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 9.8,
+      "createdMin": 9.8,
+      "startMin": 9.8,
+      "endMin": 23.8,
+      "blockedMin": 9.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_verifier, false, 360) / test_verifier on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 9.8,
+      "createdMin": 9.8,
+      "startMin": 9.8,
+      "endMin": 10.9,
+      "blockedMin": 9.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs, false, 360) / test_progs on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 9.8,
+      "createdMin": 9.8,
+      "startMin": 9.8,
+      "endMin": 23.7,
+      "blockedMin": 9.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 13.9,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_maps, false, 360) / test_maps on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 9.8,
+      "createdMin": 9.8,
+      "startMin": 9.8,
+      "endMin": 15,
+      "blockedMin": 9.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.2,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 10.9,
+      "createdMin": 10.9,
+      "startMin": 13.8,
+      "endMin": 16.8,
+      "blockedMin": 10.9,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 3,
+      "setupMin": 1.5,
+      "runner": "codebuild-bpf-ci-46605379371-1",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 10.9,
+      "createdMin": 10.9,
+      "startMin": 10.9,
+      "endMin": 30.1,
+      "blockedMin": 10.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.2,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_verifier, false, 360) / test_verifier on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 10.9,
+      "createdMin": 10.9,
+      "startMin": 10.9,
+      "endMin": 11.6,
+      "blockedMin": 10.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs, false, 360) / test_progs on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 10.9,
+      "createdMin": 10.9,
+      "startMin": 10.9,
+      "endMin": 29.6,
+      "blockedMin": 10.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 18.7,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_maps, false, 360) / test_maps on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 10.9,
+      "createdMin": 10.9,
+      "startMin": 10.9,
+      "endMin": 14.5,
+      "blockedMin": 10.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 10.9,
+      "createdMin": 10.9,
+      "startMin": 10.9,
+      "endMin": 29.8,
+      "blockedMin": 10.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 18.9,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@x86_64 gcc-15 / test_progs with ASAN"
+      ],
+      "readyMin": 11.8,
+      "createdMin": 11.8,
+      "startMin": 11.9,
+      "endMin": 26.2,
+      "blockedMin": 11.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14.4,
+      "setupMin": 0.8,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@x86_64 llvm-21 / test_progs with ASAN"
+      ],
+      "readyMin": 12.3,
+      "createdMin": 12.3,
+      "startMin": 12.4,
+      "endMin": 27.2,
+      "blockedMin": 12.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14.8,
+      "setupMin": 0.8,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@aarch64 gcc-15 / test_progs with ASAN"
+      ],
+      "readyMin": 16.8,
+      "createdMin": 16.8,
+      "startMin": 16.9,
+      "endMin": 37.5,
+      "blockedMin": 16.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 20.7,
+      "setupMin": 0.8,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46585624611,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 140.7,
+    "path": [
+     "set-matrix",
+     "x86_64 gcc-15 / build / build kernel and selftests",
+     "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15"
+    ],
+    "topBlocker": "set-matrix",
+    "jobs": [
+     {
+      "name": "set-matrix",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.6,
+      "endMin": 11,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 8.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "Test build commands / bpftool / Test bpftool build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.8,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 2.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "x86_64 llvm-21 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 11,
+      "createdMin": 11,
+      "startMin": 11.3,
+      "endMin": 17.5,
+      "blockedMin": 11,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 6.2,
+      "setupMin": 0.8,
+      "runner": "codebuild-bpf-ci-46585624611-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / build-release / build kernel and selftests -O2",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 11,
+      "createdMin": 11,
+      "startMin": 11.3,
+      "endMin": 17.1,
+      "blockedMin": 11,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 5.8,
+      "setupMin": 0.7,
+      "runner": "codebuild-bpf-ci-46585624611-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 11,
+      "createdMin": 11,
+      "startMin": 11.3,
+      "endMin": 17.5,
+      "blockedMin": 11,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 6.2,
+      "setupMin": 0.7,
+      "runner": "codebuild-bpf-ci-46585624611-1",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 11,
+      "createdMin": 11,
+      "startMin": 11.3,
+      "endMin": 15.9,
+      "blockedMin": 11,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 4.6,
+      "setupMin": 0.9,
+      "runner": "codebuild-bpf-ci-46585624611-1",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 11,
+      "createdMin": 11,
+      "startMin": 11.3,
+      "endMin": 17.2,
+      "blockedMin": 11,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 5.9,
+      "setupMin": 0.8,
+      "runner": "codebuild-bpf-ci-46585624611-1",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs, false, 360) / test_progs on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 15.9,
+      "createdMin": 15.9,
+      "startMin": 95.7,
+      "endMin": 112.2,
+      "blockedMin": 15.9,
+      "hiddenMin": 0,
+      "queueMin": 79.9,
+      "workMin": 16.4,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 15.9,
+      "createdMin": 15.9,
+      "startMin": 109.5,
+      "endMin": 128.9,
+      "blockedMin": 15.9,
+      "hiddenMin": 0,
+      "queueMin": 93.6,
+      "workMin": 19.4,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 15.9,
+      "createdMin": 15.9,
+      "startMin": 114.4,
+      "endMin": 134.3,
+      "blockedMin": 15.9,
+      "hiddenMin": 0,
+      "queueMin": 98.5,
+      "workMin": 19.9,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_verifier, false, 360) / test_verifier on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 15.9,
+      "createdMin": 15.9,
+      "startMin": 116.4,
+      "endMin": 117.5,
+      "blockedMin": 15.9,
+      "hiddenMin": 0,
+      "queueMin": 100.6,
+      "workMin": 1.1,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 17.2,
+      "createdMin": 17.2,
+      "startMin": 17.4,
+      "endMin": 19.9,
+      "blockedMin": 17.2,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 2.5,
+      "setupMin": 1.1,
+      "runner": "codebuild-bpf-ci-46585624611-1",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_maps, false, 360) / test_maps on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 17.2,
+      "createdMin": 17.2,
+      "startMin": 96.1,
+      "endMin": 99.4,
+      "blockedMin": 17.2,
+      "hiddenMin": 0,
+      "queueMin": 79,
+      "workMin": 3.3,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 17.2,
+      "createdMin": 17.2,
+      "startMin": 96.3,
+      "endMin": 112.9,
+      "blockedMin": 17.2,
+      "hiddenMin": 0,
+      "queueMin": 79.1,
+      "workMin": 16.7,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_verifier, false, 360) / test_verifier on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 17.2,
+      "createdMin": 17.2,
+      "startMin": 99.5,
+      "endMin": 100.4,
+      "blockedMin": 17.2,
+      "hiddenMin": 0,
+      "queueMin": 82.3,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 17.2,
+      "createdMin": 17.2,
+      "startMin": 94.1,
+      "endMin": 111,
+      "blockedMin": 17.2,
+      "hiddenMin": 0,
+      "queueMin": 77,
+      "workMin": 16.9,
+      "setupMin": 0.8,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs, false, 360) / test_progs on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 17.2,
+      "createdMin": 17.2,
+      "startMin": 98.1,
+      "endMin": 114.5,
+      "blockedMin": 17.2,
+      "hiddenMin": 0,
+      "queueMin": 81,
+      "workMin": 16.4,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 17.8,
+      "endMin": 20.1,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 2.4,
+      "setupMin": 1,
+      "runner": "codebuild-bpf-ci-46585624611-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / GCC BPF / GCC BPF build",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 17.8,
+      "endMin": 20.8,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 3.1,
+      "setupMin": 2.2,
+      "runner": "codebuild-bpf-ci-46585624611-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_maps, false, 360) / test_maps on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 110.9,
+      "endMin": 116.7,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 93.4,
+      "workMin": 5.9,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 102,
+      "endMin": 114.6,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 84.5,
+      "workMin": 12.7,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_verifier, false, 360) / test_verifier on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 116.2,
+      "endMin": 117.7,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 98.7,
+      "workMin": 1.6,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs, false, 360) / test_progs on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 111.2,
+      "endMin": 124,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 93.7,
+      "workMin": 12.8,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 123.6,
+      "endMin": 136.3,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 106.2,
+      "workMin": 12.7,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / veristat-meta / veristat-meta",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 104,
+      "endMin": 110.8,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 86.5,
+      "workMin": 6.7,
+      "setupMin": 0.8,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 17.7,
+      "endMin": 20,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 2.3,
+      "setupMin": 1.1,
+      "runner": "codebuild-bpf-ci-46585624611-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / veristat-oss / veristat-oss",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 102.1,
+      "endMin": 108,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 84.6,
+      "workMin": 5.8,
+      "setupMin": 1,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / GCC BPF / GCC BPF build",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 17.8,
+      "endMin": 21.1,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 3.4,
+      "setupMin": 2.4,
+      "runner": "codebuild-bpf-ci-46585624611-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_no_alu32_parallel, true, 30) / test_progs_no_alu32_parallel on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 124.4,
+      "endMin": 130.3,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 106.9,
+      "workMin": 5.9,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_verifier, false, 360) / test_verifier on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 126,
+      "endMin": 126.9,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 108.5,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_parallel, true, 30) / test_progs_parallel on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 127.5,
+      "endMin": 133,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 110,
+      "workMin": 5.6,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 130,
+      "endMin": 140.7,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 112.5,
+      "workMin": 10.6,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs, false, 360) / test_progs on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 126.1,
+      "endMin": 137.6,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 108.6,
+      "workMin": 11.6,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 126.1,
+      "endMin": 137.3,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 108.6,
+      "workMin": 11.2,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_maps, false, 360) / test_maps on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.5,
+      "createdMin": 17.5,
+      "startMin": 130.5,
+      "endMin": 136.2,
+      "blockedMin": 17.5,
+      "hiddenMin": 0,
+      "queueMin": 113,
+      "workMin": 5.7,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@aarch64 gcc-15 / test_progs with ASAN"
+      ],
+      "readyMin": 19.9,
+      "createdMin": 19.9,
+      "startMin": 92.2,
+      "endMin": 109.6,
+      "blockedMin": 19.9,
+      "hiddenMin": 0,
+      "queueMin": 72.3,
+      "workMin": 17.4,
+      "setupMin": 0.8,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@x86_64 gcc-15 / test_progs with ASAN"
+      ],
+      "readyMin": 20,
+      "createdMin": 20,
+      "startMin": 109.8,
+      "endMin": 122.5,
+      "blockedMin": 20,
+      "hiddenMin": 0,
+      "queueMin": 89.7,
+      "workMin": 12.7,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@x86_64 llvm-21 / test_progs with ASAN"
+      ],
+      "readyMin": 20.1,
+      "createdMin": 20.1,
+      "startMin": 111.7,
+      "endMin": 126.5,
+      "blockedMin": 20.1,
+      "hiddenMin": 0,
+      "queueMin": 91.6,
+      "workMin": 14.7,
+      "setupMin": 0.9,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / GCC BPF / GCC BPF",
+      "needs": [
+       "build-and-test/gcc-bpf/build@x86_64 llvm-21 / GCC BPF"
+      ],
+      "readyMin": 20.8,
+      "createdMin": 20.9,
+      "startMin": 111.3,
+      "endMin": 123.6,
+      "blockedMin": 20.8,
+      "hiddenMin": 0,
+      "queueMin": 90.4,
+      "workMin": 12.3,
+      "setupMin": 0.7,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / GCC BPF / GCC BPF",
+      "needs": [
+       "build-and-test/gcc-bpf/build@x86_64 gcc-15 / GCC BPF"
+      ],
+      "readyMin": 21.1,
+      "createdMin": 21.1,
+      "startMin": 113.3,
+      "endMin": 123.7,
+      "blockedMin": 21.1,
+      "hiddenMin": 0,
+      "queueMin": 92.2,
+      "workMin": 10.4,
+      "setupMin": 0.7,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46585136695,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 159.7,
+    "path": [
+     "set-matrix",
+     "s390x gcc-15 / build / build kernel and selftests",
+     "s390x gcc-15 / test (test_progs, false, 360) / test_progs on s390x with gcc-15"
+    ],
+    "topBlocker": "set-matrix",
+    "jobs": [
+     {
+      "name": "set-matrix",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.4,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.4,
+      "workMin": 2.1,
+      "setupMin": 1,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "Test build commands / bpftool / Test bpftool build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.9,
+      "endMin": 9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.9,
+      "workMin": 3.1,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "x86_64 llvm-21 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 6.5,
+      "createdMin": 6.6,
+      "startMin": 7.8,
+      "endMin": 13.3,
+      "blockedMin": 6.5,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 5.5,
+      "setupMin": 0.7,
+      "runner": "codebuild-bpf-ci-46585136695-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 6.5,
+      "createdMin": 6.6,
+      "startMin": 9.5,
+      "endMin": 15.2,
+      "blockedMin": 6.5,
+      "hiddenMin": 0,
+      "queueMin": 2.9,
+      "workMin": 5.7,
+      "setupMin": 0.7,
+      "runner": "codebuild-bpf-ci-46585136695-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / build-release / build kernel and selftests -O2",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 6.5,
+      "createdMin": 6.6,
+      "startMin": 9.9,
+      "endMin": 16.4,
+      "blockedMin": 6.5,
+      "hiddenMin": 0,
+      "queueMin": 3.4,
+      "workMin": 6.4,
+      "setupMin": 0.8,
+      "runner": "codebuild-bpf-ci-46585136695-1",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 6.5,
+      "createdMin": 6.6,
+      "startMin": 9.9,
+      "endMin": 14.6,
+      "blockedMin": 6.5,
+      "hiddenMin": 0,
+      "queueMin": 3.4,
+      "workMin": 4.7,
+      "setupMin": 0.9,
+      "runner": "codebuild-bpf-ci-46585136695-1",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 6.5,
+      "createdMin": 6.6,
+      "startMin": 8.5,
+      "endMin": 14.4,
+      "blockedMin": 6.5,
+      "hiddenMin": 0,
+      "queueMin": 2,
+      "workMin": 5.9,
+      "setupMin": 0.8,
+      "runner": "codebuild-bpf-ci-46585136695-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / GCC BPF / GCC BPF build",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 13.3,
+      "createdMin": 13.3,
+      "startMin": 13.6,
+      "endMin": 16.9,
+      "blockedMin": 13.3,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 3.3,
+      "setupMin": 2.4,
+      "runner": "codebuild-bpf-ci-46585136695-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 13.3,
+      "createdMin": 13.3,
+      "startMin": 13.6,
+      "endMin": 16.2,
+      "blockedMin": 13.3,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 2.6,
+      "setupMin": 1.1,
+      "runner": "codebuild-bpf-ci-46585136695-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 13.3,
+      "createdMin": 13.3,
+      "startMin": 46.4,
+      "endMin": 62.2,
+      "blockedMin": 13.3,
+      "hiddenMin": 0,
+      "queueMin": 33.1,
+      "workMin": 15.8,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs, false, 360) / test_progs on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 13.3,
+      "createdMin": 13.3,
+      "startMin": 48,
+      "endMin": 63.6,
+      "blockedMin": 13.3,
+      "hiddenMin": 0,
+      "queueMin": 34.7,
+      "workMin": 15.6,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_verifier, false, 360) / test_verifier on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 13.3,
+      "createdMin": 13.3,
+      "startMin": 50.8,
+      "endMin": 51.7,
+      "blockedMin": 13.3,
+      "hiddenMin": 0,
+      "queueMin": 37.5,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_maps, false, 360) / test_maps on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 13.3,
+      "createdMin": 13.3,
+      "startMin": 58.1,
+      "endMin": 64,
+      "blockedMin": 13.3,
+      "hiddenMin": 0,
+      "queueMin": 44.8,
+      "workMin": 5.9,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 13.3,
+      "createdMin": 13.3,
+      "startMin": 57.9,
+      "endMin": 74.4,
+      "blockedMin": 13.3,
+      "hiddenMin": 0,
+      "queueMin": 44.6,
+      "workMin": 16.5,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 14.4,
+      "createdMin": 14.4,
+      "startMin": 14.7,
+      "endMin": 17.3,
+      "blockedMin": 14.4,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 2.6,
+      "setupMin": 1.1,
+      "runner": "codebuild-bpf-ci-46585136695-1",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_maps, false, 360) / test_maps on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 14.4,
+      "createdMin": 14.4,
+      "startMin": 67.3,
+      "endMin": 71,
+      "blockedMin": 14.4,
+      "hiddenMin": 0,
+      "queueMin": 52.8,
+      "workMin": 3.7,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_verifier, false, 360) / test_verifier on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 14.4,
+      "createdMin": 14.4,
+      "startMin": 66,
+      "endMin": 67.1,
+      "blockedMin": 14.4,
+      "hiddenMin": 0,
+      "queueMin": 51.6,
+      "workMin": 1.1,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 14.4,
+      "createdMin": 14.4,
+      "startMin": 71.5,
+      "endMin": 91.2,
+      "blockedMin": 14.4,
+      "hiddenMin": 0,
+      "queueMin": 57.1,
+      "workMin": 19.7,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 14.4,
+      "createdMin": 14.4,
+      "startMin": 80.6,
+      "endMin": 99.7,
+      "blockedMin": 14.4,
+      "hiddenMin": 0,
+      "queueMin": 66.2,
+      "workMin": 19.1,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs, false, 360) / test_progs on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 14.4,
+      "createdMin": 14.4,
+      "startMin": 77.8,
+      "endMin": 97.3,
+      "blockedMin": 14.4,
+      "hiddenMin": 0,
+      "queueMin": 63.4,
+      "workMin": 19.5,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 14.6,
+      "createdMin": 14.6,
+      "startMin": 103.9,
+      "endMin": 122.3,
+      "blockedMin": 14.6,
+      "hiddenMin": 0,
+      "queueMin": 89.2,
+      "workMin": 18.4,
+      "setupMin": 0.4,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 14.6,
+      "createdMin": 14.6,
+      "startMin": 124.5,
+      "endMin": 145.2,
+      "blockedMin": 14.6,
+      "hiddenMin": 0,
+      "queueMin": 109.9,
+      "workMin": 20.7,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_verifier, false, 360) / test_verifier on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 14.6,
+      "createdMin": 14.6,
+      "startMin": 141.1,
+      "endMin": 142.3,
+      "blockedMin": 14.6,
+      "hiddenMin": 0,
+      "queueMin": 126.4,
+      "workMin": 1.2,
+      "setupMin": 0.4,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs, false, 360) / test_progs on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 14.6,
+      "createdMin": 14.6,
+      "startMin": 139.8,
+      "endMin": 159.7,
+      "blockedMin": 14.6,
+      "hiddenMin": 0,
+      "queueMin": 125.2,
+      "workMin": 19.9,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / veristat-oss / veristat-oss",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.2,
+      "createdMin": 15.2,
+      "startMin": 68,
+      "endMin": 72.2,
+      "blockedMin": 15.2,
+      "hiddenMin": 0,
+      "queueMin": 52.8,
+      "workMin": 4.2,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / veristat-meta / veristat-meta",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.2,
+      "createdMin": 15.2,
+      "startMin": 71.8,
+      "endMin": 74.9,
+      "blockedMin": 15.2,
+      "hiddenMin": 0,
+      "queueMin": 56.6,
+      "workMin": 3.1,
+      "setupMin": 0.7,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / GCC BPF / GCC BPF build",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.2,
+      "createdMin": 15.2,
+      "startMin": 15.4,
+      "endMin": 18.9,
+      "blockedMin": 15.2,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 3.5,
+      "setupMin": 2.5,
+      "runner": "codebuild-bpf-ci-46585136695-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.2,
+      "createdMin": 15.2,
+      "startMin": 15.4,
+      "endMin": 18,
+      "blockedMin": 15.2,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 2.6,
+      "setupMin": 1.1,
+      "runner": "codebuild-bpf-ci-46585136695-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_verifier, false, 360) / test_verifier on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.2,
+      "createdMin": 15.2,
+      "startMin": 68.1,
+      "endMin": 69.6,
+      "blockedMin": 15.2,
+      "hiddenMin": 0,
+      "queueMin": 53,
+      "workMin": 1.5,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_no_alu32_parallel, true, 30) / test_progs_no_alu32_parallel on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.2,
+      "createdMin": 15.2,
+      "startMin": 76.8,
+      "endMin": 84.1,
+      "blockedMin": 15.2,
+      "hiddenMin": 0,
+      "queueMin": 61.6,
+      "workMin": 7.3,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs, false, 360) / test_progs on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.2,
+      "createdMin": 15.2,
+      "startMin": 69.7,
+      "endMin": 84.5,
+      "blockedMin": 15.2,
+      "hiddenMin": 0,
+      "queueMin": 54.5,
+      "workMin": 14.8,
+      "setupMin": 0.4,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.2,
+      "createdMin": 15.2,
+      "startMin": 75.1,
+      "endMin": 90.7,
+      "blockedMin": 15.2,
+      "hiddenMin": 0,
+      "queueMin": 59.9,
+      "workMin": 15.6,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_parallel, true, 30) / test_progs_parallel on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.2,
+      "createdMin": 15.2,
+      "startMin": 79.4,
+      "endMin": 87.7,
+      "blockedMin": 15.2,
+      "hiddenMin": 0,
+      "queueMin": 64.3,
+      "workMin": 8.2,
+      "setupMin": 0.7,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_maps, false, 360) / test_maps on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.2,
+      "createdMin": 15.2,
+      "startMin": 79.4,
+      "endMin": 85.7,
+      "blockedMin": 15.2,
+      "hiddenMin": 0,
+      "queueMin": 64.3,
+      "workMin": 6.2,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.2,
+      "createdMin": 15.2,
+      "startMin": 79.1,
+      "endMin": 94.9,
+      "blockedMin": 15.2,
+      "hiddenMin": 0,
+      "queueMin": 63.9,
+      "workMin": 15.8,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@x86_64 llvm-21 / test_progs with ASAN"
+      ],
+      "readyMin": 16.2,
+      "createdMin": 16.2,
+      "startMin": 81.3,
+      "endMin": 100.3,
+      "blockedMin": 16.2,
+      "hiddenMin": 0,
+      "queueMin": 65.1,
+      "workMin": 19,
+      "setupMin": 0.9,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / GCC BPF / GCC BPF",
+      "needs": [
+       "build-and-test/gcc-bpf/build@x86_64 llvm-21 / GCC BPF"
+      ],
+      "readyMin": 16.9,
+      "createdMin": 16.9,
+      "startMin": 83.7,
+      "endMin": 97.7,
+      "blockedMin": 16.9,
+      "hiddenMin": 0,
+      "queueMin": 66.8,
+      "workMin": 14,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@aarch64 gcc-15 / test_progs with ASAN"
+      ],
+      "readyMin": 17.3,
+      "createdMin": 17.3,
+      "startMin": 83.6,
+      "endMin": 104.3,
+      "blockedMin": 17.3,
+      "hiddenMin": 0,
+      "queueMin": 66.4,
+      "workMin": 20.6,
+      "setupMin": 0.4,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@x86_64 gcc-15 / test_progs with ASAN"
+      ],
+      "readyMin": 18,
+      "createdMin": 18,
+      "startMin": 100.6,
+      "endMin": 116.6,
+      "blockedMin": 18,
+      "hiddenMin": 0,
+      "queueMin": 82.6,
+      "workMin": 16,
+      "setupMin": 0.8,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / GCC BPF / GCC BPF",
+      "needs": [
+       "build-and-test/gcc-bpf/build@x86_64 gcc-15 / GCC BPF"
+      ],
+      "readyMin": 18.9,
+      "createdMin": 18.9,
+      "startMin": 93.9,
+      "endMin": 107.1,
+      "blockedMin": 18.9,
+      "hiddenMin": 0,
+      "queueMin": 75,
+      "workMin": 13.2,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46585119281,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 137.7,
+    "path": [
+     "set-matrix",
+     "s390x gcc-15 / build / build kernel and selftests",
+     "s390x gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on s390x with gcc-15"
+    ],
+    "topBlocker": "set-matrix",
+    "jobs": [
+     {
+      "name": "set-matrix",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.6,
+      "endMin": 12.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.6,
+      "workMin": 6.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "Test build commands / bpftool / Test bpftool build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.6,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.6,
+      "workMin": 3.5,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "x86_64 gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.2,
+      "startMin": 12.4,
+      "endMin": 18.5,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 6.1,
+      "setupMin": 0.8,
+      "runner": "codebuild-bpf-ci-46585119281-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / build-release / build kernel and selftests -O2",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.2,
+      "startMin": 12.4,
+      "endMin": 18,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 5.7,
+      "setupMin": 0.7,
+      "runner": "codebuild-bpf-ci-46585119281-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.2,
+      "startMin": 12.4,
+      "endMin": 18.9,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 6.5,
+      "setupMin": 0.8,
+      "runner": "codebuild-bpf-ci-46585119281-1",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.2,
+      "startMin": 12.4,
+      "endMin": 17.1,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 4.7,
+      "setupMin": 0.9,
+      "runner": "codebuild-bpf-ci-46585119281-1",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.2,
+      "startMin": 12.4,
+      "endMin": 18.3,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 5.9,
+      "setupMin": 0.8,
+      "runner": "codebuild-bpf-ci-46585119281-1",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_verifier, false, 360) / test_verifier on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 17.1,
+      "createdMin": 17.1,
+      "startMin": 119.3,
+      "endMin": 120.3,
+      "blockedMin": 17.1,
+      "hiddenMin": 0,
+      "queueMin": 102.2,
+      "workMin": 1,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs, false, 360) / test_progs on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 17.1,
+      "createdMin": 17.1,
+      "startMin": 88,
+      "endMin": 104.2,
+      "blockedMin": 17.1,
+      "hiddenMin": 0,
+      "queueMin": 70.9,
+      "workMin": 16.2,
+      "setupMin": 0.4,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 17.1,
+      "createdMin": 17.1,
+      "startMin": 116.5,
+      "endMin": 137.7,
+      "blockedMin": 17.1,
+      "hiddenMin": 0,
+      "queueMin": 99.4,
+      "workMin": 21.2,
+      "setupMin": 0.4,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 17.1,
+      "createdMin": 17.1,
+      "startMin": 89.6,
+      "endMin": 106.3,
+      "blockedMin": 17.1,
+      "hiddenMin": 0,
+      "queueMin": 72.5,
+      "workMin": 16.7,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_verifier, false, 360) / test_verifier on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 18.3,
+      "createdMin": 18.3,
+      "startMin": 86.1,
+      "endMin": 86.8,
+      "blockedMin": 18.3,
+      "hiddenMin": 0,
+      "queueMin": 67.8,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 18.3,
+      "createdMin": 18.3,
+      "startMin": 18.6,
+      "endMin": 21,
+      "blockedMin": 18.3,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 2.5,
+      "setupMin": 1,
+      "runner": "codebuild-bpf-ci-46585119281-1",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs, false, 360) / test_progs on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 18.3,
+      "createdMin": 18.3,
+      "startMin": 86.8,
+      "endMin": 106.5,
+      "blockedMin": 18.3,
+      "hiddenMin": 0,
+      "queueMin": 68.5,
+      "workMin": 19.7,
+      "setupMin": 0.7,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 18.3,
+      "createdMin": 18.3,
+      "startMin": 86.3,
+      "endMin": 105.6,
+      "blockedMin": 18.3,
+      "hiddenMin": 0,
+      "queueMin": 68.1,
+      "workMin": 19.2,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 18.3,
+      "createdMin": 18.3,
+      "startMin": 86.9,
+      "endMin": 106.1,
+      "blockedMin": 18.3,
+      "hiddenMin": 0,
+      "queueMin": 68.7,
+      "workMin": 19.2,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_maps, false, 360) / test_maps on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 18.3,
+      "createdMin": 18.3,
+      "startMin": 87.7,
+      "endMin": 91.1,
+      "blockedMin": 18.3,
+      "hiddenMin": 0,
+      "queueMin": 69.5,
+      "workMin": 3.3,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / GCC BPF / GCC BPF build",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 18.5,
+      "createdMin": 18.5,
+      "startMin": 18.8,
+      "endMin": 22.1,
+      "blockedMin": 18.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 3.3,
+      "setupMin": 2.3,
+      "runner": "codebuild-bpf-ci-46585119281-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / veristat-meta / veristat-meta",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 18.5,
+      "createdMin": 18.5,
+      "startMin": 88.3,
+      "endMin": 91.2,
+      "blockedMin": 18.5,
+      "hiddenMin": 0,
+      "queueMin": 69.8,
+      "workMin": 2.9,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 18.5,
+      "createdMin": 18.5,
+      "startMin": 18.8,
+      "endMin": 21.2,
+      "blockedMin": 18.5,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 2.4,
+      "setupMin": 1,
+      "runner": "codebuild-bpf-ci-46585119281-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / veristat-oss / veristat-oss",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 18.5,
+      "createdMin": 18.5,
+      "startMin": 94,
+      "endMin": 98.9,
+      "blockedMin": 18.5,
+      "hiddenMin": 0,
+      "queueMin": 75.5,
+      "workMin": 4.9,
+      "setupMin": 1.1,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_no_alu32_parallel, true, 30) / test_progs_no_alu32_parallel on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 18.5,
+      "createdMin": 18.5,
+      "startMin": 89.2,
+      "endMin": 95.8,
+      "blockedMin": 18.5,
+      "hiddenMin": 0,
+      "queueMin": 70.7,
+      "workMin": 6.6,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 18.5,
+      "createdMin": 18.5,
+      "startMin": 100,
+      "endMin": 114.9,
+      "blockedMin": 18.5,
+      "hiddenMin": 0,
+      "queueMin": 81.5,
+      "workMin": 14.9,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_parallel, true, 30) / test_progs_parallel on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 18.5,
+      "createdMin": 18.5,
+      "startMin": 101.2,
+      "endMin": 107.7,
+      "blockedMin": 18.5,
+      "hiddenMin": 0,
+      "queueMin": 82.7,
+      "workMin": 6.5,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_verifier, false, 360) / test_verifier on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 18.5,
+      "createdMin": 18.5,
+      "startMin": 101.9,
+      "endMin": 102.7,
+      "blockedMin": 18.5,
+      "hiddenMin": 0,
+      "queueMin": 83.3,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_maps, false, 360) / test_maps on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 18.5,
+      "createdMin": 18.5,
+      "startMin": 98.6,
+      "endMin": 104.3,
+      "blockedMin": 18.5,
+      "hiddenMin": 0,
+      "queueMin": 80,
+      "workMin": 5.7,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 18.5,
+      "createdMin": 18.5,
+      "startMin": 102.3,
+      "endMin": 117.2,
+      "blockedMin": 18.5,
+      "hiddenMin": 0,
+      "queueMin": 83.8,
+      "workMin": 14.9,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs, false, 360) / test_progs on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 18.5,
+      "createdMin": 18.5,
+      "startMin": 101.9,
+      "endMin": 116.9,
+      "blockedMin": 18.5,
+      "hiddenMin": 0,
+      "queueMin": 83.4,
+      "workMin": 15,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / GCC BPF / GCC BPF build",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 18.9,
+      "createdMin": 18.9,
+      "startMin": 19.5,
+      "endMin": 23.2,
+      "blockedMin": 18.9,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 3.7,
+      "setupMin": 2.6,
+      "runner": "codebuild-bpf-ci-46585119281-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 18.9,
+      "createdMin": 18.9,
+      "startMin": 19.2,
+      "endMin": 21.7,
+      "blockedMin": 18.9,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 2.5,
+      "setupMin": 1,
+      "runner": "codebuild-bpf-ci-46585119281-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_maps, false, 360) / test_maps on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 18.9,
+      "createdMin": 18.9,
+      "startMin": 105.2,
+      "endMin": 110.9,
+      "blockedMin": 18.9,
+      "hiddenMin": 0,
+      "queueMin": 86.3,
+      "workMin": 5.6,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 18.9,
+      "createdMin": 18.9,
+      "startMin": 102.8,
+      "endMin": 118.3,
+      "blockedMin": 18.9,
+      "hiddenMin": 0,
+      "queueMin": 83.9,
+      "workMin": 15.5,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 18.9,
+      "createdMin": 18.9,
+      "startMin": 106.3,
+      "endMin": 122,
+      "blockedMin": 18.9,
+      "hiddenMin": 0,
+      "queueMin": 87.4,
+      "workMin": 15.7,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_verifier, false, 360) / test_verifier on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 18.9,
+      "createdMin": 18.9,
+      "startMin": 111.9,
+      "endMin": 112.8,
+      "blockedMin": 18.9,
+      "hiddenMin": 0,
+      "queueMin": 93,
+      "workMin": 0.9,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs, false, 360) / test_progs on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 18.9,
+      "createdMin": 18.9,
+      "startMin": 113.3,
+      "endMin": 128.8,
+      "blockedMin": 18.9,
+      "hiddenMin": 0,
+      "queueMin": 94.3,
+      "workMin": 15.6,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@aarch64 gcc-15 / test_progs with ASAN"
+      ],
+      "readyMin": 21,
+      "createdMin": 21,
+      "startMin": 95.5,
+      "endMin": 116.4,
+      "blockedMin": 21,
+      "hiddenMin": 0,
+      "queueMin": 74.4,
+      "workMin": 20.9,
+      "setupMin": 0.7,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@x86_64 gcc-15 / test_progs with ASAN"
+      ],
+      "readyMin": 21.2,
+      "createdMin": 21.2,
+      "startMin": 101.2,
+      "endMin": 117,
+      "blockedMin": 21.2,
+      "hiddenMin": 0,
+      "queueMin": 80,
+      "workMin": 15.8,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@x86_64 llvm-21 / test_progs with ASAN"
+      ],
+      "readyMin": 21.7,
+      "createdMin": 21.7,
+      "startMin": 103.5,
+      "endMin": 121,
+      "blockedMin": 21.7,
+      "hiddenMin": 0,
+      "queueMin": 81.9,
+      "workMin": 17.4,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / GCC BPF / GCC BPF",
+      "needs": [
+       "build-and-test/gcc-bpf/build@x86_64 gcc-15 / GCC BPF"
+      ],
+      "readyMin": 22.1,
+      "createdMin": 22.1,
+      "startMin": 104.9,
+      "endMin": 118.6,
+      "blockedMin": 22.1,
+      "hiddenMin": 0,
+      "queueMin": 82.8,
+      "workMin": 13.7,
+      "setupMin": 0.7,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / GCC BPF / GCC BPF",
+      "needs": [
+       "build-and-test/gcc-bpf/build@x86_64 llvm-21 / GCC BPF"
+      ],
+      "readyMin": 23.2,
+      "createdMin": 23.2,
+      "startMin": 111.3,
+      "endMin": 125.5,
+      "blockedMin": 23.2,
+      "hiddenMin": 0,
+      "queueMin": 88.1,
+      "workMin": 14.3,
+      "setupMin": 0.4,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46585104771,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 129.6,
+    "path": [
+     "set-matrix",
+     "s390x gcc-15 / build / build kernel and selftests",
+     "s390x gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on s390x with gcc-15"
+    ],
+    "topBlocker": "set-matrix",
+    "jobs": [
+     {
+      "name": "set-matrix",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.9,
+      "endMin": 8.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.9,
+      "workMin": 2.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "Test build commands / bpftool / Test bpftool build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.7,
+      "endMin": 5.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.7,
+      "workMin": 3.1,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "x86_64 gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 8.4,
+      "createdMin": 8.4,
+      "startMin": 9.2,
+      "endMin": 15.6,
+      "blockedMin": 8.4,
+      "hiddenMin": 0,
+      "queueMin": 0.8,
+      "workMin": 6.4,
+      "setupMin": 0.8,
+      "runner": "codebuild-bpf-ci-46585104771-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / build-release / build kernel and selftests -O2",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 8.4,
+      "createdMin": 8.4,
+      "startMin": 10.1,
+      "endMin": 15.8,
+      "blockedMin": 8.4,
+      "hiddenMin": 0,
+      "queueMin": 1.7,
+      "workMin": 5.7,
+      "setupMin": 0.7,
+      "runner": "codebuild-bpf-ci-46585104771-1",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 8.4,
+      "createdMin": 8.4,
+      "startMin": 8.6,
+      "endMin": 14.6,
+      "blockedMin": 8.4,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 5.9,
+      "setupMin": 0.7,
+      "runner": "codebuild-bpf-ci-46585104771-1",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 8.4,
+      "createdMin": 8.4,
+      "startMin": 10.2,
+      "endMin": 15.4,
+      "blockedMin": 8.4,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 5.2,
+      "setupMin": 1,
+      "runner": "codebuild-bpf-ci-46585104771-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 8.4,
+      "createdMin": 8.4,
+      "startMin": 10.1,
+      "endMin": 15.9,
+      "blockedMin": 8.4,
+      "hiddenMin": 0,
+      "queueMin": 1.7,
+      "workMin": 5.8,
+      "setupMin": 0.7,
+      "runner": "codebuild-bpf-ci-46585104771-1",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 14.6,
+      "createdMin": 14.6,
+      "startMin": 14.8,
+      "endMin": 17.3,
+      "blockedMin": 14.6,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 2.5,
+      "setupMin": 1,
+      "runner": "codebuild-bpf-ci-46585104771-1",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs, false, 360) / test_progs on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 14.6,
+      "createdMin": 14.6,
+      "startMin": 55.1,
+      "endMin": 74.6,
+      "blockedMin": 14.6,
+      "hiddenMin": 0,
+      "queueMin": 40.5,
+      "workMin": 19.6,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 14.6,
+      "createdMin": 14.6,
+      "startMin": 52.1,
+      "endMin": 71.6,
+      "blockedMin": 14.6,
+      "hiddenMin": 0,
+      "queueMin": 37.6,
+      "workMin": 19.5,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_maps, false, 360) / test_maps on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 14.6,
+      "createdMin": 14.6,
+      "startMin": 74.4,
+      "endMin": 78,
+      "blockedMin": 14.6,
+      "hiddenMin": 0,
+      "queueMin": 59.8,
+      "workMin": 3.7,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_verifier, false, 360) / test_verifier on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 14.6,
+      "createdMin": 14.6,
+      "startMin": 65.5,
+      "endMin": 66.3,
+      "blockedMin": 14.6,
+      "hiddenMin": 0,
+      "queueMin": 51,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 14.6,
+      "createdMin": 14.6,
+      "startMin": 63.1,
+      "endMin": 82.4,
+      "blockedMin": 14.6,
+      "hiddenMin": 0,
+      "queueMin": 48.6,
+      "workMin": 19.2,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_verifier, false, 360) / test_verifier on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 15.4,
+      "createdMin": 15.4,
+      "startMin": 69.9,
+      "endMin": 71.3,
+      "blockedMin": 15.4,
+      "hiddenMin": 0,
+      "queueMin": 54.5,
+      "workMin": 1.4,
+      "setupMin": 0.4,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs, false, 360) / test_progs on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 15.4,
+      "createdMin": 15.4,
+      "startMin": 75.6,
+      "endMin": 93.5,
+      "blockedMin": 15.4,
+      "hiddenMin": 0,
+      "queueMin": 60.2,
+      "workMin": 17.9,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 15.4,
+      "createdMin": 15.4,
+      "startMin": 82.7,
+      "endMin": 99.8,
+      "blockedMin": 15.4,
+      "hiddenMin": 0,
+      "queueMin": 67.3,
+      "workMin": 17.1,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 15.4,
+      "createdMin": 15.4,
+      "startMin": 109.7,
+      "endMin": 129.6,
+      "blockedMin": 15.4,
+      "hiddenMin": 0,
+      "queueMin": 94.3,
+      "workMin": 20,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / GCC BPF / GCC BPF build",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.6,
+      "createdMin": 15.6,
+      "startMin": 15.9,
+      "endMin": 19.1,
+      "blockedMin": 15.6,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 3.2,
+      "setupMin": 2.3,
+      "runner": "codebuild-bpf-ci-46585104771-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.6,
+      "createdMin": 15.6,
+      "startMin": 15.9,
+      "endMin": 18.3,
+      "blockedMin": 15.6,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 2.5,
+      "setupMin": 1.1,
+      "runner": "codebuild-bpf-ci-46585104771-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / veristat-meta / veristat-meta",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.6,
+      "createdMin": 15.6,
+      "startMin": 66.9,
+      "endMin": 70.2,
+      "blockedMin": 15.6,
+      "hiddenMin": 0,
+      "queueMin": 51.3,
+      "workMin": 3.3,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / veristat-oss / veristat-oss",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.6,
+      "createdMin": 15.6,
+      "startMin": 67.3,
+      "endMin": 71.9,
+      "blockedMin": 15.6,
+      "hiddenMin": 0,
+      "queueMin": 51.7,
+      "workMin": 4.6,
+      "setupMin": 1,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_verifier, false, 360) / test_verifier on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.6,
+      "createdMin": 15.6,
+      "startMin": 71.6,
+      "endMin": 72.4,
+      "blockedMin": 15.6,
+      "hiddenMin": 0,
+      "queueMin": 56,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.6,
+      "createdMin": 15.6,
+      "startMin": 73.5,
+      "endMin": 88.8,
+      "blockedMin": 15.6,
+      "hiddenMin": 0,
+      "queueMin": 57.9,
+      "workMin": 15.3,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_maps, false, 360) / test_maps on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.6,
+      "createdMin": 15.6,
+      "startMin": 87.3,
+      "endMin": 93.4,
+      "blockedMin": 15.6,
+      "hiddenMin": 0,
+      "queueMin": 71.7,
+      "workMin": 6.1,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs, false, 360) / test_progs on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.6,
+      "createdMin": 15.6,
+      "startMin": 80.7,
+      "endMin": 95.2,
+      "blockedMin": 15.6,
+      "hiddenMin": 0,
+      "queueMin": 65.1,
+      "workMin": 14.5,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.6,
+      "createdMin": 15.6,
+      "startMin": 84.9,
+      "endMin": 99.4,
+      "blockedMin": 15.6,
+      "hiddenMin": 0,
+      "queueMin": 69.3,
+      "workMin": 14.5,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_parallel, true, 30) / test_progs_parallel on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.6,
+      "createdMin": 15.6,
+      "startMin": 77.3,
+      "endMin": 83.9,
+      "blockedMin": 15.6,
+      "hiddenMin": 0,
+      "queueMin": 61.7,
+      "workMin": 6.6,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_no_alu32_parallel, true, 30) / test_progs_no_alu32_parallel on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 15.6,
+      "createdMin": 15.6,
+      "startMin": 87.4,
+      "endMin": 94.1,
+      "blockedMin": 15.6,
+      "hiddenMin": 0,
+      "queueMin": 71.8,
+      "workMin": 6.7,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / GCC BPF / GCC BPF build",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 15.9,
+      "createdMin": 15.9,
+      "startMin": 16.2,
+      "endMin": 19.7,
+      "blockedMin": 15.9,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 3.5,
+      "setupMin": 2.6,
+      "runner": "codebuild-bpf-ci-46585104771-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 15.9,
+      "createdMin": 15.9,
+      "startMin": 16.2,
+      "endMin": 18.7,
+      "blockedMin": 15.9,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 2.5,
+      "setupMin": 1.1,
+      "runner": "codebuild-bpf-ci-46585104771-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_verifier, false, 360) / test_verifier on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 15.9,
+      "createdMin": 15.9,
+      "startMin": 89.2,
+      "endMin": 90,
+      "blockedMin": 15.9,
+      "hiddenMin": 0,
+      "queueMin": 73.2,
+      "workMin": 0.9,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_maps, false, 360) / test_maps on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 15.9,
+      "createdMin": 15.9,
+      "startMin": 89.3,
+      "endMin": 95.5,
+      "blockedMin": 15.9,
+      "hiddenMin": 0,
+      "queueMin": 73.3,
+      "workMin": 6.2,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 15.9,
+      "createdMin": 15.9,
+      "startMin": 91.4,
+      "endMin": 106.6,
+      "blockedMin": 15.9,
+      "hiddenMin": 0,
+      "queueMin": 75.5,
+      "workMin": 15.2,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs, false, 360) / test_progs on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 15.9,
+      "createdMin": 15.9,
+      "startMin": 92.9,
+      "endMin": 109.3,
+      "blockedMin": 15.9,
+      "hiddenMin": 0,
+      "queueMin": 77,
+      "workMin": 16.4,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 15.9,
+      "createdMin": 15.9,
+      "startMin": 89.6,
+      "endMin": 106.1,
+      "blockedMin": 15.9,
+      "hiddenMin": 0,
+      "queueMin": 73.7,
+      "workMin": 16.5,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@aarch64 gcc-15 / test_progs with ASAN"
+      ],
+      "readyMin": 17.3,
+      "createdMin": 17.3,
+      "startMin": 82.7,
+      "endMin": 103.2,
+      "blockedMin": 17.3,
+      "hiddenMin": 0,
+      "queueMin": 65.4,
+      "workMin": 20.5,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@x86_64 gcc-15 / test_progs with ASAN"
+      ],
+      "readyMin": 18.3,
+      "createdMin": 18.3,
+      "startMin": 103.6,
+      "endMin": 119.9,
+      "blockedMin": 18.3,
+      "hiddenMin": 0,
+      "queueMin": 85.2,
+      "workMin": 16.3,
+      "setupMin": 0.8,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@x86_64 llvm-21 / test_progs with ASAN"
+      ],
+      "readyMin": 18.7,
+      "createdMin": 18.7,
+      "startMin": 109.3,
+      "endMin": 126.1,
+      "blockedMin": 18.7,
+      "hiddenMin": 0,
+      "queueMin": 90.6,
+      "workMin": 16.8,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / GCC BPF / GCC BPF",
+      "needs": [
+       "build-and-test/gcc-bpf/build@x86_64 gcc-15 / GCC BPF"
+      ],
+      "readyMin": 19.1,
+      "createdMin": 19.1,
+      "startMin": 93.5,
+      "endMin": 107.3,
+      "blockedMin": 19.1,
+      "hiddenMin": 0,
+      "queueMin": 74.5,
+      "workMin": 13.8,
+      "setupMin": 0.7,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / GCC BPF / GCC BPF",
+      "needs": [
+       "build-and-test/gcc-bpf/build@x86_64 llvm-21 / GCC BPF"
+      ],
+      "readyMin": 19.7,
+      "createdMin": 19.7,
+      "startMin": 110,
+      "endMin": 125.2,
+      "blockedMin": 19.7,
+      "hiddenMin": 0,
+      "queueMin": 90.3,
+      "workMin": 15.2,
+      "setupMin": 0.8,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46585068521,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 137.6,
+    "path": [
+     "set-matrix",
+     "x86_64 gcc-15 / build / build kernel and selftests",
+     "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15"
+    ],
+    "topBlocker": "set-matrix",
+    "jobs": [
+     {
+      "name": "set-matrix",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2,
+      "endMin": 10.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2,
+      "workMin": 8.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "Test build commands / bpftool / Test bpftool build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 7.1,
+      "endMin": 10.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 7.1,
+      "workMin": 3.5,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "aarch64 gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 10.4,
+      "createdMin": 10.4,
+      "startMin": 10.7,
+      "endMin": 16.5,
+      "blockedMin": 10.4,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 5.9,
+      "setupMin": 0.8,
+      "runner": "codebuild-bpf-ci-46585068521-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 10.4,
+      "createdMin": 10.4,
+      "startMin": 11.2,
+      "endMin": 17.4,
+      "blockedMin": 10.4,
+      "hiddenMin": 0,
+      "queueMin": 0.8,
+      "workMin": 6.2,
+      "setupMin": 0.7,
+      "runner": "codebuild-bpf-ci-46585068521-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / build-release / build kernel and selftests -O2",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 10.4,
+      "createdMin": 10.4,
+      "startMin": 10.6,
+      "endMin": 16.7,
+      "blockedMin": 10.4,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 6.1,
+      "setupMin": 0.7,
+      "runner": "codebuild-bpf-ci-46585068521-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 10.4,
+      "createdMin": 10.4,
+      "startMin": 11.1,
+      "endMin": 17.3,
+      "blockedMin": 10.4,
+      "hiddenMin": 0,
+      "queueMin": 0.8,
+      "workMin": 6.2,
+      "setupMin": 0.8,
+      "runner": "codebuild-bpf-ci-46585068521-1",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / build / build kernel and selftests",
+      "needs": [
+       "set-matrix"
+      ],
+      "readyMin": 10.4,
+      "createdMin": 10.4,
+      "startMin": 11,
+      "endMin": 15.8,
+      "blockedMin": 10.4,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 4.9,
+      "setupMin": 0.9,
+      "runner": "codebuild-bpf-ci-46585068521-1",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 15.8,
+      "createdMin": 15.8,
+      "startMin": 87.3,
+      "endMin": 103.2,
+      "blockedMin": 15.8,
+      "hiddenMin": 0,
+      "queueMin": 71.5,
+      "workMin": 15.9,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_verifier, false, 360) / test_verifier on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 15.8,
+      "createdMin": 15.8,
+      "startMin": 100.3,
+      "endMin": 101.2,
+      "blockedMin": 15.8,
+      "hiddenMin": 0,
+      "queueMin": 84.5,
+      "workMin": 1,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs, false, 360) / test_progs on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 15.8,
+      "createdMin": 15.8,
+      "startMin": 101,
+      "endMin": 118.6,
+      "blockedMin": 15.8,
+      "hiddenMin": 0,
+      "queueMin": 85.2,
+      "workMin": 17.7,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "s390x gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on s390x with gcc-15",
+      "needs": [
+       "build-and-test/build@s390x gcc-15"
+      ],
+      "readyMin": 15.8,
+      "createdMin": 15.8,
+      "startMin": 99.4,
+      "endMin": 117.3,
+      "blockedMin": 15.8,
+      "hiddenMin": 0,
+      "queueMin": 83.6,
+      "workMin": 17.9,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 16.8,
+      "endMin": 19.3,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 2.6,
+      "setupMin": 1.1,
+      "runner": "codebuild-bpf-ci-46585068521-1",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_maps, false, 360) / test_maps on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 82.8,
+      "endMin": 86.1,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 66.3,
+      "workMin": 3.3,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 78.5,
+      "endMin": 98.2,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 62,
+      "workMin": 19.6,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 83.1,
+      "endMin": 102.2,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 66.6,
+      "workMin": 19.1,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_verifier, false, 360) / test_verifier on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 83.4,
+      "endMin": 84.1,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 66.9,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test (test_progs, false, 360) / test_progs on aarch64 with gcc-15",
+      "needs": [
+       "build-and-test/build@aarch64 gcc-15"
+      ],
+      "readyMin": 16.5,
+      "createdMin": 16.5,
+      "startMin": 78.8,
+      "endMin": 98.4,
+      "blockedMin": 16.5,
+      "hiddenMin": 0,
+      "queueMin": 62.3,
+      "workMin": 19.5,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / GCC BPF / GCC BPF build",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.3,
+      "createdMin": 17.3,
+      "startMin": 17.6,
+      "endMin": 21.2,
+      "blockedMin": 17.3,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 3.6,
+      "setupMin": 2.6,
+      "runner": "codebuild-bpf-ci-46585068521-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.3,
+      "createdMin": 17.3,
+      "startMin": 17.6,
+      "endMin": 20.2,
+      "blockedMin": 17.3,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 2.6,
+      "setupMin": 1.1,
+      "runner": "codebuild-bpf-ci-46585068521-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.3,
+      "createdMin": 17.3,
+      "startMin": 93.6,
+      "endMin": 110.2,
+      "blockedMin": 17.3,
+      "hiddenMin": 0,
+      "queueMin": 76.3,
+      "workMin": 16.5,
+      "setupMin": 0.7,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.3,
+      "createdMin": 17.3,
+      "startMin": 111.2,
+      "endMin": 127.7,
+      "blockedMin": 17.3,
+      "hiddenMin": 0,
+      "queueMin": 93.8,
+      "workMin": 16.6,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_progs, false, 360) / test_progs on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.3,
+      "createdMin": 17.3,
+      "startMin": 99.9,
+      "endMin": 115.4,
+      "blockedMin": 17.3,
+      "hiddenMin": 0,
+      "queueMin": 82.6,
+      "workMin": 15.5,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_verifier, false, 360) / test_verifier on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.3,
+      "createdMin": 17.3,
+      "startMin": 88.6,
+      "endMin": 89.9,
+      "blockedMin": 17.3,
+      "hiddenMin": 0,
+      "queueMin": 71.3,
+      "workMin": 1.3,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test (test_maps, false, 360) / test_maps on x86_64 with llvm-21",
+      "needs": [
+       "build-and-test/build@x86_64 llvm-21"
+      ],
+      "readyMin": 17.3,
+      "createdMin": 17.3,
+      "startMin": 96.1,
+      "endMin": 102,
+      "blockedMin": 17.3,
+      "hiddenMin": 0,
+      "queueMin": 78.8,
+      "workMin": 5.9,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / veristat-oss / veristat-oss",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 83,
+      "endMin": 88.4,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 65.6,
+      "workMin": 5.4,
+      "setupMin": 1.1,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / GCC BPF / GCC BPF build",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.6,
+      "endMin": 21.3,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 3.7,
+      "setupMin": 2.6,
+      "runner": "codebuild-bpf-ci-46585068521-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / veristat-meta / veristat-meta",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 81.1,
+      "endMin": 84.2,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 63.8,
+      "workMin": 3.1,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.6,
+      "endMin": 19.9,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 2.3,
+      "setupMin": 1,
+      "runner": "codebuild-bpf-ci-46585068521-1",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_parallel, true, 30) / test_progs_parallel on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 121.3,
+      "endMin": 128.2,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 103.9,
+      "workMin": 6.9,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 115.2,
+      "endMin": 130.4,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 97.8,
+      "workMin": 15.2,
+      "setupMin": 0.2,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_verifier, false, 360) / test_verifier on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 112.3,
+      "endMin": 113.4,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 95,
+      "workMin": 1.1,
+      "setupMin": 0.5,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_no_alu32_parallel, true, 30) / test_progs_no_alu32_parallel on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 121,
+      "endMin": 128,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 103.6,
+      "workMin": 7,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 122.8,
+      "endMin": 137.6,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 105.4,
+      "workMin": 14.9,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_progs, false, 360) / test_progs on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 118.9,
+      "endMin": 134.1,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 101.6,
+      "workMin": 15.2,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test (test_maps, false, 360) / test_maps on x86_64 with gcc-15",
+      "needs": [
+       "build-and-test/build@x86_64 gcc-15"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 115.2,
+      "endMin": 120.9,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 97.8,
+      "workMin": 5.7,
+      "setupMin": 0.6,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "aarch64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@aarch64 gcc-15 / test_progs with ASAN"
+      ],
+      "readyMin": 19.3,
+      "createdMin": 19.3,
+      "startMin": 91.3,
+      "endMin": 111.9,
+      "blockedMin": 19.3,
+      "hiddenMin": 0,
+      "queueMin": 72,
+      "workMin": 20.6,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@x86_64 gcc-15 / test_progs with ASAN"
+      ],
+      "readyMin": 19.9,
+      "createdMin": 19.9,
+      "startMin": 96.1,
+      "endMin": 111.9,
+      "blockedMin": 19.9,
+      "hiddenMin": 0,
+      "queueMin": 76.2,
+      "workMin": 15.9,
+      "setupMin": 0.3,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / test_progs with ASAN / test_progs ASAN",
+      "needs": [
+       "build-and-test/test-progs-asan/build@x86_64 llvm-21 / test_progs with ASAN"
+      ],
+      "readyMin": 20.2,
+      "createdMin": 20.3,
+      "startMin": 98.8,
+      "endMin": 115.8,
+      "blockedMin": 20.2,
+      "hiddenMin": 0,
+      "queueMin": 78.6,
+      "workMin": 17,
+      "setupMin": 0.8,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 llvm-21 / GCC BPF / GCC BPF",
+      "needs": [
+       "build-and-test/gcc-bpf/build@x86_64 llvm-21 / GCC BPF"
+      ],
+      "readyMin": 21.2,
+      "createdMin": 21.2,
+      "startMin": 107.2,
+      "endMin": 121.7,
+      "blockedMin": 21.2,
+      "hiddenMin": 0,
+      "queueMin": 85.9,
+      "workMin": 14.5,
+      "setupMin": 0.7,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     },
+     {
+      "name": "x86_64 gcc-15 / GCC BPF / GCC BPF",
+      "needs": [
+       "build-and-test/gcc-bpf/build@x86_64 gcc-15 / GCC BPF"
+      ],
+      "readyMin": 21.3,
+      "createdMin": 21.3,
+      "startMin": 111.1,
+      "endMin": 124.7,
+      "blockedMin": 21.3,
+      "hiddenMin": 0,
+      "queueMin": 89.8,
+      "workMin": 13.6,
+      "setupMin": 0.8,
+      "runner": "docker-noble-main",
+      "vcpus": null
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 14,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": null,
+  "draftSkip": null,
+  "mergeQueue": null,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": null,
+  "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": null,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": null,
+  "packageManager": null,
+  "fastLint": null,
+  "eslint": null,
+  "testRunner": null,
+  "testResults": null,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": null,
+  "preCommit": null,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/test.yml",
+   "pathFilters": ".github/workflows/ai-agent.yml",
+   "scheduled": ".github/workflows/ai-agent.yml",
+   "depCache": ".github/workflows/ai-agent.yml",
+   "stableCacheKeys": ".github/workflows/ai-agent.yml",
+   "timeouts": ".github/workflows/ai-code-review.yml"
+  },
+  "unknown": [
+   "GitHub cut the file tree short, so a file past the cut can't be checked"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C",
+    98
+   ],
+   [
+    "Assembly",
+    1
+   ],
+   [
+    "Rust",
+    0
+   ],
+   [
+    "Shell",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pip"
+   ],
+   "tools": [
+    "Make"
+   ]
+  },
+  "packages": null,
+  "testRunners": null,
+  "lintFormat": [
+   "Black",
+   "Pylint",
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": null,
+  "runners": [
+   [
+    "self-hosted",
+    164
+   ],
+   [
+    "GitHub-hosted",
+    12
+   ],
+   [
+    "codebuild-bpf-ci-46585624611-1",
+    10
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "graph": {
+   "packages": [],
+   "count": null,
+   "edges": null,
+   "cycles": null,
+   "maxDepth": null,
+   "topFanIn": null
+  },
+  "unknown": [
+   "GitHub cut the file tree short, so a file past the cut can't be checked",
+   "Not every workflow file was read"
+  ]
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": null,
+    "edges": null
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": null,
+   "chain": [],
+   "topFanIn": null,
+   "unknown": [
+    "Not every manifest, or a file that declares a workspace, was read, so packages or edges may be missing"
+   ]
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": null,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 1
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "The package graph is unknown, so each entry's importers and overload count only what the files read show"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": null
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": [
+    "GitHub cut the file tree short, so how many files each task's inputs cover is unknown, and none is flagged wide"
+   ]
+  },
+  "jobs": {
+   "count": {
+    "nodes": 11,
+    "edges": 27,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "set-matrix",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.3,
+     "runner": "ubuntu-slim",
+     "vcpus": 1
+    },
+    {
+     "id": "Test build commands / bpftool / Test bpftool build",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 3.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "x86_64 gcc-15 / build / build kernel and selftests",
+     "needs": [
+      "set-matrix"
+     ],
+     "onPath": false,
+     "blockedMin": 0.4,
+     "queueMin": 3.2,
+     "workMin": 5.8,
+     "runner": "codebuild-bpf-ci-46605379371-1",
+     "vcpus": null
+    },
+    {
+     "id": "aarch64 gcc-15 / build / build kernel and selftests",
+     "needs": [
+      "set-matrix"
+     ],
+     "onPath": true,
+     "blockedMin": 0.4,
+     "queueMin": 4.5,
+     "workMin": 6,
+     "runner": "codebuild-bpf-ci-46605379371-1",
+     "vcpus": null
+    },
+    {
+     "id": "s390x gcc-15 / build / build kernel and selftests",
+     "needs": [
+      "set-matrix"
+     ],
+     "onPath": false,
+     "blockedMin": 0.4,
+     "queueMin": 3.2,
+     "workMin": 4.7,
+     "runner": "codebuild-bpf-ci-46605379371-1",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 llvm-21 / build / build kernel and selftests",
+     "needs": [
+      "set-matrix"
+     ],
+     "onPath": false,
+     "blockedMin": 0.4,
+     "queueMin": 3.2,
+     "workMin": 6.2,
+     "runner": "codebuild-bpf-ci-46605379371-1",
+     "vcpus": null
+    },
+    {
+     "id": "s390x gcc-15 / test (test_progs, false, 360) / test_progs on s390x with gcc-15",
+     "needs": [
+      "build-and-test/build@s390x gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 8.3,
+     "queueMin": 0.4,
+     "workMin": 20.8,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "s390x gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on s390x with gcc-15",
+     "needs": [
+      "build-and-test/build@s390x gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 8.3,
+     "queueMin": 5.7,
+     "workMin": 19.9,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "s390x gcc-15 / test (test_verifier, false, 360) / test_verifier on s390x with gcc-15",
+     "needs": [
+      "build-and-test/build@s390x gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 8.3,
+     "queueMin": 6.2,
+     "workMin": 1.7,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "s390x gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on s390x with gcc-15",
+     "needs": [
+      "build-and-test/build@s390x gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 8.3,
+     "queueMin": 2,
+     "workMin": 20.7,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+     "needs": [
+      "build-and-test/build@x86_64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0.2,
+     "workMin": 2.3,
+     "runner": "codebuild-bpf-ci-46605379371-1",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with gcc-15",
+     "needs": [
+      "build-and-test/build@x86_64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0,
+     "workMin": 13.5,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 gcc-15 / test (test_progs_no_alu32_parallel, true, 30) / test_progs_no_alu32_parallel on x86_64 with gcc-15",
+     "needs": [
+      "build-and-test/build@x86_64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0,
+     "workMin": 6.3,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 gcc-15 / test (test_maps, false, 360) / test_maps on x86_64 with gcc-15",
+     "needs": [
+      "build-and-test/build@x86_64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0,
+     "workMin": 4.6,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 gcc-15 / test (test_verifier, false, 360) / test_verifier on x86_64 with gcc-15",
+     "needs": [
+      "build-and-test/build@x86_64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0.1,
+     "workMin": 1.2,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 gcc-15 / test (test_progs, false, 360) / test_progs on x86_64 with gcc-15",
+     "needs": [
+      "build-and-test/build@x86_64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0.1,
+     "workMin": 13.5,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15",
+     "needs": [
+      "build-and-test/build@x86_64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0,
+     "workMin": 13.3,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 gcc-15 / test (test_progs_parallel, true, 30) / test_progs_parallel on x86_64 with gcc-15",
+     "needs": [
+      "build-and-test/build@x86_64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0.1,
+     "workMin": 6.4,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 llvm-21 / test_progs with ASAN / build test_progs with ASAN",
+     "needs": [
+      "build-and-test/build@x86_64 llvm-21"
+     ],
+     "onPath": false,
+     "blockedMin": 9.8,
+     "queueMin": 0.2,
+     "workMin": 2.3,
+     "runner": "codebuild-bpf-ci-46605379371-1",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 llvm-21 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with llvm-21",
+     "needs": [
+      "build-and-test/build@x86_64 llvm-21"
+     ],
+     "onPath": false,
+     "blockedMin": 9.8,
+     "queueMin": 0,
+     "workMin": 14,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 llvm-21 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with llvm-21",
+     "needs": [
+      "build-and-test/build@x86_64 llvm-21"
+     ],
+     "onPath": false,
+     "blockedMin": 9.8,
+     "queueMin": 0,
+     "workMin": 14,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 llvm-21 / test (test_verifier, false, 360) / test_verifier on x86_64 with llvm-21",
+     "needs": [
+      "build-and-test/build@x86_64 llvm-21"
+     ],
+     "onPath": false,
+     "blockedMin": 9.8,
+     "queueMin": 0,
+     "workMin": 1.1,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 llvm-21 / test (test_progs, false, 360) / test_progs on x86_64 with llvm-21",
+     "needs": [
+      "build-and-test/build@x86_64 llvm-21"
+     ],
+     "onPath": false,
+     "blockedMin": 9.8,
+     "queueMin": 0,
+     "workMin": 13.9,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 llvm-21 / test (test_maps, false, 360) / test_maps on x86_64 with llvm-21",
+     "needs": [
+      "build-and-test/build@x86_64 llvm-21"
+     ],
+     "onPath": false,
+     "blockedMin": 9.8,
+     "queueMin": 0,
+     "workMin": 5.2,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "aarch64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+     "needs": [
+      "build-and-test/build@aarch64 gcc-15"
+     ],
+     "onPath": true,
+     "blockedMin": 10.9,
+     "queueMin": 3,
+     "workMin": 3,
+     "runner": "codebuild-bpf-ci-46605379371-1",
+     "vcpus": null
+    },
+    {
+     "id": "aarch64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on aarch64 with gcc-15",
+     "needs": [
+      "build-and-test/build@aarch64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 10.9,
+     "queueMin": 0.1,
+     "workMin": 19.2,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "aarch64 gcc-15 / test (test_verifier, false, 360) / test_verifier on aarch64 with gcc-15",
+     "needs": [
+      "build-and-test/build@aarch64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 10.9,
+     "queueMin": 0,
+     "workMin": 0.7,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "aarch64 gcc-15 / test (test_progs, false, 360) / test_progs on aarch64 with gcc-15",
+     "needs": [
+      "build-and-test/build@aarch64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 10.9,
+     "queueMin": 0,
+     "workMin": 18.7,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "aarch64 gcc-15 / test (test_maps, false, 360) / test_maps on aarch64 with gcc-15",
+     "needs": [
+      "build-and-test/build@aarch64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 10.9,
+     "queueMin": 0,
+     "workMin": 3.6,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "aarch64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on aarch64 with gcc-15",
+     "needs": [
+      "build-and-test/build@aarch64 gcc-15"
+     ],
+     "onPath": false,
+     "blockedMin": 10.9,
+     "queueMin": 0,
+     "workMin": 18.9,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+     "needs": [
+      "build-and-test/test-progs-asan/build@x86_64 gcc-15 / test_progs with ASAN"
+     ],
+     "onPath": false,
+     "blockedMin": 11.8,
+     "queueMin": 0,
+     "workMin": 14.4,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "x86_64 llvm-21 / test_progs with ASAN / test_progs ASAN",
+     "needs": [
+      "build-and-test/test-progs-asan/build@x86_64 llvm-21 / test_progs with ASAN"
+     ],
+     "onPath": false,
+     "blockedMin": 12.3,
+     "queueMin": 0,
+     "workMin": 14.8,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    },
+    {
+     "id": "aarch64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+     "needs": [
+      "build-and-test/test-progs-asan/build@aarch64 gcc-15 / test_progs with ASAN"
+     ],
+     "onPath": true,
+     "blockedMin": 16.8,
+     "queueMin": 0,
+     "workMin": 20.7,
+     "runner": "docker-noble-main",
+     "vcpus": null
+    }
+   ],
+   "edges": [
+    {
+     "from": "x86_64 gcc-15 / build / build kernel and selftests",
+     "to": "set-matrix"
+    },
+    {
+     "from": "aarch64 gcc-15 / build / build kernel and selftests",
+     "to": "set-matrix"
+    },
+    {
+     "from": "s390x gcc-15 / build / build kernel and selftests",
+     "to": "set-matrix"
+    },
+    {
+     "from": "x86_64 llvm-21 / build / build kernel and selftests",
+     "to": "set-matrix"
+    },
+    {
+     "from": "s390x gcc-15 / test (test_progs, false, 360) / test_progs on s390x with gcc-15",
+     "to": "build-and-test/build@s390x gcc-15"
+    },
+    {
+     "from": "s390x gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on s390x with gcc-15",
+     "to": "build-and-test/build@s390x gcc-15"
+    },
+    {
+     "from": "s390x gcc-15 / test (test_verifier, false, 360) / test_verifier on s390x with gcc-15",
+     "to": "build-and-test/build@s390x gcc-15"
+    },
+    {
+     "from": "s390x gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on s390x with gcc-15",
+     "to": "build-and-test/build@s390x gcc-15"
+    },
+    {
+     "from": "x86_64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+     "to": "build-and-test/build@x86_64 gcc-15"
+    },
+    {
+     "from": "x86_64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with gcc-15",
+     "to": "build-and-test/build@x86_64 gcc-15"
+    },
+    {
+     "from": "x86_64 gcc-15 / test (test_progs_no_alu32_parallel, true, 30) / test_progs_no_alu32_parallel on x86_64 with gcc-15",
+     "to": "build-and-test/build@x86_64 gcc-15"
+    },
+    {
+     "from": "x86_64 gcc-15 / test (test_maps, false, 360) / test_maps on x86_64 with gcc-15",
+     "to": "build-and-test/build@x86_64 gcc-15"
+    },
+    {
+     "from": "x86_64 gcc-15 / test (test_verifier, false, 360) / test_verifier on x86_64 with gcc-15",
+     "to": "build-and-test/build@x86_64 gcc-15"
+    },
+    {
+     "from": "x86_64 gcc-15 / test (test_progs, false, 360) / test_progs on x86_64 with gcc-15",
+     "to": "build-and-test/build@x86_64 gcc-15"
+    },
+    {
+     "from": "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15",
+     "to": "build-and-test/build@x86_64 gcc-15"
+    },
+    {
+     "from": "x86_64 gcc-15 / test (test_progs_parallel, true, 30) / test_progs_parallel on x86_64 with gcc-15",
+     "to": "build-and-test/build@x86_64 gcc-15"
+    },
+    {
+     "from": "x86_64 llvm-21 / test_progs with ASAN / build test_progs with ASAN",
+     "to": "build-and-test/build@x86_64 llvm-21"
+    },
+    {
+     "from": "x86_64 llvm-21 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on x86_64 with llvm-21",
+     "to": "build-and-test/build@x86_64 llvm-21"
+    },
+    {
+     "from": "x86_64 llvm-21 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with llvm-21",
+     "to": "build-and-test/build@x86_64 llvm-21"
+    },
+    {
+     "from": "x86_64 llvm-21 / test (test_verifier, false, 360) / test_verifier on x86_64 with llvm-21",
+     "to": "build-and-test/build@x86_64 llvm-21"
+    },
+    {
+     "from": "x86_64 llvm-21 / test (test_progs, false, 360) / test_progs on x86_64 with llvm-21",
+     "to": "build-and-test/build@x86_64 llvm-21"
+    },
+    {
+     "from": "x86_64 llvm-21 / test (test_maps, false, 360) / test_maps on x86_64 with llvm-21",
+     "to": "build-and-test/build@x86_64 llvm-21"
+    },
+    {
+     "from": "aarch64 gcc-15 / test_progs with ASAN / build test_progs with ASAN",
+     "to": "build-and-test/build@aarch64 gcc-15"
+    },
+    {
+     "from": "aarch64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on aarch64 with gcc-15",
+     "to": "build-and-test/build@aarch64 gcc-15"
+    },
+    {
+     "from": "aarch64 gcc-15 / test (test_verifier, false, 360) / test_verifier on aarch64 with gcc-15",
+     "to": "build-and-test/build@aarch64 gcc-15"
+    },
+    {
+     "from": "aarch64 gcc-15 / test (test_progs, false, 360) / test_progs on aarch64 with gcc-15",
+     "to": "build-and-test/build@aarch64 gcc-15"
+    },
+    {
+     "from": "aarch64 gcc-15 / test (test_maps, false, 360) / test_maps on aarch64 with gcc-15",
+     "to": "build-and-test/build@aarch64 gcc-15"
+    },
+    {
+     "from": "aarch64 gcc-15 / test (test_progs_no_alu32, false, 360) / test_progs_no_alu32 on aarch64 with gcc-15",
+     "to": "build-and-test/build@aarch64 gcc-15"
+    },
+    {
+     "from": "x86_64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+     "to": "build-and-test/test-progs-asan/build@x86_64 gcc-15 / test_progs with ASAN"
+    },
+    {
+     "from": "x86_64 llvm-21 / test_progs with ASAN / test_progs ASAN",
+     "to": "build-and-test/test-progs-asan/build@x86_64 llvm-21 / test_progs with ASAN"
+    },
+    {
+     "from": "aarch64 gcc-15 / test_progs with ASAN / test_progs ASAN",
+     "to": "build-and-test/test-progs-asan/build@aarch64 gcc-15 / test_progs with ASAN"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "top-blocker",
+     "subject": "set-matrix",
+     "numbers": {
+      "heldJobs": 38,
+      "jobs": 40,
+      "heldJobMin": 394.6,
+      "runs": 5,
+      "runsOf": 6
+     },
+     "threshold": null
+    }
+   ],
+   "chain": [
+    "set-matrix",
+    "x86_64 gcc-15 / build / build kernel and selftests",
+    "x86_64 gcc-15 / test (test_progs_cpuv4, false, 360) / test_progs_cpuv4 on x86_64 with gcc-15"
+   ],
+   "pathMinP50": 137.6,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "A blocker most jobs wait on: \"set-matrix\" holds up 38 of 40 jobs, 394.6 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "p90 is 2.0× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 5660 s for a runner at p90",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C it applies the principles, without a C-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 88,
+ "read": {
+  "calls": 88,
+  "fromCache": 0
+ }
+}

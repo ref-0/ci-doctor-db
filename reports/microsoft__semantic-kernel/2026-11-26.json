@@ -438,7 +438,7 @@
   "top": []
  },
  "practices": {
-  "workflows": 23,
+  "workflows": 25,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
@@ -448,6 +448,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -457,6 +459,7 @@
   "eslint": false,
   "testRunner": "pytest-xdist",
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": false,
   "agentsMd": [],
   "agentRules": false,
@@ -466,10 +469,11 @@
    "cancelInProgress": ".github/workflows/devflow-pr-review.yml",
    "pathFilters": ".github/workflows/dotnet-format.yml",
    "affected": ".github/workflows/dotnet-build-and-test.yml",
-   "draftSkip": ".github/workflows/devflow-pr-review.yml",
+   "draftSkip": ".github/workflows/devflow-pr-review-trigger.yml",
    "mergeQueue": ".github/workflows/dotnet-build-and-test.yml",
    "scheduled": ".github/workflows/close-inactive-issues.yml",
    "depCache": ".github/workflows/devflow-pr-review.yml",
+   "stableCacheKeys": ".github/workflows/dotnet-ci.yml",
    "frozenInstall": ".github/workflows/devflow-pr-review.yml",
    "timeouts": ".github/workflows/devflow-pr-review.yml",
    "testResults": ".github/workflows/python-test-coverage-report.yml"
@@ -988,7 +992,9 @@
  "fixes": [
   {
    "text": "\"merge-gatekeeper\" runs 15 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   }
  ],
  "notes": [
@@ -1005,5 +1011,6 @@
  "read": {
   "calls": 102,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

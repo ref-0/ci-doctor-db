@@ -1,0 +1,709 @@
+{
+ "repo": "SonarSource/helm-chart-sonarqube",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 5.6,
+  "stars": 301,
+  "forks": 408,
+  "languages": [
+   [
+    "Go",
+    66
+   ],
+   [
+    "Go Template",
+    26
+   ],
+   [
+    "Shell",
+    8
+   ],
+   [
+    "Dockerfile",
+    0
+   ]
+  ],
+  "linesOfCode": 17055,
+  "files": 539,
+  "sourceFiles": 54,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 0,
+   "tests": 17055,
+   "integration": 0,
+   "support": 0
+  },
+  "testShare": 1,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 4.8,
+  "commitsPerWeekYear": 3.1,
+  "pace": 1.5,
+  "activeAuthors28d": 7,
+  "prsOpenedPerWeek": 14.1,
+  "prsMergedPerWeek": 6.6,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 4.2,
+   "p90": 137,
+   "n": 7
+  },
+  "prRunsPerDay": 10,
+  "runsPerMergedPr": 10.7
+ },
+ "window": {
+  "days": 7.5,
+  "runs": 75,
+  "runsInPeriod": 75,
+  "truncated": false,
+  "mainDays": 7.5
+ },
+ "size": "small",
+ "headsPerWeek": 28,
+ "score": 98,
+ "grade": "S+",
+ "band": "excellent",
+ "parts": {
+  "speed": 99,
+  "reliability": 100,
+  "efficiency": 92
+ },
+ "detail": {
+  "speed": {
+   "wait": 100,
+   "forSize": 100,
+   "tail": 93
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 69,
+   "setup": 100,
+   "queue": 84,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 4.6,
+  "prBilledMinutesPerDay": 10,
+  "jobMinutesPerMergedPr": 4.9,
+  "prVcpuMinutesPerDay": 18.3,
+  "vcpuMinutesPerMergedPr": 19.6,
+  "expectedVcpuMinutesPerMergedPr": 345.9,
+  "sizedShare": 0,
+  "usdPerMergedPr": null,
+  "pricedShare": 0,
+  "standardRunnersFree": true,
+  "roundingShare": null,
+  "cancelledShare": 0,
+  "failedShare": 0.05,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Main Workflow",
+    "job": "next",
+    "step": "SonarQube Next Scan",
+    "runs": 3,
+    "p50Sec": 44,
+    "p90Sec": 46
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "github-ubuntu-latest-s",
+    "jobs": 15,
+    "minutesShare": 0.92,
+    "usdShare": null,
+    "pricedShare": 0,
+    "queueP50Sec": 2,
+    "queueP90Sec": 4,
+    "setupMinPerJob": 0.04
+   },
+   {
+    "name": "sonar-xs",
+    "label": "sonar-xs",
+    "jobs": 3,
+    "minutesShare": 0.08,
+    "usdShare": null,
+    "pricedShare": 0,
+    "queueP50Sec": 10,
+    "queueP90Sec": 12,
+    "setupMinPerJob": 0.07
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 86.5,
+  "expectedWait": 6.8,
+  "workflowsOnPrs": 6
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "the runners' sizes are known for 0% of job minutes, and the rest count as standard runners"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 30,
+  "ranHeads": 30,
+  "timed": 23,
+  "p50": 1.2166666666666666,
+  "p75": 4.1,
+  "p90": 6.95,
+  "redRate": 0.06666666666666667,
+  "rerunRate": 0.16666666666666666,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0,
+  "botHeads": 2,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 6,
+  "bots": [
+   [
+    "sonarqube-agent[bot]",
+    4
+   ],
+   [
+    "renovate[bot]",
+    2
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "Main Workflow",
+    14
+   ],
+   [
+    "Request review",
+    8
+   ],
+   [
+    "SCA Check",
+    1
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/next-scan.yml",
+  "redBy": [
+   [
+    "Main Workflow",
+    2
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Main Workflow",
+   "SCA Check"
+  ],
+  "allPushesP50": 1.2166666666666666
+ },
+ "main": {
+  "heads": 2,
+  "p50": 28.8,
+  "p90": 31.883333333333333,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.1728395061728395,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 1,
+  "spanMin": 0.9,
+  "jobMinutes": 0.8666666666666667,
+  "billedMinutes": 1,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 2,
+  "queueP90Sec": 17,
+  "setupShare": 0.1,
+  "setupMinPerJob": 0.08333333333333333,
+  "critical": {
+   "name": "next",
+   "minutes": 0.8666666666666667,
+   "shareOfSpan": 0.9622641509433962
+  },
+  "longest": {
+   "name": "next",
+   "minutes": 0.8666666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/next-scan.yml"
+  ],
+  "jobs": 1,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "next",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "next",
+    "minutes": 0.9,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.9,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 0.9,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 0,
+  "workMinP50": 0.9,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46460012071,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 1.4,
+    "path": [
+     "next"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "next",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 1.1,
+      "setupMin": 0.1,
+      "runner": "github-ubuntu-latest-s",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46459989786,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.9,
+    "path": [
+     "next"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "next",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "github-ubuntu-latest-s",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46459965704,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.9,
+    "path": [
+     "next"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "next",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "github-ubuntu-latest-s",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46459943779,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.9,
+    "path": [
+     "next"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "next",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "github-ubuntu-latest-s",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46384514741,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.9,
+    "path": [
+     "next"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "next",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "github-ubuntu-latest-s",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46381303491,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.9,
+    "path": [
+     "next"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "next",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "github-ubuntu-latest-s",
+      "vcpus": null
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 13,
+  "cancelInProgress": true,
+  "pathFilters": false,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": null,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": false,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": true,
+  "hints": [
+   {
+    "practice": "depCache",
+    "path": ".github/workflows/gcp-marketplace.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/azure-marketplace.yml",
+   "mergeQueue": ".github/workflows/build.yml",
+   "scheduled": ".github/workflows/gcp-marketplace.yml",
+   "depBotsBatched": "renovate.json",
+   "preCommit": ".pre-commit-config.yaml"
+  },
+  "unknown": [
+   "depCache: .github/workflows/gcp-marketplace.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Go",
+    66
+   ],
+   [
+    "Go Template",
+    26
+   ],
+   [
+    "Shell",
+    8
+   ],
+   [
+    "Dockerfile",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Go modules"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "go test"
+  ],
+  "lintFormat": [],
+  "libraries": [],
+  "runners": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 539
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "next",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.3,
+     "workMin": 1.1,
+     "runner": "github-ubuntu-latest-s",
+     "vcpus": null
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "next"
+   ],
+   "pathMinP50": 0.9,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Go it applies the principles, without a Go-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 53,
+ "read": {
+  "calls": 53,
+  "fromCache": 0
+ }
+}

@@ -3864,6 +3864,8 @@
   "depCache": true,
   "remoteCache": true,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -3873,6 +3875,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md",
@@ -3888,6 +3891,8 @@
    "scheduled": ".github/workflows/e2e-flows.yml",
    "depCache": ".github/workflows/ai-evals.yml",
    "remoteCache": ".github/workflows/build-check.yml",
+   "stableCacheKeys": ".github/workflows/ai-evals.yml",
+   "dockerLayerCache": ".github/workflows/build_and_publish_docker.yml",
    "frozenInstall": ".github/workflows/ai-evals.yml",
    "shardsConfigured": ".github/workflows/test.yml",
    "timeouts": ".github/workflows/ai-evals.yml",
@@ -9559,27 +9564,39 @@
  "fixes": [
   {
    "text": "7% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A blocker most jobs wait on: \"Select specs and build browser app\" holds up 33 of 34 jobs, 114.4 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "p90 is 2.1× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Jobs wait 117 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "31 cached tasks declare no inputs, such as @inbox-zero/api#build: declare each one's inputs, so an edit it doesn't read keeps its cache",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "inbox-zero-ai#build's inputs cover 4387 of 5165 files: narrow them to what it reads",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -9587,5 +9604,6 @@
  "read": {
   "calls": 68,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

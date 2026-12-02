@@ -783,6 +783,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -792,6 +794,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -813,6 +816,7 @@
    "scheduled": ".github/workflows/prepare_release_apps.yml",
    "depCache": ".github/workflows/ci.yml",
    "compilerCache": ".github/workflows/ci.yml",
+   "stableCacheKeys": ".github/workflows/miri.yml",
    "frozenInstall": ".github/workflows/ci.yml",
    "timeouts": ".github/workflows/benchmark.yml",
    "fastLint": "oxlintrc.json",
@@ -12646,7 +12650,9 @@
  "fixes": [
   {
    "text": "Jobs wait 100 s for a runner at p90",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [],
@@ -12654,5 +12660,6 @@
  "read": {
   "calls": 97,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

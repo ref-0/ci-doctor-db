@@ -1,0 +1,1041 @@
+{
+ "repo": "antiwork/gumroad",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "unscored": "Pull requests here wait on Buildkite, outside GitHub Actions: on 3 of 3 sampled pushes it was still running when the Actions checks finished, until at least 5.9 minutes after the push against 0.7 minutes at the median. The score reads only GitHub Actions.",
+ "profile": {
+  "ageYears": 1.7,
+  "stars": 10242,
+  "forks": 2141,
+  "languages": [
+   [
+    "Ruby",
+    79
+   ],
+   [
+    "TypeScript",
+    16
+   ],
+   [
+    "HTML",
+    4
+   ],
+   [
+    "Shell",
+    1
+   ]
+  ],
+  "linesOfCode": 1602078,
+  "files": 12721,
+  "sourceFiles": 7343,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 544103,
+   "tests": 1056937,
+   "integration": 1038,
+   "support": 0
+  },
+  "testShare": 0.6603768147784731,
+  "packages": {
+   "npm": 1,
+   "cargo": 0,
+   "go": 1,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 95.6,
+  "pace": 1.5,
+  "activeAuthors28d": "≥5",
+  "prsOpenedPerWeek": 26.5,
+  "prsMergedPerWeek": 20.6,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 3.4,
+   "p90": 50.9,
+   "n": 21
+  },
+  "prRunsPerDay": 73.9,
+  "runsPerMergedPr": 25.1
+ },
+ "window": {
+  "days": 7.1,
+  "runs": 422,
+  "runsInPeriod": 422,
+  "truncated": false,
+  "mainDays": 7.1
+ },
+ "size": "large",
+ "headsPerWeek": 103,
+ "score": null,
+ "grade": null,
+ "band": null,
+ "parts": {},
+ "detail": {
+  "speed": {
+   "wait": 100,
+   "forSize": 100,
+   "tail": 92
+  },
+  "reliability": {
+   "flakes": 83,
+   "mainRed": 96
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 35,
+   "setup": 100,
+   "queue": 80,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 13.9,
+  "prBilledMinutesPerDay": 73.9,
+  "jobMinutesPerMergedPr": 4.7,
+  "prVcpuMinutesPerDay": 52.2,
+  "vcpuMinutesPerMergedPr": 17.7,
+  "expectedVcpuMinutesPerMergedPr": 1548.6,
+  "sizedShare": 1,
+  "usdPerMergedPr": 0.13,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 6,
+    "minutesShare": 0.88,
+    "usdShare": 0.95,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 2,
+    "setupMinPerJob": 0.14
+   },
+   {
+    "name": "Ubicloud",
+    "label": "ubicloud-standard-2",
+    "jobs": 3,
+    "minutesShare": 0.12,
+    "usdShare": 0.05,
+    "pricedShare": 1,
+    "queueP50Sec": 18,
+    "queueP90Sec": 19,
+    "setupMinPerJob": 0.01
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 387.1,
+  "expectedWait": 20.6,
+  "workflowsOnPrs": 3
+ },
+ "evidence": {
+  "confidence": null,
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [
+    {
+     "ci": "Buildkite",
+     "path": ".buildkite/pipeline.yml"
+    }
+   ],
+   "pushes": [
+    {
+     "sha": "2aa890a0db1c9743ebfa6cbe96610002df84f507",
+     "actionsMin": 0.5,
+     "ci": [
+      {
+       "name": "Buildkite",
+       "minutes": 5.9
+      }
+     ]
+    },
+    {
+     "sha": "c11be669ea13cc7937510d28bf78673867862cfc",
+     "actionsMin": 2.3,
+     "ci": [
+      {
+       "name": "Buildkite",
+       "minutes": 5.9
+      }
+     ]
+    },
+    {
+     "sha": "c71114012f9591da6d15e24ba204cd9d25f5715e",
+     "actionsMin": 0.7,
+     "ci": [
+      {
+       "name": "Buildkite",
+       "minutes": 7.9
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "wait": {
+  "heads": 105,
+  "ranHeads": 105,
+  "timed": 102,
+  "p50": 0.6833333333333333,
+  "p75": 4.1,
+  "p90": 7.266666666666667,
+  "redRate": 0.22857142857142856,
+  "rerunRate": 0.02857142857142857,
+  "passedOnRerunRate": 0.02857142857142857,
+  "rerunsUnread": 0,
+  "cancelledRate": 0,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Tests",
+    45
+   ],
+   [
+    "Marketing readiness",
+    36
+   ],
+   [
+    "Verification readiness",
+    21
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/tests.yml",
+  "redBy": [
+   [
+    "Marketing readiness",
+    29
+   ],
+   [
+    "Verification readiness",
+    16
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Marketing readiness",
+   "Verification readiness"
+  ],
+  "allPushesP50": 0.6833333333333333
+ },
+ "main": {
+  "heads": 64,
+  "p50": 10.85,
+  "p90": 13.283333333333333,
+  "redRate": 0.0625,
+  "redBy": [
+   [
+    "Tests",
+    4
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 1,
+  "spanMin": 0.4166666666666667,
+  "jobMinutes": 0.11666666666666667,
+  "billedMinutes": 1,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 18,
+  "queueP90Sec": 20,
+  "setupShare": 0,
+  "setupMinPerJob": 0,
+  "critical": {
+   "name": "CI Gate (internal PR noop)",
+   "minutes": 0.11666666666666667,
+   "shareOfSpan": 0.2692307692307692
+  },
+  "longest": {
+   "name": "CI Gate (internal PR noop)",
+   "minutes": 0.11666666666666667
+  },
+  "providers": [
+   [
+    "Ubicloud",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/tests.yml"
+  ],
+  "jobs": 18,
+  "edges": 28,
+  "matrixJobs": 7,
+  "reusableCalls": 1,
+  "gateEnd": [
+   {
+    "name": "CI Gate (internal PR noop)",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "CI Gate (internal PR noop)",
+    "minutes": 0.4,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.3,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 0.4,
+  "blockedMinP50": 0,
+  "queueMinP50": 0.3,
+  "hiddenMinP50": 0,
+  "workMinP50": 0.1,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [
+   "Test Relevant ${{ matrix.ci_node_index }}",
+   "Test Fast ${{ matrix.ci_node_index }}",
+   "Test Slow ${{ matrix.ci_node_index }}",
+   "Test Slow ${{ matrix.ci_node_index }}${{ (((github.event_name == 'pull_request_target') && (github.event.pull_request.head.repo.full_name == github.repository) && ' (internal PR noop)') || '') }}",
+   "Test Fast ${{ matrix.ci_node_index }}${{ (((github.event_name == 'pull_request_target') && (github.event.pull_request.head.repo.full_name == github.repository) && ' (internal PR noop)') || '') }}"
+  ],
+  "skippedP50": 17,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46538021563,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.5,
+    "path": [
+     "CI Gate (internal PR noop)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "CI Gate (internal PR noop)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubicloud-standard-2",
+      "vcpus": 2
+     }
+    ]
+   },
+   {
+    "id": 46536952197,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.4,
+    "path": [
+     "CI Gate (internal PR noop)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "CI Gate (internal PR noop)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubicloud-standard-2",
+      "vcpus": 2
+     }
+    ]
+   },
+   {
+    "id": 46523638872,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.4,
+    "path": [
+     "CI Gate (internal PR noop)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "CI Gate (internal PR noop)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubicloud-standard-2",
+      "vcpus": 2
+     }
+    ]
+   },
+   {
+    "id": 46522067631,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.5,
+    "path": [
+     "CI Gate (internal PR noop)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "CI Gate (internal PR noop)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubicloud-standard-2",
+      "vcpus": 2
+     }
+    ]
+   },
+   {
+    "id": 46517149295,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.2,
+    "path": [
+     "CI Gate (internal PR noop)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "CI Gate (internal PR noop)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubicloud-standard-2",
+      "vcpus": 2
+     }
+    ]
+   },
+   {
+    "id": 46506456700,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.4,
+    "path": [
+     "CI Gate (internal PR noop)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "CI Gate (internal PR noop)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubicloud-standard-2",
+      "vcpus": 2
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 13,
+  "cancelInProgress": true,
+  "pathFilters": false,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
+  "frozenInstall": true,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "npm",
+  "fastLint": false,
+  "eslint": true,
+  "testRunner": "vitest",
+  "testResults": false,
+  "artifactRetention": true,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md",
+   ".github/copilot-instructions.md"
+  ],
+  "agentRules": true,
+  "preCommit": null,
+  "hints": [
+   {
+    "practice": "preCommit",
+    "path": ".githooks/pre-commit",
+    "kind": "config"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/tests.yml",
+   "affected": ".github/workflows/revert-red-main-deploy.yml",
+   "draftSkip": ".github/workflows/marketing-readiness.yml",
+   "scheduled": ".github/workflows/enforce-review-cycles.yml",
+   "depCache": ".github/workflows/build-test-image.yml",
+   "stableCacheKeys": ".github/workflows/build-test-image.yml",
+   "dockerLayerCache": ".github/workflows/build-test-image.yml",
+   "frozenInstall": ".github/workflows/tests.yml",
+   "shardsConfigured": ".github/workflows/rerun-main-spec-failure.yml",
+   "timeouts": ".github/workflows/build-test-image.yml",
+   "eslint": "package.json",
+   "artifactRetention": ".github/workflows/rerun-main-spec-failure.yml",
+   "agentRules": ".agents/skills/commit/SKILL.md"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "preCommit: .githooks/pre-commit hints at it, in a form the scorer doesn't check (config)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Ruby",
+    79
+   ],
+   [
+    "TypeScript",
+    16
+   ],
+   [
+    "HTML",
+    4
+   ],
+   [
+    "Shell",
+    1
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "npm",
+    "Go modules",
+    "Bundler"
+   ],
+   "tools": [
+    "Make"
+   ]
+  },
+  "packages": {
+   "npm": 1,
+   "cargo": 0,
+   "go": 1,
+   "python": 0
+  },
+  "testRunners": [
+   "Vitest",
+   "go test",
+   "RSpec",
+   "Minitest"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Prettier",
+   "RuboCop"
+  ],
+  "libraries": [
+   {
+    "name": "github.com/redis/go-redis/v9",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "@ai-sdk/react",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@anycable/web",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@boxicons/react",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@eslint/compat",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@eslint/js",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@inertiajs/react",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@paypal/paypal-js",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@radix-ui/react-dialog",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@radix-ui/react-popover",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@radix-ui/react-slot",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@rails/activestorage",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@stripe/react-stripe-js",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@stripe/stripe-js",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@tailwindcss/cli",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@tailwindcss/postcss",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@tailwindcss/typography",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@testing-library/dom",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@testing-library/react",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@tiptap/core",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "Ubicloud",
+    6
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   ".github/copilot-instructions.md",
+   ".claude/skills",
+   ".agents/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "gumroad",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "github.com/antiwork/gumroad/resend_callbacks",
+     "path": "resend_callbacks/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    }
+   ],
+   "count": 2,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 2,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "github.com/antiwork/gumroad/resend_callbacks",
+     "dir": "resend_callbacks",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "gumroad",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "gumroad"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "packages": 1,
+    "packagesWithEntries": 1,
+    "filesRead": 1,
+    "undecided": 1
+   },
+   "nodes": [
+    {
+     "id": "gumroad#.",
+     "pkg": "gumroad",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "1 entry of 1 unknown, such as gumroad#.: every target is build output that isn't in the tree, with no source beside it"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 8,
+    "edges": 2,
+    "cached": 0,
+    "trackedFiles": 12721
+   },
+   "nodes": [
+    {
+     "id": "gumroad#build",
+     "pkg": "gumroad",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "gumroad#build:pages-tailwind",
+     "pkg": "gumroad",
+     "name": "build:pages-tailwind",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "gumroad#build:widget",
+     "pkg": "gumroad",
+     "name": "build:widget",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "gumroad#lint-fast",
+     "pkg": "gumroad",
+     "name": "lint-fast",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "gumroad#postinstall",
+     "pkg": "gumroad",
+     "name": "postinstall",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "gumroad#setup",
+     "pkg": "gumroad",
+     "name": "setup",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "gumroad#test",
+     "pkg": "gumroad",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "gumroad#typecheck",
+     "pkg": "gumroad",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "gumroad#build",
+     "to": "gumroad#build:pages-tailwind",
+     "how": "calls"
+    },
+    {
+     "from": "gumroad#setup",
+     "to": "gumroad#build:pages-tailwind",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "gumroad#build",
+    "gumroad#build:pages-tailwind"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 18,
+    "edges": 28,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "CI Gate (internal PR noop)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.3,
+     "workMin": 0.1,
+     "runner": "ubicloud-standard-2",
+     "vcpus": 2
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "CI Gate (internal PR noop)"
+   ],
+   "pathMinP50": 0.4,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 1,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "1 of 1 jobs finish in under a minute but bill a whole one: merge them",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Ruby it applies the principles, without a Ruby-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 55,
+ "read": {
+  "calls": 55,
+  "fromCache": 0
+ },
+ "practicesDate": "2026-12-01"
+}

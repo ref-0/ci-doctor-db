@@ -463,6 +463,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": false,
@@ -472,6 +474,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": true,
+  "artifactRetention": true,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md",
@@ -490,6 +493,7 @@
    "shardsConfigured": ".github/workflows/examples-e2e.yml",
    "fastLint": ".oxlintrc.json",
    "testResults": ".github/workflows/deploy-website-build.yml",
+   "artifactRetention": ".github/workflows/deploy-website-build.yml",
    "agentRules": ".agents/skills/commit-changes/SKILL.md",
    "preCommit": "package.json"
   },
@@ -14517,19 +14521,27 @@
  "fixes": [
   {
    "text": "6 test files take over 10 s; the slowest, test/integration/real-oxlint.test.ts, takes 40 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Move broad checks to a scheduled sweep",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "foldkit#. is a root barrel with `export *` that other packages import: export by name, and split it by area",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Set timeout-minutes on jobs",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -14537,5 +14549,6 @@
  "read": {
   "calls": 54,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

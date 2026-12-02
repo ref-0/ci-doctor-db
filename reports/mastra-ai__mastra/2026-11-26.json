@@ -1895,7 +1895,7 @@
   ]
  },
  "practices": {
-  "workflows": 34,
+  "workflows": 35,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
@@ -1905,6 +1905,8 @@
   "depCache": true,
   "remoteCache": true,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -1914,6 +1916,7 @@
   "eslint": false,
   "testRunner": "vitest",
   "testResults": null,
+  "artifactRetention": true,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -1935,10 +1938,12 @@
    "scheduled": ".github/workflows/codeql.yml",
    "depCache": ".github/workflows/affected-graph-seed.yml",
    "remoteCache": ".github/workflows/e2e-tests.yml",
+   "stableCacheKeys": ".github/workflows/affected-graph-seed.yml",
    "frozenInstall": ".github/workflows/affected-graph-seed.yml",
    "shardsConfigured": ".github/workflows/e2e-tests.yml",
    "timeouts": ".github/workflows/affected-graph-seed.yml",
    "fastLint": "oxlint.config.ts",
+   "artifactRetention": ".github/workflows/e2e-docs.yml",
    "depBotsBatched": "renovate.json",
    "agentRules": ".agents/skills/label-core-bugs/SKILL.md",
    "preCommit": ".husky/pre-commit"
@@ -22967,19 +22972,27 @@
  "fixes": [
   {
    "text": "7 test files take over 10 s; the slowest, monorepo-bundler.test.ts, takes 296 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "129 cached tasks declare no inputs, such as @internal/ai-sdk-v4#build: declare each one's inputs, so an edit it doesn't read keeps its cache",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "@mastra/client-js#. is a root barrel with `export *` that other packages import: export by name, and split it by area",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A chain of 14 tasks runs one after another on a cache miss: cut the `dependsOn` edges a task doesn't need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -22987,5 +23000,6 @@
  "read": {
   "calls": 112,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

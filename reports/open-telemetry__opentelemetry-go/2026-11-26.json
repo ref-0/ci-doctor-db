@@ -471,6 +471,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": false,
   "shardsConfigured": true,
   "timeouts": false,
@@ -480,6 +482,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -494,6 +497,7 @@
    "mergeQueue": ".github/workflows/changelog.yml",
    "scheduled": ".github/workflows/benchmark.yml",
    "depCache": ".github/workflows/benchmark.yml",
+   "stableCacheKeys": ".github/workflows/ci.yml",
    "shardsConfigured": ".github/workflows/benchmark.yml",
    "depBotsBatched": "renovate.json"
   },
@@ -1938,15 +1942,21 @@
  "fixes": [
   {
    "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
   },
   {
    "text": "Packages depend on each other in a cycle, go.opentelemetry.io/otel ↔ go.opentelemetry.io/otel/log ↔ go.opentelemetry.io/otel/metric ↔ go.opentelemetry.io/otel/trace: break it, so an edit to one stops reaching the rest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Set timeout-minutes on jobs",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -1959,5 +1969,6 @@
  "read": {
   "calls": 106,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

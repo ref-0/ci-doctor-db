@@ -1012,6 +1012,8 @@
   "depCache": true,
   "remoteCache": null,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -1021,6 +1023,7 @@
   "eslint": false,
   "testRunner": "vitest",
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md",
@@ -1046,6 +1049,7 @@
    "draftSkip": ".github/workflows/pr-review-request.yml",
    "scheduled": ".github/workflows/browserstack.yml",
    "depCache": ".github/workflows/api-reference-sync.yml",
+   "stableCacheKeys": ".github/workflows/browserstack.yml",
    "frozenInstall": ".github/workflows/api-reference-sync.yml",
    "shardsConfigured": ".github/workflows/e2e.yml",
    "timeouts": ".github/workflows/api-reference-sync.yml",
@@ -12581,11 +12585,15 @@
  "fixes": [
   {
    "text": "4% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A blocker most jobs wait on: \"Build for browser suites\" holds up 6 of 9 jobs, 7.0 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [],
@@ -12593,5 +12601,6 @@
  "read": {
   "calls": 93,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

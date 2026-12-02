@@ -4663,6 +4663,8 @@
   "depCache": null,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": false,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -4672,6 +4674,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": null,
+  "artifactRetention": true,
   "depBotsBatched": true,
   "agentsMd": [
    "CLAUDE.md"
@@ -4699,6 +4702,7 @@
    "shardsConfigured": ".github/workflows/test.yaml",
    "timeouts": ".github/workflows/npm-dist-tag.yml",
    "fastLint": ".oxlintrc.json",
+   "artifactRetention": ".github/workflows/docker-build.yml",
    "depBotsBatched": ".github/renovate.json5"
   },
   "unknown": [
@@ -7645,19 +7649,33 @@
  "fixes": [
   {
    "text": "Each job spends 4.8 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "6% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Split app-builder-lib#.: it re-exports 80 modules to 7 packages, so an edit to any of them reaches all of those packages' checks; give each area its own entry, listed by name, not `export *`",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Packages depend on each other in a cycle, app-builder-lib ↔ dmg-builder ↔ electron-builder-squirrel-windows: break it, so an edit to one stops reaching the rest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -7665,5 +7683,6 @@
  "read": {
   "calls": 85,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

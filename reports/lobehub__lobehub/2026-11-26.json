@@ -1419,13 +1419,15 @@
   "workflows": 32,
   "cancelInProgress": true,
   "pathFilters": true,
-  "affected": false,
+  "affected": true,
   "draftSkip": true,
   "mergeQueue": false,
   "scheduled": true,
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -1435,6 +1437,7 @@
   "eslint": false,
   "testRunner": "vitest",
   "testResults": null,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
@@ -1456,9 +1459,11 @@
   "where": {
    "cancelInProgress": ".github/workflows/desktop-release-request.yml",
    "pathFilters": ".github/workflows/e2e.yml",
+   "affected": ".github/workflows/test.yml",
    "draftSkip": ".github/workflows/pr-admission-check.yml",
    "scheduled": ".github/workflows/auto-i18n.yml",
-   "depCache": ".github/workflows/test.yml",
+   "depCache": ".github/workflows/e2e.yml",
+   "stableCacheKeys": ".github/workflows/e2e.yml",
    "frozenInstall": ".github/workflows/auto-i18n.yml",
    "shardsConfigured": ".github/workflows/test.yml",
    "timeouts": ".github/workflows/auto-i18n.yml",
@@ -19904,15 +19909,27 @@
  "fixes": [
   {
    "text": "12 test files take over 10 s; the slowest, apps/server/src/services/fileParse/worker.chunk.test.ts, takes 43 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "6% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "@lobechat/builtin-tool-goal#. is a root barrel with `export *` that other packages import: export by name, and split it by area",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -19920,5 +19937,6 @@
  "read": {
   "calls": 116,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

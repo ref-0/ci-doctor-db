@@ -1,0 +1,1559 @@
+{
+ "repo": "Homebrew/homebrew-core",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 10.8,
+  "stars": 15703,
+  "forks": 13996,
+  "languages": [
+   [
+    "Ruby",
+    100
+   ],
+   [
+    "Python",
+    0
+   ],
+   [
+    "C",
+    0
+   ]
+  ],
+  "linesOfCode": 811058,
+  "files": 9325,
+  "sourceFiles": 8758,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 810990,
+   "tests": 0,
+   "integration": 67,
+   "support": 0
+  },
+  "testShare": 0.00008306028105034555,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 4469.8,
+  "pace": 1.5,
+  "activeAuthors28d": "≥8",
+  "prsOpenedPerWeek": 1371.2,
+  "prsMergedPerWeek": 1346.5,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 4.4,
+   "p90": 7.6,
+   "n": 100
+  },
+  "prRunsPerDay": 1660.7,
+  "runsPerMergedPr": 8.6
+ },
+ "window": {
+  "days": 1.2,
+  "runs": 998,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 1.8
+ },
+ "size": "large",
+ "headsPerWeek": 2840,
+ "score": 75,
+ "grade": "B",
+ "band": "fast",
+ "parts": {
+  "speed": 60,
+  "reliability": 98,
+  "efficiency": 96
+ },
+ "detail": {
+  "speed": {
+   "wait": 61,
+   "forSize": 74,
+   "tail": 18
+  },
+  "reliability": {
+   "flakes": 97,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 78,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 16045.5,
+  "prBilledMinutesPerDay": 20298.2,
+  "jobMinutesPerMergedPr": 83.4,
+  "prVcpuMinutesPerDay": 63048.5,
+  "vcpuMinutesPerMergedPr": 327.8,
+  "expectedVcpuMinutesPerMergedPr": 1237,
+  "sizedShare": 0.55,
+  "usdPerMergedPr": 0.32,
+  "pricedShare": 0.55,
+  "standardRunnersFree": true,
+  "roundingShare": 0.24,
+  "cancelledShare": 0.01,
+  "failedShare": 0.06,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "* #-arm#",
+    "step": "Test formulae",
+    "runs": 9,
+    "p50Sec": 297,
+    "p90Sec": 304
+   },
+   {
+    "workflow": "CI",
+    "job": "* x#_#",
+    "step": "Test formulae",
+    "runs": 3,
+    "p50Sec": 202,
+    "p90Sec": 220
+   },
+   {
+    "workflow": "CI",
+    "job": "* arm#",
+    "step": "Test formulae",
+    "runs": 3,
+    "p50Sec": 167,
+    "p90Sec": 215
+   },
+   {
+    "workflow": "CI",
+    "job": "tap_syntax",
+    "step": "Run brew test-bot --only-tap-syntax ${STABLE:+\"--stable\"}",
+    "runs": 6,
+    "p50Sec": 83,
+    "p90Sec": 298
+   },
+   {
+    "workflow": "CI",
+    "job": "setup_dep_runners",
+    "step": "Determine runners to use for test_deps job",
+    "runs": 3,
+    "p50Sec": 79,
+    "p90Sec": 80
+   },
+   {
+    "workflow": "CI",
+    "job": "* #-arm#",
+    "step": "Pre-test steps",
+    "runs": 9,
+    "p50Sec": 56,
+    "p90Sec": 75
+   },
+   {
+    "workflow": "CI",
+    "job": "packages_detect",
+    "step": "Initialize containers",
+    "runs": 3,
+    "p50Sec": 46,
+    "p90Sec": 52
+   },
+   {
+    "workflow": "Clean up closed PRs",
+    "job": "cancel-tests",
+    "step": "Initialize containers",
+    "runs": 1,
+    "p50Sec": 38,
+    "p90Sec": 38
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04-arm",
+    "jobs": 46,
+    "minutesShare": 0.55,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 5,
+    "setupMinPerJob": 0.14
+   },
+   {
+    "name": "27-arm64-46384448883",
+    "label": "27-arm64-46384448883",
+    "jobs": 1,
+    "minutesShare": 0.05,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 70,
+    "queueP90Sec": 70,
+    "setupMinPerJob": 0.15
+   },
+   {
+    "name": "26-arm64-46384448883",
+    "label": "26-arm64-46384448883",
+    "jobs": 1,
+    "minutesShare": 0.05,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 80,
+    "queueP90Sec": 80,
+    "setupMinPerJob": 0.1
+   },
+   {
+    "name": "26-arm64-46539409251",
+    "label": "26-arm64-46539409251",
+    "jobs": 1,
+    "minutesShare": 0.05,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 81,
+    "queueP90Sec": 81,
+    "setupMinPerJob": 0.18
+   },
+   {
+    "name": "27-arm64-46539409251",
+    "label": "27-arm64-46539409251",
+    "jobs": 1,
+    "minutesShare": 0.05,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 79,
+    "queueP90Sec": 79,
+    "setupMinPerJob": 0.13
+   },
+   {
+    "name": "26-arm64-46533402738",
+    "label": "26-arm64-46533402738",
+    "jobs": 1,
+    "minutesShare": 0.05,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 79,
+    "queueP90Sec": 79,
+    "setupMinPerJob": 0.1
+   },
+   {
+    "name": "27-arm64-46533402738",
+    "label": "27-arm64-46533402738",
+    "jobs": 1,
+    "minutesShare": 0.05,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 72,
+    "queueP90Sec": 72,
+    "setupMinPerJob": 0.12
+   },
+   {
+    "name": "15-arm64-46384448883",
+    "label": "15-arm64-46384448883",
+    "jobs": 1,
+    "minutesShare": 0.05,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 61,
+    "queueP90Sec": 61,
+    "setupMinPerJob": 0.12
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 309.3,
+  "expectedWait": 17.6,
+  "workflowsOnPrs": 4
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 472,
+  "ranHeads": 465,
+  "timed": 450,
+  "p50": 13.35,
+  "p75": 42.56666666666667,
+  "p90": 72.85,
+  "redRate": 0.07956989247311828,
+  "rerunRate": 0.017204301075268817,
+  "passedOnRerunRate": 0.012903225806451613,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.010752688172043012,
+  "botHeads": 0,
+  "lightHeads": 2,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "CI",
+    449
+   ],
+   [
+    "Check pull requests",
+    1
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/tests.yml",
+  "redBy": [
+   [
+    "CI",
+    37
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Triage tasks",
+   "Trigger automerge",
+   "Manage pull request labels"
+  ],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 13.133333333333333
+ },
+ "main": {
+  "heads": 150,
+  "p50": null,
+  "p90": null,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.13620071684587814,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 7,
+  "spanMin": 5.55,
+  "jobMinutes": 8.766666666666666,
+  "billedMinutes": 13,
+  "subMinuteJobs": 5,
+  "queueP50Sec": 3,
+  "queueP90Sec": 5,
+  "setupShare": 0.09320388349514563,
+  "setupMinPerJob": 0.1142857142857143,
+  "critical": {
+   "name": "conclusion",
+   "minutes": 0.06666666666666667,
+   "shareOfSpan": 0.012012012012012012
+  },
+  "longest": {
+   "name": "tap_syntax",
+   "minutes": 5.35
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    42
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/tests.yml"
+  ],
+  "jobs": 10,
+  "edges": 21,
+  "matrixJobs": 3,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "conclusion",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "tap_syntax",
+    "minutes": 5.4,
+    "share": 0.98,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 5.4,
+    "setupMin": 0.2
+   },
+   {
+    "name": "conclusion",
+    "minutes": 0.1,
+    "share": 0.02,
+    "blockedMin": 5.4,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 2,
+  "pathMinP50": 5.6,
+  "blockedMinP50": 5.4,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 5.4,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "packages_detect",
+    "runs": 6,
+    "heldJobs": 3,
+    "jobs": 7,
+    "tookMin": 1,
+    "heldJobMin": 2.2
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 4,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46594164402,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.7,
+    "path": [
+     "tap_syntax",
+     "conclusion"
+    ],
+    "topBlocker": "packages_detect",
+    "jobs": [
+     {
+      "name": "tap_syntax (stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "packages_detect",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tap_syntax",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "setup_tests",
+      "needs": [
+       "packages_detect"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.4,
+      "endMin": 1.6,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "report_analytics",
+      "needs": [
+       "packages_detect"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.4,
+      "endMin": 1.6,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "setup_dep_tests",
+      "needs": [
+       "setup_tests",
+       "packages_detect"
+      ],
+      "readyMin": 1.6,
+      "createdMin": 1.6,
+      "startMin": 1.6,
+      "endMin": 1.8,
+      "blockedMin": 1.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "tests",
+       "test_deps",
+       "setup_tests",
+       "setup_runners"
+      ],
+      "readyMin": 5.6,
+      "createdMin": 5.6,
+      "startMin": 5.7,
+      "endMin": 5.7,
+      "blockedMin": 5.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     }
+    ]
+   },
+   {
+    "id": 46594118263,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.9,
+    "path": [
+     "tap_syntax",
+     "conclusion"
+    ],
+    "topBlocker": "packages_detect",
+    "jobs": [
+     {
+      "name": "tap_syntax (stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "tap_syntax",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "packages_detect",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "report_analytics",
+      "needs": [
+       "packages_detect"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 1.2,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "setup_tests",
+      "needs": [
+       "packages_detect"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 0.9,
+      "endMin": 1.1,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "setup_dep_tests",
+      "needs": [
+       "setup_tests",
+       "packages_detect"
+      ],
+      "readyMin": 1.1,
+      "createdMin": 1.1,
+      "startMin": 1.2,
+      "endMin": 1.6,
+      "blockedMin": 1.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "tests",
+       "test_deps",
+       "setup_tests",
+       "setup_runners"
+      ],
+      "readyMin": 5.8,
+      "createdMin": 5.8,
+      "startMin": 5.8,
+      "endMin": 5.9,
+      "blockedMin": 5.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     }
+    ]
+   },
+   {
+    "id": 46594072694,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.9,
+    "path": [
+     "tap_syntax",
+     "conclusion"
+    ],
+    "topBlocker": "packages_detect",
+    "jobs": [
+     {
+      "name": "tap_syntax",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "tap_syntax (stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "packages_detect",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "setup_tests",
+      "needs": [
+       "packages_detect"
+      ],
+      "readyMin": 1,
+      "createdMin": 1,
+      "startMin": 1,
+      "endMin": 1.2,
+      "blockedMin": 1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "report_analytics",
+      "needs": [
+       "packages_detect"
+      ],
+      "readyMin": 1,
+      "createdMin": 1,
+      "startMin": 1.1,
+      "endMin": 1.3,
+      "blockedMin": 1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "setup_dep_tests",
+      "needs": [
+       "setup_tests",
+       "packages_detect"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 1.3,
+      "endMin": 1.5,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "tests",
+       "test_deps",
+       "setup_tests",
+       "setup_runners"
+      ],
+      "readyMin": 5.7,
+      "createdMin": 5.7,
+      "startMin": 5.8,
+      "endMin": 5.9,
+      "blockedMin": 5.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     }
+    ]
+   },
+   {
+    "id": 46594011686,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.6,
+    "path": [
+     "tap_syntax",
+     "conclusion"
+    ],
+    "topBlocker": "packages_detect",
+    "jobs": [
+     {
+      "name": "tap_syntax (stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "tap_syntax",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "packages_detect",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "setup_tests",
+      "needs": [
+       "packages_detect"
+      ],
+      "readyMin": 1,
+      "createdMin": 1,
+      "startMin": 1,
+      "endMin": 1.3,
+      "blockedMin": 1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "report_analytics",
+      "needs": [
+       "packages_detect"
+      ],
+      "readyMin": 1,
+      "createdMin": 1,
+      "startMin": 1,
+      "endMin": 1.2,
+      "blockedMin": 1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "setup_dep_tests",
+      "needs": [
+       "setup_tests",
+       "packages_detect"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 1.5,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "tests",
+       "test_deps",
+       "setup_tests",
+       "setup_runners"
+      ],
+      "readyMin": 5.4,
+      "createdMin": 5.4,
+      "startMin": 5.5,
+      "endMin": 5.6,
+      "blockedMin": 5.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     }
+    ]
+   },
+   {
+    "id": 46594005366,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.5,
+    "path": [
+     "tap_syntax",
+     "conclusion"
+    ],
+    "topBlocker": "packages_detect",
+    "jobs": [
+     {
+      "name": "packages_detect",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tap_syntax (stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "tap_syntax",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "setup_tests",
+      "needs": [
+       "packages_detect"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 0.9,
+      "endMin": 1.1,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "report_analytics",
+      "needs": [
+       "packages_detect"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 1.1,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "setup_dep_tests",
+      "needs": [
+       "setup_tests",
+       "packages_detect"
+      ],
+      "readyMin": 1.1,
+      "createdMin": 1.1,
+      "startMin": 1.1,
+      "endMin": 1.3,
+      "blockedMin": 1.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "tests",
+       "test_deps",
+       "setup_tests",
+       "setup_runners"
+      ],
+      "readyMin": 5.4,
+      "createdMin": 5.4,
+      "startMin": 5.4,
+      "endMin": 5.5,
+      "blockedMin": 5.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     }
+    ]
+   },
+   {
+    "id": 46594001492,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.6,
+    "path": [
+     "tap_syntax",
+     "conclusion"
+    ],
+    "topBlocker": "packages_detect",
+    "jobs": [
+     {
+      "name": "tap_syntax (stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "packages_detect",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tap_syntax",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "report_analytics",
+      "needs": [
+       "packages_detect"
+      ],
+      "readyMin": 1,
+      "createdMin": 1,
+      "startMin": 1.1,
+      "endMin": 1.2,
+      "blockedMin": 1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "setup_tests",
+      "needs": [
+       "packages_detect"
+      ],
+      "readyMin": 1,
+      "createdMin": 1,
+      "startMin": 1.1,
+      "endMin": 1.2,
+      "blockedMin": 1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "setup_dep_tests",
+      "needs": [
+       "setup_tests",
+       "packages_detect"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 1.3,
+      "endMin": 1.5,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "tests",
+       "test_deps",
+       "setup_tests",
+       "setup_runners"
+      ],
+      "readyMin": 5.4,
+      "createdMin": 5.4,
+      "startMin": 5.5,
+      "endMin": 5.6,
+      "blockedMin": 5.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 23,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/tests.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/actionlint.yml",
+   "pathFilters": ".github/workflows/cache.yml",
+   "affected": ".github/workflows/publish-commit-bottles.yml",
+   "draftSkip": ".github/workflows/automerge-triggers.yml",
+   "mergeQueue": ".github/workflows/actionlint.yml",
+   "scheduled": ".github/workflows/autobump.yml",
+   "depCache": ".github/workflows/cache.yml",
+   "stableCacheKeys": ".github/workflows/cache.yml",
+   "timeouts": ".github/workflows/cache.yml",
+   "depBotsBatched": ".github/dependabot.yml"
+  },
+  "unknown": [
+   "shardsConfigured: .github/workflows/tests.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Ruby",
+    100
+   ],
+   [
+    "Python",
+    0
+   ],
+   [
+    "C",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [
+   "RuboCop"
+  ],
+  "libraries": [],
+  "runners": [
+   [
+    "GitHub-hosted",
+    42
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 9325
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 10,
+    "edges": 21,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "tap_syntax (stable)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 1.8,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "packages_detect",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 1.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "tap_syntax",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 5.5,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "setup_tests",
+     "needs": [
+      "packages_detect"
+     ],
+     "onPath": false,
+     "blockedMin": 1.3,
+     "queueMin": 0.1,
+     "workMin": 0.2,
+     "runner": "ubuntu-slim",
+     "vcpus": 1
+    },
+    {
+     "id": "report_analytics",
+     "needs": [
+      "packages_detect"
+     ],
+     "onPath": false,
+     "blockedMin": 1.3,
+     "queueMin": 0.1,
+     "workMin": 0.2,
+     "runner": "ubuntu-slim",
+     "vcpus": 1
+    },
+    {
+     "id": "setup_dep_tests",
+     "needs": [
+      "setup_tests",
+      "packages_detect"
+     ],
+     "onPath": false,
+     "blockedMin": 1.6,
+     "queueMin": 0.1,
+     "workMin": 0.2,
+     "runner": "ubuntu-slim",
+     "vcpus": 1
+    },
+    {
+     "id": "conclusion",
+     "needs": [
+      "tests",
+      "test_deps",
+      "setup_tests",
+      "setup_runners"
+     ],
+     "onPath": true,
+     "blockedMin": 5.6,
+     "queueMin": 0.1,
+     "workMin": 0.1,
+     "runner": "ubuntu-slim",
+     "vcpus": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "setup_tests",
+     "to": "packages_detect"
+    },
+    {
+     "from": "report_analytics",
+     "to": "packages_detect"
+    },
+    {
+     "from": "setup_dep_tests",
+     "to": "setup_tests"
+    },
+    {
+     "from": "setup_dep_tests",
+     "to": "packages_detect"
+    },
+    {
+     "from": "conclusion",
+     "to": "tests"
+    },
+    {
+     "from": "conclusion",
+     "to": "test_deps"
+    },
+    {
+     "from": "conclusion",
+     "to": "setup_tests"
+    },
+    {
+     "from": "conclusion",
+     "to": "setup_runners"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "tap_syntax",
+    "conclusion"
+   ],
+   "pathMinP50": 5.6,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "p90 is 5.5× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Ruby it applies the principles, without a Ruby-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 72,
+ "read": {
+  "calls": 72,
+  "fromCache": 0
+ }
+}

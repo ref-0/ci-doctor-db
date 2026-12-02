@@ -1662,6 +1662,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -1671,6 +1673,7 @@
   "eslint": true,
   "testRunner": "vitest",
   "testResults": true,
+  "artifactRetention": true,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -1685,11 +1688,14 @@
    "affected": ".github/workflows/ci.yml",
    "scheduled": ".github/workflows/relogio.yml",
    "depCache": ".github/workflows/e2e.yml",
+   "stableCacheKeys": ".github/workflows/e2e.yml",
+   "dockerLayerCache": ".github/workflows/publish-image.yml",
    "frozenInstall": ".github/actions/preparar-node/action.yml",
    "shardsConfigured": ".github/workflows/ci.yml",
    "timeouts": ".github/workflows/acolhida.yml",
    "eslint": "package.json",
    "testResults": ".github/workflows/e2e.yml",
+   "artifactRetention": ".github/workflows/e2e.yml",
    "depBotsBatched": ".github/dependabot.yml",
    "agentRules": ".agents/skills/deskcomm-cliente-novo/SKILL.md"
   },
@@ -2768,15 +2774,21 @@
  "fixes": [
   {
    "text": "26 test files take over 10 s; the slowest, tests/unit/agenda-emite-atividade.test.ts, takes 77 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Jobs wait 413 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Lint with Oxlint or Biome",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -2784,5 +2796,6 @@
  "read": {
   "calls": 105,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

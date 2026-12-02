@@ -1,0 +1,6663 @@
+{
+ "repo": "managarm/mlibc",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 10.4,
+  "stars": 1159,
+  "forks": 230,
+  "languages": [
+   [
+    "C",
+    48
+   ],
+   [
+    "C++",
+    46
+   ],
+   [
+    "Meson",
+    3
+   ],
+   [
+    "Python",
+    2
+   ]
+  ],
+  "linesOfCode": 132850,
+  "files": 2258,
+  "sourceFiles": 1960,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 114874,
+   "tests": 17976,
+   "integration": 0,
+   "support": 0
+  },
+  "testShare": 0.13531317941686039,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 36,
+  "commitsPerWeekYear": 23.7,
+  "pace": 1.3,
+  "activeAuthors28d": 13,
+  "prsOpenedPerWeek": 10.4,
+  "prsMergedPerWeek": 18.9,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 267.5,
+   "p90": 2819.4,
+   "n": 20
+  },
+  "prRunsPerDay": 51.2,
+  "runsPerMergedPr": 18.9
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 378,
+  "runsInPeriod": 378,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "medium",
+ "headsPerWeek": 51,
+ "score": 41,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 36,
+  "reliability": 54,
+  "efficiency": 42
+ },
+ "detail": {
+  "speed": {
+   "wait": 34,
+   "forSize": 36,
+   "tail": 42
+  },
+  "reliability": {
+   "flakes": 92,
+   "mainRed": 0
+  },
+  "efficiency": {
+   "minutesPerPr": 1,
+   "runsPerPr": 46,
+   "setup": 88,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 1803,
+  "prBilledMinutesPerDay": 1989.1,
+  "jobMinutesPerMergedPr": 666,
+  "prVcpuMinutesPerDay": 7211.9,
+  "vcpuMinutesPerMergedPr": 2664.1,
+  "expectedVcpuMinutesPerMergedPr": 680.9,
+  "sizedShare": 1,
+  "usdPerMergedPr": 4.41,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.09,
+  "cancelledShare": 0.04,
+  "failedShare": 0.3,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Continuous Integration",
+    "job": "Build mlibc",
+    "step": "Build mlibc",
+    "runs": 98,
+    "p50Sec": 234,
+    "p90Sec": 398
+   },
+   {
+    "workflow": "Continuous Integration",
+    "job": "Compile sysdeps",
+    "step": "Compile sysdeps",
+    "runs": 24,
+    "p50Sec": 215,
+    "p90Sec": 278
+   },
+   {
+    "workflow": "Check for ABI breaks",
+    "job": "Compare ABIs",
+    "step": "Build and install both copies",
+    "runs": 6,
+    "p50Sec": 195,
+    "p90Sec": 226
+   },
+   {
+    "workflow": "Check for ABI breaks",
+    "job": "Compare ABIs",
+    "step": "Set up linux kernel headers",
+    "runs": 6,
+    "p50Sec": 67,
+    "p90Sec": 80
+   },
+   {
+    "workflow": "Check for ABI differences vs. glibc",
+    "job": "Compare ABI against glibc",
+    "step": "Install prerequisites",
+    "runs": 19,
+    "p50Sec": 47,
+    "p90Sec": 55
+   },
+   {
+    "workflow": "Continuous Integration",
+    "job": "Build mlibc",
+    "step": "Install prerequisites",
+    "runs": 98,
+    "p50Sec": 43,
+    "p90Sec": 48
+   },
+   {
+    "workflow": "Rust libc bindings",
+    "job": "Verify bindings generation",
+    "step": "Install prerequisites",
+    "runs": 3,
+    "p50Sec": 42,
+    "p90Sec": 43
+   },
+   {
+    "workflow": "Rust libc bindings",
+    "job": "Verify bindings generation",
+    "step": "Build mlibc",
+    "runs": 3,
+    "p50Sec": 41,
+    "p90Sec": 43
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 159,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 335,
+    "queueP90Sec": 776,
+    "setupMinPerJob": 0.97
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 170.2,
+  "expectedWait": 19.1,
+  "workflowsOnPrs": 7
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 54,
+  "ranHeads": 54,
+  "timed": 48,
+  "p50": 26.883333333333333,
+  "p75": 32.1,
+  "p90": 37.63333333333333,
+  "redRate": 0.37037037037037035,
+  "rerunRate": 0.037037037037037035,
+  "passedOnRerunRate": 0.018518518518518517,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.07407407407407407,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Continuous Integration",
+    48
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "Continuous Integration",
+    18
+   ],
+   [
+    "Check for ABI breaks",
+    4
+   ],
+   [
+    "Check for ABI differences vs. glibc",
+    4
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Continuous Integration"
+  ],
+  "allPushesP50": 26.883333333333333
+ },
+ "main": {
+  "heads": 20,
+  "p50": 0.7,
+  "p90": 1.6666666666666667,
+  "redRate": 0.8,
+  "redBy": [
+   [
+    "Documentation",
+    16
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 51,
+  "spanMin": 21.383333333333333,
+  "jobMinutes": 180.88333333333338,
+  "billedMinutes": 209,
+  "subMinuteJobs": 13,
+  "queueP50Sec": 133,
+  "queueP90Sec": 662,
+  "setupShare": 0.18423259714844842,
+  "setupMinPerJob": 0.6483660130718955,
+  "critical": {
+   "name": "Build mlibc (loongarch64, mlibc-static, gcc)",
+   "minutes": 11.866666666666667,
+   "shareOfSpan": 0.4964925954793453
+  },
+  "longest": {
+   "name": "Build mlibc (loongarch64, mlibc-static, gcc)",
+   "minutes": 11.866666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    294
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 4,
+  "edges": 5,
+  "matrixJobs": 4,
+  "reusableCalls": 2,
+  "gateEnd": [
+   {
+    "name": "Build mlibc (loongarch64, mlibc-static, gcc)",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "Locale data / Prepare locale data (loongarch64)",
+    "minutes": 1.5,
+    "share": 0.07,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.7,
+    "workMin": 0.6,
+    "setupMin": 0.4
+   },
+   {
+    "name": "Build mlibc (loongarch64, mlibc-static, gcc)",
+    "minutes": 20.2,
+    "share": 0.93,
+    "blockedMin": 1.5,
+    "hiddenMin": 0,
+    "queueMin": 7.4,
+    "workMin": 11.9,
+    "setupMin": 0.8
+   }
+  ],
+  "chainRuns": 3,
+  "pathJobsP50": 2,
+  "pathMinP50": 21.4,
+  "blockedMinP50": 1.5,
+  "queueMinP50": 8.5,
+  "hiddenMinP50": 0,
+  "workMinP50": 12.7,
+  "setupInPathMinP50": 0.8,
+  "topBlockers": [
+   {
+    "name": "Linux headers / Prepare linux headers (…)",
+    "runs": 3,
+    "heldJobs": 39,
+    "jobs": 51,
+    "tookMin": 1.9,
+    "heldJobMin": 24.4
+   },
+   {
+    "name": "Locale data / Prepare locale data (…)",
+    "runs": 2,
+    "heldJobs": 31,
+    "jobs": 51,
+    "tookMin": 1.2,
+    "heldJobMin": 16.5
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46283495090,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 36.9,
+    "path": [
+     "Linux headers / Prepare linux headers (m68k)",
+     "Build mlibc (loongarch64, mlibc-static, gcc)"
+    ],
+    "topBlocker": "Linux headers / Prepare linux headers (…)",
+    "jobs": [
+     {
+      "name": "Linux headers / Prepare linux headers (loongarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.8,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.8,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (loongarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (x86_64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.5,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (riscv64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.6,
+      "endMin": 2.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.6,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (x86_64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.8,
+      "endMin": 2.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (m68k)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (x86)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.5,
+      "endMin": 3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (riscv64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (aarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (m68k)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (aarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.9,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.9,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (x86)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (demo)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.6,
+      "endMin": 7.4,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (astral)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.6,
+      "endMin": 8.9,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (managarm)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 5.5,
+      "endMin": 10.4,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 4.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (cryptix)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 4.2,
+      "endMin": 8.7,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 4.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (zinnia)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 5.8,
+      "endMin": 11,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 2.3,
+      "workMin": 5.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (obos)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.6,
+      "endMin": 7.7,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (keyronex)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.6,
+      "endMin": 9,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (ethereal)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 6.5,
+      "endMin": 10.8,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 4.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 6.8,
+      "endMin": 11.8,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 3.3,
+      "workMin": 5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 11.1,
+      "endMin": 16.4,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 7.5,
+      "workMin": 5.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 6.9,
+      "endMin": 13.5,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 3.4,
+      "workMin": 6.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 11.8,
+      "endMin": 16,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 8.2,
+      "workMin": 4.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 9,
+      "endMin": 15,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 5.5,
+      "workMin": 6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 11.7,
+      "endMin": 12.4,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 8.1,
+      "workMin": 0.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 11.7,
+      "endMin": 12.7,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 8.1,
+      "workMin": 1.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 8.9,
+      "endMin": 13.7,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 5.3,
+      "workMin": 4.8,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 16.5,
+      "endMin": 17.5,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 12.9,
+      "workMin": 1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 14.6,
+      "endMin": 17.6,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 11,
+      "workMin": 3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 16,
+      "endMin": 21.9,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 12.5,
+      "workMin": 5.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 11.8,
+      "endMin": 16.1,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 8.2,
+      "workMin": 4.3,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 17.5,
+      "endMin": 22.1,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 13.9,
+      "workMin": 4.7,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 13.6,
+      "endMin": 19.4,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 10,
+      "workMin": 5.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 16.2,
+      "endMin": 17.3,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 12.7,
+      "workMin": 1.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 16.3,
+      "endMin": 21.4,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 12.8,
+      "workMin": 5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 11.8,
+      "endMin": 16.3,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 8.3,
+      "workMin": 4.5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 16.3,
+      "endMin": 22,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 12.7,
+      "workMin": 5.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 16.4,
+      "endMin": 19.5,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 12.8,
+      "workMin": 3.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 14,
+      "endMin": 19.7,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 10.4,
+      "workMin": 5.7,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 19.4,
+      "endMin": 27.1,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 15.8,
+      "workMin": 7.7,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 17.7,
+      "endMin": 22.3,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 14.1,
+      "workMin": 4.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc, clang)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 7.5,
+      "endMin": 11.6,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 4.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 17.6,
+      "endMin": 22.7,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 14,
+      "workMin": 5.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 17.6,
+      "endMin": 23.7,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 14,
+      "workMin": 6.1,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 14.3,
+      "endMin": 18.7,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 10.8,
+      "workMin": 4.4,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 19.2,
+      "endMin": 36.9,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 15.6,
+      "workMin": 17.7,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 18.7,
+      "endMin": 19.7,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 15.2,
+      "workMin": 1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 19.5,
+      "endMin": 20.4,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 16,
+      "workMin": 0.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 18.1,
+      "endMin": 20.8,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 14.5,
+      "workMin": 2.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 19.7,
+      "endMin": 25,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 16.1,
+      "workMin": 5.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46148996651,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 21.4,
+    "path": [
+     "Locale data / Prepare locale data (loongarch64)",
+     "Build mlibc (loongarch64, mlibc-static, gcc)"
+    ],
+    "topBlocker": "Locale data / Prepare locale data (…)",
+    "jobs": [
+     {
+      "name": "Locale data / Prepare locale data (m68k)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (aarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (x86_64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (riscv64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (x86)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (m68k)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (x86)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (riscv64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.7,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (loongarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.7,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (x86_64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (loongarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (aarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (zinnia)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.7,
+      "createdMin": 0.7,
+      "startMin": 0.7,
+      "endMin": 4.5,
+      "blockedMin": 0.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (demo)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.7,
+      "createdMin": 0.7,
+      "startMin": 0.7,
+      "endMin": 5.3,
+      "blockedMin": 0.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (obos)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.7,
+      "createdMin": 0.7,
+      "startMin": 1.1,
+      "endMin": 5.4,
+      "blockedMin": 0.7,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 4.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (keyronex)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.7,
+      "createdMin": 0.7,
+      "startMin": 0.7,
+      "endMin": 5.1,
+      "blockedMin": 0.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (astral)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.7,
+      "createdMin": 0.7,
+      "startMin": 1,
+      "endMin": 6.3,
+      "blockedMin": 0.7,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 5.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (cryptix)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.7,
+      "createdMin": 0.7,
+      "startMin": 0.8,
+      "endMin": 6.2,
+      "blockedMin": 0.7,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 5.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (ethereal)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.7,
+      "createdMin": 0.7,
+      "startMin": 1,
+      "endMin": 6.3,
+      "blockedMin": 0.7,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 5.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (managarm)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.7,
+      "createdMin": 0.7,
+      "startMin": 1.2,
+      "endMin": 6.5,
+      "blockedMin": 0.7,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 5.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 2,
+      "endMin": 3,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 0.8,
+      "workMin": 1.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 1.7,
+      "endMin": 7.6,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 5.9,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 3.1,
+      "endMin": 8.1,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 5.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 2.1,
+      "endMin": 6.7,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 4.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 7,
+      "endMin": 11.5,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 5.8,
+      "workMin": 4.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 2.1,
+      "endMin": 3.4,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 1.2,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 2.7,
+      "endMin": 3.4,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 0.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 3.5,
+      "endMin": 9.3,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 2.3,
+      "workMin": 5.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 1.7,
+      "endMin": 5.3,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 3.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 6,
+      "endMin": 12.1,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 6.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 5.5,
+      "endMin": 11.2,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 4.3,
+      "workMin": 5.8,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 6.4,
+      "endMin": 11.6,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 5.2,
+      "workMin": 5.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 2.7,
+      "endMin": 5.8,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 3.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 3.4,
+      "endMin": 6.4,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 2.2,
+      "workMin": 3.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 5.4,
+      "endMin": 11.5,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 4.2,
+      "workMin": 6.2,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 6.4,
+      "endMin": 10.7,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 5.2,
+      "workMin": 4.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 10,
+      "endMin": 11.3,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 8.8,
+      "workMin": 1.3,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 5.4,
+      "endMin": 8.7,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 4.2,
+      "workMin": 3.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 2.6,
+      "endMin": 6.8,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 4.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 5.1,
+      "endMin": 6.4,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 1.3,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 6.2,
+      "endMin": 10.1,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 5,
+      "workMin": 3.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 3.5,
+      "endMin": 9.4,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 2.3,
+      "workMin": 5.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 2.4,
+      "endMin": 8.2,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 1.2,
+      "workMin": 5.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 5.8,
+      "endMin": 7,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 4.6,
+      "workMin": 1.1,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 8.2,
+      "endMin": 12.9,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 7,
+      "workMin": 4.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 8.2,
+      "endMin": 11.9,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 7,
+      "workMin": 3.7,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc, clang)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 10.9,
+      "endMin": 14.8,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 9.7,
+      "workMin": 4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 9.4,
+      "endMin": 12.8,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 8.2,
+      "workMin": 3.4,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 10.8,
+      "endMin": 21.4,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 9.6,
+      "workMin": 10.6,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 6.7,
+      "endMin": 11.5,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 5.5,
+      "workMin": 4.8,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 6.5,
+      "endMin": 10.8,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 5.3,
+      "workMin": 4.4,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46146763573,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 23.1,
+    "path": [
+     "Locale data / Prepare locale data (riscv64)",
+     "Build mlibc (loongarch64, mlibc-static, gcc)"
+    ],
+    "topBlocker": "Linux headers / Prepare linux headers (…)",
+    "jobs": [
+     {
+      "name": "Locale data / Prepare locale data (aarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (x86)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (x86_64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (loongarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (loongarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (m68k)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (m68k)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.8,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.8,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (riscv64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (x86)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.7,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (aarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.9,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (riscv64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.1,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (x86_64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.9,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (demo)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 6.8,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (obos)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 7.3,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (managarm)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 8.4,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (astral)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 6.8,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (zinnia)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 6.6,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (keyronex)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 6.5,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (ethereal)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 6.7,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (cryptix)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.7,
+      "endMin": 7.1,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 5.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 1.9,
+      "endMin": 7.3,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 5.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 6.8,
+      "endMin": 11.3,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 5.2,
+      "workMin": 4.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 2.1,
+      "endMin": 3.3,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 1.2,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 6.7,
+      "endMin": 10.7,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 5,
+      "workMin": 4,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 4.1,
+      "endMin": 9.1,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 2.4,
+      "workMin": 5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 4.7,
+      "endMin": 9.7,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 3.1,
+      "workMin": 4.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 3.4,
+      "endMin": 7.5,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 1.7,
+      "workMin": 4.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 1.9,
+      "endMin": 6.4,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 4.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 7.3,
+      "endMin": 8.5,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 5.6,
+      "workMin": 1.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 7.8,
+      "endMin": 14.3,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 6.1,
+      "workMin": 6.5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 6.6,
+      "endMin": 7.7,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 1.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 6.7,
+      "endMin": 10.2,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 3.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 6.9,
+      "endMin": 11,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 5.2,
+      "workMin": 4.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 6.7,
+      "endMin": 11.8,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 5,
+      "workMin": 5.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 6.7,
+      "endMin": 8.3,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 1.5,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 6.5,
+      "endMin": 11.4,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 4.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 8.4,
+      "endMin": 14.2,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 6.7,
+      "workMin": 5.8,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 7.6,
+      "endMin": 11.9,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 5.9,
+      "workMin": 4.3,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 7.7,
+      "endMin": 11.8,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 6.1,
+      "workMin": 4.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 7.4,
+      "endMin": 12,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 5.7,
+      "workMin": 4.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 7.1,
+      "endMin": 11.2,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 5.5,
+      "workMin": 4,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 8.3,
+      "endMin": 13.7,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 6.7,
+      "workMin": 5.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 8.5,
+      "endMin": 12.3,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 6.9,
+      "workMin": 3.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 10.7,
+      "endMin": 14.8,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 9.1,
+      "workMin": 4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 8.7,
+      "endMin": 12.9,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 7.1,
+      "workMin": 4.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 10.6,
+      "endMin": 15.3,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 9,
+      "workMin": 4.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 9.7,
+      "endMin": 10.6,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 8,
+      "workMin": 0.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 11,
+      "endMin": 12.1,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 9.4,
+      "workMin": 1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 10.2,
+      "endMin": 15.7,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 8.6,
+      "workMin": 5.5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc, clang)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 10.4,
+      "endMin": 14.6,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 8.7,
+      "workMin": 4.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 9.1,
+      "endMin": 23.1,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 7.4,
+      "workMin": 14,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46137538167,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 19,
+    "path": [
+     "Linux headers / Prepare linux headers (x86)",
+     "Build mlibc (loongarch64, mlibc-static, gcc)"
+    ],
+    "topBlocker": "Linux headers / Prepare linux headers (…)",
+    "jobs": [
+     {
+      "name": "Locale data / Prepare locale data (x86_64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.9,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (x86)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.8,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.8,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (aarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (loongarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.7,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (aarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (m68k)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (m68k)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (riscv64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.1,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (x86_64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.1,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (loongarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.2,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.2,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (riscv64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.1,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (x86)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.2,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.2,
+      "workMin": 0.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (demo)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 7.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (managarm)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 1.9,
+      "endMin": 7.3,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (cryptix)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 7.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (zinnia)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 1.9,
+      "endMin": 6.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (obos)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 1.9,
+      "endMin": 7.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (ethereal)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 1.9,
+      "endMin": 7.1,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (astral)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 1.9,
+      "endMin": 6.3,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (keyronex)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 1.9,
+      "endMin": 6.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 1.9,
+      "endMin": 6.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 1.9,
+      "endMin": 5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 6.4,
+      "endMin": 11.1,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 4.5,
+      "workMin": 4.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 1.9,
+      "endMin": 2.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2.4,
+      "endMin": 8.2,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 5.8,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 6.7,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 8.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.6,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 3.2,
+      "endMin": 7.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 4.4,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 6.3,
+      "endMin": 11.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 4.4,
+      "workMin": 5.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2.1,
+      "endMin": 6.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 4.3,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 5.2,
+      "endMin": 11.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 3.3,
+      "workMin": 6.2,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 6.1,
+      "endMin": 11.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 4.2,
+      "workMin": 5.5,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 3.1,
+      "endMin": 10.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 1.2,
+      "workMin": 7.4,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2.1,
+      "endMin": 3.2,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 1.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2.1,
+      "endMin": 3.1,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 7.5,
+      "endMin": 11.3,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 5.6,
+      "workMin": 3.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc, clang)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2.6,
+      "endMin": 6.7,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 4.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 6.8,
+      "endMin": 11.1,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 4.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 6,
+      "endMin": 10,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 4.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 6.5,
+      "endMin": 12.3,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 4.6,
+      "workMin": 5.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 5,
+      "endMin": 9.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 3.1,
+      "workMin": 4.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 6.7,
+      "endMin": 10.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 4.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 6.5,
+      "endMin": 7.3,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 4.6,
+      "workMin": 0.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 6.4,
+      "endMin": 10,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 4.5,
+      "workMin": 3.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 7.2,
+      "endMin": 13.7,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 5.3,
+      "workMin": 6.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 3,
+      "endMin": 6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 3.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 7.4,
+      "endMin": 11.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 5.5,
+      "workMin": 4.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 7.4,
+      "endMin": 19,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 5.5,
+      "workMin": 11.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 7.3,
+      "endMin": 8.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 5.4,
+      "workMin": 1.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 7.6,
+      "endMin": 8.7,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 5.7,
+      "workMin": 1.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 7.7,
+      "endMin": 13.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 5.8,
+      "workMin": 5.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46135613800,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 16.9,
+    "path": [
+     "Locale data / Prepare locale data (loongarch64)",
+     "Build mlibc (loongarch64, mlibc-static, gcc)"
+    ],
+    "topBlocker": "Locale data / Prepare locale data (…)",
+    "jobs": [
+     {
+      "name": "Locale data / Prepare locale data (m68k)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (loongarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (riscv64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (aarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (x86)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (x86_64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (x86_64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.7,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (x86)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.7,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (m68k)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux headers / Prepare linux headers (aarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (riscv64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.7,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Locale data / Prepare locale data (loongarch64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.7,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (cryptix)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.8,
+      "createdMin": 0.8,
+      "startMin": 0.8,
+      "endMin": 6.2,
+      "blockedMin": 0.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (astral)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.8,
+      "createdMin": 0.8,
+      "startMin": 0.8,
+      "endMin": 6,
+      "blockedMin": 0.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (demo)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.8,
+      "createdMin": 0.8,
+      "startMin": 0.8,
+      "endMin": 6.1,
+      "blockedMin": 0.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (zinnia)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.8,
+      "createdMin": 0.8,
+      "startMin": 0.9,
+      "endMin": 6.2,
+      "blockedMin": 0.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (obos)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.8,
+      "createdMin": 0.8,
+      "startMin": 1.1,
+      "endMin": 6.4,
+      "blockedMin": 0.8,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 5.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (keyronex)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.8,
+      "createdMin": 0.8,
+      "startMin": 1.1,
+      "endMin": 5,
+      "blockedMin": 0.8,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 3.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (ethereal)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.8,
+      "createdMin": 0.8,
+      "startMin": 1.1,
+      "endMin": 4.5,
+      "blockedMin": 0.8,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 3.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (managarm)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0.8,
+      "createdMin": 0.8,
+      "startMin": 1.2,
+      "endMin": 6.7,
+      "blockedMin": 0.8,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 5.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 4.9,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 7.7,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.2,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 2.7,
+      "endMin": 6.9,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 4.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 2,
+      "endMin": 7.5,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 5.5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 2.7,
+      "endMin": 7.7,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 2.6,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 5.1,
+      "endMin": 16.9,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 11.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 9,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 2,
+      "endMin": 7.5,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 5.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 2.1,
+      "endMin": 3.3,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 1.2,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 2.1,
+      "endMin": 8.3,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 6.1,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 2.6,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 6.2,
+      "endMin": 10,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 4.6,
+      "workMin": 3.8,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 5.2,
+      "endMin": 6.3,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 3.7,
+      "workMin": 1.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 6,
+      "endMin": 11.7,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 4.5,
+      "workMin": 5.7,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 7.5,
+      "endMin": 12.5,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 6,
+      "workMin": 5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 4.6,
+      "endMin": 8.6,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 3.1,
+      "workMin": 4,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 2,
+      "endMin": 7.3,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 5.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 4.5,
+      "endMin": 8.4,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 6.2,
+      "endMin": 7,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 0.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 6.4,
+      "endMin": 7.6,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 1.1,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 6.7,
+      "endMin": 11,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 5.2,
+      "workMin": 4.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 3.4,
+      "endMin": 8.4,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 4.9,
+      "endMin": 7.6,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 3.4,
+      "workMin": 2.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 7,
+      "endMin": 11.9,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 5.5,
+      "workMin": 4.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc, clang)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 6.2,
+      "endMin": 9.4,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 3.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 6.3,
+      "endMin": 10.9,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 4.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 7.3,
+      "endMin": 13.8,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 5.8,
+      "workMin": 6.5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 6.9,
+      "endMin": 11.7,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 5.4,
+      "workMin": 4.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 7.6,
+      "endMin": 11.7,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 6,
+      "workMin": 4.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 7.6,
+      "endMin": 12.7,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 6.1,
+      "workMin": 5.1,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46127396096,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 29.4,
+    "path": [
+     "Build mlibc (loongarch64, mlibc-static, gcc)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Compile sysdeps (ethereal)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.8,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (keyronex)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 6.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 5.9,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (astral)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 6.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 5.8,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 6.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 5.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (zinnia)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.7,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 5.8,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (obos)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.7,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 4.8,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (cryptix)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.2,
+      "endMin": 8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.2,
+      "workMin": 5.8,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (demo)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.1,
+      "endMin": 7.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 5.5,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 8.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 8.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Compile sysdeps (managarm)",
+      "needs": [
+       "linux-headers"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.3,
+      "endMin": 11.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.3,
+      "workMin": 5.8,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.2,
+      "endMin": 9.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.2,
+      "workMin": 7.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.6,
+      "endMin": 6.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.6,
+      "workMin": 1.7,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 7.8,
+      "endMin": 12.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 7.8,
+      "workMin": 4.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 12.1,
+      "endMin": 17,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 12.1,
+      "workMin": 4.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.2,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.2,
+      "workMin": 1.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.5,
+      "endMin": 12.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.5,
+      "workMin": 3.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 7.8,
+      "endMin": 14.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 7.8,
+      "workMin": 6.5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.9,
+      "endMin": 21.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.9,
+      "workMin": 5.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.2,
+      "endMin": 13.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.2,
+      "workMin": 5.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.3,
+      "endMin": 7.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.3,
+      "workMin": 1.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.4,
+      "endMin": 7.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.4,
+      "workMin": 1.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 7,
+      "endMin": 15,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 7,
+      "workMin": 8,
+      "setupMin": 2.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.7,
+      "endMin": 8.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.7,
+      "workMin": 1.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.7,
+      "endMin": 14.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.7,
+      "workMin": 5.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 13.6,
+      "endMin": 19.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 13.6,
+      "workMin": 5.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (riscv64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 13.5,
+      "endMin": 18.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 13.5,
+      "workMin": 5.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.6,
+      "endMin": 15,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.6,
+      "workMin": 6.4,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (aarch64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 7.9,
+      "endMin": 13.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 7.8,
+      "workMin": 5.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 10.5,
+      "endMin": 14.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 10.5,
+      "workMin": 4.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 11.2,
+      "endMin": 15.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 11.2,
+      "workMin": 4.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15,
+      "endMin": 21.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15,
+      "workMin": 6.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.5,
+      "endMin": 21.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.5,
+      "workMin": 5.7,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-headers-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 13.3,
+      "endMin": 14.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 13.3,
+      "workMin": 1.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.1,
+      "endMin": 21.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15,
+      "workMin": 6.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2,
+      "endMin": 8.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2,
+      "workMin": 6.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-static, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.8,
+      "endMin": 29.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.7,
+      "workMin": 13.6,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (x86_64, mlibc, clang)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 12.8,
+      "endMin": 16.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 12.8,
+      "workMin": 3.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (loongarch64, mlibc-shared, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 11.2,
+      "endMin": 18.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 11.2,
+      "workMin": 7.4,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build mlibc (m68k, mlibc-ansi-only, gcc)",
+      "needs": [
+       "linux-headers",
+       "locale-data"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 14.5,
+      "endMin": 17.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 14.5,
+      "workMin": 3.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 9,
+  "cancelInProgress": false,
+  "pathFilters": false,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": true,
+  "scheduled": false,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": true,
+  "hints": [],
+  "where": {
+   "mergeQueue": ".github/workflows/abi-check.yml",
+   "depCache": ".github/workflows/linux-headers.yml",
+   "stableCacheKeys": ".github/workflows/linux-headers.yml",
+   "preCommit": ".pre-commit-config.yaml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C",
+    48
+   ],
+   [
+    "C++",
+    46
+   ],
+   [
+    "Meson",
+    3
+   ],
+   [
+    "Python",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [],
+  "libraries": [],
+  "runners": [
+   [
+    "GitHub-hosted",
+    294
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 2258
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 4,
+    "edges": 5,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Linux headers / Prepare linux headers (loongarch64)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.8,
+     "workMin": 0.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Locale data / Prepare locale data (loongarch64)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux headers / Prepare linux headers (x86_64)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.5,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux headers / Prepare linux headers (riscv64)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.6,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Locale data / Prepare locale data (x86_64)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.8,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Locale data / Prepare locale data (m68k)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux headers / Prepare linux headers (x86)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.5,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Locale data / Prepare locale data (riscv64)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Locale data / Prepare locale data (aarch64)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux headers / Prepare linux headers (m68k)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 3,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux headers / Prepare linux headers (aarch64)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.9,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Locale data / Prepare locale data (x86)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Compile sysdeps (demo)",
+     "needs": [
+      "linux-headers"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 0.1,
+     "workMin": 3.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Compile sysdeps (astral)",
+     "needs": [
+      "linux-headers"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 0.1,
+     "workMin": 5.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Compile sysdeps (managarm)",
+     "needs": [
+      "linux-headers"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 1.9,
+     "workMin": 4.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Compile sysdeps (cryptix)",
+     "needs": [
+      "linux-headers"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 0.7,
+     "workMin": 4.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Compile sysdeps (zinnia)",
+     "needs": [
+      "linux-headers"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 2.3,
+     "workMin": 5.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Compile sysdeps (obos)",
+     "needs": [
+      "linux-headers"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 0.1,
+     "workMin": 4.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Compile sysdeps (keyronex)",
+     "needs": [
+      "linux-headers"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 0,
+     "workMin": 5.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Compile sysdeps (ethereal)",
+     "needs": [
+      "linux-headers"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 3,
+     "workMin": 4.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (x86_64, mlibc-shared, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 3.3,
+     "workMin": 5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (riscv64, mlibc-static, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 7.5,
+     "workMin": 5.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (riscv64, mlibc, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 3.4,
+     "workMin": 6.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (x86_64, mlibc-static, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 8.2,
+     "workMin": 4.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (x86_64, mlibc, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 5.5,
+     "workMin": 6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (x86_64, mlibc-headers-only, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 8.1,
+     "workMin": 0.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (aarch64, mlibc-headers-only, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 8.1,
+     "workMin": 1.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (x86, mlibc-ansi-only, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 5.3,
+     "workMin": 4.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (riscv64, mlibc-headers-only, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 12.9,
+     "workMin": 1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (x86_64, mlibc-ansi-only, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 11,
+     "workMin": 3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (x86, mlibc-shared, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 12.5,
+     "workMin": 5.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (m68k, mlibc-static, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 8.2,
+     "workMin": 4.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (m68k, mlibc-shared, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 13.9,
+     "workMin": 4.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (m68k, mlibc, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 10,
+     "workMin": 5.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (x86, mlibc-headers-only, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 12.7,
+     "workMin": 1.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (x86, mlibc-static, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 12.8,
+     "workMin": 5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (riscv64, mlibc-ansi-only, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 8.3,
+     "workMin": 4.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (x86, mlibc, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 12.7,
+     "workMin": 5.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (aarch64, mlibc-ansi-only, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 12.8,
+     "workMin": 3.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (riscv64, mlibc-shared, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 10.4,
+     "workMin": 5.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (aarch64, mlibc-shared, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 15.8,
+     "workMin": 7.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (aarch64, mlibc-static, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 14.1,
+     "workMin": 4.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (x86_64, mlibc, clang)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 3.9,
+     "workMin": 4.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (loongarch64, mlibc-shared, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 14,
+     "workMin": 5.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (loongarch64, mlibc, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 14,
+     "workMin": 6.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (loongarch64, mlibc-ansi-only, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 10.8,
+     "workMin": 4.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (loongarch64, mlibc-static, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": true,
+     "blockedMin": 3.6,
+     "queueMin": 15.6,
+     "workMin": 17.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (loongarch64, mlibc-headers-only, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 15.2,
+     "workMin": 1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (m68k, mlibc-headers-only, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 16,
+     "workMin": 0.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (m68k, mlibc-ansi-only, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 14.5,
+     "workMin": 2.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build mlibc (aarch64, mlibc, gcc)",
+     "needs": [
+      "linux-headers",
+      "locale-data"
+     ],
+     "onPath": false,
+     "blockedMin": 3.6,
+     "queueMin": 16.1,
+     "workMin": 5.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Compile sysdeps (demo)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Compile sysdeps (astral)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Compile sysdeps (managarm)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Compile sysdeps (cryptix)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Compile sysdeps (zinnia)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Compile sysdeps (obos)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Compile sysdeps (keyronex)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Compile sysdeps (ethereal)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (x86_64, mlibc-shared, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (x86_64, mlibc-shared, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (riscv64, mlibc-static, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (riscv64, mlibc-static, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (riscv64, mlibc, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (riscv64, mlibc, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (x86_64, mlibc-static, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (x86_64, mlibc-static, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (x86_64, mlibc, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (x86_64, mlibc, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (x86_64, mlibc-headers-only, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (x86_64, mlibc-headers-only, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (aarch64, mlibc-headers-only, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (aarch64, mlibc-headers-only, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (x86, mlibc-ansi-only, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (x86, mlibc-ansi-only, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (riscv64, mlibc-headers-only, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (riscv64, mlibc-headers-only, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (x86_64, mlibc-ansi-only, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (x86_64, mlibc-ansi-only, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (x86, mlibc-shared, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (x86, mlibc-shared, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (m68k, mlibc-static, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (m68k, mlibc-static, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (m68k, mlibc-shared, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (m68k, mlibc-shared, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (m68k, mlibc, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (m68k, mlibc, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (x86, mlibc-headers-only, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (x86, mlibc-headers-only, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (x86, mlibc-static, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (x86, mlibc-static, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (riscv64, mlibc-ansi-only, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (riscv64, mlibc-ansi-only, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (x86, mlibc, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (x86, mlibc, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (aarch64, mlibc-ansi-only, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (aarch64, mlibc-ansi-only, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (riscv64, mlibc-shared, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (riscv64, mlibc-shared, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (aarch64, mlibc-shared, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (aarch64, mlibc-shared, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (aarch64, mlibc-static, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (aarch64, mlibc-static, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (x86_64, mlibc, clang)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (x86_64, mlibc, clang)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (loongarch64, mlibc-shared, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (loongarch64, mlibc-shared, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (loongarch64, mlibc, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (loongarch64, mlibc, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (loongarch64, mlibc-ansi-only, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (loongarch64, mlibc-ansi-only, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (loongarch64, mlibc-static, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (loongarch64, mlibc-static, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (loongarch64, mlibc-headers-only, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (loongarch64, mlibc-headers-only, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (m68k, mlibc-headers-only, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (m68k, mlibc-headers-only, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (m68k, mlibc-ansi-only, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (m68k, mlibc-ansi-only, gcc)",
+     "to": "locale-data"
+    },
+    {
+     "from": "Build mlibc (aarch64, mlibc, gcc)",
+     "to": "linux-headers"
+    },
+    {
+     "from": "Build mlibc (aarch64, mlibc, gcc)",
+     "to": "locale-data"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "Locale data / Prepare locale data (loongarch64)",
+    "Build mlibc (loongarch64, mlibc-static, gcc)"
+   ],
+   "pathMinP50": 21.4,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Run only what a change can reach: no path filters or affected-only selection on PR workflows",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "\"Build mlibc (loongarch64, mlibc-static, gcc)\" runs 12 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "Jobs wait 662 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
+  },
+  {
+   "text": "Move broad checks to a scheduled sweep",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C it applies the principles, without a C-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 63,
+ "read": {
+  "calls": 63,
+  "fromCache": 0
+ }
+}

@@ -652,7 +652,7 @@
   "top": []
  },
  "practices": {
-  "workflows": 62,
+  "workflows": 61,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
@@ -662,8 +662,10 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
   "frozenInstall": true,
-  "shardsConfigured": true,
+  "shardsConfigured": false,
   "timeouts": true,
   "taskRunner": false,
   "packageManager": "bun",
@@ -671,6 +673,7 @@
   "eslint": false,
   "testRunner": "nextest",
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
@@ -687,12 +690,12 @@
    "scheduled": ".github/workflows/codspeed.yml",
    "depCache": ".github/workflows/api-diff.yml",
    "compilerCache": ".github/workflows/api-diff.yml",
+   "stableCacheKeys": ".github/workflows/nightly.yml",
    "frozenInstall": ".github/workflows/android.yml",
-   "shardsConfigured": ".github/workflows/mutants.yml",
    "timeouts": ".github/workflows/android.yml",
    "fastLint": "biome.jsonc",
    "depBotsBatched": ".github/dependabot.yml",
-   "agentRules": ".claude/skills/quest-afk/SKILL.md"
+   "agentRules": ".claude/skills/quest-advice/SKILL.md"
   },
   "unknown": []
  },
@@ -7335,19 +7338,27 @@
  "fixes": [
   {
    "text": "p90 is 4.1× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Split @moq/net#.: it re-exports 32 modules to at least 10 packages, so an edit to any of them reaches all of those packages' checks; give each area its own entry, listed by name, not `export *`",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "3 of 3 jobs finish in under a minute but bill a whole one: merge them",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "same",
+   "bill": "down"
   },
   {
    "text": "Packages depend on each other in a cycle, hang ↔ moq-mux: break it, so an edit to one stops reaching the rest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -7355,5 +7366,6 @@
  "read": {
   "calls": 64,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

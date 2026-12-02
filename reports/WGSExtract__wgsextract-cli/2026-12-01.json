@@ -1,0 +1,3116 @@
+{
+ "repo": "WGSExtract/wgsextract-cli",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.6,
+  "stars": 9,
+  "forks": 1,
+  "languages": [
+   [
+    "Python",
+    75
+   ],
+   [
+    "JavaScript",
+    6
+   ],
+   [
+    "TypeScript",
+    6
+   ],
+   [
+    "C++",
+    2
+   ]
+  ],
+  "linesOfCode": 615118,
+  "files": 3202,
+  "sourceFiles": 2085,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 364336,
+   "tests": 249365,
+   "integration": 1319,
+   "support": 98
+  },
+  "testShare": 0.4076976279171317,
+  "packages": {
+   "npm": 1,
+   "cargo": 1,
+   "go": 0,
+   "python": 2
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 36.7,
+  "pace": 6.2,
+  "activeAuthors28d": "≥3",
+  "prsOpenedPerWeek": 210.5,
+  "prsMergedPerWeek": 240.3,
+  "botShareOfMergedPrs": 2,
+  "openToMergeHours": {
+   "p50": 2.5,
+   "p90": 12.4,
+   "n": 98
+  },
+  "prRunsPerDay": 1034.6,
+  "runsPerMergedPr": 30.1
+ },
+ "window": {
+  "days": 1.6,
+  "runs": 999,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 2.7
+ },
+ "size": "large",
+ "headsPerWeek": 772,
+ "score": 40,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 19,
+  "reliability": 66,
+  "efficiency": 78
+ },
+ "detail": {
+  "speed": {
+   "wait": 25,
+   "forSize": 6,
+   "tail": 35
+  },
+  "reliability": {
+   "flakes": 41,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 80,
+   "runsPerPr": 28,
+   "setup": 87,
+   "queue": 88,
+   "shardIdle": 79,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 7962.3,
+  "prBilledMinutesPerDay": 8876,
+  "jobMinutesPerMergedPr": 231.9,
+  "prVcpuMinutesPerDay": 29545.4,
+  "vcpuMinutesPerMergedPr": 860.7,
+  "expectedVcpuMinutesPerMergedPr": 1129.1,
+  "sizedShare": 1,
+  "usdPerMergedPr": 5.72,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.05,
+  "cancelledShare": 0.03,
+  "failedShare": 0.13,
+  "osMatrix": {
+   "minutesShare": 0.4,
+   "jobs": [
+    "* / test-* / all",
+    "build",
+    "Tauri Rust"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Windows Tools",
+    "job": "build",
+    "step": "Build the packages",
+    "runs": 3,
+    "p50Sec": 1089,
+    "p90Sec": 1114
+   },
+   {
+    "workflow": "PR area checks / ready_for_review / ready",
+    "job": "* / test-* / all",
+    "step": "Run Tests",
+    "runs": 9,
+    "p50Sec": 957,
+    "p90Sec": 1903
+   },
+   {
+    "workflow": "PR area checks / ready_for_review / ready",
+    "job": "arm# / native-arm# / native",
+    "step": "Run Tests",
+    "runs": 3,
+    "p50Sec": 867,
+    "p90Sec": 931
+   },
+   {
+    "workflow": "PR area checks / ready_for_review / ready",
+    "job": "* / test-* / shard-#",
+    "step": "Run Tests",
+    "runs": 5,
+    "p50Sec": 560,
+    "p90Sec": 734
+   },
+   {
+    "workflow": "Native GLIMPSE2",
+    "job": "build",
+    "step": "Build and test the package",
+    "runs": 3,
+    "p50Sec": 512,
+    "p90Sec": 526
+   },
+   {
+    "workflow": "Linux bwa-mem3 parity",
+    "job": "parity",
+    "step": "Compare bwa-mem3's records with bwa's and bwa-mem2's",
+    "runs": 4,
+    "p50Sec": 352,
+    "p90Sec": 448
+   },
+   {
+    "workflow": "Windows Tools",
+    "job": "cuda-aligners",
+    "step": "Build with CUDA and test CPU fallback",
+    "runs": 6,
+    "p50Sec": 193,
+    "p90Sec": 314
+   },
+   {
+    "workflow": "GUI Rust",
+    "job": "Tauri Rust",
+    "step": "Test and lint the Tauri shell",
+    "runs": 9,
+    "p50Sec": 188,
+    "p90Sec": 238
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "windows-latest",
+    "jobs": 179,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 30,
+    "queueP90Sec": 692,
+    "setupMinPerJob": 0.7
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 282.3,
+  "expectedWait": 15.1,
+  "workflowsOnPrs": 14
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 180,
+  "ranHeads": 107,
+  "timed": 87,
+  "p50": 34.416666666666664,
+  "p75": 43.2,
+  "p90": 45.38333333333333,
+  "redRate": 0.2523364485981308,
+  "rerunRate": 0.08411214953271028,
+  "passedOnRerunRate": 0.07476635514018691,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.07476635514018691,
+  "botHeads": 2,
+  "lightHeads": 1,
+  "neverRan": 0,
+  "botPushes": 1,
+  "bots": [
+   [
+    "dependabot[bot]",
+    1
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "PR area checks / ready_for_review / ready",
+    72
+   ],
+   [
+    "GUI developer setup",
+    8
+   ],
+   [
+    "CodeQL",
+    5
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/pr_ci.yml",
+  "redBy": [
+   [
+    "PR area checks / ready_for_review / ready",
+    20
+   ],
+   [
+    "GUI CI",
+    5
+   ],
+   [
+    "Remote resources",
+    2
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Copilot Setup Steps",
+   "Copilot review for collaborators",
+   "Label priority collaborator PRs"
+  ],
+  "heavyWorkflows": [
+   "PR area checks / ready_for_review / ready"
+  ],
+  "allPushesP50": 34.36666666666667
+ },
+ "main": {
+  "heads": 79,
+  "p50": 0.7333333333333333,
+  "p90": 3.45,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.15090543259557343,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 15,
+  "spanMin": 43.43333333333333,
+  "jobMinutes": 131.4666666666667,
+  "billedMinutes": 138,
+  "subMinuteJobs": 6,
+  "queueP50Sec": 2,
+  "queueP90Sec": 15,
+  "setupShare": 0.07908698334361505,
+  "setupMinPerJob": 0.66,
+  "critical": {
+   "name": "required",
+   "minutes": 0.05,
+   "shareOfSpan": 0.0013054830287206264
+  },
+  "longest": {
+   "name": "macos / test-macos / all",
+   "minutes": 43.56666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    82
+   ]
+  ],
+  "shard": {
+   "name": "windows / test-windows / #",
+   "shards": 2,
+   "medianMin": 9.283333333333333,
+   "maxMin": 13.166666666666666,
+   "maxOverMedian": 1.4847396768402155,
+   "idleTail": 0.16324062877871826
+  }
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/pr_ci.yml"
+  ],
+  "jobs": 38,
+  "edges": 93,
+  "matrixJobs": 6,
+  "reusableCalls": 15,
+  "gateEnd": [
+   {
+    "name": "required",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "changes",
+    "minutes": 0.6,
+    "share": 0.01,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.5,
+    "setupMin": 0.1
+   },
+   {
+    "name": "macos / test-macos / all",
+    "minutes": 43.6,
+    "share": 0.98,
+    "blockedMin": 0.6,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 43.6,
+    "setupMin": 2.7
+   },
+   {
+    "name": "Ready PR area checks",
+    "minutes": 0.1,
+    "share": 0,
+    "blockedMin": 44.2,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.1,
+    "setupMin": 0
+   },
+   {
+    "name": "required",
+    "minutes": 0.1,
+    "share": 0,
+    "blockedMin": 44.3,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 4,
+  "pathMinP50": 43.4,
+  "blockedMinP50": 43.4,
+  "queueMinP50": 0.2,
+  "hiddenMinP50": 0,
+  "workMinP50": 42.4,
+  "setupInPathMinP50": 1.9,
+  "topBlockers": [
+   {
+    "name": "macos / test-macos / all",
+    "runs": 4,
+    "heldJobs": 2,
+    "jobs": 15,
+    "tookMin": 43.6,
+    "heldJobMin": 33.6
+   },
+   {
+    "name": "changes",
+    "runs": 2,
+    "heldJobs": 5,
+    "jobs": 7,
+    "tookMin": 0.5,
+    "heldJobMin": 2
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 25,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46636194595,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 51.1,
+    "path": [
+     "changes",
+     "macos / test-macos / all",
+     "Ready PR area checks",
+     "required"
+    ],
+    "topBlocker": "macos / test-macos / all",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gitleaks / gitleaks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Documentation freshness",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 0.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Changed Python lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 0.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "optional-tools / optional-tools",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 3.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 1.6,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / ont-hg002",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 2.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / imputation",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 2.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "arm64 / native-arm64 / native",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 20.5,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 19.8,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / test-ubuntu / all",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 22.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 21.2,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / test-macos / all",
+      "needs": [
+       "macos/nightly@macos"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 1.7,
+      "endMin": 50.9,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 49.2,
+      "setupMin": 3.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "windows / test-windows / shard-2",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.9,
+      "endMin": 11.6,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 10.7,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / test-windows / shard-3",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 1.1,
+      "endMin": 10.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 9.7,
+      "setupMin": 1.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / test-windows / all",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 1.5,
+      "endMin": 18.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 16.7,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Ready PR area checks",
+      "needs": [
+       "changes",
+       "draft-fast",
+       "docs",
+       "python-lint",
+       "ci-policy",
+       "optional-tools",
+       "ubuntu",
+       "macos",
+       "windows",
+       "arm64",
+       "native-smoke",
+       "pages"
+      ],
+      "readyMin": 50.9,
+      "createdMin": 50.9,
+      "startMin": 50.9,
+      "endMin": 51,
+      "blockedMin": 50.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "required",
+      "needs": [
+       "changes",
+       "draft-fast",
+       "docs",
+       "python-lint",
+       "ci-policy",
+       "optional-tools",
+       "ubuntu",
+       "queue-smoke",
+       "gitleaks",
+       "native-smoke",
+       "pages",
+       "ready-gate"
+      ],
+      "readyMin": 51,
+      "createdMin": 51,
+      "startMin": 51,
+      "endMin": 51.1,
+      "blockedMin": 51,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46635030268,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 1.4,
+    "path": [
+     "changes",
+     "ubuntu / lint",
+     "Ready PR area checks",
+     "required"
+    ],
+    "topBlocker": "changes",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gitleaks / gitleaks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Changed Python lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 0.7,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ci-policy",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 0.8,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 1.3,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Ready PR area checks",
+      "needs": [
+       "changes",
+       "draft-fast",
+       "docs",
+       "python-lint",
+       "ci-policy",
+       "optional-tools",
+       "ubuntu",
+       "macos",
+       "windows",
+       "arm64",
+       "native-smoke",
+       "pages"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 1.3,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "required",
+      "needs": [
+       "changes",
+       "draft-fast",
+       "docs",
+       "python-lint",
+       "ci-policy",
+       "optional-tools",
+       "ubuntu",
+       "queue-smoke",
+       "gitleaks",
+       "native-smoke",
+       "pages",
+       "ready-gate"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.4,
+      "endMin": 1.4,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46623755986,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 43.4,
+    "path": [
+     "changes",
+     "macos / test-macos / all",
+     "Ready PR area checks",
+     "required"
+    ],
+    "topBlocker": "macos / test-macos / all",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gitleaks / gitleaks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Changed Python lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.6,
+      "endMin": 0.8,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "optional-tools / optional-tools",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.6,
+      "endMin": 3.3,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / imputation",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.6,
+      "endMin": 2.3,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.6,
+      "endMin": 1.6,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / ont-hg002",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.6,
+      "endMin": 2.2,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / test-ubuntu / all",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.6,
+      "endMin": 26.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 25.9,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "arm64 / native-arm64 / native",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.6,
+      "endMin": 20.3,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.7,
+      "setupMin": 1.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / test-macos / all",
+      "needs": [
+       "macos/nightly@macos"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 1.4,
+      "endMin": 43.3,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 41.8,
+      "setupMin": 1.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "windows / test-windows / shard-2",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.8,
+      "endMin": 14.6,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.8,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / test-windows / all",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.8,
+      "endMin": 13.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 12.7,
+      "setupMin": 1.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / test-windows / shard-3",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 1,
+      "endMin": 10.3,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 9.3,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Ready PR area checks",
+      "needs": [
+       "changes",
+       "draft-fast",
+       "docs",
+       "python-lint",
+       "ci-policy",
+       "optional-tools",
+       "ubuntu",
+       "macos",
+       "windows",
+       "arm64",
+       "native-smoke",
+       "pages"
+      ],
+      "readyMin": 43.3,
+      "createdMin": 43.3,
+      "startMin": 43.3,
+      "endMin": 43.4,
+      "blockedMin": 43.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "required",
+      "needs": [
+       "changes",
+       "draft-fast",
+       "docs",
+       "python-lint",
+       "ci-policy",
+       "optional-tools",
+       "ubuntu",
+       "queue-smoke",
+       "gitleaks",
+       "native-smoke",
+       "pages",
+       "ready-gate"
+      ],
+      "readyMin": 43.4,
+      "createdMin": 43.4,
+      "startMin": 43.4,
+      "endMin": 43.4,
+      "blockedMin": 43.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46609950881,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 49.6,
+    "path": [
+     "changes",
+     "macos / test-macos / all",
+     "Ready PR area checks",
+     "required"
+    ],
+    "topBlocker": "macos / test-macos / all",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gitleaks / gitleaks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Changed Python lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 0.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "optional-tools / optional-tools",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 3.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 1.6,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / imputation",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 2.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / ont-hg002",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.7,
+      "endMin": 2.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / test-ubuntu / all",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 29.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 28.5,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "arm64 / native-arm64 / native",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.7,
+      "endMin": 21.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 20.5,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / test-windows / shard-2",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 18.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 17.7,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / test-windows / shard-3",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 12.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.8,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / test-windows / all",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 11,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.3,
+      "setupMin": 0.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / test-macos / all",
+      "needs": [
+       "macos/nightly@macos"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 49.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 48.8,
+      "setupMin": 2.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Ready PR area checks",
+      "needs": [
+       "changes",
+       "draft-fast",
+       "docs",
+       "python-lint",
+       "ci-policy",
+       "optional-tools",
+       "ubuntu",
+       "macos",
+       "windows",
+       "arm64",
+       "native-smoke",
+       "pages"
+      ],
+      "readyMin": 49.4,
+      "createdMin": 49.5,
+      "startMin": 49.5,
+      "endMin": 49.5,
+      "blockedMin": 49.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "required",
+      "needs": [
+       "changes",
+       "draft-fast",
+       "docs",
+       "python-lint",
+       "ci-policy",
+       "optional-tools",
+       "ubuntu",
+       "queue-smoke",
+       "gitleaks",
+       "native-smoke",
+       "pages",
+       "ready-gate"
+      ],
+      "readyMin": 49.5,
+      "createdMin": 49.5,
+      "startMin": 49.6,
+      "endMin": 49.6,
+      "blockedMin": 49.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46576687484,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 44.4,
+    "path": [
+     "changes",
+     "macos / test-macos / all",
+     "Ready PR area checks",
+     "required"
+    ],
+    "topBlocker": "macos / test-macos / all",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gitleaks / gitleaks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Changed Python lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 0.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "optional-tools / optional-tools",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / imputation",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 2.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / ont-hg002",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 2.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "arm64 / native-arm64 / native",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 19.9,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.3,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / test-ubuntu / all",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 29.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 28.8,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.7,
+      "endMin": 1.5,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / test-macos / all",
+      "needs": [
+       "macos/nightly@macos"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 44.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 43.6,
+      "setupMin": 2.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "windows / test-windows / shard-3",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 8.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.9,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / test-windows / shard-2",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 13.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 13.2,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / test-windows / all",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.9,
+      "endMin": 16.5,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 15.7,
+      "setupMin": 1.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Ready PR area checks",
+      "needs": [
+       "changes",
+       "draft-fast",
+       "docs",
+       "python-lint",
+       "ci-policy",
+       "optional-tools",
+       "ubuntu",
+       "macos",
+       "windows",
+       "arm64",
+       "native-smoke",
+       "pages"
+      ],
+      "readyMin": 44.2,
+      "createdMin": 44.2,
+      "startMin": 44.2,
+      "endMin": 44.3,
+      "blockedMin": 44.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "required",
+      "needs": [
+       "changes",
+       "draft-fast",
+       "docs",
+       "python-lint",
+       "ci-policy",
+       "optional-tools",
+       "ubuntu",
+       "queue-smoke",
+       "gitleaks",
+       "native-smoke",
+       "pages",
+       "ready-gate"
+      ],
+      "readyMin": 44.3,
+      "createdMin": 44.3,
+      "startMin": 44.3,
+      "endMin": 44.4,
+      "blockedMin": 44.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46545845320,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 20.2,
+    "path": [
+     "changes",
+     "ubuntu / test-ubuntu / all",
+     "Ready PR area checks",
+     "required"
+    ],
+    "topBlocker": "changes",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gitleaks / gitleaks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Changed Python lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.7,
+      "endMin": 0.9,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "optional-tools / optional-tools",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 3.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 1.5,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / imputation",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 2.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / ont-hg002",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 2.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / test-ubuntu / all",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 20,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 19.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "arm64 / native-arm64 / native",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 16.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 16.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / test-windows / shard-2",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 12.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.8,
+      "setupMin": 0.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / test-windows / all",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 12.9,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 12.3,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / test-windows / shard-3",
+      "needs": [
+       "windows/nightly@windows"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 9.9,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.3,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Ready PR area checks",
+      "needs": [
+       "changes",
+       "draft-fast",
+       "docs",
+       "python-lint",
+       "ci-policy",
+       "optional-tools",
+       "ubuntu",
+       "macos",
+       "windows",
+       "arm64",
+       "native-smoke",
+       "pages"
+      ],
+      "readyMin": 20,
+      "createdMin": 20,
+      "startMin": 20,
+      "endMin": 20.1,
+      "blockedMin": 20,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "required",
+      "needs": [
+       "changes",
+       "draft-fast",
+       "docs",
+       "python-lint",
+       "ci-policy",
+       "optional-tools",
+       "ubuntu",
+       "queue-smoke",
+       "gitleaks",
+       "native-smoke",
+       "pages",
+       "ready-gate"
+      ],
+      "readyMin": 20.1,
+      "createdMin": 20.1,
+      "startMin": 20.1,
+      "endMin": 20.2,
+      "blockedMin": 20.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 39,
+  "over10s": 32,
+  "top": [
+   {
+    "file": "tests/test_microarray_merge.py",
+    "sec": 131.17,
+    "job": "macos / test-macos / all"
+   },
+   {
+    "file": "tests/test_microarray_compare.py",
+    "sec": 94.01,
+    "job": "macos / test-macos / all"
+   },
+   {
+    "file": "tests/test_benchmark.py",
+    "sec": 48.92,
+    "job": "macos / test-macos / all"
+   },
+   {
+    "file": "tests/test_ci_moves.py",
+    "sec": 35.75,
+    "job": "macos / test-macos / all"
+   },
+   {
+    "file": "tests/test_qualify_30x.py",
+    "sec": 35.17,
+    "job": "macos / test-macos / all"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 53,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".github/copilot-instructions.md"
+  ],
+  "agentRules": true,
+  "preCommit": true,
+  "hints": [
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/macos_ci.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/codeql.yml",
+   "pathFilters": ".github/workflows/codeql.yml",
+   "affected": ".github/workflows/pr_ci.yml",
+   "draftSkip": ".github/workflows/codeql.yml",
+   "mergeQueue": ".github/workflows/os_tests.yml",
+   "scheduled": ".github/workflows/app_release_watch.yml",
+   "depCache": ".github/workflows/gitleaks.yml",
+   "compilerCache": ".github/workflows/glimpse2.yml",
+   "stableCacheKeys": ".github/workflows/gitleaks.yml",
+   "frozenInstall": ".github/workflows/glimpse2.yml",
+   "timeouts": ".github/workflows/aligner_bench.yml",
+   "testResults": ".github/workflows/cli_smoke.yml",
+   "depBotsBatched": ".github/dependabot.yml",
+   "agentRules": ".agents/skills/ci-pr-autopilot/SKILL.md",
+   "preCommit": ".pre-commit-config.yaml"
+  },
+  "unknown": [
+   "shardsConfigured: .github/workflows/macos_ci.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Python",
+    75
+   ],
+   [
+    "JavaScript",
+    6
+   ],
+   [
+    "TypeScript",
+    6
+   ],
+   [
+    "C++",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "uv",
+    "Cargo"
+   ],
+   "tools": [
+    "just"
+   ]
+  },
+  "packages": {
+   "npm": 1,
+   "cargo": 1,
+   "go": 0,
+   "python": 2
+  },
+  "testRunners": [
+   "Playwright",
+   "pytest"
+  ],
+  "lintFormat": [
+   "Ruff"
+  ],
+  "libraries": [
+   {
+    "name": "platformdirs",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "psutil",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "pyliftover",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "tomli-w",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "block2",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "dispatch2",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "getrandom",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "libc",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "sha2",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "signal-hook",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "tauri",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "tauri-build",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "tauri-plugin-dialog",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "tauri-plugin-updater",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "tempfile",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "toml",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "windows-sys",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "@tauri-apps/cli",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    82
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".github/copilot-instructions.md",
+   ".agents/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "wgsextract-gui",
+     "path": "gui/app/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "wgsextract-gui",
+     "path": "gui/app/web/packagers/tauri/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "wgsextract-gui-dev-tools",
+     "path": "gui/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "wgsextract-cli",
+     "path": "pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    }
+   ],
+   "count": 4,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 4,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "wgsextract-cli",
+     "dir": "",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "wgsextract-gui",
+     "dir": "gui/app",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "wgsextract-gui",
+     "dir": "gui/app/web/packagers/tauri",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "wgsextract-gui-dev-tools",
+     "dir": "gui",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "wgsextract-gui"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 1,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 16,
+    "edges": 13,
+    "cached": 0,
+    "trackedFiles": 3202
+   },
+   "nodes": [
+    {
+     "id": "wgsextract-gui#build",
+     "pkg": "wgsextract-gui",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wgsextract-gui#bundle:test",
+     "pkg": "wgsextract-gui",
+     "name": "bundle:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "wgsextract-gui#bundle:validate",
+     "pkg": "wgsextract-gui",
+     "name": "bundle:validate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "wgsextract-gui#check",
+     "pkg": "wgsextract-gui",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "wgsextract-gui#dev",
+     "pkg": "wgsextract-gui",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "wgsextract-gui#dup",
+     "pkg": "wgsextract-gui",
+     "name": "dup",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wgsextract-gui#dup:ci",
+     "pkg": "wgsextract-gui",
+     "name": "dup:ci",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wgsextract-gui#start",
+     "pkg": "wgsextract-gui",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "wgsextract-gui#tauri",
+     "pkg": "wgsextract-gui",
+     "name": "tauri",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wgsextract-gui#tauri:build",
+     "pkg": "wgsextract-gui",
+     "name": "tauri:build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "wgsextract-gui#tauri:dev",
+     "pkg": "wgsextract-gui",
+     "name": "tauri:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "wgsextract-gui#tauri:dist",
+     "pkg": "wgsextract-gui",
+     "name": "tauri:dist",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "wgsextract-gui#tauri:prepare-node",
+     "pkg": "wgsextract-gui",
+     "name": "tauri:prepare-node",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wgsextract-gui#test",
+     "pkg": "wgsextract-gui",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "wgsextract-gui#vendor-icons",
+     "pkg": "wgsextract-gui",
+     "name": "vendor-icons",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "wgsextract-gui#vendor-igv",
+     "pkg": "wgsextract-gui",
+     "name": "vendor-igv",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "wgsextract-gui#check",
+     "to": "wgsextract-gui#build",
+     "how": "calls"
+    },
+    {
+     "from": "wgsextract-gui#test",
+     "to": "wgsextract-gui#build",
+     "how": "calls"
+    },
+    {
+     "from": "wgsextract-gui#tauri:build",
+     "to": "wgsextract-gui#tauri:prepare-node",
+     "how": "calls"
+    },
+    {
+     "from": "wgsextract-gui#tauri:build",
+     "to": "wgsextract-gui#build",
+     "how": "calls"
+    },
+    {
+     "from": "wgsextract-gui#tauri:dist",
+     "to": "wgsextract-gui#tauri:prepare-node",
+     "how": "calls"
+    },
+    {
+     "from": "wgsextract-gui#tauri:dist",
+     "to": "wgsextract-gui#build",
+     "how": "calls"
+    },
+    {
+     "from": "wgsextract-gui#tauri:dev",
+     "to": "wgsextract-gui#tauri:prepare-node",
+     "how": "calls"
+    },
+    {
+     "from": "wgsextract-gui#tauri:dev",
+     "to": "wgsextract-gui#build",
+     "how": "calls"
+    },
+    {
+     "from": "wgsextract-gui#vendor-icons",
+     "to": "wgsextract-gui#build",
+     "how": "calls"
+    },
+    {
+     "from": "wgsextract-gui#dev",
+     "to": "wgsextract-gui#build",
+     "how": "calls"
+    },
+    {
+     "from": "wgsextract-gui#start",
+     "to": "wgsextract-gui#build",
+     "how": "calls"
+    },
+    {
+     "from": "wgsextract-gui#bundle:test",
+     "to": "wgsextract-gui#build",
+     "how": "calls"
+    },
+    {
+     "from": "wgsextract-gui#bundle:validate",
+     "to": "wgsextract-gui#build",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "wgsextract-gui#check",
+    "wgsextract-gui#build"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 38,
+    "edges": 93,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "changes",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "gitleaks / gitleaks",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Documentation freshness",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Changed Python lint",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "optional-tools / optional-tools",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0,
+     "workMin": 2.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "ubuntu / lint",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0.1,
+     "workMin": 1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "ubuntu / ont-hg002",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0,
+     "workMin": 1.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "ubuntu / imputation",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0.1,
+     "workMin": 1.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "arm64 / native-arm64 / native",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0.2,
+     "workMin": 19.8,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "ubuntu / test-ubuntu / all",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0.3,
+     "workMin": 21.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "macos / test-macos / all",
+     "needs": [
+      "macos/nightly@macos"
+     ],
+     "onPath": true,
+     "blockedMin": 0.6,
+     "queueMin": 1.1,
+     "workMin": 49.2,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "windows / test-windows / shard-2",
+     "needs": [
+      "windows/nightly@windows"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0.3,
+     "workMin": 10.7,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "windows / test-windows / shard-3",
+     "needs": [
+      "windows/nightly@windows"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0.5,
+     "workMin": 9.7,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "windows / test-windows / all",
+     "needs": [
+      "windows/nightly@windows"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 1,
+     "workMin": 16.7,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Ready PR area checks",
+     "needs": [
+      "changes",
+      "draft-fast",
+      "docs",
+      "python-lint",
+      "ci-policy",
+      "optional-tools",
+      "ubuntu",
+      "macos",
+      "windows",
+      "arm64",
+      "native-smoke",
+      "pages"
+     ],
+     "onPath": true,
+     "blockedMin": 50.9,
+     "queueMin": 0.1,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "required",
+     "needs": [
+      "changes",
+      "draft-fast",
+      "docs",
+      "python-lint",
+      "ci-policy",
+      "optional-tools",
+      "ubuntu",
+      "queue-smoke",
+      "gitleaks",
+      "native-smoke",
+      "pages",
+      "ready-gate"
+     ],
+     "onPath": true,
+     "blockedMin": 51,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Documentation freshness",
+     "to": "changes"
+    },
+    {
+     "from": "Changed Python lint",
+     "to": "changes"
+    },
+    {
+     "from": "optional-tools / optional-tools",
+     "to": "changes"
+    },
+    {
+     "from": "ubuntu / lint",
+     "to": "changes"
+    },
+    {
+     "from": "ubuntu / ont-hg002",
+     "to": "changes"
+    },
+    {
+     "from": "ubuntu / imputation",
+     "to": "changes"
+    },
+    {
+     "from": "arm64 / native-arm64 / native",
+     "to": "changes"
+    },
+    {
+     "from": "ubuntu / test-ubuntu / all",
+     "to": "changes"
+    },
+    {
+     "from": "macos / test-macos / all",
+     "to": "macos/nightly@macos"
+    },
+    {
+     "from": "windows / test-windows / shard-2",
+     "to": "windows/nightly@windows"
+    },
+    {
+     "from": "windows / test-windows / shard-3",
+     "to": "windows/nightly@windows"
+    },
+    {
+     "from": "windows / test-windows / all",
+     "to": "windows/nightly@windows"
+    },
+    {
+     "from": "Ready PR area checks",
+     "to": "changes"
+    },
+    {
+     "from": "Ready PR area checks",
+     "to": "draft-fast"
+    },
+    {
+     "from": "Ready PR area checks",
+     "to": "docs"
+    },
+    {
+     "from": "Ready PR area checks",
+     "to": "python-lint"
+    },
+    {
+     "from": "Ready PR area checks",
+     "to": "ci-policy"
+    },
+    {
+     "from": "Ready PR area checks",
+     "to": "optional-tools"
+    },
+    {
+     "from": "Ready PR area checks",
+     "to": "ubuntu"
+    },
+    {
+     "from": "Ready PR area checks",
+     "to": "macos"
+    },
+    {
+     "from": "Ready PR area checks",
+     "to": "windows"
+    },
+    {
+     "from": "Ready PR area checks",
+     "to": "arm64"
+    },
+    {
+     "from": "Ready PR area checks",
+     "to": "native-smoke"
+    },
+    {
+     "from": "Ready PR area checks",
+     "to": "pages"
+    },
+    {
+     "from": "required",
+     "to": "changes"
+    },
+    {
+     "from": "required",
+     "to": "draft-fast"
+    },
+    {
+     "from": "required",
+     "to": "docs"
+    },
+    {
+     "from": "required",
+     "to": "python-lint"
+    },
+    {
+     "from": "required",
+     "to": "ci-policy"
+    },
+    {
+     "from": "required",
+     "to": "optional-tools"
+    },
+    {
+     "from": "required",
+     "to": "ubuntu"
+    },
+    {
+     "from": "required",
+     "to": "queue-smoke"
+    },
+    {
+     "from": "required",
+     "to": "gitleaks"
+    },
+    {
+     "from": "required",
+     "to": "native-smoke"
+    },
+    {
+     "from": "required",
+     "to": "pages"
+    },
+    {
+     "from": "required",
+     "to": "ready-gate"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "changes",
+    "macos / test-macos / all",
+    "Ready PR area checks",
+    "required"
+   ],
+   "pathMinP50": 43.4,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"windows / test-windows / #\": the slowest shard takes 1.48× the median, 16% idle; balance shards by measured time",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "32 test files take over 10 s; the slowest, tests/test_microarray_merge.py, takes 131 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "7% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Python it applies the principles, without a Python-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 92,
+ "read": {
+  "calls": 92,
+  "fromCache": 0
+ }
+}

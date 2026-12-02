@@ -1,0 +1,1795 @@
+{
+ "repo": "n0-computer/iroh-live",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 1,
+  "stars": 151,
+  "forks": 19,
+  "languages": [
+   [
+    "Rust",
+    98
+   ],
+   [
+    "TypeScript",
+    1
+   ],
+   [
+    "Shell",
+    1
+   ],
+   [
+    "HTML",
+    0
+   ]
+  ],
+  "linesOfCode": 87787,
+  "files": 338,
+  "sourceFiles": 205,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 72113,
+   "tests": 14391,
+   "integration": 1283,
+   "support": 0
+  },
+  "testShare": 0.17854505261007564,
+  "packages": {
+   "npm": 1,
+   "cargo": 17,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 17.3,
+  "commitsPerWeekYear": 11.6,
+  "pace": 1.5,
+  "activeAuthors28d": 1,
+  "prsOpenedPerWeek": 17,
+  "prsMergedPerWeek": 10.4,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 2.9,
+   "p90": 12.2,
+   "n": 11
+  },
+  "prRunsPerDay": 13.1,
+  "runsPerMergedPr": 8.8
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 97,
+  "runsInPeriod": 97,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "small",
+ "headsPerWeek": 39,
+ "score": 48,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 23,
+  "reliability": 100,
+  "efficiency": 75
+ },
+ "detail": {
+  "speed": {
+   "wait": 33,
+   "forSize": 2,
+   "tail": 46
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 53,
+   "runsPerPr": 77,
+   "setup": 46,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 313.3,
+  "prBilledMinutesPerDay": 327.1,
+  "jobMinutesPerMergedPr": 210.7,
+  "prVcpuMinutesPerDay": 1161.6,
+  "vcpuMinutesPerMergedPr": 781.1,
+  "expectedVcpuMinutesPerMergedPr": 593.9,
+  "sizedShare": 1,
+  "usdPerMergedPr": 4.78,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.03,
+  "cancelledShare": 0.03,
+  "failedShare": 0.21,
+  "osMatrix": {
+   "minutesShare": 0.29,
+   "jobs": [
+    "*"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "CI (aarch64, zigbuild)",
+    "job": "aarch# zigbuild",
+    "step": "Build irl CLI (release-dist)",
+    "runs": 3,
+    "p50Sec": 635,
+    "p90Sec": 784
+   },
+   {
+    "workflow": "CI",
+    "job": "*",
+    "step": "Run cargo nextest run --locked --workspace --exclude pi-zero-demo",
+    "runs": 3,
+    "p50Sec": 563,
+    "p90Sec": 583
+   },
+   {
+    "workflow": "CI",
+    "job": "*",
+    "step": "Run cargo nextest run --locked --workspace",
+    "runs": 3,
+    "p50Sec": 540,
+    "p90Sec": 571
+   },
+   {
+    "workflow": "CI",
+    "job": "Playwright E#E",
+    "step": "Build relay + CLI + examples",
+    "runs": 3,
+    "p50Sec": 336,
+    "p90Sec": 442
+   },
+   {
+    "workflow": "CI",
+    "job": "*",
+    "step": "Run cargo check --locked --workspace --exclude pi-zero-demo --all-targets",
+    "runs": 3,
+    "p50Sec": 243,
+    "p90Sec": 343
+   },
+   {
+    "workflow": "CI",
+    "job": "*",
+    "step": "Run cargo check --locked --workspace --all-targets",
+    "runs": 3,
+    "p50Sec": 149,
+    "p90Sec": 169
+   },
+   {
+    "workflow": "CI",
+    "job": "*",
+    "step": "Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0",
+    "runs": 6,
+    "p50Sec": 93,
+    "p90Sec": 177
+   },
+   {
+    "workflow": "CI",
+    "job": "*",
+    "step": "Run cargo nextest run --locked -p iroh-live-node --features qlog --test qlog",
+    "runs": 3,
+    "p50Sec": 79,
+    "p90Sec": 87
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 21,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 3,
+    "setupMinPerJob": 1.26
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 148.5,
+  "expectedWait": 11.4,
+  "workflowsOnPrs": 3
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 41,
+  "ranHeads": 41,
+  "timed": 32,
+  "p50": 27.866666666666667,
+  "p75": 30.733333333333334,
+  "p90": 33.85,
+  "redRate": 0.24390243902439024,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.04878048780487805,
+  "botHeads": 7,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 7,
+  "bots": [
+   [
+    "dependabot[bot]",
+    7
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CI",
+    31
+   ],
+   [
+    "CI (aarch64, zigbuild)",
+    1
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "CI",
+    10
+   ],
+   [
+    "CI (aarch64, zigbuild)",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Release"
+  ],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 27.866666666666667
+ },
+ "main": {
+  "heads": 11,
+  "p50": 31.85,
+  "p90": 41.6,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.12030075187969924,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 4,
+  "spanMin": 29.9,
+  "jobMinutes": 39.31666666666666,
+  "billedMinutes": 41,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 3,
+  "queueP90Sec": 4,
+  "setupShare": 0.17080745341614906,
+  "setupMinPerJob": 1.525,
+  "critical": {
+   "name": "Playwright E2E",
+   "minutes": 4.1,
+   "shareOfSpan": 0.13591160220994472
+  },
+  "longest": {
+   "name": "Linux",
+   "minutes": 25.366666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    24
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 4,
+  "edges": 1,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Playwright E2E",
+    "runs": 4
+   },
+   {
+    "name": "macOS",
+    "runs": 2
+   }
+  ],
+  "chain": [
+   {
+    "name": "Linux",
+    "minutes": 25.4,
+    "share": 0.7,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 25.4,
+    "setupMin": 2.2
+   },
+   {
+    "name": "Playwright E2E",
+    "minutes": 4.2,
+    "share": 0.14,
+    "blockedMin": 25.4,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 4.1,
+    "setupMin": 1.5
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 2,
+  "pathMinP50": 29.9,
+  "blockedMinP50": 18.7,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 29.8,
+  "setupInPathMinP50": 1.4,
+  "topBlockers": [
+   {
+    "name": "Linux",
+    "runs": 6,
+    "heldJobs": 1,
+    "jobs": 4,
+    "tookMin": 18.7,
+    "heldJobMin": 18.7
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46511750401,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 29.9,
+    "path": [
+     "Linux",
+     "Playwright E2E"
+    ],
+    "topBlocker": "Linux",
+    "jobs": [
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.4,
+      "setupMin": 2.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Android",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 18.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 18.6,
+      "setupMin": 6.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Playwright E2E",
+      "needs": [
+       "check-linux"
+      ],
+      "readyMin": 18.7,
+      "createdMin": 18.7,
+      "startMin": 18.7,
+      "endMin": 29.9,
+      "blockedMin": 18.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11.2,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46470108842,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 16.6,
+    "path": [
+     "macOS"
+    ],
+    "topBlocker": "Linux",
+    "jobs": [
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 10.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10.7,
+      "setupMin": 2.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 16.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 16.5,
+      "setupMin": 1.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Playwright E2E",
+      "needs": [
+       "check-linux"
+      ],
+      "readyMin": 10.8,
+      "createdMin": 10.8,
+      "startMin": 10.8,
+      "endMin": 14.3,
+      "blockedMin": 10.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46452207235,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 30.7,
+    "path": [
+     "Linux",
+     "Playwright E2E"
+    ],
+    "topBlocker": "Linux",
+    "jobs": [
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 26.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 26.7,
+      "setupMin": 2.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.7,
+      "setupMin": 1.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Playwright E2E",
+      "needs": [
+       "check-linux"
+      ],
+      "readyMin": 26.7,
+      "createdMin": 26.7,
+      "startMin": 26.8,
+      "endMin": 30.7,
+      "blockedMin": 26.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46442386125,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 29.5,
+    "path": [
+     "macOS"
+    ],
+    "topBlocker": "Linux",
+    "jobs": [
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 29.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 29.4,
+      "setupMin": 3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 13,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 13,
+      "setupMin": 4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Playwright E2E",
+      "needs": [
+       "check-linux"
+      ],
+      "readyMin": 13,
+      "createdMin": 13,
+      "startMin": 13.1,
+      "endMin": 22,
+      "blockedMin": 13,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46428858220,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 36.3,
+    "path": [
+     "Linux",
+     "Playwright E2E"
+    ],
+    "topBlocker": "Linux",
+    "jobs": [
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 16.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 16.5,
+      "setupMin": 1.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 25.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 25.4,
+      "setupMin": 2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Playwright E2E",
+      "needs": [
+       "check-linux"
+      ],
+      "readyMin": 25.4,
+      "createdMin": 25.4,
+      "startMin": 25.5,
+      "endMin": 36.3,
+      "blockedMin": 25.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.9,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46422981134,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 30.2,
+    "path": [
+     "Linux",
+     "Playwright E2E"
+    ],
+    "topBlocker": "Linux",
+    "jobs": [
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 26,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 26,
+      "setupMin": 2.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.8,
+      "endMin": 9.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.8,
+      "workMin": 8.5,
+      "setupMin": 3.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Android",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Playwright E2E",
+      "needs": [
+       "check-linux"
+      ],
+      "readyMin": 26,
+      "createdMin": 26,
+      "startMin": 26.1,
+      "endMin": 30.2,
+      "blockedMin": 26,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 2.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 698,
+  "over10s": 8,
+  "top": [
+   {
+    "file": "iroh-live::patchbay adaptation_holds_steady_under_a_marginal_cap",
+    "sec": 63.543,
+    "job": "Linux"
+   },
+   {
+    "file": "iroh-live::patchbay a_risen_baseline_round_trip_does_not_downgrade",
+    "sec": 47.394,
+    "job": "Linux"
+   },
+   {
+    "file": "iroh-live-cli::bin/irl scan::decode::tests::a_ticket_decodes_through_the_blur_a_close_webcam_produces",
+    "sec": 17.936,
+    "job": "macOS"
+   },
+   {
+    "file": "iroh-live::patchbay frames_survive_a_latency_ramp",
+    "sec": 16.411,
+    "job": "Linux"
+   },
+   {
+    "file": "iroh-live::patchbay frames_survive_a_loss_spike",
+    "sec": 13.412,
+    "job": "Linux"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 4,
+  "cancelInProgress": false,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": false,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": "nextest",
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": null,
+  "hints": [
+   {
+    "practice": "preCommit",
+    "path": ".githooks/pre-commit",
+    "kind": "config"
+   }
+  ],
+  "where": {
+   "pathFilters": ".github/workflows/release.yml",
+   "depCache": ".github/workflows/ci-aarch64-zig.yml",
+   "compilerCache": ".github/workflows/ci.yml",
+   "stableCacheKeys": ".github/workflows/ci-aarch64-zig.yml",
+   "frozenInstall": ".github/workflows/ci.yml",
+   "timeouts": ".github/workflows/release.yml",
+   "testResults": ".github/workflows/ci.yml",
+   "depBotsBatched": ".github/dependabot.yml"
+  },
+  "unknown": [
+   "preCommit: .githooks/pre-commit hints at it, in a form the scorer doesn't check (config)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    98
+   ],
+   [
+    "TypeScript",
+    1
+   ],
+   [
+    "Shell",
+    1
+   ],
+   [
+    "HTML",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Cargo"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 1,
+   "cargo": 17,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "Playwright",
+   "cargo nextest",
+   "cargo test"
+  ],
+  "lintFormat": [
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "n0-error",
+    "ecosystem": "cargo",
+    "packages": 14
+   },
+   {
+    "name": "tokio",
+    "ecosystem": "cargo",
+    "packages": 13
+   },
+   {
+    "name": "tracing",
+    "ecosystem": "cargo",
+    "packages": 13
+   },
+   {
+    "name": "moq-net",
+    "ecosystem": "cargo",
+    "packages": 12
+   },
+   {
+    "name": "n0-future",
+    "ecosystem": "cargo",
+    "packages": 12
+   },
+   {
+    "name": "derive_more",
+    "ecosystem": "cargo",
+    "packages": 10
+   },
+   {
+    "name": "iroh",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "tokio-util",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "bytes",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "moq-json",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "moq-video",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "n0-watcher",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "kio",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "moq-mux",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "tracing-subscriber",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "clap",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "data-encoding",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "moq-audio",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "url",
+    "ecosystem": "cargo",
+    "packages": 4
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    24
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "iroh-live-android",
+     "path": "demos/android/rust/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "gles-yuv",
+      "iroh-live"
+     ]
+    },
+    {
+     "name": "gles-yuv",
+     "path": "demos/gles-yuv/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "pi-zero-demo",
+     "path": "demos/pi-zero/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "gles-yuv",
+      "iroh-live"
+     ]
+    },
+    {
+     "name": "iroh-live-cli",
+     "path": "iroh-live-cli/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "iroh-live",
+      "moq-ext-egui",
+      "moq-ext-sources"
+     ]
+    },
+    {
+     "name": "iroh-live-node",
+     "path": "iroh-live-node/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "moq-ext-access",
+      "moq-ext-adaptive",
+      "moq-ext-json",
+      "moq-transport-iroh"
+     ]
+    },
+    {
+     "name": "iroh-live-relay",
+     "path": "iroh-live-relay/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "iroh-live",
+      "iroh-live-node",
+      "iroh-live-rooms",
+      "moq-ext-access",
+      "moq-transport-iroh"
+     ]
+    },
+    {
+     "name": "iroh-live-relay-web",
+     "path": "iroh-live-relay/web/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "iroh-live-rooms",
+     "path": "iroh-live-rooms/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "iroh-live-node"
+     ]
+    },
+    {
+     "name": "iroh-live",
+     "path": "iroh-live/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "iroh-live-node",
+      "iroh-live-rooms",
+      "moq-ext-player",
+      "moq-ext-publisher",
+      "moq-ext-sources"
+     ]
+    },
+    {
+     "name": "moq-ext-access",
+     "path": "moq-ext-access/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "moq-ext-adaptive",
+     "path": "moq-ext-adaptive/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "moq-ext-egui",
+     "path": "moq-ext-egui/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "moq-ext-player",
+      "moq-ext-publisher",
+      "moq-ext-sources"
+     ]
+    },
+    {
+     "name": "moq-ext-json",
+     "path": "moq-ext-json/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "moq-ext-player",
+     "path": "moq-ext-player/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "moq-ext-adaptive",
+      "moq-ext-publisher",
+      "moq-ext-sources"
+     ]
+    },
+    {
+     "name": "moq-ext-publisher",
+     "path": "moq-ext-publisher/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "moq-ext-json",
+      "moq-ext-sources"
+     ]
+    },
+    {
+     "name": "moq-ext-sources",
+     "path": "moq-ext-sources/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "moq-transport-iroh",
+     "path": "moq-transport-iroh/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    }
+   ],
+   "count": 18,
+   "edges": 30,
+   "cycles": [],
+   "maxDepth": 4,
+   "topFanIn": [
+    {
+     "name": "moq-ext-sources",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "iroh-live",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "iroh-live-node",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "moq-ext-publisher",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "gles-yuv",
+     "ecosystem": "cargo",
+     "dependents": 2
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 18,
+    "edges": 30
+   },
+   "nodes": [
+    {
+     "id": "moq-ext-sources",
+     "dir": "moq-ext-sources",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 5,
+     "depth": 0
+    },
+    {
+     "id": "iroh-live",
+     "dir": "iroh-live",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 4,
+     "depth": 3
+    },
+    {
+     "id": "iroh-live-node",
+     "dir": "iroh-live-node",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 3,
+     "depth": 1
+    },
+    {
+     "id": "moq-ext-publisher",
+     "dir": "moq-ext-publisher",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 3,
+     "depth": 1
+    },
+    {
+     "id": "gles-yuv",
+     "dir": "demos/gles-yuv",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "iroh-live-rooms",
+     "dir": "iroh-live-rooms",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "moq-ext-access",
+     "dir": "moq-ext-access",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "moq-ext-adaptive",
+     "dir": "moq-ext-adaptive",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "moq-ext-json",
+     "dir": "moq-ext-json",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "moq-ext-player",
+     "dir": "moq-ext-player",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "moq-transport-iroh",
+     "dir": "moq-transport-iroh",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "moq-ext-egui",
+     "dir": "moq-ext-egui",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 1,
+     "depth": 3
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "iroh-live-android",
+     "dir": "demos/android/rust",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 4
+    },
+    {
+     "id": "iroh-live-cli",
+     "dir": "iroh-live-cli",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 0,
+     "depth": 4
+    },
+    {
+     "id": "iroh-live-relay",
+     "dir": "iroh-live-relay",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 0,
+     "depth": 4
+    },
+    {
+     "id": "iroh-live-relay-web",
+     "dir": "iroh-live-relay/web",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "pi-zero-demo",
+     "dir": "demos/pi-zero",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "iroh-live-android",
+     "to": "gles-yuv",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-android",
+     "to": "iroh-live",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "pi-zero-demo",
+     "to": "gles-yuv",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "pi-zero-demo",
+     "to": "iroh-live",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-cli",
+     "to": "iroh-live",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-cli",
+     "to": "moq-ext-egui",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-cli",
+     "to": "moq-ext-sources",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-node",
+     "to": "moq-ext-access",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-node",
+     "to": "moq-ext-adaptive",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-node",
+     "to": "moq-ext-json",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-node",
+     "to": "moq-transport-iroh",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-relay",
+     "to": "iroh-live",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-relay",
+     "to": "iroh-live-node",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-relay",
+     "to": "iroh-live-rooms",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-relay",
+     "to": "moq-ext-access",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-relay",
+     "to": "moq-transport-iroh",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live-rooms",
+     "to": "iroh-live-node",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live",
+     "to": "iroh-live-node",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live",
+     "to": "iroh-live-rooms",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live",
+     "to": "moq-ext-player",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live",
+     "to": "moq-ext-publisher",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "iroh-live",
+     "to": "moq-ext-sources",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "moq-ext-egui",
+     "to": "moq-ext-player",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "moq-ext-egui",
+     "to": "moq-ext-publisher",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "moq-ext-egui",
+     "to": "moq-ext-sources",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "moq-ext-player",
+     "to": "moq-ext-adaptive",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "moq-ext-player",
+     "to": "moq-ext-publisher",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "moq-ext-player",
+     "to": "moq-ext-sources",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "moq-ext-publisher",
+     "to": "moq-ext-json",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "moq-ext-publisher",
+     "to": "moq-ext-sources",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 4,
+   "chain": [
+    "iroh-live-android",
+    "iroh-live",
+    "iroh-live-rooms",
+    "iroh-live-node",
+    "moq-ext-access"
+   ],
+   "topFanIn": [
+    {
+     "name": "moq-ext-sources",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "iroh-live",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "iroh-live-node",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "moq-ext-publisher",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "gles-yuv",
+     "ecosystem": "cargo",
+     "dependents": 2
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 1,
+    "packagesWithEntries": 0,
+    "filesRead": 1,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 2,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 338
+   },
+   "nodes": [
+    {
+     "id": "iroh-live-relay-web#build",
+     "pkg": "iroh-live-relay-web",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "iroh-live-relay-web#dev",
+     "pkg": "iroh-live-relay-web",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "iroh-live-relay-web#dev"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 4,
+    "edges": 1,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "macOS",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 9.4,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Android",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 18.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Playwright E2E",
+     "needs": [
+      "check-linux"
+     ],
+     "onPath": true,
+     "blockedMin": 18.7,
+     "queueMin": 0.1,
+     "workMin": 11.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Playwright E2E",
+     "to": "check-linux"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "Linux",
+    "Playwright E2E"
+   ],
+   "pathMinP50": 29.9,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 1,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Each job spends 1.5 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "\"Linux\" runs 25 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "8 test files take over 10 s; the slowest, iroh-live::patchbay adaptation_holds_steady_under_a_marginal_cap, takes 64 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
+  },
+  {
+   "text": "Move broad checks to a scheduled sweep",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  }
+ ],
+ "apiCalls": 37,
+ "read": {
+  "calls": 37,
+  "fromCache": 0
+ }
+}

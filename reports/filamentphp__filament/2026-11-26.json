@@ -1888,6 +1888,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -1897,6 +1899,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": true,
   "depBotsBatched": false,
   "agentsMd": [
    "AGENTS.md",
@@ -1909,8 +1912,10 @@
    "cancelInProgress": ".github/workflows/phpstan.yml",
    "pathFilters": ".github/workflows/zizmor.yml",
    "depCache": ".github/workflows/format-and-build.yml",
+   "stableCacheKeys": ".github/workflows/format-and-build.yml",
    "frozenInstall": ".github/workflows/format-and-build.yml",
    "timeouts": ".github/workflows/sync-docs.yml",
+   "artifactRetention": ".github/workflows/tests.yml",
    "agentRules": ".agents/skills/capturing-filament-screenshots/SKILL.md"
   },
   "unknown": []
@@ -2614,19 +2619,27 @@
  "fixes": [
   {
    "text": "\"P8.6 - L13.* - DB:sqlite\" runs 12 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   },
   {
    "text": "p90 is 2.4× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Jobs wait 2514 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Move broad checks to a scheduled sweep",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -2639,5 +2652,6 @@
  "read": {
   "calls": 78,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

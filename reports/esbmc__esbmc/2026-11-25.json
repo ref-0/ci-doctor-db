@@ -1423,13 +1423,15 @@
   "workflows": 17,
   "cancelInProgress": true,
   "pathFilters": null,
-  "affected": true,
+  "affected": null,
   "draftSkip": null,
   "mergeQueue": null,
   "scheduled": true,
   "depCache": true,
   "remoteCache": null,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": null,
   "shardsConfigured": null,
   "timeouts": true,
@@ -1438,7 +1440,8 @@
   "fastLint": null,
   "eslint": null,
   "testRunner": null,
-  "testResults": null,
+  "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md",
@@ -1460,11 +1463,12 @@
   ],
   "where": {
    "cancelInProgress": ".github/workflows/ci-pull-request.yml",
-   "affected": ".github/workflows/ci-pull-request.yml",
    "scheduled": ".github/workflows/ci-nightly.yml",
    "depCache": ".github/workflows/aux-build-unix.yml",
    "compilerCache": ".github/workflows/aux-build-unix.yml",
-   "timeouts": ".github/workflows/aux-symex-oracles.yml"
+   "stableCacheKeys": ".github/workflows/aux-build-unix.yml",
+   "timeouts": ".github/workflows/aux-symex-oracles.yml",
+   "testResults": ".github/workflows/aux-build-unix.yml"
   },
   "unknown": [
    "GitHub cut the file tree short, so a file past the cut can't be checked",
@@ -1769,7 +1773,9 @@
  "fixes": [
   {
    "text": "p90 is 2.2× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   }
  ],
  "notes": [
@@ -1783,5 +1789,5 @@
   "calls": 120,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

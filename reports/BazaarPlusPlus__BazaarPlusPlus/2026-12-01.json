@@ -1,0 +1,4099 @@
+{
+ "repo": "BazaarPlusPlus/BazaarPlusPlus",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 0.7,
+  "stars": 398,
+  "forks": 45,
+  "languages": [
+   [
+    "C#",
+    61
+   ],
+   [
+    "TypeScript",
+    23
+   ],
+   [
+    "Rust",
+    7
+   ],
+   [
+    "Python",
+    2
+   ]
+  ],
+  "linesOfCode": 518143,
+  "files": 4407,
+  "sourceFiles": 2396,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 341244,
+   "tests": 170595,
+   "integration": 5208,
+   "support": 1097
+  },
+  "testShare": 0.34141112663591283,
+  "packages": {
+   "npm": 8,
+   "cargo": 2,
+   "go": 0,
+   "python": 1
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 100,
+  "commitsPerWeekYear": 17.6,
+  "pace": 5.8,
+  "activeAuthors28d": 4,
+  "prsOpenedPerWeek": 77.5,
+  "prsMergedPerWeek": 75.7,
+  "botShareOfMergedPrs": 30.5,
+  "openToMergeHours": {
+   "p50": 0.2,
+   "p90": 1.2,
+   "n": 57
+  },
+  "prRunsPerDay": 76.2,
+  "runsPerMergedPr": 7
+ },
+ "window": {
+  "days": 7.6,
+  "runs": 358,
+  "runsInPeriod": 358,
+  "truncated": false,
+  "mainDays": 7.6
+ },
+ "size": "medium",
+ "headsPerWeek": 110,
+ "score": 88,
+ "grade": "B+",
+ "band": "fast",
+ "parts": {
+  "speed": 90,
+  "reliability": 83,
+  "efficiency": 87
+ },
+ "detail": {
+  "speed": {
+   "wait": 84,
+   "forSize": 100,
+   "tail": 82
+  },
+  "reliability": {
+   "flakes": 86,
+   "mainRed": 78
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 86,
+   "setup": 74,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 67,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 442.4,
+  "prBilledMinutesPerDay": 598.3,
+  "jobMinutesPerMergedPr": 40.9,
+  "prVcpuMinutesPerDay": 1666.2,
+  "vcpuMinutesPerMergedPr": 154.1,
+  "expectedVcpuMinutesPerMergedPr": 1067,
+  "sizedShare": 1,
+  "usdPerMergedPr": 1.09,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.2,
+  "cancelledShare": 0.05,
+  "failedShare": 0.18,
+  "osMatrix": {
+   "minutesShare": 0.59,
+   "jobs": [
+    "Mod",
+    "Installer"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "CI / Checks",
+    "job": "Mod",
+    "step": "Run just verify mod::check mod::test",
+    "runs": 6,
+    "p50Sec": 198,
+    "p90Sec": 300
+   },
+   {
+    "workflow": "CI / Checks",
+    "job": "Mod",
+    "step": "Build and test against the publisher's game",
+    "runs": 3,
+    "p50Sec": 116,
+    "p90Sec": 137
+   },
+   {
+    "workflow": "CI / Checks",
+    "job": "site",
+    "step": "Run just site::ci",
+    "runs": 3,
+    "p50Sec": 79,
+    "p90Sec": 79
+   },
+   {
+    "workflow": "CI / Checks",
+    "job": "Installer",
+    "step": "Verify Installer",
+    "runs": 9,
+    "p50Sec": 69,
+    "p90Sec": 306
+   },
+   {
+    "workflow": "tmp card-catalog Linux build",
+    "job": "build",
+    "step": "Run cargo build --locked --release -p card-catalog --manifest-path bazaarplusplu",
+    "runs": 1,
+    "p50Sec": 63,
+    "p90Sec": 63
+   },
+   {
+    "workflow": "CI / Checks",
+    "job": "Mod",
+    "step": "Build and test against the Google Play game",
+    "runs": 3,
+    "p50Sec": 53,
+    "p90Sec": 66
+   },
+   {
+    "workflow": "CI / Checks",
+    "job": "Android App",
+    "step": "Run just android::ci",
+    "runs": 3,
+    "p50Sec": 50,
+    "p90Sec": 51
+   },
+   {
+    "workflow": "Security / CodeQL",
+    "job": "CodeQL",
+    "step": "Run github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066",
+    "runs": 4,
+    "p50Sec": 35,
+    "p90Sec": 70
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 63,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 9,
+    "setupMinPerJob": 0.59
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 266.7,
+  "expectedWait": 14.6,
+  "workflowsOnPrs": 5
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 119,
+  "ranHeads": 119,
+  "timed": 76,
+  "p50": 6.683333333333334,
+  "p75": 7.866666666666666,
+  "p90": 11.316666666666666,
+  "redRate": 0.21008403361344538,
+  "rerunRate": 0.03361344537815126,
+  "passedOnRerunRate": 0.025210084033613446,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.1092436974789916,
+  "botHeads": 26,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 27,
+  "bots": [
+   [
+    "dependabot[bot]",
+    26
+   ],
+   [
+    "github-actions[bot]",
+    1
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CI / Checks",
+    74
+   ],
+   [
+    "Security / CodeQL",
+    2
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/checks.yml",
+  "redBy": [
+   [
+    "CI / Checks",
+    25
+   ],
+   [
+    "Operations / vite-plus sync",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Operations / Dependabot auto-merge"
+  ],
+  "heavyWorkflows": [
+   "CI / Checks"
+  ],
+  "allPushesP50": 6.683333333333334
+ },
+ "main": {
+  "heads": 55,
+  "p50": 6.816666666666666,
+  "p90": 11.766666666666667,
+  "redRate": 0.12727272727272726,
+  "redBy": [
+   [
+    "CI / Checks",
+    7
+   ]
+  ]
+ },
+ "botRunShare": 0.17591339648173207,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 17,
+  "spanMin": 7.316666666666666,
+  "jobMinutes": 28.866666666666667,
+  "billedMinutes": 39,
+  "subMinuteJobs": 9,
+  "queueP50Sec": 2,
+  "queueP90Sec": 3,
+  "setupShare": 0.44613821138211385,
+  "setupMinPerJob": 0.8607843137254901,
+  "critical": {
+   "name": "Checks summary",
+   "minutes": 0.16666666666666666,
+   "shareOfSpan": 0.02277904328018223
+  },
+  "longest": {
+   "name": "Installer (windows-latest)",
+   "minutes": 6.866666666666666
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    88
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/checks.yml"
+  ],
+  "jobs": 18,
+  "edges": 31,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Checks summary",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "Classify changes",
+    "minutes": 0.3,
+    "share": 0.03,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.2,
+    "setupMin": 0.1
+   },
+   {
+    "name": "Installer (windows-latest)",
+    "minutes": 6.1,
+    "share": 0.93,
+    "blockedMin": 0.3,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 6.1,
+    "setupMin": 6
+   },
+   {
+    "name": "Checks summary",
+    "minutes": 0.2,
+    "share": 0.03,
+    "blockedMin": 6.3,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.2,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 3,
+  "pathMinP50": 7.3,
+  "blockedMinP50": 7.1,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 6.5,
+  "setupInPathMinP50": 5.6,
+  "topBlockers": [
+   {
+    "name": "Classify changes",
+    "runs": 4,
+    "heldJobs": 16,
+    "jobs": 17,
+    "tookMin": 0.3,
+    "heldJobMin": 3.5
+   },
+   {
+    "name": "Installer (macos-26)",
+    "runs": 1,
+    "heldJobs": 1,
+    "jobs": 9,
+    "tookMin": 12,
+    "heldJobMin": 5.1
+   },
+   {
+    "name": "Installer (windows-latest)",
+    "runs": 1,
+    "heldJobs": 1,
+    "jobs": 17,
+    "tookMin": 12.5,
+    "heldJobMin": 6.3
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46636875182,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 8,
+    "path": [
+     "Classify changes",
+     "Installer (windows-latest)",
+     "Checks summary"
+    ],
+    "topBlocker": "Classify changes",
+    "jobs": [
+     {
+      "name": "Classify changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Mod (windows-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 6.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.3,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android App (ubuntu-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 1.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "bot (check, test and Worker bundles)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS Icon Composer asset",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Release tooling",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 1.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Mod (android, ubuntu-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 4.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "site (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 2.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (windows-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 7.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.5,
+      "setupMin": 7.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ui (check, build and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Mod (macos-26)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.7,
+      "endMin": 5.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 4.9,
+      "setupMin": 0.6,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Analyzer",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 1.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (frontend)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (macos-26)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 2.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.6,
+      "setupMin": 2.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "ui-docs (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 1.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "server (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Checks summary",
+      "needs": [
+       "classify",
+       "release",
+       "ui",
+       "site",
+       "ui-docs",
+       "server",
+       "bot",
+       "analyzer",
+       "installer-frontend",
+       "installer-macos",
+       "installer-windows",
+       "mod-macos",
+       "mod-windows",
+       "mod-android",
+       "android",
+       "macos-icon"
+      ],
+      "readyMin": 7.8,
+      "createdMin": 7.8,
+      "startMin": 7.8,
+      "endMin": 8,
+      "blockedMin": 7.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46503846528,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 12.6,
+    "path": [
+     "Classify changes",
+     "Installer (macos-26)",
+     "Checks summary"
+    ],
+    "topBlocker": "Installer (macos-26)",
+    "jobs": [
+     {
+      "name": "Classify changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (macos-26)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 10.4,
+      "endMin": 12.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 10.1,
+      "workMin": 1.9,
+      "setupMin": 1.9,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "ui (check, build and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Release tooling",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "site (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 2.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (windows-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 7.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.9,
+      "setupMin": 6.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (frontend)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ui-docs (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Checks summary",
+      "needs": [
+       "classify",
+       "release",
+       "ui",
+       "site",
+       "ui-docs",
+       "server",
+       "bot",
+       "analyzer",
+       "installer-frontend",
+       "installer-macos",
+       "installer-windows",
+       "mod-macos",
+       "mod-windows",
+       "mod-android",
+       "android",
+       "macos-icon"
+      ],
+      "readyMin": 12.3,
+      "createdMin": 12.3,
+      "startMin": 12.4,
+      "endMin": 12.6,
+      "blockedMin": 12.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46489956215,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 6.6,
+    "path": [
+     "Classify changes",
+     "Installer (windows-latest)",
+     "Checks summary"
+    ],
+    "topBlocker": "Classify changes",
+    "jobs": [
+     {
+      "name": "Classify changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ui-docs (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "site (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 2.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Release tooling",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ui (check, build and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (macos-26)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 1.2,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Mod (macos-26)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 5.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 0.6,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Installer (frontend)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Mod (android, ubuntu-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 4.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (windows-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 6.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.1,
+      "setupMin": 6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Checks summary",
+      "needs": [
+       "classify",
+       "release",
+       "ui",
+       "site",
+       "ui-docs",
+       "server",
+       "bot",
+       "analyzer",
+       "installer-frontend",
+       "installer-macos",
+       "installer-windows",
+       "mod-macos",
+       "mod-windows",
+       "mod-android",
+       "android",
+       "macos-icon"
+      ],
+      "readyMin": 6.3,
+      "createdMin": 6.3,
+      "startMin": 6.4,
+      "endMin": 6.6,
+      "blockedMin": 6.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46442072568,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.3,
+    "path": [
+     "Classify changes",
+     "Mod (macos-26)",
+     "Checks summary"
+    ],
+    "topBlocker": "Classify changes",
+    "jobs": [
+     {
+      "name": "Classify changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS Icon Composer asset",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Release tooling",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ui-docs (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyzer",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "server (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "site (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 2.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android App (ubuntu-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "bot (check, test and Worker bundles)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (macos-26)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 2.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 2.2,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Installer (frontend)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Mod (windows-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 5.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.7,
+      "setupMin": 0.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ui (check, build and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (windows-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 6.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.1,
+      "setupMin": 6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Mod (macos-26)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 7.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.8,
+      "setupMin": 0.7,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Mod (android, ubuntu-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 3.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Checks summary",
+      "needs": [
+       "classify",
+       "release",
+       "ui",
+       "site",
+       "ui-docs",
+       "server",
+       "bot",
+       "analyzer",
+       "installer-frontend",
+       "installer-macos",
+       "installer-windows",
+       "mod-macos",
+       "mod-windows",
+       "mod-android",
+       "android",
+       "macos-icon"
+      ],
+      "readyMin": 7.1,
+      "createdMin": 7.1,
+      "startMin": 7.2,
+      "endMin": 7.3,
+      "blockedMin": 7.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46366943173,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 6,
+    "path": [
+     "Classify changes",
+     "Installer (windows-latest)",
+     "Checks summary"
+    ],
+    "topBlocker": "Classify changes",
+    "jobs": [
+     {
+      "name": "Classify changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Release tooling",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ui-docs (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "bot (check, test and Worker bundles)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ui (check, build and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "server (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (macos-26)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 2.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 2.2,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Mod (macos-26)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 3.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "site (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS Icon Composer asset",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Android App (ubuntu-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Mod (android, ubuntu-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 4.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyzer",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Mod (windows-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 5.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.1,
+      "setupMin": 0.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (windows-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 5.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.5,
+      "setupMin": 5.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (frontend)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Checks summary",
+      "needs": [
+       "classify",
+       "release",
+       "ui",
+       "site",
+       "ui-docs",
+       "server",
+       "bot",
+       "analyzer",
+       "installer-frontend",
+       "installer-macos",
+       "installer-windows",
+       "mod-macos",
+       "mod-windows",
+       "mod-android",
+       "android",
+       "macos-icon"
+      ],
+      "readyMin": 5.8,
+      "createdMin": 5.8,
+      "startMin": 5.8,
+      "endMin": 6,
+      "blockedMin": 5.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46298616798,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 12.9,
+    "path": [
+     "Classify changes",
+     "Installer (windows-latest)",
+     "Checks summary"
+    ],
+    "topBlocker": "Installer (windows-latest)",
+    "jobs": [
+     {
+      "name": "Classify changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Release tooling",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (frontend)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ui-docs (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "bot (check, test and Worker bundles)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS Icon Composer asset",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "ui (check, build and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "server (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "site (full check and test)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 2.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyzer",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (macos-26)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 2.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.8,
+      "setupMin": 1.7,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Mod (macos-26)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 5.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.9,
+      "setupMin": 0.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Mod (windows-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 6.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.1,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android App (ubuntu-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Mod (android, ubuntu-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 3.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Installer (windows-latest)",
+      "needs": [
+       "classify"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 12.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 12.4,
+      "setupMin": 12.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Checks summary",
+      "needs": [
+       "classify",
+       "release",
+       "ui",
+       "site",
+       "ui-docs",
+       "server",
+       "bot",
+       "analyzer",
+       "installer-frontend",
+       "installer-macos",
+       "installer-windows",
+       "mod-macos",
+       "mod-windows",
+       "mod-android",
+       "android",
+       "macos-icon"
+      ],
+      "readyMin": 12.7,
+      "createdMin": 12.7,
+      "startMin": 12.8,
+      "endMin": 12.9,
+      "blockedMin": 12.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 8,
+  "over10s": 0,
+  "top": [
+   {
+    "file": "scripts/test-support/git-fixture.test.ts",
+    "sec": 0.526,
+    "job": "Installer (windows-latest)"
+   },
+   {
+    "file": "scripts/checks/verify.test.ts",
+    "sec": 0.059,
+    "job": "Installer (windows-latest)"
+   },
+   {
+    "file": "scripts/checks/docs-check.test.ts",
+    "sec": 0.05,
+    "job": "Installer (windows-latest)"
+   },
+   {
+    "file": "scripts/bundle.test.ts",
+    "sec": 0.039,
+    "job": "Installer (windows-latest)"
+   },
+   {
+    "file": "scripts/generate-bindings.test.ts",
+    "sec": 0.025,
+    "job": "Installer (windows-latest)"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 15,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": null,
+  "draftSkip": true,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": "vite-plus",
+  "packageManager": "bun",
+  "fastLint": true,
+  "eslint": false,
+  "testRunner": "vitest",
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": true,
+  "preCommit": true,
+  "hints": [
+   {
+    "practice": "affected",
+    "path": ".github/workflows/checks.yml",
+    "kind": "job"
+   },
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/release.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/checks.yml",
+   "pathFilters": ".github/workflows/dependabot-auto-merge.yml",
+   "draftSkip": ".github/workflows/dependabot-auto-merge.yml",
+   "scheduled": ".github/workflows/analyzer.yml",
+   "depCache": ".github/workflows/card-art.yml",
+   "compilerCache": ".github/workflows/card-art.yml",
+   "frozenInstall": ".github/workflows/analyzer.yml",
+   "timeouts": ".github/workflows/analyzer.yml",
+   "fastLint": "package.json",
+   "testResults": ".github/workflows/checks.yml",
+   "depBotsBatched": ".github/dependabot.yml",
+   "agentRules": ".agents/skills/qq-announce/SKILL.md",
+   "preCommit": "lefthook.yml"
+  },
+  "unknown": [
+   "affected: .github/workflows/checks.yml hints at it, in a form the scorer doesn't check (job)",
+   "shardsConfigured: .github/workflows/release.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C#",
+    61
+   ],
+   [
+    "TypeScript",
+    23
+   ],
+   [
+    "Rust",
+    7
+   ],
+   [
+    "Python",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Bun",
+    "uv",
+    "Cargo"
+   ],
+   "tools": [
+    "Vite+",
+    "npm workspaces"
+   ]
+  },
+  "packages": {
+   "npm": 8,
+   "cargo": 2,
+   "go": 0,
+   "python": 1
+  },
+  "testRunners": [
+   "Vitest",
+   "Playwright",
+   "Bun test",
+   "pytest"
+  ],
+  "lintFormat": [
+   "Oxlint",
+   "Oxfmt",
+   "Ruff",
+   "Clippy"
+  ],
+  "libraries": [
+   {
+    "name": "@voidzero-dev/vite-plus-core",
+    "ecosystem": "npm",
+    "packages": 5
+   },
+   {
+    "name": "react",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "react-dom",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "wrangler",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@tailwindcss/vite",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "@vitejs/plugin-react",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "jsdom",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "tailwindcss",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "anyhow",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "rusqlite",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "sha2",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "tempfile",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "zip",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "@cloudflare/vitest-pool-workers",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@cloudflare/workers-types",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "oxlint-tsgolint",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "axum",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "base64",
+    "ecosystem": "cargo",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    88
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   ".agents/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "bazaarlens",
+     "path": "bazaarplusplus-analyzer/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "bppinstaller",
+     "path": "bazaarplusplus-installer/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@bazaarplusplus/ui",
+      "@bpp/runs"
+     ],
+     "exports": false
+    },
+    {
+     "name": "bppinstaller",
+     "path": "bazaarplusplus-installer/src-tauri/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "card-catalog"
+     ]
+    },
+    {
+     "name": "card-catalog",
+     "path": "bazaarplusplus-installer/src-tauri/card-catalog/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "bazaarplusplus-site",
+     "path": "bazaarplusplus-site/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@bazaarplusplus/ui",
+      "@bpp/runs"
+     ],
+     "exports": false
+    },
+    {
+     "name": "bazaarplusplus-ui-docs",
+     "path": "bazaarplusplus-ui-docs/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@bazaarplusplus/ui",
+      "@bpp/runs"
+     ],
+     "exports": false
+    },
+    {
+     "name": "bazaarplusplus-release",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@bpp/runs",
+     "path": "packages/runs/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 6,
+      "root": false
+     }
+    },
+    {
+     "name": "@bazaarplusplus/ui",
+     "path": "packages/ui/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 7,
+      "root": true
+     }
+    }
+   ],
+   "count": 9,
+   "edges": 7,
+   "cycles": [],
+   "maxDepth": 1,
+   "topFanIn": [
+    {
+     "name": "@bazaarplusplus/ui",
+     "ecosystem": "npm",
+     "dependents": 3
+    },
+    {
+     "name": "@bpp/runs",
+     "ecosystem": "npm",
+     "dependents": 3
+    },
+    {
+     "name": "card-catalog",
+     "ecosystem": "cargo",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 9,
+    "edges": 7
+   },
+   "nodes": [
+    {
+     "id": "@bazaarplusplus/ui",
+     "dir": "packages/ui",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "@bpp/runs",
+     "dir": "packages/runs",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "card-catalog",
+     "dir": "bazaarplusplus-installer/src-tauri/card-catalog",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "bazaarlens",
+     "dir": "bazaarplusplus-analyzer",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-release",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-site",
+     "dir": "bazaarplusplus-site",
+     "ecosystem": "npm",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "bazaarplusplus-ui-docs",
+     "dir": "bazaarplusplus-ui-docs",
+     "ecosystem": "npm",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "bppinstaller",
+     "dir": "bazaarplusplus-installer",
+     "ecosystem": "npm",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "bppinstaller",
+     "dir": "bazaarplusplus-installer/src-tauri",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "bppinstaller",
+     "to": "@bazaarplusplus/ui",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "bppinstaller",
+     "to": "@bpp/runs",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "bppinstaller",
+     "to": "card-catalog",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bazaarplusplus-site",
+     "to": "@bazaarplusplus/ui",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "bazaarplusplus-site",
+     "to": "@bpp/runs",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "bazaarplusplus-ui-docs",
+     "to": "@bazaarplusplus/ui",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "bazaarplusplus-ui-docs",
+     "to": "@bpp/runs",
+     "ecosystem": "npm"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "bppinstaller",
+    "@bazaarplusplus/ui"
+   ],
+   "topFanIn": [
+    {
+     "name": "@bazaarplusplus/ui",
+     "ecosystem": "npm",
+     "dependents": 3
+    },
+    {
+     "name": "@bpp/runs",
+     "ecosystem": "npm",
+     "dependents": 3
+    },
+    {
+     "name": "card-catalog",
+     "ecosystem": "cargo",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 13,
+    "edges": 6,
+    "packages": 6,
+    "packagesWithEntries": 2,
+    "filesRead": 45,
+    "undecided": 1
+   },
+   "nodes": [
+    {
+     "id": "@bazaarplusplus/ui#./game",
+     "pkg": "@bazaarplusplus/ui",
+     "key": "./game",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "file": "packages/ui/src/game/index.ts",
+     "reexports": 23,
+     "stars": 0,
+     "barrel": true,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 69
+    },
+    {
+     "id": "@bazaarplusplus/ui#.",
+     "pkg": "@bazaarplusplus/ui",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "file": "packages/ui/src/index.ts",
+     "reexports": 12,
+     "stars": 0,
+     "barrel": true,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 36
+    },
+    {
+     "id": "@bazaarplusplus/ui#./game.css",
+     "pkg": "@bazaarplusplus/ui",
+     "key": "./game.css",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "file": "packages/ui/styles/game.css",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@bazaarplusplus/ui#./primitives.css",
+     "pkg": "@bazaarplusplus/ui",
+     "key": "./primitives.css",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "file": "packages/ui/styles/primitives.css",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@bazaarplusplus/ui#./styles.css",
+     "pkg": "@bazaarplusplus/ui",
+     "key": "./styles.css",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "file": "packages/ui/styles/all.css",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@bazaarplusplus/ui#./theme.css",
+     "pkg": "@bazaarplusplus/ui",
+     "key": "./theme.css",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "file": "packages/ui/styles/theme.css",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@bazaarplusplus/ui#./tokens.css",
+     "pkg": "@bazaarplusplus/ui",
+     "key": "./tokens.css",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "file": "packages/ui/styles/tokens.css",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@bpp/runs#./decision-path",
+     "pkg": "@bpp/runs",
+     "key": "./decision-path",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "file": "packages/runs/message-stream/decision-path.ts",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@bpp/runs#./decisions",
+     "pkg": "@bpp/runs",
+     "key": "./decisions",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "file": "packages/runs/decisions.ts",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@bpp/runs#./message-stream/game-message-schema.json",
+     "pkg": "@bpp/runs",
+     "key": "./message-stream/game-message-schema.json",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "file": "packages/runs/message-stream/game-message-schema.json",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@bpp/runs#./msgpack",
+     "pkg": "@bpp/runs",
+     "key": "./msgpack",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "file": "packages/runs/msgpack.ts",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@bpp/runs#./message-stream/*",
+     "pkg": "@bpp/runs",
+     "key": "./message-stream/*",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "pattern": "./message-stream/*",
+     "subpaths": 9,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null
+    },
+    {
+     "id": "@bpp/runs#./test/fixtures/*",
+     "pkg": "@bpp/runs",
+     "key": "./test/fixtures/*",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "pattern": "./test/fixtures/*",
+     "subpaths": 3,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null
+    }
+   ],
+   "edges": [
+    {
+     "from": "bppinstaller",
+     "to": "@bazaarplusplus/ui",
+     "files": null
+    },
+    {
+     "from": "bazaarplusplus-site",
+     "to": "@bazaarplusplus/ui",
+     "files": null
+    },
+    {
+     "from": "bazaarplusplus-ui-docs",
+     "to": "@bazaarplusplus/ui",
+     "files": null
+    },
+    {
+     "from": "bppinstaller",
+     "to": "@bpp/runs",
+     "files": null
+    },
+    {
+     "from": "bazaarplusplus-site",
+     "to": "@bpp/runs",
+     "files": null
+    },
+    {
+     "from": "bazaarplusplus-ui-docs",
+     "to": "@bpp/runs",
+     "files": null
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "11 entries of 13 belong to packages with more than one entry, so which entry each importer imports shows only in the files read: their importers are at least those seen, at most the package's, and only those seen raise a flag"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 50,
+    "edges": 10,
+    "cached": 0,
+    "trackedFiles": 4407
+   },
+   "nodes": [
+    {
+     "id": "@bazaarplusplus/ui#build",
+     "pkg": "@bazaarplusplus/ui",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@bazaarplusplus/ui#format",
+     "pkg": "@bazaarplusplus/ui",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@bazaarplusplus/ui#format:check",
+     "pkg": "@bazaarplusplus/ui",
+     "name": "format:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@bazaarplusplus/ui#lint",
+     "pkg": "@bazaarplusplus/ui",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@bazaarplusplus/ui#lint:fix",
+     "pkg": "@bazaarplusplus/ui",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@bazaarplusplus/ui#test",
+     "pkg": "@bazaarplusplus/ui",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@bazaarplusplus/ui#typecheck",
+     "pkg": "@bazaarplusplus/ui",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-release#lint",
+     "pkg": "bazaarplusplus-release",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-release#test",
+     "pkg": "bazaarplusplus-release",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-release#typecheck",
+     "pkg": "bazaarplusplus-release",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-site#build",
+     "pkg": "bazaarplusplus-site",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-site#dev",
+     "pkg": "bazaarplusplus-site",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-site#e2e",
+     "pkg": "bazaarplusplus-site",
+     "name": "e2e",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-site#format",
+     "pkg": "bazaarplusplus-site",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-site#format:check",
+     "pkg": "bazaarplusplus-site",
+     "name": "format:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-site#lint",
+     "pkg": "bazaarplusplus-site",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-site#lint:fix",
+     "pkg": "bazaarplusplus-site",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-site#preview",
+     "pkg": "bazaarplusplus-site",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "bazaarplusplus-site#preview:built",
+     "pkg": "bazaarplusplus-site",
+     "name": "preview:built",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-site#test",
+     "pkg": "bazaarplusplus-site",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-site#test:watch",
+     "pkg": "bazaarplusplus-site",
+     "name": "test:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-site#typecheck",
+     "pkg": "bazaarplusplus-site",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-ui-docs#build",
+     "pkg": "bazaarplusplus-ui-docs",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-ui-docs#dev",
+     "pkg": "bazaarplusplus-ui-docs",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-ui-docs#e2e",
+     "pkg": "bazaarplusplus-ui-docs",
+     "name": "e2e",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-ui-docs#format",
+     "pkg": "bazaarplusplus-ui-docs",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-ui-docs#format:check",
+     "pkg": "bazaarplusplus-ui-docs",
+     "name": "format:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-ui-docs#lint",
+     "pkg": "bazaarplusplus-ui-docs",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-ui-docs#lint:fix",
+     "pkg": "bazaarplusplus-ui-docs",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-ui-docs#preview",
+     "pkg": "bazaarplusplus-ui-docs",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "bazaarplusplus-ui-docs#preview:built",
+     "pkg": "bazaarplusplus-ui-docs",
+     "name": "preview:built",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-ui-docs#test",
+     "pkg": "bazaarplusplus-ui-docs",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-ui-docs#test:watch",
+     "pkg": "bazaarplusplus-ui-docs",
+     "name": "test:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bazaarplusplus-ui-docs#typecheck",
+     "pkg": "bazaarplusplus-ui-docs",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bppinstaller#build",
+     "pkg": "bppinstaller",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "bppinstaller#build:frontend",
+     "pkg": "bppinstaller",
+     "name": "build:frontend",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bppinstaller#dev",
+     "pkg": "bppinstaller",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "bppinstaller#docs:check",
+     "pkg": "bppinstaller",
+     "name": "docs:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bppinstaller#format",
+     "pkg": "bppinstaller",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bppinstaller#format:check",
+     "pkg": "bppinstaller",
+     "name": "format:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bppinstaller#generate:bindings",
+     "pkg": "bppinstaller",
+     "name": "generate:bindings",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bppinstaller#generate:bindings:if-stale",
+     "pkg": "bppinstaller",
+     "name": "generate:bindings:if-stale",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bppinstaller#lint",
+     "pkg": "bppinstaller",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bppinstaller#lint:fix",
+     "pkg": "bppinstaller",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bppinstaller#prebuild-check",
+     "pkg": "bppinstaller",
+     "name": "prebuild-check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "bppinstaller#tauri",
+     "pkg": "bppinstaller",
+     "name": "tauri",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bppinstaller#test",
+     "pkg": "bppinstaller",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "bppinstaller#test:unit",
+     "pkg": "bppinstaller",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bppinstaller#typecheck",
+     "pkg": "bppinstaller",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bppinstaller#verify",
+     "pkg": "bppinstaller",
+     "name": "verify",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "bppinstaller#dev",
+     "to": "bppinstaller#generate:bindings:if-stale",
+     "how": "calls"
+    },
+    {
+     "from": "bppinstaller#prebuild-check",
+     "to": "bppinstaller#generate:bindings",
+     "how": "calls"
+    },
+    {
+     "from": "bppinstaller#build",
+     "to": "bppinstaller#generate:bindings",
+     "how": "calls"
+    },
+    {
+     "from": "bppinstaller#build",
+     "to": "bppinstaller#typecheck",
+     "how": "calls"
+    },
+    {
+     "from": "bppinstaller#build",
+     "to": "bppinstaller#build:frontend",
+     "how": "calls"
+    },
+    {
+     "from": "bppinstaller#test",
+     "to": "bppinstaller#test:unit",
+     "how": "calls"
+    },
+    {
+     "from": "bazaarplusplus-ui-docs#preview",
+     "to": "bazaarplusplus-ui-docs#build",
+     "how": "calls"
+    },
+    {
+     "from": "bazaarplusplus-ui-docs#preview",
+     "to": "bazaarplusplus-ui-docs#preview:built",
+     "how": "calls"
+    },
+    {
+     "from": "bazaarplusplus-site#preview",
+     "to": "bazaarplusplus-site#build",
+     "how": "calls"
+    },
+    {
+     "from": "bazaarplusplus-site#preview",
+     "to": "bazaarplusplus-site#preview:built",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "bppinstaller#dev",
+    "bppinstaller#generate:bindings:if-stale"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 18,
+    "edges": 31,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Classify changes",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Mod (windows-latest)",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 6.3,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Android App (ubuntu-latest)",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 1.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "bot (check, test and Worker bundles)",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 0.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "macOS Icon Composer asset",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 0.5,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "Release tooling",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 0.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Mod (android, ubuntu-latest)",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "site (full check and test)",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 1.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Installer (windows-latest)",
+     "needs": [
+      "classify"
+     ],
+     "onPath": true,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 7.5,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "ui (check, build and test)",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Mod (macos-26)",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.4,
+     "workMin": 4.9,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "Analyzer",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 0.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Installer (frontend)",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 0.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Installer (macos-26)",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 2.6,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "ui-docs (full check and test)",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "server (full check and test)",
+     "needs": [
+      "classify"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Checks summary",
+     "needs": [
+      "classify",
+      "release",
+      "ui",
+      "site",
+      "ui-docs",
+      "server",
+      "bot",
+      "analyzer",
+      "installer-frontend",
+      "installer-macos",
+      "installer-windows",
+      "mod-macos",
+      "mod-windows",
+      "mod-android",
+      "android",
+      "macos-icon"
+     ],
+     "onPath": true,
+     "blockedMin": 7.8,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Mod (windows-latest)",
+     "to": "classify"
+    },
+    {
+     "from": "Android App (ubuntu-latest)",
+     "to": "classify"
+    },
+    {
+     "from": "bot (check, test and Worker bundles)",
+     "to": "classify"
+    },
+    {
+     "from": "macOS Icon Composer asset",
+     "to": "classify"
+    },
+    {
+     "from": "Release tooling",
+     "to": "classify"
+    },
+    {
+     "from": "Mod (android, ubuntu-latest)",
+     "to": "classify"
+    },
+    {
+     "from": "site (full check and test)",
+     "to": "classify"
+    },
+    {
+     "from": "Installer (windows-latest)",
+     "to": "classify"
+    },
+    {
+     "from": "ui (check, build and test)",
+     "to": "classify"
+    },
+    {
+     "from": "Mod (macos-26)",
+     "to": "classify"
+    },
+    {
+     "from": "Analyzer",
+     "to": "classify"
+    },
+    {
+     "from": "Installer (frontend)",
+     "to": "classify"
+    },
+    {
+     "from": "Installer (macos-26)",
+     "to": "classify"
+    },
+    {
+     "from": "ui-docs (full check and test)",
+     "to": "classify"
+    },
+    {
+     "from": "server (full check and test)",
+     "to": "classify"
+    },
+    {
+     "from": "Checks summary",
+     "to": "classify"
+    },
+    {
+     "from": "Checks summary",
+     "to": "release"
+    },
+    {
+     "from": "Checks summary",
+     "to": "ui"
+    },
+    {
+     "from": "Checks summary",
+     "to": "site"
+    },
+    {
+     "from": "Checks summary",
+     "to": "ui-docs"
+    },
+    {
+     "from": "Checks summary",
+     "to": "server"
+    },
+    {
+     "from": "Checks summary",
+     "to": "bot"
+    },
+    {
+     "from": "Checks summary",
+     "to": "analyzer"
+    },
+    {
+     "from": "Checks summary",
+     "to": "installer-frontend"
+    },
+    {
+     "from": "Checks summary",
+     "to": "installer-macos"
+    },
+    {
+     "from": "Checks summary",
+     "to": "installer-windows"
+    },
+    {
+     "from": "Checks summary",
+     "to": "mod-macos"
+    },
+    {
+     "from": "Checks summary",
+     "to": "mod-windows"
+    },
+    {
+     "from": "Checks summary",
+     "to": "mod-android"
+    },
+    {
+     "from": "Checks summary",
+     "to": "android"
+    },
+    {
+     "from": "Checks summary",
+     "to": "macos-icon"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "setup-in-path",
+     "subject": "Classify changes → Installer (windows-latest) → Checks summary",
+     "numbers": {
+      "setupMin": 5.6,
+      "pathMin": 7.3
+     },
+     "threshold": {
+      "setupMin": 1,
+      "shareOfPath": 0.1
+     }
+    }
+   ],
+   "chain": [
+    "Classify changes",
+    "Installer (windows-latest)",
+    "Checks summary"
+   ],
+   "pathMinP50": 7.3,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 45,
+   "calls": 2
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Share a remote cache for vite-plus: it has none in CI",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Setup on the critical path: 5.6 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C# it applies the principles, without a C#-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 60,
+ "read": {
+  "calls": 60,
+  "fromCache": 0
+ }
+}

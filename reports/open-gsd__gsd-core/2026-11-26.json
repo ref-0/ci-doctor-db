@@ -2356,6 +2356,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -2365,6 +2367,7 @@
   "eslint": true,
   "testRunner": false,
   "testResults": null,
+  "artifactRetention": true,
   "depBotsBatched": null,
   "agentsMd": [],
   "agentRules": true,
@@ -2393,10 +2396,12 @@
    "mergeQueue": ".github/workflows/branch-naming.yml",
    "scheduled": ".github/workflows/branch-cleanup.yml",
    "depCache": ".github/workflows/docs-required.yml",
+   "stableCacheKeys": ".github/workflows/test.yml",
    "frozenInstall": ".github/workflows/auto-backmerge.yml",
    "shardsConfigured": ".github/workflows/release.yml",
    "timeouts": ".github/workflows/auto-backmerge.yml",
    "eslint": "package.json",
+   "artifactRetention": ".github/workflows/install-smoke.yml",
    "agentRules": ".clinerules"
   },
   "unknown": [
@@ -4470,15 +4475,21 @@
  "fixes": [
   {
    "text": "Each job spends 1.2 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "\"test (ubuntu-latest, 24, #/3)\": the slowest shard takes 1.38× the median, 22% idle; balance shards by measured time",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Lint with Oxlint or Biome",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -4491,5 +4502,6 @@
  "read": {
   "calls": 129,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

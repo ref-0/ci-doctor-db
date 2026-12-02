@@ -2703,7 +2703,7 @@
   "top": []
  },
  "practices": {
-  "workflows": 17,
+  "workflows": 19,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
@@ -2713,6 +2713,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
   "frozenInstall": true,
   "shardsConfigured": null,
   "timeouts": true,
@@ -2722,6 +2724,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
@@ -2737,11 +2740,12 @@
   ],
   "where": {
    "cancelInProgress": ".github/workflows/actions-lock.yml",
-   "pathFilters": ".github/workflows/check-requirements-deterministic.yml",
+   "pathFilters": ".github/workflows/agentic-workflows-lock.yml",
    "affected": ".github/workflows/ci.yaml",
    "draftSkip": ".github/workflows/quality-scale-reviewer-trigger.yml",
    "scheduled": ".github/workflows/builder.yml",
    "depCache": ".github/workflows/ci.yaml",
+   "stableCacheKeys": ".github/workflows/ci.yaml",
    "frozenInstall": ".github/workflows/e2e-tests.yml",
    "timeouts": ".github/workflows/check-requirements-deterministic.yml",
    "testResults": ".github/workflows/ci.yaml",
@@ -3345,7 +3349,15 @@
  "fixes": [
   {
    "text": "p90 is 2.7× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -3358,5 +3370,6 @@
  "read": {
   "calls": 71,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

@@ -1,0 +1,3853 @@
+{
+ "repo": "OfficeDev/microsoft-365-agents-toolkit",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "dev",
+ "profile": {
+  "ageYears": 5.7,
+  "stars": 795,
+  "forks": 317,
+  "languages": [
+   [
+    "TypeScript",
+    73
+   ],
+   [
+    "Go Template",
+    15
+   ],
+   [
+    "JavaScript",
+    5
+   ],
+   [
+    "Smarty",
+    2
+   ]
+  ],
+  "linesOfCode": 714089,
+  "files": 10556,
+  "sourceFiles": 3306,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 334808,
+   "tests": 355946,
+   "integration": 12216,
+   "support": 11119
+  },
+  "testShare": 0.5311394279333865,
+  "packages": {
+   "npm": 19,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 12.5,
+  "commitsPerWeekYear": 28.3,
+  "pace": 0.4,
+  "activeAuthors28d": 7,
+  "prsOpenedPerWeek": 17,
+  "prsMergedPerWeek": 13.2,
+  "botShareOfMergedPrs": 7.1,
+  "openToMergeHours": {
+   "p50": 1.2,
+   "p90": 90.5,
+   "n": 13
+  },
+  "prRunsPerDay": 46.2,
+  "runsPerMergedPr": 24.4
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 342,
+  "runsInPeriod": 342,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "medium",
+ "headsPerWeek": 48,
+ "score": 61,
+ "grade": "C",
+ "band": "ok",
+ "parts": {
+  "speed": 40,
+  "reliability": 100,
+  "efficiency": 83
+ },
+ "detail": {
+  "speed": {
+   "wait": 42,
+   "forSize": 40,
+   "tail": 32
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 89,
+   "runsPerPr": 36,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 75
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 356.2,
+  "prBilledMinutesPerDay": 408.3,
+  "jobMinutesPerMergedPr": 188.3,
+  "prVcpuMinutesPerDay": 1423.8,
+  "vcpuMinutesPerMergedPr": 752.7,
+  "expectedVcpuMinutesPerMergedPr": 1186.1,
+  "sizedShare": 1,
+  "usdPerMergedPr": 1.39,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.13,
+  "cancelledShare": 0.04,
+  "failedShare": 0.18,
+  "osMatrix": {
+   "minutesShare": 0,
+   "jobs": [
+    "Build and Test OS \"*\", Node.js \"22\", Azure Functions Core Tools \"none\", .NET SDK \"none\""
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "PR VscUse Test Plan Selector",
+    "job": "select-plans-and-run",
+    "step": "Wait for smoke pipeline to complete",
+    "runs": 3,
+    "p50Sec": 1330,
+    "p90Sec": 1390
+   },
+   {
+    "workflow": "Unit Test",
+    "job": "unit-test",
+    "step": "Unit Test",
+    "runs": 3,
+    "p50Sec": 965,
+    "p90Sec": 974
+   },
+   {
+    "workflow": "Environment Checker Integration Test PR Runs",
+    "job": "Build and Test OS \"*\", Node.js \"#\", Azure Functions Core Tools \"none\", .NET SDK \"none\"",
+    "step": "Setup project with Retry",
+    "runs": 3,
+    "p50Sec": 236,
+    "p90Sec": 237
+   },
+   {
+    "workflow": "Unit Test",
+    "job": "scenario-tooling-*",
+    "step": "Setup project",
+    "runs": 3,
+    "p50Sec": 209,
+    "p90Sec": 261
+   },
+   {
+    "workflow": "Unit Test",
+    "job": "unit-test",
+    "step": "setup project",
+    "runs": 3,
+    "p50Sec": 154,
+    "p90Sec": 155
+   },
+   {
+    "workflow": "CodeQL",
+    "job": "Analyze",
+    "step": "Perform CodeQL Analysis",
+    "runs": 6,
+    "p50Sec": 130,
+    "p90Sec": 169
+   },
+   {
+    "workflow": "Lint PR",
+    "job": "check-format",
+    "step": "Install trusted tooling",
+    "runs": 3,
+    "p50Sec": 121,
+    "p90Sec": 122
+   },
+   {
+    "workflow": "Environment Checker Integration Test PR Runs",
+    "job": "Build and Test OS \"*\", Node.js \"#\", Azure Functions Core Tools \"none\", .NET SDK \"none\"",
+    "step": "Checkout",
+    "runs": 3,
+    "p50Sec": 62,
+    "p90Sec": 84
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 40,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 6,
+    "setupMinPerJob": 1.4
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 296.5,
+  "expectedWait": 16.4,
+  "workflowsOnPrs": 8
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [
+    {
+     "ci": "Azure Pipelines",
+     "path": ".azure-pipelines/apiscan.yml"
+    }
+   ],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 51,
+  "ranHeads": 43,
+  "timed": 20,
+  "p50": 21.583333333333332,
+  "p75": 40.166666666666664,
+  "p90": 50.1,
+  "redRate": 0.9534883720930233,
+  "rerunRate": 0.046511627906976744,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.16279069767441862,
+  "botHeads": 12,
+  "lightHeads": 2,
+  "neverRan": 24,
+  "botPushes": 12,
+  "bots": [
+   [
+    "teamstoolkitworkflowapp[bot]",
+    9
+   ],
+   [
+    "dependabot[bot]",
+    3
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "PR VscUse Test Plan Selector",
+    10
+   ],
+   [
+    "Unit Test",
+    10
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/pr-vscuse-test.yml",
+  "redBy": [
+   [
+    "E2E Test - Same Tenant",
+    35
+   ],
+   [
+    "E2E test",
+    35
+   ],
+   [
+    "Lint PR",
+    15
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Unit Test",
+   "PR VscUse Test Plan Selector",
+   "CodeQL"
+  ],
+  "allPushesP50": 21.583333333333332
+ },
+ "main": {
+  "heads": 14,
+  "p50": 15.95,
+  "p90": 20.466666666666665,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.21081081081081082,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 1,
+  "spanMin": 49.18333333333333,
+  "jobMinutes": 49.13333333333333,
+  "billedMinutes": 50,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 3,
+  "queueP90Sec": 4,
+  "setupShare": 0.007130730050933786,
+  "setupMinPerJob": 0.35,
+  "critical": {
+   "name": "select-plans-and-run",
+   "minutes": 49.13333333333333,
+   "shareOfSpan": 0.9987991594115881
+  },
+  "longest": {
+   "name": "select-plans-and-run",
+   "minutes": 49.13333333333333
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/pr-vscuse-test.yml"
+  ],
+  "jobs": 1,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "select-plans-and-run",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "select-plans-and-run",
+    "minutes": 49.2,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 49.1,
+    "setupMin": 0.4
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 49.2,
+  "blockedMinP50": 0,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 49.1,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": [
+    {
+     "step": "select-plans-and-run: Wait for smoke pipeline to complete",
+     "runs": 5
+    }
+   ]
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46610314600,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 43.2,
+    "path": [
+     "select-plans-and-run"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "select-plans-and-run",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 43.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 43.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46601785810,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 49.2,
+    "path": [
+     "select-plans-and-run"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "select-plans-and-run",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 49.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 49.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46592288419,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.5,
+    "path": [
+     "select-plans-and-run"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "select-plans-and-run",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46579981497,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 61.1,
+    "path": [
+     "select-plans-and-run"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "select-plans-and-run",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 61.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 61,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46568799057,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 55.5,
+    "path": [
+     "select-plans-and-run"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "select-plans-and-run",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 55.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 55.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46551063532,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 58.3,
+    "path": [
+     "select-plans-and-run"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "select-plans-and-run",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 58.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 58.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 49,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": null,
+  "remoteCache": null,
+  "compilerCache": null,
+  "stableCacheKeys": null,
+  "dockerLayerCache": true,
+  "frozenInstall": true,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "pnpm",
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": null,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   ".github/copilot-instructions.md"
+  ],
+  "agentRules": true,
+  "preCommit": true,
+  "hints": [
+   {
+    "practice": "depCache",
+    "path": ".github/workflows/vscuse-atk-docker-build.yml",
+    "kind": "word"
+   },
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/pr-vscuse-test.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/atk-copilot-test-generator.yml",
+   "pathFilters": ".github/workflows/FunctionExtensionCI.yml",
+   "affected": ".github/workflows/e2e-test-same-tenant.yml",
+   "draftSkip": ".github/workflows/pr-vscuse-test.yml",
+   "scheduled": ".github/workflows/code-cleanup--stage2-report.yml",
+   "dockerLayerCache": ".github/workflows/vscuse-atk-docker-build.yml",
+   "frozenInstall": ".github/workflows/check-wizard-nls.yml",
+   "timeouts": ".github/workflows/atk-copilot-test-generator.yml",
+   "testResults": ".github/workflows/atk-copilot-test-generator.yml",
+   "depBotsBatched": ".github/renovate.json",
+   "agentRules": ".github/instructions/manifest.instructions.md",
+   "preCommit": ".husky/.gitignore"
+  },
+  "unknown": [
+   ".github/workflows/app-studio-service-issue-assign.yml calls a local action that isn't in the tree",
+   "depCache: .github/workflows/vscuse-atk-docker-build.yml hints at it, in a form the scorer doesn't check (word)",
+   "shardsConfigured: .github/workflows/pr-vscuse-test.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "TypeScript",
+    73
+   ],
+   [
+    "Go Template",
+    15
+   ],
+   [
+    "JavaScript",
+    5
+   ],
+   [
+    "Smarty",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pnpm"
+   ],
+   "tools": [
+    "Lerna",
+    "pnpm workspaces"
+   ]
+  },
+  "packages": {
+   "npm": 19,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "Vitest",
+   "Jest",
+   "Mocha"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Prettier"
+  ],
+  "libraries": [
+   {
+    "name": "eslint-plugin-no-secrets",
+    "ecosystem": "npm",
+    "packages": 15
+   },
+   {
+    "name": "eslint-plugin-prettier",
+    "ecosystem": "npm",
+    "packages": 15
+   },
+   {
+    "name": "lint-staged",
+    "ecosystem": "npm",
+    "packages": 15
+   },
+   {
+    "name": "ts-node",
+    "ecosystem": "npm",
+    "packages": 14
+   },
+   {
+    "name": "@istanbuljs/nyc-config-typescript",
+    "ecosystem": "npm",
+    "packages": 11
+   },
+   {
+    "name": "chai",
+    "ecosystem": "npm",
+    "packages": 11
+   },
+   {
+    "name": "eslint-config-prettier",
+    "ecosystem": "npm",
+    "packages": 11
+   },
+   {
+    "name": "eslint-plugin-headers",
+    "ecosystem": "npm",
+    "packages": 11
+   },
+   {
+    "name": "eslint-plugin-import-x",
+    "ecosystem": "npm",
+    "packages": 11
+   },
+   {
+    "name": "globals",
+    "ecosystem": "npm",
+    "packages": 11
+   },
+   {
+    "name": "typescript-eslint",
+    "ecosystem": "npm",
+    "packages": 11
+   },
+   {
+    "name": "nyc",
+    "ecosystem": "npm",
+    "packages": 10
+   },
+   {
+    "name": "rimraf",
+    "ecosystem": "npm",
+    "packages": 10
+   },
+   {
+    "name": "sinon",
+    "ecosystem": "npm",
+    "packages": 9
+   },
+   {
+    "name": "tslib",
+    "ecosystem": "npm",
+    "packages": 9
+   },
+   {
+    "name": "ts-loader",
+    "ecosystem": "npm",
+    "packages": 8
+   },
+   {
+    "name": "chai-as-promised",
+    "ecosystem": "npm",
+    "packages": 7
+   },
+   {
+    "name": "fs-extra",
+    "ecosystem": "npm",
+    "packages": 7
+   },
+   {
+    "name": "@azure/core-auth",
+    "ecosystem": "npm",
+    "packages": 6
+   },
+   {
+    "name": "dotenv",
+    "ecosystem": "npm",
+    "packages": 6
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   ".github/copilot-instructions.md",
+   ".github/instructions"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "teamsfx",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@microsoft/teamsfx-api",
+     "path": "packages/api/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@microsoft/app-manifest"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@microsoft/m365agentstoolkit-cli",
+     "path": "packages/cli/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@microsoft/metrics-ts",
+      "@microsoft/teamsfx-api",
+      "@microsoft/teamsfx-core"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@microsoft/eslint-plugin-teamsfx",
+     "path": "packages/eslint-plugin-teamsfx/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@microsoft/teamsfx-core",
+     "path": "packages/fx-core/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@microsoft/m365-spec-parser",
+      "@microsoft/teamsfx-api"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@microsoft/app-manifest",
+     "path": "packages/manifest/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@microsoft/metrics-ts",
+     "path": "packages/metrics-ts/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@microsoft/teamsfx-server",
+     "path": "packages/server/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@microsoft/teamsfx-api",
+      "@microsoft/teamsfx-core"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@microsoft/m365-spec-parser",
+     "path": "packages/spec-parser/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@microsoft/app-manifest"
+     ],
+     "exports": false
+    },
+    {
+     "name": "ms-teams-vscode-extension",
+     "path": "packages/vscode-extension/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@microsoft/teamsfx-api",
+      "@microsoft/teamsfx-core",
+      "@microsoft/vscode-ui"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@microsoft/vscode-ui",
+     "path": "packages/vscode-ui/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@microsoft/teamsfx-api"
+     ],
+     "exports": false
+    }
+   ],
+   "count": 11,
+   "edges": 13,
+   "cycles": [],
+   "maxDepth": 3,
+   "topFanIn": [
+    {
+     "name": "@microsoft/teamsfx-api",
+     "ecosystem": "npm",
+     "dependents": 5
+    },
+    {
+     "name": "@microsoft/teamsfx-core",
+     "ecosystem": "npm",
+     "dependents": 3
+    },
+    {
+     "name": "@microsoft/app-manifest",
+     "ecosystem": "npm",
+     "dependents": 2
+    },
+    {
+     "name": "@microsoft/m365-spec-parser",
+     "ecosystem": "npm",
+     "dependents": 1
+    },
+    {
+     "name": "@microsoft/metrics-ts",
+     "ecosystem": "npm",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 11,
+    "edges": 13
+   },
+   "nodes": [
+    {
+     "id": "@microsoft/teamsfx-api",
+     "dir": "packages/api",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 5,
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/teamsfx-core",
+     "dir": "packages/fx-core",
+     "ecosystem": "npm",
+     "dependencies": 2,
+     "dependents": 3,
+     "depth": 2
+    },
+    {
+     "id": "@microsoft/app-manifest",
+     "dir": "packages/manifest",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365-spec-parser",
+     "dir": "packages/spec-parser",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/metrics-ts",
+     "dir": "packages/metrics-ts",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/vscode-ui",
+     "dir": "packages/vscode-ui",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 2
+    },
+    {
+     "id": "@microsoft/eslint-plugin-teamsfx",
+     "dir": "packages/eslint-plugin-teamsfx",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli",
+     "dir": "packages/cli",
+     "ecosystem": "npm",
+     "dependencies": 3,
+     "dependents": 0,
+     "depth": 3
+    },
+    {
+     "id": "@microsoft/teamsfx-server",
+     "dir": "packages/server",
+     "ecosystem": "npm",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 3
+    },
+    {
+     "id": "ms-teams-vscode-extension",
+     "dir": "packages/vscode-extension",
+     "ecosystem": "npm",
+     "dependencies": 3,
+     "dependents": 0,
+     "depth": 3
+    },
+    {
+     "id": "teamsfx",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "@microsoft/teamsfx-api",
+     "to": "@microsoft/app-manifest",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@microsoft/m365agentstoolkit-cli",
+     "to": "@microsoft/metrics-ts",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@microsoft/m365agentstoolkit-cli",
+     "to": "@microsoft/teamsfx-api",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@microsoft/m365agentstoolkit-cli",
+     "to": "@microsoft/teamsfx-core",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@microsoft/teamsfx-core",
+     "to": "@microsoft/m365-spec-parser",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@microsoft/teamsfx-core",
+     "to": "@microsoft/teamsfx-api",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@microsoft/teamsfx-server",
+     "to": "@microsoft/teamsfx-api",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@microsoft/teamsfx-server",
+     "to": "@microsoft/teamsfx-core",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@microsoft/m365-spec-parser",
+     "to": "@microsoft/app-manifest",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "ms-teams-vscode-extension",
+     "to": "@microsoft/teamsfx-api",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "ms-teams-vscode-extension",
+     "to": "@microsoft/teamsfx-core",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "ms-teams-vscode-extension",
+     "to": "@microsoft/vscode-ui",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@microsoft/vscode-ui",
+     "to": "@microsoft/teamsfx-api",
+     "ecosystem": "npm"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 3,
+   "chain": [
+    "@microsoft/m365agentstoolkit-cli",
+    "@microsoft/teamsfx-core",
+    "@microsoft/m365-spec-parser",
+    "@microsoft/app-manifest"
+   ],
+   "topFanIn": [
+    {
+     "name": "@microsoft/teamsfx-api",
+     "ecosystem": "npm",
+     "dependents": 5
+    },
+    {
+     "name": "@microsoft/teamsfx-core",
+     "ecosystem": "npm",
+     "dependents": 3
+    },
+    {
+     "name": "@microsoft/app-manifest",
+     "ecosystem": "npm",
+     "dependents": 2
+    },
+    {
+     "name": "@microsoft/m365-spec-parser",
+     "ecosystem": "npm",
+     "dependents": 1
+    },
+    {
+     "name": "@microsoft/metrics-ts",
+     "ecosystem": "npm",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 9,
+    "edges": 13,
+    "packages": 11,
+    "packagesWithEntries": 9,
+    "filesRead": 194,
+    "undecided": 5
+   },
+   "nodes": [
+    {
+     "id": "@microsoft/teamsfx-api#.",
+     "pkg": "@microsoft/teamsfx-api",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 2,
+      "atMost": 5,
+      "files": null
+     },
+     "dependents": 5,
+     "loads": null,
+     "file": "packages/api/src/index.ts",
+     "guessed": true,
+     "reexports": 31,
+     "stars": 10,
+     "barrel": true,
+     "overload": null,
+     "overloadAtLeast": 62,
+     "overloadAtMost": 155
+    },
+    {
+     "id": "@microsoft/app-manifest#.",
+     "pkg": "@microsoft/app-manifest",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 2,
+      "files": null
+     },
+     "dependents": 7,
+     "loads": null,
+     "file": "packages/manifest/src/index.ts",
+     "guessed": true,
+     "reexports": 13,
+     "stars": 6,
+     "barrel": false,
+     "overload": 26
+    },
+    {
+     "id": "@microsoft/m365-spec-parser#.",
+     "pkg": "@microsoft/m365-spec-parser",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 1,
+      "files": null
+     },
+     "dependents": 4,
+     "loads": null,
+     "file": "packages/spec-parser/src/index.ts",
+     "reexports": 6,
+     "stars": 0,
+     "barrel": true,
+     "overload": 6
+    },
+    {
+     "id": "@microsoft/teamsfx-core#.",
+     "pkg": "@microsoft/teamsfx-core",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 3,
+      "files": null
+     },
+     "dependents": 3,
+     "loads": null,
+     "file": "packages/fx-core/src/index.ts",
+     "guessed": true,
+     "reexports": 174,
+     "stars": 10,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 522
+    },
+    {
+     "id": "@microsoft/vscode-ui#.",
+     "pkg": "@microsoft/vscode-ui",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "packages/vscode-ui/src/index.ts",
+     "guessed": true,
+     "reexports": 6,
+     "stars": 6,
+     "barrel": true,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 6
+    },
+    {
+     "id": "@microsoft/metrics-ts#.",
+     "pkg": "@microsoft/metrics-ts",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "packages/metrics-ts/src/index.ts",
+     "guessed": true,
+     "reexports": 2,
+     "stars": 1,
+     "barrel": true,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 2
+    },
+    {
+     "id": "@microsoft/eslint-plugin-teamsfx#.",
+     "pkg": "@microsoft/eslint-plugin-teamsfx",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "packages/eslint-plugin-teamsfx/lib/index.js",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#.",
+     "pkg": "ms-teams-vscode-extension",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "teamsfx#.",
+     "pkg": "teamsfx",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    }
+   ],
+   "edges": [
+    {
+     "from": "@microsoft/teamsfx-api",
+     "to": "@microsoft/app-manifest",
+     "files": null
+    },
+    {
+     "from": "@microsoft/m365-spec-parser",
+     "to": "@microsoft/app-manifest",
+     "files": null
+    },
+    {
+     "from": "@microsoft/m365agentstoolkit-cli",
+     "to": "@microsoft/metrics-ts",
+     "files": null
+    },
+    {
+     "from": "@microsoft/m365agentstoolkit-cli",
+     "to": "@microsoft/teamsfx-api",
+     "files": null
+    },
+    {
+     "from": "@microsoft/teamsfx-core",
+     "to": "@microsoft/teamsfx-api",
+     "files": null
+    },
+    {
+     "from": "@microsoft/teamsfx-server",
+     "to": "@microsoft/teamsfx-api",
+     "files": null
+    },
+    {
+     "from": "ms-teams-vscode-extension",
+     "to": "@microsoft/teamsfx-api",
+     "files": null
+    },
+    {
+     "from": "@microsoft/vscode-ui",
+     "to": "@microsoft/teamsfx-api",
+     "files": null
+    },
+    {
+     "from": "@microsoft/m365agentstoolkit-cli",
+     "to": "@microsoft/teamsfx-core",
+     "files": null
+    },
+    {
+     "from": "@microsoft/teamsfx-server",
+     "to": "@microsoft/teamsfx-core",
+     "files": null
+    },
+    {
+     "from": "ms-teams-vscode-extension",
+     "to": "@microsoft/teamsfx-core",
+     "files": null
+    },
+    {
+     "from": "@microsoft/teamsfx-core",
+     "to": "@microsoft/m365-spec-parser",
+     "files": null
+    },
+    {
+     "from": "ms-teams-vscode-extension",
+     "to": "@microsoft/vscode-ui",
+     "files": null
+    }
+   ],
+   "flags": [
+    {
+     "kind": "root-barrel",
+     "subject": "@microsoft/teamsfx-api#.",
+     "numbers": {
+      "stars": 10,
+      "reexports": 31,
+      "importerPackages": 2,
+      "importerPackagesAtMost": 5,
+      "packagesOf": 11
+     },
+     "threshold": null,
+     "detail": "a shared package's root re-exports with `export *`, so each importer reaches every module behind it"
+    }
+   ],
+   "flagCounts": {
+    "root-barrel": 1
+   },
+   "rootBarrels": 1,
+   "withStars": 5,
+   "worst": {
+    "id": "@microsoft/teamsfx-api#.",
+    "reexports": 31,
+    "importerPackages": 2,
+    "importerPackagesAtMost": 5,
+    "exact": false,
+    "overload": 62,
+    "dependents": 5,
+    "packagesOf": 11,
+    "share": 0.4545
+   },
+   "unknown": [
+    "4 entries of 9 belong to packages with more than one entry, so which entry each importer imports shows only in the files read: their importers are at least those seen, at most the package's, and only those seen raise a flag",
+    "2 entries of 9 unknown, such as ms-teams-vscode-extension#.: every target is build output that isn't in the tree, with no source beside it"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 142,
+    "edges": 75,
+    "cached": 0,
+    "trackedFiles": 10556
+   },
+   "nodes": [
+    {
+     "id": "@microsoft/app-manifest#build",
+     "pkg": "@microsoft/app-manifest",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@microsoft/app-manifest#convert",
+     "pkg": "@microsoft/app-manifest",
+     "name": "convert",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/app-manifest#copy-json-schema",
+     "pkg": "@microsoft/app-manifest",
+     "name": "copy-json-schema",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/app-manifest#lint",
+     "pkg": "@microsoft/app-manifest",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/app-manifest#prebuild",
+     "pkg": "@microsoft/app-manifest",
+     "name": "prebuild",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/app-manifest#precommit",
+     "pkg": "@microsoft/app-manifest",
+     "name": "precommit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/app-manifest#test",
+     "pkg": "@microsoft/app-manifest",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/app-manifest#test:unit",
+     "pkg": "@microsoft/app-manifest",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/eslint-plugin-teamsfx#lint",
+     "pkg": "@microsoft/eslint-plugin-teamsfx",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/eslint-plugin-teamsfx#test",
+     "pkg": "@microsoft/eslint-plugin-teamsfx",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365-spec-parser#build",
+     "pkg": "@microsoft/m365-spec-parser",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365-spec-parser#check-format",
+     "pkg": "@microsoft/m365-spec-parser",
+     "name": "check-format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365-spec-parser#format",
+     "pkg": "@microsoft/m365-spec-parser",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365-spec-parser#lint",
+     "pkg": "@microsoft/m365-spec-parser",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365-spec-parser#precommit",
+     "pkg": "@microsoft/m365-spec-parser",
+     "name": "precommit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365-spec-parser#test:unit",
+     "pkg": "@microsoft/m365-spec-parser",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/m365-spec-parser#test:unit:browser",
+     "pkg": "@microsoft/m365-spec-parser",
+     "name": "test:unit:browser",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365-spec-parser#test:unit:node",
+     "pkg": "@microsoft/m365-spec-parser",
+     "name": "test:unit:node",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#build",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#build-metrics",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "build-metrics",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#check-format",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "check-format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#copy-files",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "copy-files",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#format",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#lint",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#lint:fix",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#package",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#postinstall",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "postinstall",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#precommit",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "precommit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#prepack",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "prepack",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#test:actions:cli",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "test:actions:cli",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#test:cmds",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "test:cmds",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#test:commands",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "test:commands",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#test:coverage:changed",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "test:coverage:changed",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#test:engine",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "test:engine",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#test:helper",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "test:helper",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#test:prompts",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "test:prompts",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#test:telemetry",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "test:telemetry",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#test:unit",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#test:unit:log",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "test:unit:log",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#test:unit:vitest",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "test:unit:vitest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#test:unit:vitest:watch",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "test:unit:vitest:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/m365agentstoolkit-cli#watch",
+     "pkg": "@microsoft/m365agentstoolkit-cli",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/metrics-ts#build",
+     "pkg": "@microsoft/metrics-ts",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/metrics-ts#format-check",
+     "pkg": "@microsoft/metrics-ts",
+     "name": "format-check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/metrics-ts#lint",
+     "pkg": "@microsoft/metrics-ts",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/metrics-ts#precommit",
+     "pkg": "@microsoft/metrics-ts",
+     "name": "precommit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-api#build",
+     "pkg": "@microsoft/teamsfx-api",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/teamsfx-api#build:api-markdown",
+     "pkg": "@microsoft/teamsfx-api",
+     "name": "build:api-markdown",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@microsoft/teamsfx-api#doc",
+     "pkg": "@microsoft/teamsfx-api",
+     "name": "doc",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-api#lint",
+     "pkg": "@microsoft/teamsfx-api",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-api#lint:fix",
+     "pkg": "@microsoft/teamsfx-api",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-api#postbuild",
+     "pkg": "@microsoft/teamsfx-api",
+     "name": "postbuild",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-api#prebuild",
+     "pkg": "@microsoft/teamsfx-api",
+     "name": "prebuild",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-api#precommit",
+     "pkg": "@microsoft/teamsfx-api",
+     "name": "precommit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-api#prepublishOnly",
+     "pkg": "@microsoft/teamsfx-api",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@microsoft/teamsfx-api#test:unit",
+     "pkg": "@microsoft/teamsfx-api",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#build",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@microsoft/teamsfx-core#checkUnusedStrings",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "checkUnusedStrings",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#clean",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#clean:strings",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "clean:strings",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#gen:cli",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "gen:cli",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#gen:template-info:vsc",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "gen:template-info:vsc",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#install:tabs",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "install:tabs",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#installAll",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "installAll",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/teamsfx-core#lint",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#lint:fix",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#package",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#prebuild",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "prebuild",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/teamsfx-core#precommit",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "precommit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#prepublishOnly",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "@microsoft/teamsfx-core#scenario:accept",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "scenario:accept",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#scenario:catalog",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "scenario:catalog",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#scenario:check",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "scenario:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#scenario:init",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "scenario:init",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#scenario:render",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "scenario:render",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#scenario:review",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "scenario:review",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#test:actions:package",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "test:actions:package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#test:actions:types",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "test:actions:types",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#test:coverage:changed",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "test:coverage:changed",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#test:env-checker",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "test:env-checker",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#test:unit",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#test:unit:changed",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "test:unit:changed",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#test:unit:fast",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "test:unit:fast",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#test:unit:log",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "test:unit:log",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#test:unit:vitest",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "test:unit:vitest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#test:unit:vitest:watch",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "test:unit:vitest:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-core#typecheck:scenario-tooling",
+     "pkg": "@microsoft/teamsfx-core",
+     "name": "typecheck:scenario-tooling",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-server#build",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/teamsfx-server#build:exe",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "build:exe",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-server#check-format",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "check-format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-server#copy-files",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "copy-files",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-server#format",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-server#lint",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-server#lint:fix",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-server#package",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/teamsfx-server#precommit",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "precommit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-server#prepack",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "prepack",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/teamsfx-server#test:unit",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/teamsfx-server#watch",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/teamsfx-server#webpack",
+     "pkg": "@microsoft/teamsfx-server",
+     "name": "webpack",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/vscode-ui#build",
+     "pkg": "@microsoft/vscode-ui",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/vscode-ui#clean",
+     "pkg": "@microsoft/vscode-ui",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/vscode-ui#installAll",
+     "pkg": "@microsoft/vscode-ui",
+     "name": "installAll",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/vscode-ui#lint",
+     "pkg": "@microsoft/vscode-ui",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/vscode-ui#lint:fix",
+     "pkg": "@microsoft/vscode-ui",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/vscode-ui#package",
+     "pkg": "@microsoft/vscode-ui",
+     "name": "package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/vscode-ui#precommit",
+     "pkg": "@microsoft/vscode-ui",
+     "name": "precommit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@microsoft/vscode-ui#prepublishOnly",
+     "pkg": "@microsoft/vscode-ui",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@microsoft/vscode-ui#test:unit",
+     "pkg": "@microsoft/vscode-ui",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#build",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "ms-teams-vscode-extension#build:test",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "build:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#check-format",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "check-format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#check-types",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "check-types",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#format",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#lint",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#lint:fix",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#pack-local",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "pack-local",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#package",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "ms-teams-vscode-extension#precommit",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "precommit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#previewFont",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "previewFont",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#test:debug",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "test:debug",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#test:e2e",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "test:e2e",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#test:integration",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "test:integration",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#test:unit",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#test:unit:vitest",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "test:unit:vitest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#updateFont",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "updateFont",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#version",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "version",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#vite",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "vite",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#vscode:prepublish",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "vscode:prepublish",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "ms-teams-vscode-extension#watch",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "ms-teams-vscode-extension#watch:esbuild",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "watch:esbuild",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#watch:tsc",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "watch:tsc",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ms-teams-vscode-extension#watch:vite",
+     "pkg": "ms-teams-vscode-extension",
+     "name": "watch:vite",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "teamsfx#build",
+     "pkg": "teamsfx",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "teamsfx#clean",
+     "pkg": "teamsfx",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "teamsfx#precommit",
+     "pkg": "teamsfx",
+     "name": "precommit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "teamsfx#prepare",
+     "pkg": "teamsfx",
+     "name": "prepare",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "teamsfx#setup",
+     "pkg": "teamsfx",
+     "name": "setup",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 4
+    },
+    {
+     "id": "teamsfx#setup:cli",
+     "pkg": "teamsfx",
+     "name": "setup:cli",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 4
+    },
+    {
+     "id": "teamsfx#setup:e2e",
+     "pkg": "teamsfx",
+     "name": "setup:e2e",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 4
+    },
+    {
+     "id": "teamsfx#setup:vsc",
+     "pkg": "teamsfx",
+     "name": "setup:vsc",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 4
+    },
+    {
+     "id": "teamsfx#watch",
+     "pkg": "teamsfx",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    }
+   ],
+   "edges": [
+    {
+     "from": "ms-teams-vscode-extension#vscode:prepublish",
+     "to": "ms-teams-vscode-extension#package",
+     "how": "calls"
+    },
+    {
+     "from": "ms-teams-vscode-extension#package",
+     "to": "ms-teams-vscode-extension#check-types",
+     "how": "calls"
+    },
+    {
+     "from": "ms-teams-vscode-extension#package",
+     "to": "ms-teams-vscode-extension#vite",
+     "how": "calls"
+    },
+    {
+     "from": "ms-teams-vscode-extension#build",
+     "to": "ms-teams-vscode-extension#check-types",
+     "how": "calls"
+    },
+    {
+     "from": "ms-teams-vscode-extension#build",
+     "to": "ms-teams-vscode-extension#vite",
+     "how": "calls"
+    },
+    {
+     "from": "ms-teams-vscode-extension#watch",
+     "to": "ms-teams-vscode-extension#watch:esbuild",
+     "how": "calls"
+    },
+    {
+     "from": "ms-teams-vscode-extension#watch",
+     "to": "ms-teams-vscode-extension#watch:tsc",
+     "how": "calls"
+    },
+    {
+     "from": "ms-teams-vscode-extension#watch",
+     "to": "ms-teams-vscode-extension#watch:vite",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/m365-spec-parser#test:unit",
+     "to": "@microsoft/m365-spec-parser#test:unit:node",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/m365-spec-parser#test:unit",
+     "to": "@microsoft/m365-spec-parser#test:unit:browser",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/vscode-ui#prepublishOnly",
+     "to": "@microsoft/vscode-ui#build",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/app-manifest#build",
+     "to": "@microsoft/app-manifest#prebuild",
+     "how": "lifecycle"
+    },
+    {
+     "from": "@microsoft/app-manifest#prebuild",
+     "to": "@microsoft/app-manifest#copy-json-schema",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/app-manifest#test",
+     "to": "@microsoft/app-manifest#test:unit",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/teamsfx-core#prebuild",
+     "to": "@microsoft/teamsfx-core#gen:cli",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/teamsfx-core#build",
+     "to": "@microsoft/teamsfx-core#typecheck:scenario-tooling",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/teamsfx-core#build",
+     "to": "@microsoft/teamsfx-core#prebuild",
+     "how": "lifecycle"
+    },
+    {
+     "from": "@microsoft/teamsfx-core#prepublishOnly",
+     "to": "@microsoft/teamsfx-core#build",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/teamsfx-core#installAll",
+     "to": "@microsoft/teamsfx-core#install:tabs",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/teamsfx-server#build",
+     "to": "@microsoft/teamsfx-server#copy-files",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/teamsfx-server#watch",
+     "to": "@microsoft/teamsfx-server#copy-files",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/teamsfx-server#package",
+     "to": "@microsoft/teamsfx-server#webpack",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/teamsfx-server#package",
+     "to": "@microsoft/teamsfx-server#build:exe",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/teamsfx-server#prepack",
+     "to": "@microsoft/teamsfx-server#webpack",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/m365agentstoolkit-cli#build",
+     "to": "@microsoft/m365agentstoolkit-cli#copy-files",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/m365agentstoolkit-cli#watch",
+     "to": "@microsoft/m365agentstoolkit-cli#copy-files",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/m365agentstoolkit-cli#prepack",
+     "to": "@microsoft/m365agentstoolkit-cli#package",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/teamsfx-api#build",
+     "to": "@microsoft/teamsfx-api#prebuild",
+     "how": "lifecycle"
+    },
+    {
+     "from": "@microsoft/teamsfx-api#build",
+     "to": "@microsoft/teamsfx-api#postbuild",
+     "how": "lifecycle"
+    },
+    {
+     "from": "@microsoft/teamsfx-api#build:api-markdown",
+     "to": "@microsoft/teamsfx-api#build",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/teamsfx-api#prepublishOnly",
+     "to": "@microsoft/teamsfx-api#test:unit",
+     "how": "calls"
+    },
+    {
+     "from": "@microsoft/teamsfx-api#prepublishOnly",
+     "to": "@microsoft/teamsfx-api#build",
+     "how": "calls"
+    },
+    {
+     "from": "teamsfx#setup",
+     "to": "teamsfx#build",
+     "how": "calls"
+    },
+    {
+     "from": "teamsfx#setup:e2e",
+     "to": "ms-teams-vscode-extension#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:e2e",
+     "to": "@microsoft/m365-spec-parser#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:e2e",
+     "to": "@microsoft/metrics-ts#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:e2e",
+     "to": "@microsoft/vscode-ui#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:e2e",
+     "to": "@microsoft/app-manifest#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:e2e",
+     "to": "@microsoft/teamsfx-core#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:e2e",
+     "to": "@microsoft/teamsfx-server#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:e2e",
+     "to": "@microsoft/m365agentstoolkit-cli#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:e2e",
+     "to": "@microsoft/teamsfx-api#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:e2e",
+     "to": "teamsfx#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:cli",
+     "to": "ms-teams-vscode-extension#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:cli",
+     "to": "@microsoft/m365-spec-parser#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:cli",
+     "to": "@microsoft/metrics-ts#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:cli",
+     "to": "@microsoft/vscode-ui#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:cli",
+     "to": "@microsoft/app-manifest#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:cli",
+     "to": "@microsoft/teamsfx-core#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:cli",
+     "to": "@microsoft/teamsfx-server#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:cli",
+     "to": "@microsoft/m365agentstoolkit-cli#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:cli",
+     "to": "@microsoft/teamsfx-api#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:cli",
+     "to": "teamsfx#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:vsc",
+     "to": "ms-teams-vscode-extension#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:vsc",
+     "to": "@microsoft/m365-spec-parser#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:vsc",
+     "to": "@microsoft/metrics-ts#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:vsc",
+     "to": "@microsoft/vscode-ui#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:vsc",
+     "to": "@microsoft/app-manifest#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:vsc",
+     "to": "@microsoft/teamsfx-core#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:vsc",
+     "to": "@microsoft/teamsfx-server#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:vsc",
+     "to": "@microsoft/m365agentstoolkit-cli#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:vsc",
+     "to": "@microsoft/teamsfx-api#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#setup:vsc",
+     "to": "teamsfx#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#watch",
+     "to": "ms-teams-vscode-extension#watch",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#watch",
+     "to": "@microsoft/teamsfx-server#watch",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#watch",
+     "to": "@microsoft/m365agentstoolkit-cli#watch",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#build",
+     "to": "ms-teams-vscode-extension#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#build",
+     "to": "@microsoft/m365-spec-parser#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#build",
+     "to": "@microsoft/metrics-ts#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#build",
+     "to": "@microsoft/vscode-ui#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#build",
+     "to": "@microsoft/app-manifest#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#build",
+     "to": "@microsoft/teamsfx-core#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#build",
+     "to": "@microsoft/teamsfx-server#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#build",
+     "to": "@microsoft/m365agentstoolkit-cli#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "teamsfx#build",
+     "to": "@microsoft/teamsfx-api#build",
+     "how": "fan-out"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 5,
+   "chain": [
+    "teamsfx#setup",
+    "teamsfx#build",
+    "@microsoft/app-manifest#build",
+    "@microsoft/app-manifest#prebuild",
+    "@microsoft/app-manifest#copy-json-schema"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "select-plans-and-run",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 43.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "select-plans-and-run"
+   ],
+   "pathMinP50": 49.2,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 194,
+   "calls": 6
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "p90 is 2.3× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "@microsoft/teamsfx-api#. is a root barrel with `export *` that other packages import: export by name, and split it by area",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 86,
+ "read": {
+  "calls": 86,
+  "fromCache": 0
+ }
+}

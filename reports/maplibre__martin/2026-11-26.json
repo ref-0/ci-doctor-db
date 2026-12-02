@@ -4778,7 +4778,7 @@
   ]
  },
  "practices": {
-  "workflows": 19,
+  "workflows": 20,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
@@ -4788,6 +4788,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -4797,6 +4799,7 @@
   "eslint": false,
   "testRunner": "nextest",
   "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "CLAUDE.md",
@@ -4812,6 +4815,7 @@
    "scheduled": ".github/workflows/ci.yml",
    "depCache": ".github/workflows/autofix.yml",
    "compilerCache": ".github/workflows/python-release.yml",
+   "stableCacheKeys": ".github/workflows/rust.yml",
    "frozenInstall": ".github/workflows/python-release.yml",
    "shardsConfigured": ".github/workflows/rust.yml",
    "timeouts": ".github/workflows/autofix.yml",
@@ -6445,23 +6449,39 @@
  "fixes": [
   {
    "text": "\"rust / Check feature matrix (#)\": the slowest shard takes 1.47× the median, 32% idle; balance shards by measured time",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "9 test files take over 10 s; the slowest, martin::osm_openmaptiles_test openmaptiles_snippet_renders_planetiler_examples, takes 61 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Setup on the critical path: 3.3 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "p90 is 2.2× p50: find what makes the slow runs slow",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Jobs wait 268 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -6469,5 +6489,6 @@
  "read": {
   "calls": 89,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

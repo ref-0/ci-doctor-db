@@ -1,0 +1,5108 @@
+{
+ "repo": "rust-lang/rust-analyzer",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 8.9,
+  "stars": 17035,
+  "forks": 2310,
+  "languages": [
+   [
+    "Rust",
+    97
+   ],
+   [
+    "HTML",
+    2
+   ],
+   [
+    "TypeScript",
+    2
+   ],
+   [
+    "Python",
+    0
+   ]
+  ],
+  "linesOfCode": 563536,
+  "files": 2397,
+  "sourceFiles": 1545,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 510722,
+   "tests": 49141,
+   "integration": 0,
+   "support": 3674
+  },
+  "testShare": 0.09371955976064464,
+  "packages": {
+   "npm": 1,
+   "cargo": 50,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 54,
+  "commitsPerWeekYear": 94.3,
+  "pace": 0.5,
+  "activeAuthors28d": 27,
+  "prsOpenedPerWeek": 23.5,
+  "prsMergedPerWeek": 12.2,
+  "botShareOfMergedPrs": 7.7,
+  "openToMergeHours": {
+   "p50": 0.4,
+   "p90": 340.5,
+   "n": 12
+  },
+  "prRunsPerDay": 21.5,
+  "runsPerMergedPr": 12.3
+ },
+ "window": {
+  "days": 7.5,
+  "runs": 160,
+  "runsInPeriod": 160,
+  "truncated": false,
+  "mainDays": 7.5
+ },
+ "size": "medium",
+ "headsPerWeek": 37,
+ "score": 88,
+ "grade": "B+",
+ "band": "fast",
+ "parts": {
+  "speed": 86,
+  "reliability": 92,
+  "efficiency": 93
+ },
+ "detail": {
+  "speed": {
+   "wait": 76,
+   "forSize": 99,
+   "tail": 85
+  },
+  "reliability": {
+   "flakes": 86,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 64,
+   "setup": 96,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 242.7,
+  "prBilledMinutesPerDay": 307.3,
+  "jobMinutesPerMergedPr": 139.1,
+  "prVcpuMinutesPerDay": 926,
+  "vcpuMinutesPerMergedPr": 530.8,
+  "expectedVcpuMinutesPerMergedPr": 1097,
+  "sizedShare": 1,
+  "usdPerMergedPr": 2.33,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.16,
+  "cancelledShare": 0.07,
+  "failedShare": 0.05,
+  "osMatrix": {
+   "minutesShare": 0.39,
+   "jobs": [
+    "Rust",
+    "proc-macro-srv"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Coverage",
+    "job": "coverage",
+    "step": "Generate code coverage",
+    "runs": 3,
+    "p50Sec": 401,
+    "p90Sec": 416
+   },
+   {
+    "workflow": "CI",
+    "job": "Rust",
+    "step": "Run tests",
+    "runs": 9,
+    "p50Sec": 361,
+    "p90Sec": 516
+   },
+   {
+    "workflow": "CI",
+    "job": "analysis-stats",
+    "step": "Run cargo build -p rust-analyzer",
+    "runs": 3,
+    "p50Sec": 213,
+    "p90Sec": 257
+   },
+   {
+    "workflow": "CI",
+    "job": "proc-macro-srv",
+    "step": "Install rustup-toolchain-install-master",
+    "runs": 6,
+    "p50Sec": 86,
+    "p90Sec": 147
+   },
+   {
+    "workflow": "CI",
+    "job": "analysis-stats",
+    "step": "./rust-analyzer",
+    "runs": 3,
+    "p50Sec": 83,
+    "p90Sec": 88
+   },
+   {
+    "workflow": "rustdoc",
+    "job": "rustdoc",
+    "step": "Build Documentation",
+    "runs": 3,
+    "p50Sec": 75,
+    "p90Sec": 84
+   },
+   {
+    "workflow": "CI",
+    "job": "clippy",
+    "step": "Run cargo clippy --all-targets -- -D clippy::disallowed_macros -D clippy::dbg_ma",
+    "runs": 3,
+    "p50Sec": 60,
+    "p90Sec": 61
+   },
+   {
+    "workflow": "CI",
+    "job": "Rust Cross",
+    "step": "Run cargo check --target=${TARGET} --all-targets",
+    "runs": 9,
+    "p50Sec": 54,
+    "p90Sec": 69
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 57,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 2,
+    "setupMinPerJob": 0.45
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 274.2,
+  "expectedWait": 17.5,
+  "workflowsOnPrs": 4
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 39,
+  "ranHeads": 39,
+  "timed": 31,
+  "p50": 8.883333333333333,
+  "p75": 9.916666666666666,
+  "p90": 10.016666666666667,
+  "redRate": 0.10256410256410256,
+  "rerunRate": 0.02564102564102564,
+  "passedOnRerunRate": 0.02564102564102564,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.15384615384615385,
+  "botHeads": 1,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 1,
+  "bots": [
+   [
+    "workflows-rust-analyzer[bot]",
+    1
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CI",
+    26
+   ],
+   [
+    "Coverage",
+    5
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yaml",
+  "redBy": [
+   [
+    "CI",
+    3
+   ],
+   [
+    "Coverage",
+    2
+   ],
+   [
+    "rustdoc",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 8.883333333333333
+ },
+ "main": {
+  "heads": 13,
+  "p50": null,
+  "p90": null,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.22,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 16,
+  "spanMin": 9.933333333333334,
+  "jobMinutes": 41.85,
+  "billedMinutes": 52,
+  "subMinuteJobs": 6,
+  "queueP50Sec": 2,
+  "queueP90Sec": 2,
+  "setupShare": 0.21239282930631334,
+  "setupMinPerJob": 0.54375,
+  "critical": {
+   "name": "cancel-if-matrix-failed",
+   "minutes": 0.05,
+   "shareOfSpan": 0.006
+  },
+  "longest": {
+   "name": "Rust (windows-latest)",
+   "minutes": 9.8
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    96
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yaml"
+  ],
+  "jobs": 12,
+  "edges": 11,
+  "matrixJobs": 4,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "cancel-if-matrix-failed",
+    "runs": 3
+   },
+   {
+    "name": "conclusion",
+    "runs": 3
+   }
+  ],
+  "chain": [
+   {
+    "name": "Rust (windows-latest)",
+    "minutes": 9.8,
+    "share": 0.99,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 9.8,
+    "setupMin": 1
+   },
+   {
+    "name": "cancel-if-matrix-failed",
+    "minutes": 0.1,
+    "share": 0.01,
+    "blockedMin": 9.8,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 3,
+  "pathJobsP50": 2,
+  "pathMinP50": 9.9,
+  "blockedMinP50": 9.8,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 9.9,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "Rust",
+    "runs": 6,
+    "heldJobs": 2,
+    "jobs": 16,
+    "tookMin": 9.8,
+    "heldJobMin": 13.4
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46551062531,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.9,
+    "path": [
+     "Rust (windows-latest)",
+     "cancel-if-matrix-failed"
+    ],
+    "topBlocker": "Rust",
+    "jobs": [
+     {
+      "name": "rustfmt",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "miri",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "proc-macro-srv (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.5,
+      "setupMin": 2.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.8,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "analysis-stats",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Typo Check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "clippy",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (powerpc-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "proc-macro-srv (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (x86_64-unknown-linux-musl)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (wasm32-unknown-unknown)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.9,
+      "setupMin": 0.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "cancel-if-matrix-failed",
+      "needs": [
+       "rust"
+      ],
+      "readyMin": 9.8,
+      "createdMin": 9.8,
+      "startMin": 9.9,
+      "endMin": 9.9,
+      "blockedMin": 9.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "rust",
+       "rust-cross",
+       "typescript",
+       "typo-check",
+       "proc-macro-srv",
+       "miri",
+       "rustfmt",
+       "clippy",
+       "analysis-stats"
+      ],
+      "readyMin": 9.8,
+      "createdMin": 9.8,
+      "startMin": 9.9,
+      "endMin": 9.9,
+      "blockedMin": 9.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46403972213,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 10.3,
+    "path": [
+     "Rust (windows-latest)",
+     "conclusion"
+    ],
+    "topBlocker": "Rust",
+    "jobs": [
+     {
+      "name": "proc-macro-srv (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.4,
+      "setupMin": 3.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "rustfmt",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "analysis-stats",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Typo Check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "proc-macro-srv (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.8,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "miri",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 10.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.2,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (x86_64-unknown-linux-musl)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (powerpc-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.4,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "clippy",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (wasm32-unknown-unknown)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cancel-if-matrix-failed",
+      "needs": [
+       "rust"
+      ],
+      "readyMin": 10.2,
+      "createdMin": 10.2,
+      "startMin": 10.3,
+      "endMin": 10.3,
+      "blockedMin": 10.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "rust",
+       "rust-cross",
+       "typescript",
+       "typo-check",
+       "proc-macro-srv",
+       "miri",
+       "rustfmt",
+       "clippy",
+       "analysis-stats"
+      ],
+      "readyMin": 10.2,
+      "createdMin": 10.2,
+      "startMin": 10.3,
+      "endMin": 10.3,
+      "blockedMin": 10.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46397330498,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.9,
+    "path": [
+     "Rust (windows-latest)",
+     "cancel-if-matrix-failed"
+    ],
+    "topBlocker": "Rust",
+    "jobs": [
+     {
+      "name": "miri",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Typo Check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.8,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "analysis-stats",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "proc-macro-srv (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.4,
+      "setupMin": 3.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (powerpc-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "clippy",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "rustfmt",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.8,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Rust Cross (x86_64-unknown-linux-musl)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "proc-macro-srv (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (wasm32-unknown-unknown)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cancel-if-matrix-failed",
+      "needs": [
+       "rust"
+      ],
+      "readyMin": 9.8,
+      "createdMin": 9.8,
+      "startMin": 9.9,
+      "endMin": 9.9,
+      "blockedMin": 9.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "rust",
+       "rust-cross",
+       "typescript",
+       "typo-check",
+       "proc-macro-srv",
+       "miri",
+       "rustfmt",
+       "clippy",
+       "analysis-stats"
+      ],
+      "readyMin": 9.8,
+      "createdMin": 9.8,
+      "startMin": 9.9,
+      "endMin": 9.9,
+      "blockedMin": 9.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46391679625,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 10,
+    "path": [
+     "Rust (windows-latest)",
+     "conclusion"
+    ],
+    "topBlocker": "Rust",
+    "jobs": [
+     {
+      "name": "rustfmt",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Typo Check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (wasm32-unknown-unknown)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "clippy",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "analysis-stats",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (x86_64-unknown-linux-musl)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "proc-macro-srv (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.2,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "miri",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (powerpc-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.4,
+      "setupMin": 0.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Rust (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.9,
+      "setupMin": 1.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "proc-macro-srv (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.1,
+      "setupMin": 2.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cancel-if-matrix-failed",
+      "needs": [
+       "rust"
+      ],
+      "readyMin": 9.9,
+      "createdMin": 9.9,
+      "startMin": 10,
+      "endMin": 10,
+      "blockedMin": 9.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "rust",
+       "rust-cross",
+       "typescript",
+       "typo-check",
+       "proc-macro-srv",
+       "miri",
+       "rustfmt",
+       "clippy",
+       "analysis-stats"
+      ],
+      "readyMin": 9.9,
+      "createdMin": 9.9,
+      "startMin": 10,
+      "endMin": 10,
+      "blockedMin": 9.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46381390794,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 8.3,
+    "path": [
+     "Rust (windows-latest)",
+     "cancel-if-matrix-failed"
+    ],
+    "topBlocker": "Rust",
+    "jobs": [
+     {
+      "name": "miri",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (wasm32-unknown-unknown)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "analysis-stats",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Typo Check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.2,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (powerpc-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (x86_64-unknown-linux-musl)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.1,
+      "setupMin": 0.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "proc-macro-srv (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.5,
+      "setupMin": 3.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "rustfmt",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "proc-macro-srv (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "clippy",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "rust",
+       "rust-cross",
+       "typescript",
+       "typo-check",
+       "proc-macro-srv",
+       "miri",
+       "rustfmt",
+       "clippy",
+       "analysis-stats"
+      ],
+      "readyMin": 8.3,
+      "createdMin": 8.3,
+      "startMin": 8.3,
+      "endMin": 8.3,
+      "blockedMin": 8.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cancel-if-matrix-failed",
+      "needs": [
+       "rust"
+      ],
+      "readyMin": 8.3,
+      "createdMin": 8.3,
+      "startMin": 8.3,
+      "endMin": 8.3,
+      "blockedMin": 8.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46379267383,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 11.9,
+    "path": [
+     "Rust (macos-latest)",
+     "conclusion"
+    ],
+    "topBlocker": "Rust",
+    "jobs": [
+     {
+      "name": "analysis-stats",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Typo Check",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "proc-macro-srv (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "rustfmt",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "miri",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.9,
+      "setupMin": 1.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (powerpc-unknown-linux-gnu)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (wasm32-unknown-unknown)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "proc-macro-srv (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.5,
+      "setupMin": 3.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust Cross (x86_64-unknown-linux-musl)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "clippy",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Rust (macos-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 11.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11.7,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "cancel-if-matrix-failed",
+      "needs": [
+       "rust"
+      ],
+      "readyMin": 11.8,
+      "createdMin": 11.8,
+      "startMin": 11.9,
+      "endMin": 11.9,
+      "blockedMin": 11.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "rust",
+       "rust-cross",
+       "typescript",
+       "typo-check",
+       "proc-macro-srv",
+       "miri",
+       "rustfmt",
+       "clippy",
+       "analysis-stats"
+      ],
+      "readyMin": 11.8,
+      "createdMin": 11.8,
+      "startMin": 11.9,
+      "endMin": 11.9,
+      "blockedMin": 11.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 8338,
+  "over10s": 5,
+  "top": [
+   {
+    "file": "hir-ide tests::consteval::exec_limits",
+    "sec": 231.458,
+    "job": "Rust (windows-latest)"
+   },
+   {
+    "file": "rust-analyzer::slow-tests cli::ssr_preserves_crlf",
+    "sec": 56.016,
+    "job": "Rust (ubuntu-latest)"
+   },
+   {
+    "file": "rust-analyzer::slow-tests resolve_proc_macro",
+    "sec": 54.291,
+    "job": "Rust (ubuntu-latest)"
+   },
+   {
+    "file": "rust-analyzer::slow-tests completes_items_from_standard_library",
+    "sec": 52.018,
+    "job": "Rust (ubuntu-latest)"
+   },
+   {
+    "file": "ide syntax_highlighting::tests::benchmark_syntax_highlighting_parser",
+    "sec": 29.144,
+    "job": "Rust (ubuntu-latest)"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 10,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": null,
+  "stableCacheKeys": false,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": "nextest",
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "compilerCache",
+    "path": ".github/workflows/metrics.yaml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/ci.yaml",
+   "pathFilters": ".github/workflows/ci.yaml",
+   "affected": ".github/workflows/ci.yaml",
+   "mergeQueue": ".github/workflows/ci.yaml",
+   "scheduled": ".github/workflows/fuzz.yml",
+   "depCache": ".github/workflows/metrics.yaml",
+   "frozenInstall": ".github/workflows/autopublish.yaml",
+   "timeouts": ".github/workflows/ci.yaml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "compilerCache: .github/workflows/metrics.yaml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    97
+   ],
+   [
+    "HTML",
+    2
+   ],
+   [
+    "TypeScript",
+    2
+   ],
+   [
+    "Python",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Cargo"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 1,
+   "cargo": 50,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "cargo nextest",
+   "cargo test"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Prettier",
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "rustc-hash",
+    "ecosystem": "cargo",
+    "packages": 22
+   },
+   {
+    "name": "tracing",
+    "ecosystem": "cargo",
+    "packages": 21
+   },
+   {
+    "name": "itertools",
+    "ecosystem": "cargo",
+    "packages": 17
+   },
+   {
+    "name": "triomphe",
+    "ecosystem": "cargo",
+    "packages": 14
+   },
+   {
+    "name": "smallvec",
+    "ecosystem": "cargo",
+    "packages": 13
+   },
+   {
+    "name": "cov-mark",
+    "ecosystem": "cargo",
+    "packages": 11
+   },
+   {
+    "name": "either",
+    "ecosystem": "cargo",
+    "packages": 11
+   },
+   {
+    "name": "salsa",
+    "ecosystem": "cargo",
+    "packages": 10
+   },
+   {
+    "name": "arrayvec",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "crossbeam-channel",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "indexmap",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "rayon",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "anyhow",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "oorandom",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "ra-ap-rustc_lexer",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "ra-ap-rustc_type_ir",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "rustc_apfloat",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "semver",
+    "ecosystem": "cargo",
+    "packages": 5
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    96
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "base-db",
+     "path": "crates/base-db/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cfg",
+      "intern",
+      "la-arena",
+      "span",
+      "syntax",
+      "vfs"
+     ]
+    },
+    {
+     "name": "cfg",
+     "path": "crates/cfg/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "expect-test",
+      "intern",
+      "syntax",
+      "syntax-bridge",
+      "tt"
+     ]
+    },
+    {
+     "name": "edition",
+     "path": "crates/edition/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "hir-def",
+     "path": "crates/hir-def/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "base-db",
+      "cfg",
+      "expect-test",
+      "hir-expand",
+      "intern",
+      "la-arena",
+      "span",
+      "stdx",
+      "syntax",
+      "syntax-bridge",
+      "test-fixture",
+      "test-utils",
+      "tt"
+     ]
+    },
+    {
+     "name": "hir-expand",
+     "path": "crates/hir-expand/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "base-db",
+      "cfg",
+      "expect-test",
+      "intern",
+      "mbe",
+      "parser",
+      "span",
+      "stdx",
+      "syntax",
+      "syntax-bridge",
+      "tt"
+     ]
+    },
+    {
+     "name": "hir-ide",
+     "path": "crates/hir-ide/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "base-db",
+      "expect-test",
+      "hir-def",
+      "hir-expand",
+      "hir-ty",
+      "intern",
+      "la-arena",
+      "macros",
+      "project-model",
+      "span",
+      "stdx",
+      "syntax",
+      "test-fixture",
+      "test-utils"
+     ]
+    },
+    {
+     "name": "hir-ty",
+     "path": "crates/hir-ty/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "base-db",
+      "hir-def",
+      "hir-expand",
+      "intern",
+      "la-arena",
+      "macros",
+      "span",
+      "stdx",
+      "syntax"
+     ]
+    },
+    {
+     "name": "hir",
+     "path": "crates/hir/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "base-db",
+      "cfg",
+      "expect-test",
+      "hir-def",
+      "hir-expand",
+      "hir-ide",
+      "intern",
+      "la-arena",
+      "span",
+      "stdx",
+      "syntax",
+      "syntax-bridge",
+      "test-fixture",
+      "test-utils",
+      "tt"
+     ]
+    },
+    {
+     "name": "ide-assists",
+     "path": "crates/ide-assists/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "expect-test",
+      "hir",
+      "ide-db",
+      "stdx",
+      "syntax",
+      "test-fixture",
+      "test-utils"
+     ]
+    },
+    {
+     "name": "ide-completion",
+     "path": "crates/ide-completion/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "base-db",
+      "expect-test",
+      "hir",
+      "ide-db",
+      "macros",
+      "stdx",
+      "syntax",
+      "test-fixture",
+      "test-utils"
+     ]
+    },
+    {
+     "name": "ide-db",
+     "path": "crates/ide-db/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "base-db",
+      "expect-test",
+      "hir",
+      "line-index",
+      "macros",
+      "parser",
+      "profile",
+      "span",
+      "stdx",
+      "syntax",
+      "test-fixture",
+      "test-utils",
+      "vfs"
+     ]
+    },
+    {
+     "name": "ide-diagnostics",
+     "path": "crates/ide-diagnostics/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cfg",
+      "expect-test",
+      "hir",
+      "ide-db",
+      "paths",
+      "stdx",
+      "syntax",
+      "test-fixture",
+      "test-utils"
+     ]
+    },
+    {
+     "name": "ide-ssr",
+     "path": "crates/ide-ssr/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "expect-test",
+      "hir",
+      "ide-db",
+      "parser",
+      "syntax",
+      "test-fixture",
+      "test-utils"
+     ]
+    },
+    {
+     "name": "ide",
+     "path": "crates/ide/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cfg",
+      "expect-test",
+      "hir",
+      "ide-assists",
+      "ide-completion",
+      "ide-db",
+      "ide-diagnostics",
+      "ide-ssr",
+      "macros",
+      "profile",
+      "span",
+      "stdx",
+      "syntax",
+      "test-fixture",
+      "test-utils",
+      "toolchain"
+     ]
+    },
+    {
+     "name": "intern",
+     "path": "crates/intern/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "load-cargo",
+     "path": "crates/load-cargo/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "hir-expand",
+      "ide-db",
+      "intern",
+      "proc-macro-api",
+      "project-model",
+      "span",
+      "tt",
+      "vfs",
+      "vfs-notify"
+     ]
+    },
+    {
+     "name": "macros",
+     "path": "crates/macros/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "mbe",
+     "path": "crates/mbe/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "expect-test",
+      "intern",
+      "parser",
+      "span",
+      "stdx",
+      "syntax",
+      "syntax-bridge",
+      "test-utils",
+      "tt"
+     ]
+    },
+    {
+     "name": "parser",
+     "path": "crates/parser/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "edition",
+      "expect-test",
+      "stdx"
+     ]
+    },
+    {
+     "name": "paths",
+     "path": "crates/paths/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "proc-macro-api",
+     "path": "crates/proc-macro-api/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "intern",
+      "paths",
+      "span",
+      "stdx",
+      "tt"
+     ]
+    },
+    {
+     "name": "proc-macro-srv-cli",
+     "path": "crates/proc-macro-srv-cli/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "expect-test",
+      "intern",
+      "paths",
+      "proc-macro-api",
+      "proc-macro-srv",
+      "proc-macro-test",
+      "span",
+      "tt"
+     ]
+    },
+    {
+     "name": "proc-macro-srv",
+     "path": "crates/proc-macro-srv/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "expect-test",
+      "intern",
+      "line-index",
+      "paths",
+      "proc-macro-api",
+      "proc-macro-test",
+      "span",
+      "stdx",
+      "tt"
+     ]
+    },
+    {
+     "name": "proc-macro-test",
+     "path": "crates/proc-macro-srv/proc-macro-test/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "proc-macro-test-impl",
+     "path": "crates/proc-macro-srv/proc-macro-test/imp/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "profile",
+     "path": "crates/profile/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "project-model",
+     "path": "crates/project-model/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "base-db",
+      "cfg",
+      "expect-test",
+      "intern",
+      "la-arena",
+      "paths",
+      "span",
+      "stdx",
+      "toolchain"
+     ]
+    },
+    {
+     "name": "rust-analyzer",
+     "path": "crates/rust-analyzer/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cfg",
+      "expect-test",
+      "hir",
+      "hir-def",
+      "hir-ty",
+      "ide",
+      "ide-completion",
+      "ide-db",
+      "ide-ssr",
+      "intern",
+      "load-cargo",
+      "lsp-server",
+      "parser",
+      "paths",
+      "proc-macro-api",
+      "profile",
+      "project-model",
+      "stdx",
+      "syntax",
+      "syntax-bridge",
+      "test-fixture",
+      "test-utils",
+      "toolchain",
+      "vfs",
+      "vfs-notify"
+     ]
+    },
+    {
+     "name": "span",
+     "path": "crates/span/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "la-arena",
+      "stdx",
+      "syntax",
+      "text-size",
+      "vfs"
+     ]
+    },
+    {
+     "name": "stdx",
+     "path": "crates/stdx/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "syntax-bridge",
+     "path": "crates/syntax-bridge/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "expect-test",
+      "intern",
+      "parser",
+      "span",
+      "stdx",
+      "syntax",
+      "test-utils",
+      "tt"
+     ]
+    },
+    {
+     "name": "syntax",
+     "path": "crates/syntax/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "expect-test",
+      "parser",
+      "smol_str",
+      "stdx",
+      "test-utils"
+     ]
+    },
+    {
+     "name": "syntax-fuzz",
+     "path": "crates/syntax/fuzz/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "syntax"
+     ]
+    },
+    {
+     "name": "test-fixture",
+     "path": "crates/test-fixture/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "base-db",
+      "cfg",
+      "hir-expand",
+      "intern",
+      "paths",
+      "span",
+      "stdx",
+      "test-utils",
+      "tt"
+     ]
+    },
+    {
+     "name": "test-utils",
+     "path": "crates/test-utils/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "paths",
+      "profile",
+      "stdx",
+      "text-size"
+     ]
+    },
+    {
+     "name": "toolchain",
+     "path": "crates/toolchain/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "tt",
+     "path": "crates/tt/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "intern",
+      "span",
+      "stdx",
+      "text-size"
+     ]
+    },
+    {
+     "name": "vfs-notify",
+     "path": "crates/vfs-notify/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "paths",
+      "stdx",
+      "vfs"
+     ]
+    },
+    {
+     "name": "vfs",
+     "path": "crates/vfs/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "paths",
+      "stdx"
+     ]
+    },
+    {
+     "name": "rust-analyzer",
+     "path": "editors/code/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "expect-test",
+     "path": "lib/expect-test/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "la-arena",
+     "path": "lib/la-arena/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "line-index",
+     "path": "lib/line-index/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "text-size"
+     ]
+    },
+    {
+     "name": "lsp-server",
+     "path": "lib/lsp-server/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "smol_str",
+     "path": "lib/smol_str/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "text-size",
+     "path": "lib/text-size/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "ungrammar",
+     "path": "lib/ungrammar/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "ungrammar2json",
+     "path": "lib/ungrammar/ungrammar2json/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "ungrammar"
+     ]
+    }
+   ],
+   "count": 49,
+   "edges": 254,
+   "cycles": [],
+   "maxDepth": 17,
+   "topFanIn": [
+    {
+     "name": "stdx",
+     "ecosystem": "cargo",
+     "dependents": 24
+    },
+    {
+     "name": "expect-test",
+     "ecosystem": "cargo",
+     "dependents": 19
+    },
+    {
+     "name": "syntax",
+     "ecosystem": "cargo",
+     "dependents": 18
+    },
+    {
+     "name": "intern",
+     "ecosystem": "cargo",
+     "dependents": 17
+    },
+    {
+     "name": "span",
+     "ecosystem": "cargo",
+     "dependents": 17
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 49,
+    "edges": 254
+   },
+   "nodes": [
+    {
+     "id": "stdx",
+     "dir": "crates/stdx",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 24,
+     "depth": 0
+    },
+    {
+     "id": "expect-test",
+     "dir": "lib/expect-test",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 19,
+     "depth": 0
+    },
+    {
+     "id": "syntax",
+     "dir": "crates/syntax",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 18,
+     "depth": 2
+    },
+    {
+     "id": "intern",
+     "dir": "crates/intern",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 17,
+     "depth": 0
+    },
+    {
+     "id": "span",
+     "dir": "crates/span",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 17,
+     "depth": 3
+    },
+    {
+     "id": "test-utils",
+     "dir": "crates/test-utils",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 14,
+     "depth": 1
+    },
+    {
+     "id": "tt",
+     "dir": "crates/tt",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 11,
+     "depth": 4
+    },
+    {
+     "id": "paths",
+     "dir": "crates/paths",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 10,
+     "depth": 0
+    },
+    {
+     "id": "test-fixture",
+     "dir": "crates/test-fixture",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 10,
+     "depth": 9
+    },
+    {
+     "id": "base-db",
+     "dir": "crates/base-db",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 9,
+     "depth": 7
+    },
+    {
+     "id": "cfg",
+     "dir": "crates/cfg",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 9,
+     "depth": 6
+    },
+    {
+     "id": "hir",
+     "dir": "crates/hir",
+     "ecosystem": "cargo",
+     "dependencies": 15,
+     "dependents": 7,
+     "depth": 13
+    },
+    {
+     "id": "ide-db",
+     "dir": "crates/ide-db",
+     "ecosystem": "cargo",
+     "dependencies": 13,
+     "dependents": 7,
+     "depth": 14
+    },
+    {
+     "id": "la-arena",
+     "dir": "lib/la-arena",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 7,
+     "depth": 0
+    },
+    {
+     "id": "parser",
+     "dir": "crates/parser",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 7,
+     "depth": 1
+    },
+    {
+     "id": "hir-expand",
+     "dir": "crates/hir-expand",
+     "ecosystem": "cargo",
+     "dependencies": 11,
+     "dependents": 6,
+     "depth": 8
+    },
+    {
+     "id": "syntax-bridge",
+     "dir": "crates/syntax-bridge",
+     "ecosystem": "cargo",
+     "dependencies": 8,
+     "dependents": 6,
+     "depth": 5
+    },
+    {
+     "id": "vfs",
+     "dir": "crates/vfs",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 6,
+     "depth": 1
+    },
+    {
+     "id": "macros",
+     "dir": "crates/macros",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 5,
+     "depth": 0
+    },
+    {
+     "id": "hir-def",
+     "dir": "crates/hir-def",
+     "ecosystem": "cargo",
+     "dependencies": 13,
+     "dependents": 4,
+     "depth": 10
+    },
+    {
+     "id": "proc-macro-api",
+     "dir": "crates/proc-macro-api",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 4,
+     "depth": 5
+    },
+    {
+     "id": "profile",
+     "dir": "crates/profile",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "text-size",
+     "dir": "lib/text-size",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "project-model",
+     "dir": "crates/project-model",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 3,
+     "depth": 8
+    },
+    {
+     "id": "toolchain",
+     "dir": "crates/toolchain",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "hir-ty",
+     "dir": "crates/hir-ty",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 2,
+     "depth": 11
+    },
+    {
+     "id": "ide-completion",
+     "dir": "crates/ide-completion",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 2,
+     "depth": 15
+    },
+    {
+     "id": "ide-ssr",
+     "dir": "crates/ide-ssr",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 2,
+     "depth": 15
+    },
+    {
+     "id": "line-index",
+     "dir": "lib/line-index",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "proc-macro-test",
+     "dir": "crates/proc-macro-srv/proc-macro-test",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "vfs-notify",
+     "dir": "crates/vfs-notify",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "edition",
+     "dir": "crates/edition",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "hir-ide",
+     "dir": "crates/hir-ide",
+     "ecosystem": "cargo",
+     "dependencies": 14,
+     "dependents": 1,
+     "depth": 12
+    },
+    {
+     "id": "ide",
+     "dir": "crates/ide",
+     "ecosystem": "cargo",
+     "dependencies": 16,
+     "dependents": 1,
+     "depth": 16
+    },
+    {
+     "id": "ide-assists",
+     "dir": "crates/ide-assists",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 1,
+     "depth": 15
+    },
+    {
+     "id": "ide-diagnostics",
+     "dir": "crates/ide-diagnostics",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 1,
+     "depth": 15
+    },
+    {
+     "id": "load-cargo",
+     "dir": "crates/load-cargo",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 1,
+     "depth": 15
+    },
+    {
+     "id": "lsp-server",
+     "dir": "lib/lsp-server",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "mbe",
+     "dir": "crates/mbe",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 1,
+     "depth": 6
+    },
+    {
+     "id": "proc-macro-srv",
+     "dir": "crates/proc-macro-srv",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 1,
+     "depth": 6
+    },
+    {
+     "id": "smol_str",
+     "dir": "lib/smol_str",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "ungrammar",
+     "dir": "lib/ungrammar",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "proc-macro-srv-cli",
+     "dir": "crates/proc-macro-srv-cli",
+     "ecosystem": "cargo",
+     "dependencies": 8,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "proc-macro-test-impl",
+     "dir": "crates/proc-macro-srv/proc-macro-test/imp",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "rust-analyzer",
+     "dir": "crates/rust-analyzer",
+     "ecosystem": "cargo",
+     "dependencies": 25,
+     "dependents": 0,
+     "depth": 17
+    },
+    {
+     "id": "rust-analyzer",
+     "dir": "editors/code",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "syntax-fuzz",
+     "dir": "crates/syntax/fuzz",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 3
+    },
+    {
+     "id": "ungrammar2json",
+     "dir": "lib/ungrammar/ungrammar2json",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "base-db",
+     "to": "cfg",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "base-db",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "base-db",
+     "to": "la-arena",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "base-db",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "base-db",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "base-db",
+     "to": "vfs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cfg",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cfg",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cfg",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cfg",
+     "to": "syntax-bridge",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cfg",
+     "to": "tt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "base-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "cfg",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "hir-expand",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "la-arena",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "syntax-bridge",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "test-fixture",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-def",
+     "to": "tt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-expand",
+     "to": "base-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-expand",
+     "to": "cfg",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-expand",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-expand",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-expand",
+     "to": "mbe",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-expand",
+     "to": "parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-expand",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-expand",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-expand",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-expand",
+     "to": "syntax-bridge",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-expand",
+     "to": "tt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "base-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "hir-def",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "hir-expand",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "hir-ty",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "la-arena",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "macros",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "project-model",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "test-fixture",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ide",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ty",
+     "to": "base-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ty",
+     "to": "hir-def",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ty",
+     "to": "hir-expand",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ty",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ty",
+     "to": "la-arena",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ty",
+     "to": "macros",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ty",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ty",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir-ty",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "base-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "cfg",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "hir-def",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "hir-expand",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "hir-ide",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "la-arena",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "syntax-bridge",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "test-fixture",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "hir",
+     "to": "tt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-assists",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-assists",
+     "to": "hir",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-assists",
+     "to": "ide-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-assists",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-assists",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-assists",
+     "to": "test-fixture",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-assists",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-completion",
+     "to": "base-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-completion",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-completion",
+     "to": "hir",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-completion",
+     "to": "ide-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-completion",
+     "to": "macros",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-completion",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-completion",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-completion",
+     "to": "test-fixture",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-completion",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "base-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "hir",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "line-index",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "macros",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "profile",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "test-fixture",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-db",
+     "to": "vfs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-diagnostics",
+     "to": "cfg",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-diagnostics",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-diagnostics",
+     "to": "hir",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-diagnostics",
+     "to": "ide-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-diagnostics",
+     "to": "paths",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-diagnostics",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-diagnostics",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-diagnostics",
+     "to": "test-fixture",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-diagnostics",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-ssr",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-ssr",
+     "to": "hir",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-ssr",
+     "to": "ide-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-ssr",
+     "to": "parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-ssr",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-ssr",
+     "to": "test-fixture",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide-ssr",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "cfg",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "hir",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "ide-assists",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "ide-completion",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "ide-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "ide-diagnostics",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "ide-ssr",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "macros",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "profile",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "test-fixture",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ide",
+     "to": "toolchain",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "load-cargo",
+     "to": "hir-expand",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "load-cargo",
+     "to": "ide-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "load-cargo",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "load-cargo",
+     "to": "proc-macro-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "load-cargo",
+     "to": "project-model",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "load-cargo",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "load-cargo",
+     "to": "tt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "load-cargo",
+     "to": "vfs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "load-cargo",
+     "to": "vfs-notify",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mbe",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mbe",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mbe",
+     "to": "parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mbe",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mbe",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mbe",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mbe",
+     "to": "syntax-bridge",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mbe",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mbe",
+     "to": "tt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "parser",
+     "to": "edition",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "parser",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "parser",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-api",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-api",
+     "to": "paths",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-api",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-api",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-api",
+     "to": "tt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv-cli",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv-cli",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv-cli",
+     "to": "paths",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv-cli",
+     "to": "proc-macro-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv-cli",
+     "to": "proc-macro-srv",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv-cli",
+     "to": "proc-macro-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv-cli",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv-cli",
+     "to": "tt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv",
+     "to": "line-index",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv",
+     "to": "paths",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv",
+     "to": "proc-macro-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv",
+     "to": "proc-macro-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "proc-macro-srv",
+     "to": "tt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "project-model",
+     "to": "base-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "project-model",
+     "to": "cfg",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "project-model",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "project-model",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "project-model",
+     "to": "la-arena",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "project-model",
+     "to": "paths",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "project-model",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "project-model",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "project-model",
+     "to": "toolchain",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "cfg",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "hir",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "hir-def",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "hir-ty",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "ide",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "ide-completion",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "ide-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "ide-ssr",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "load-cargo",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "lsp-server",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "paths",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "proc-macro-api",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "profile",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "project-model",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "syntax-bridge",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "test-fixture",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "toolchain",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "vfs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rust-analyzer",
+     "to": "vfs-notify",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "span",
+     "to": "la-arena",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "span",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "span",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "span",
+     "to": "text-size",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "span",
+     "to": "vfs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax-bridge",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax-bridge",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax-bridge",
+     "to": "parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax-bridge",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax-bridge",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax-bridge",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax-bridge",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax-bridge",
+     "to": "tt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax",
+     "to": "expect-test",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax",
+     "to": "parser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax",
+     "to": "smol_str",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "syntax-fuzz",
+     "to": "syntax",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-fixture",
+     "to": "base-db",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-fixture",
+     "to": "cfg",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-fixture",
+     "to": "hir-expand",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-fixture",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-fixture",
+     "to": "paths",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-fixture",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-fixture",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-fixture",
+     "to": "test-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-fixture",
+     "to": "tt",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-utils",
+     "to": "paths",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-utils",
+     "to": "profile",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-utils",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "test-utils",
+     "to": "text-size",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tt",
+     "to": "intern",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tt",
+     "to": "span",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tt",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "tt",
+     "to": "text-size",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "vfs-notify",
+     "to": "paths",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "vfs-notify",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "vfs-notify",
+     "to": "vfs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "vfs",
+     "to": "paths",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "vfs",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "line-index",
+     "to": "text-size",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "ungrammar2json",
+     "to": "ungrammar",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 17,
+   "chain": [
+    "rust-analyzer",
+    "ide",
+    "ide-assists",
+    "ide-db",
+    "hir",
+    "hir-ide",
+    "hir-ty",
+    "hir-def",
+    "test-fixture",
+    "hir-expand",
+    "base-db",
+    "cfg",
+    "syntax-bridge",
+    "tt",
+    "span",
+    "syntax",
+    "parser",
+    "edition"
+   ],
+   "topFanIn": [
+    {
+     "name": "stdx",
+     "ecosystem": "cargo",
+     "dependents": 24
+    },
+    {
+     "name": "expect-test",
+     "ecosystem": "cargo",
+     "dependents": 19
+    },
+    {
+     "name": "syntax",
+     "ecosystem": "cargo",
+     "dependents": 18
+    },
+    {
+     "name": "intern",
+     "ecosystem": "cargo",
+     "dependents": 17
+    },
+    {
+     "name": "span",
+     "ecosystem": "cargo",
+     "dependents": 17
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "packages": 1,
+    "packagesWithEntries": 1,
+    "filesRead": 1,
+    "undecided": 0
+   },
+   "nodes": [
+    {
+     "id": "rust-analyzer#.",
+     "pkg": "rust-analyzer",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "editors/code/src/main.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 12,
+    "edges": 7,
+    "cached": 0,
+    "trackedFiles": 2397
+   },
+   "nodes": [
+    {
+     "id": "rust-analyzer#build",
+     "pkg": "rust-analyzer",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "rust-analyzer#build-base",
+     "pkg": "rust-analyzer",
+     "name": "build-base",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "rust-analyzer#format",
+     "pkg": "rust-analyzer",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "rust-analyzer#format:check",
+     "pkg": "rust-analyzer",
+     "name": "format:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "rust-analyzer#lint",
+     "pkg": "rust-analyzer",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "rust-analyzer#lint:fix",
+     "pkg": "rust-analyzer",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "rust-analyzer#package",
+     "pkg": "rust-analyzer",
+     "name": "package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "rust-analyzer#pretest",
+     "pkg": "rust-analyzer",
+     "name": "pretest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "rust-analyzer#test",
+     "pkg": "rust-analyzer",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "rust-analyzer#typecheck",
+     "pkg": "rust-analyzer",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "rust-analyzer#vscode:prepublish",
+     "pkg": "rust-analyzer",
+     "name": "vscode:prepublish",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "rust-analyzer#watch",
+     "pkg": "rust-analyzer",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "rust-analyzer#vscode:prepublish",
+     "to": "rust-analyzer#build-base",
+     "how": "calls"
+    },
+    {
+     "from": "rust-analyzer#build",
+     "to": "rust-analyzer#build-base",
+     "how": "calls"
+    },
+    {
+     "from": "rust-analyzer#watch",
+     "to": "rust-analyzer#build-base",
+     "how": "calls"
+    },
+    {
+     "from": "rust-analyzer#lint:fix",
+     "to": "rust-analyzer#lint",
+     "how": "calls"
+    },
+    {
+     "from": "rust-analyzer#pretest",
+     "to": "rust-analyzer#typecheck",
+     "how": "calls"
+    },
+    {
+     "from": "rust-analyzer#pretest",
+     "to": "rust-analyzer#build",
+     "how": "calls"
+    },
+    {
+     "from": "rust-analyzer#test",
+     "to": "rust-analyzer#pretest",
+     "how": "lifecycle"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 4,
+   "chain": [
+    "rust-analyzer#test",
+    "rust-analyzer#pretest",
+    "rust-analyzer#build",
+    "rust-analyzer#build-base"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 12,
+    "edges": 11,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "rustfmt",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "miri",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "proc-macro-srv (windows-latest)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 3.5,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Rust (windows-latest)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 9.8,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "analysis-stats",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 5.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "changes",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Typo Check",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Rust (ubuntu-latest)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 6.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "clippy",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Rust Cross (powerpc-unknown-linux-gnu)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "proc-macro-srv (ubuntu-latest)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 2.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Rust Cross (x86_64-unknown-linux-musl)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Rust Cross (wasm32-unknown-unknown)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Rust (macos-latest)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 2.9,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "cancel-if-matrix-failed",
+     "needs": [
+      "rust"
+     ],
+     "onPath": true,
+     "blockedMin": 9.8,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "conclusion",
+     "needs": [
+      "rust",
+      "rust-cross",
+      "typescript",
+      "typo-check",
+      "proc-macro-srv",
+      "miri",
+      "rustfmt",
+      "clippy",
+      "analysis-stats"
+     ],
+     "onPath": false,
+     "blockedMin": 9.8,
+     "queueMin": 0,
+     "workMin": 0,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "cancel-if-matrix-failed",
+     "to": "rust"
+    },
+    {
+     "from": "conclusion",
+     "to": "rust"
+    },
+    {
+     "from": "conclusion",
+     "to": "rust-cross"
+    },
+    {
+     "from": "conclusion",
+     "to": "typescript"
+    },
+    {
+     "from": "conclusion",
+     "to": "typo-check"
+    },
+    {
+     "from": "conclusion",
+     "to": "proc-macro-srv"
+    },
+    {
+     "from": "conclusion",
+     "to": "miri"
+    },
+    {
+     "from": "conclusion",
+     "to": "rustfmt"
+    },
+    {
+     "from": "conclusion",
+     "to": "clippy"
+    },
+    {
+     "from": "conclusion",
+     "to": "analysis-stats"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "Rust (windows-latest)",
+    "cancel-if-matrix-failed"
+   ],
+   "pathMinP50": 9.9,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 1,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"Rust (windows-latest)\" runs 10 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "5 test files take over 10 s; the slowest, hir-ide tests::consteval::exec_limits, takes 231 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "A cache is keyed on the commit or the run with no `restore-keys`, so it never hits: key it on the lockfile",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 44,
+ "read": {
+  "calls": 44,
+  "fromCache": 0
+ }
+}

@@ -2026,7 +2026,7 @@
   "top": []
  },
  "practices": {
-  "workflows": 102,
+  "workflows": 104,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
@@ -2036,15 +2036,18 @@
   "depCache": true,
   "remoteCache": null,
   "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": null,
   "shardsConfigured": true,
-  "timeouts": null,
+  "timeouts": true,
   "taskRunner": "nx.json",
   "packageManager": "pnpm",
   "fastLint": false,
   "eslint": true,
   "testRunner": "vitest",
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md",
@@ -2052,15 +2055,23 @@
   ],
   "agentRules": true,
   "preCommit": true,
-  "hints": [],
+  "hints": [
+   {
+    "practice": "mergeQueue",
+    "path": ".github/workflows/externalized-datasources-reminder.yml",
+    "kind": "word"
+   }
+  ],
   "where": {
    "cancelInProgress": ".github/workflows/actionlint.yml",
    "pathFilters": ".github/workflows/actionlint.yml",
    "affected": ".github/workflows/backend-code-checks.yml",
    "draftSkip": ".github/workflows/auto-milestone.yml",
    "scheduled": ".github/workflows/alerting-swagger-gen.yml",
-   "depCache": ".github/actions/setup-go/action.yml",
+   "depCache": ".github/workflows/pr-e2e-tests.yml",
+   "stableCacheKeys": ".github/workflows/pr-e2e-tests.yml",
    "shardsConfigured": ".github/workflows/backend-unit-tests.yml",
+   "timeouts": ".github/workflows/pr-bundle-size.yml",
    "eslint": "package.json",
    "testResults": ".github/workflows/backend-unit-tests.yml",
    "depBotsBatched": ".github/renovate.json5",
@@ -2068,8 +2079,8 @@
    "preCommit": "lefthook.yml"
   },
   "unknown": [
-   "Read the first 40 of 102 workflow files",
-   ".github/workflows/deploy-storybook.yml calls a local action that isn't in the tree"
+   ".github/workflows/deploy-storybook.yml calls a local action that isn't in the tree",
+   "mergeQueue: .github/workflows/externalized-datasources-reminder.yml hints at it, in a form the scorer doesn't check (word)"
   ]
  },
  "stack": {
@@ -12588,35 +12599,51 @@
  "fixes": [
   {
    "text": "Each job spends 1.2 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "\"Playwright E2E tests (#)\": the slowest shard takes 1.52× the median, 28% idle; balance shards by measured time",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Setup on the critical path: 3.2 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Split @grafana/ui#.: it re-exports 438 modules to at least 4 packages, so an edit to any of them reaches all of those packages' checks; give each area its own entry, listed by name, not `export *`",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "1 cached task declares no inputs, such as grafana#build:swagger: declare each one's inputs, so an edit it doesn't read keeps its cache",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "grafana#build's inputs cover 25136 of 25136 files: narrow them to what it reads",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Packages depend on each other in a cycle, @grafana/api-clients ↔ @grafana/runtime ↔ @grafana/test-utils ↔ @grafana/ui: break it, so an edit to one stops reaching the rest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Lint with Oxlint or Biome",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -12624,5 +12651,6 @@
  "read": {
   "calls": 135,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

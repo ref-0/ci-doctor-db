@@ -1860,6 +1860,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": true,
+  "stableCacheKeys": null,
+  "dockerLayerCache": true,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -1869,6 +1871,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": true,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md",
@@ -1883,8 +1886,10 @@
    "scheduled": ".github/workflows/load-nightly.yml",
    "depCache": ".github/workflows/ci.yml",
    "compilerCache": ".github/workflows/ci.yml",
+   "dockerLayerCache": ".github/workflows/docker-build.yml",
    "frozenInstall": ".github/workflows/ci.yml",
-   "timeouts": ".github/workflows/ci.yml"
+   "timeouts": ".github/workflows/ci.yml",
+   "artifactRetention": ".github/workflows/ci.yml"
   },
   "unknown": [
    "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
@@ -2797,11 +2802,15 @@
  "fixes": [
   {
    "text": "\"API, WebDAV & OIDC tests\" runs 23 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   },
   {
    "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -2810,5 +2819,5 @@
   "calls": 73,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

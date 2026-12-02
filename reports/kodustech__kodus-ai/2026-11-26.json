@@ -460,16 +460,18 @@
   ]
  },
  "practices": {
-  "workflows": 46,
+  "workflows": 47,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
-  "draftSkip": null,
-  "mergeQueue": null,
+  "draftSkip": false,
+  "mergeQueue": false,
   "scheduled": true,
   "depCache": true,
-  "remoteCache": null,
+  "remoteCache": false,
   "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
   "frozenInstall": true,
   "shardsConfigured": true,
   "timeouts": true,
@@ -478,7 +480,8 @@
   "fastLint": false,
   "eslint": true,
   "testRunner": "jest",
-  "testResults": null,
+  "testResults": false,
+  "artifactRetention": false,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md"
@@ -498,6 +501,8 @@
    "affected": ".github/workflows/code-review-evals-pr.yml",
    "scheduled": ".github/workflows/code-review-evals-nightly.yml",
    "depCache": ".github/workflows/changelog-publish.yml",
+   "stableCacheKeys": ".github/workflows/code-review-evals-experiment.yml",
+   "dockerLayerCache": ".github/workflows/prod-mcp-manager-deploy.yml",
    "frozenInstall": ".github/workflows/changelog-publish.yml",
    "shardsConfigured": ".github/workflows/mutation-gate.yml",
    "timeouts": ".github/workflows/code-review-evals-experiment.yml",
@@ -506,7 +511,6 @@
    "preCommit": ".husky/post-checkout"
   },
   "unknown": [
-   "Read the first 40 of 46 workflow files",
    "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
    "compilerCache: .github/workflows/e2e-test-images.yml hints at it, in a form the scorer doesn't check (word)"
   ]
@@ -4946,19 +4950,27 @@
  "fixes": [
   {
    "text": "12 test files take over 10 s; the slowest, test/unit/shared/utils/glob-cache-scale.spec.ts, takes 202 s",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Jobs wait 1542 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Lint with Oxlint or Biome",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Jest: consider Vitest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -4966,5 +4978,6 @@
  "read": {
   "calls": 116,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

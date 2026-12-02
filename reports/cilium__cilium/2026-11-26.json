@@ -1518,13 +1518,15 @@
   "workflows": 100,
   "cancelInProgress": true,
   "pathFilters": true,
-  "affected": null,
-  "draftSkip": null,
+  "affected": true,
+  "draftSkip": false,
   "mergeQueue": true,
   "scheduled": true,
   "depCache": true,
   "remoteCache": null,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": null,
   "shardsConfigured": null,
   "timeouts": true,
@@ -1534,6 +1536,7 @@
   "eslint": false,
   "testRunner": null,
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
@@ -1543,25 +1546,26 @@
   "hints": [
    {
     "practice": "shardsConfigured",
-    "path": ".github/actions/get-runner-ip/action.yml",
+    "path": ".github/workflows/conformance-ingress.yaml",
     "kind": "word"
    }
   ],
   "where": {
    "cancelInProgress": ".github/workflows/build-images-base-v1.18.yaml",
    "pathFilters": ".github/workflows/build-images-base-v1.18.yaml",
+   "affected": ".github/workflows/documentation.yaml",
    "mergeQueue": ".github/workflows/build-images-ci-v1.18.yaml",
    "scheduled": ".github/workflows/ariane-scheduled.yaml",
    "depCache": ".github/workflows/build-go-caches.yaml",
    "compilerCache": ".github/workflows/ci-images-cache-cleaner.yaml",
+   "stableCacheKeys": ".github/workflows/build-go-caches.yaml",
    "timeouts": ".github/workflows/build-go-caches.yaml",
    "testResults": ".github/workflows/common-post-jobs.yaml",
    "depBotsBatched": ".github/renovate.json5"
   },
   "unknown": [
-   "Read the first 40 of 100 workflow files",
    ".github/workflows/build-images-base-v1.19.yaml calls a local action that isn't in the tree",
-   "shardsConfigured: .github/actions/get-runner-ip/action.yml hints at it, in a form the scorer doesn't check (word)"
+   "shardsConfigured: .github/workflows/conformance-ingress.yaml hints at it, in a form the scorer doesn't check (word)"
   ]
  },
  "stack": {
@@ -1995,5 +1999,5 @@
   "calls": 128,
   "fromCache": 0
  },
- "practicesDate": "2026-11-26"
+ "practicesDate": "2026-12-01"
 }

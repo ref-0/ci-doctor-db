@@ -987,6 +987,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -996,6 +998,7 @@
   "eslint": false,
   "testRunner": "jest",
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": null,
   "agentsMd": [],
   "agentRules": false,
@@ -1007,6 +1010,8 @@
    "affected": ".github/workflows/ci.yml",
    "scheduled": ".github/workflows/periodic-snapshot.yml",
    "depCache": ".github/workflows/ci.yml",
+   "stableCacheKeys": ".github/workflows/website.yml",
+   "dockerLayerCache": ".github/workflows/preview-image.yml",
    "frozenInstall": ".github/workflows/ci.yml",
    "timeouts": ".github/workflows/ci.yml",
    "fastLint": "biome.json",
@@ -2241,19 +2246,27 @@
  "fixes": [
   {
    "text": "Each job spends 1.3 minutes on setup: cache dependencies and build once",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "\"frontend-e2e-tests\" runs 36 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   },
   {
    "text": "Setup on the critical path: 3.8 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Jest: consider Vitest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [
@@ -2266,5 +2279,6 @@
  "read": {
   "calls": 40,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

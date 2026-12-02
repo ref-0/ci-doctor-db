@@ -1,0 +1,7558 @@
+{
+ "repo": "webpack/webpack",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 14.7,
+  "stars": 66022,
+  "forks": 9677,
+  "languages": [
+   [
+    "JavaScript",
+    96
+   ],
+   [
+    "CSS",
+    2
+   ],
+   [
+    "TypeScript",
+    1
+   ],
+   [
+    "HTML",
+    1
+   ]
+  ],
+  "linesOfCode": 922642,
+  "files": 38486,
+  "sourceFiles": 27946,
+  "treeTruncated": true,
+  "sourceLines": {
+   "implementation": 451508,
+   "tests": 247158,
+   "integration": 53,
+   "support": 28909
+  },
+  "testShare": 0.3794800174759558,
+  "packages": {
+   "npm": 1,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "languages",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 49.8,
+  "pace": 2.5,
+  "activeAuthors28d": "≥16",
+  "prsOpenedPerWeek": 136,
+  "prsMergedPerWeek": 122,
+  "botShareOfMergedPrs": 4,
+  "openToMergeHours": {
+   "p50": 4.3,
+   "p90": 21,
+   "n": 96
+  },
+  "prRunsPerDay": 1086.1,
+  "runsPerMergedPr": 62.3
+ },
+ "window": {
+  "days": 1,
+  "runs": 977,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 1.3
+ },
+ "size": "large",
+ "headsPerWeek": 837,
+ "score": 11,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 4,
+  "reliability": 28,
+  "efficiency": 14
+ },
+ "detail": {
+  "speed": {
+   "wait": 8,
+   "forSize": 0,
+   "tail": 2
+  },
+  "reliability": {
+   "flakes": 34,
+   "mainRed": 19
+  },
+  "efficiency": {
+   "minutesPerPr": 0,
+   "runsPerPr": 0,
+   "setup": 0,
+   "queue": 0,
+   "shardIdle": 77,
+   "path": 33,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 51700.4,
+  "prBilledMinutesPerDay": 53039,
+  "jobMinutesPerMergedPr": 2965.5,
+  "prVcpuMinutesPerDay": 201876.8,
+  "vcpuMinutesPerMergedPr": 11579.5,
+  "expectedVcpuMinutesPerMergedPr": 1290.8,
+  "sizedShare": 1,
+  "usdPerMergedPr": 35.11,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.02,
+  "cancelledShare": 0.38,
+  "failedShare": 0.22,
+  "osMatrix": {
+   "minutesShare": 0.17,
+   "jobs": [
+    "integration"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Github Actions",
+    "job": "benchmarks / benchmark",
+    "step": "Run benchmarks",
+    "runs": 24,
+    "p50Sec": 2613,
+    "p90Sec": 3139
+   },
+   {
+    "workflow": "Github Actions",
+    "job": "syntax-equivalence",
+    "step": "Run yarn cover:syntax-equivalence --parts=3 --ci --cacheDirectory .jest-cache",
+    "runs": 3,
+    "p50Sec": 1736,
+    "p90Sec": 1790
+   },
+   {
+    "workflow": "Github Actions",
+    "job": "runtimes",
+    "step": "Run yarn test:deno --maxWorkers=100% --ci",
+    "runs": 3,
+    "p50Sec": 1397,
+    "p90Sec": 1937
+   },
+   {
+    "workflow": "Github Actions",
+    "job": "spec",
+    "step": "Run yarn cover:spec --parts=auto --maxWorkers=100% --ci --cacheDirectory .jest-c",
+    "runs": 3,
+    "p50Sec": 1067,
+    "p90Sec": 1449
+   },
+   {
+    "workflow": "Github Actions",
+    "job": "test#",
+    "step": "Run yarn cover:test262 --parts=auto --maxWorkers=100% --ci --cacheDirectory .jes",
+    "runs": 3,
+    "p50Sec": 973,
+    "p90Sec": 1109
+   },
+   {
+    "workflow": "Github Actions",
+    "job": "runtimes",
+    "step": "Run yarn test:bun  --ci",
+    "runs": 3,
+    "p50Sec": 938,
+    "p90Sec": 1163
+   },
+   {
+    "workflow": "Github Actions",
+    "job": "integration",
+    "step": "Run yarn test:integration --ci --cacheDirectory .jest-cache",
+    "runs": 33,
+    "p50Sec": 576,
+    "p90Sec": 1241
+   },
+   {
+    "workflow": "Github Actions",
+    "job": "unit",
+    "step": "Run yarn cover:unit --ci --cacheDirectory .jest-cache",
+    "runs": 3,
+    "p50Sec": 568,
+    "p90Sec": 621
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 131,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 72,
+    "queueP90Sec": 1607,
+    "setupMinPerJob": 7.39
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 322.7,
+  "expectedWait": 14.4,
+  "workflowsOnPrs": 8
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "19 pushes were timed, under 20",
+   "6 reruns' first attempts weren't read"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 122,
+  "ranHeads": 94,
+  "timed": 19,
+  "p50": 70.78333333333333,
+  "p75": 128.45,
+  "p90": 159.85,
+  "redRate": 0.19148936170212766,
+  "rerunRate": 0.24468085106382978,
+  "passedOnRerunRate": 0.08220502901353964,
+  "rerunsUnread": 6,
+  "cancelledRate": 0.5,
+  "botHeads": 2,
+  "lightHeads": 3,
+  "neverRan": 12,
+  "botPushes": 27,
+  "bots": [
+   [
+    "github-actions[bot]",
+    25
+   ],
+   [
+    "dependabot[bot]",
+    2
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "Github Actions",
+    18
+   ],
+   [
+    "PR Quality",
+    1
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/test.yml",
+  "redBy": [
+   [
+    "Github Actions",
+    18
+   ],
+   [
+    "Types Coverage",
+    1
+   ],
+   [
+    "Dependabot",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Code Size",
+   "Publish to pkg.pr.new",
+   "Label PRs by area"
+  ],
+  "heavyWorkflows": [
+   "Github Actions"
+  ],
+  "allPushesP50": 66.43333333333334
+ },
+ "main": {
+  "heads": 42,
+  "p50": 159.16666666666666,
+  "p90": 274.8333333333333,
+  "redRate": 0.3333333333333333,
+  "redBy": [
+   [
+    "Github Actions",
+    14
+   ]
+  ]
+ },
+ "botRunShare": 0.1826647564469914,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 36,
+  "spanMin": 129.03333333333333,
+  "jobMinutes": 767.2,
+  "billedMinutes": 784,
+  "subMinuteJobs": 2,
+  "queueP50Sec": 1415,
+  "queueP90Sec": 3192,
+  "setupShare": 0.4280684415343752,
+  "setupMinPerJob": 9.068981481481481,
+  "critical": {
+   "name": "coverage-notify",
+   "minutes": 0.26666666666666666,
+   "shareOfSpan": 0.001679152673727719
+  },
+  "longest": {
+   "name": "benchmarks / benchmark (4/8)",
+   "minutes": 54.3
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    216
+   ]
+  ],
+  "shard": {
+   "name": "benchmarks / benchmark (#)",
+   "shards": 8,
+   "medianMin": 42.55,
+   "maxMin": 54.733333333333334,
+   "maxOverMedian": 1.2100221075902726,
+   "idleTail": 0.16975063532401524
+  }
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/test.yml"
+  ],
+  "jobs": 13,
+  "edges": 27,
+  "matrixJobs": 3,
+  "reusableCalls": 1,
+  "gateEnd": [
+   {
+    "name": "coverage-notify",
+    "runs": 4
+   },
+   {
+    "name": "benchmarks / benchmark (3/8)",
+    "runs": 1
+   },
+   {
+    "name": "benchmarks / benchmark (4/8)",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "unit",
+    "minutes": 25.9,
+    "share": 0.16,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 15.4,
+    "workMin": 10.5,
+    "setupMin": 9.9
+   },
+   {
+    "name": "integration (macos-latest, 24.x)",
+    "minutes": 102.2,
+    "share": 0.79,
+    "blockedMin": 25.9,
+    "hiddenMin": 0,
+    "queueMin": 80,
+    "workMin": 39.1,
+    "setupMin": 38.1
+   },
+   {
+    "name": "coverage-notify",
+    "minutes": 0.3,
+    "share": 0,
+    "blockedMin": 128.1,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.3,
+    "setupMin": 0.2
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 3,
+  "pathMinP50": 129,
+  "blockedMinP50": 107.3,
+  "queueMinP50": 75.8,
+  "hiddenMinP50": 0,
+  "workMinP50": 55.4,
+  "setupInPathMinP50": 21.5,
+  "topBlockers": [
+   {
+    "name": "unit",
+    "runs": 5,
+    "heldJobs": 31,
+    "jobs": 36,
+    "tookMin": 25.9,
+    "heldJobMin": 165.3
+   },
+   {
+    "name": "lint",
+    "runs": 1,
+    "heldJobs": 31,
+    "jobs": 36,
+    "tookMin": 26.5,
+    "heldJobMin": 63.6
+   }
+  ],
+  "stepWaits": [
+   {
+    "job": "syntax-equivalence",
+    "waitsOn": "unit",
+    "step": "Read the pinned browser build",
+    "earlyMin": 9.8,
+    "runs": 5,
+    "guess": true
+   },
+   {
+    "job": "benchmarks / benchmark",
+    "waitsOn": "unit",
+    "step": "Read the pinned browser build",
+    "earlyMin": 8.3,
+    "runs": 3,
+    "guess": true
+   },
+   {
+    "job": "syntax-equivalence",
+    "waitsOn": "lint",
+    "step": "Run yarn link webpack --frozen-lockfile",
+    "earlyMin": 2.7,
+    "runs": 1,
+    "guess": true
+   },
+   {
+    "job": "benchmarks / benchmark",
+    "waitsOn": "lint",
+    "step": "Run yarn link webpack --frozen-lockfile",
+    "earlyMin": 2.7,
+    "runs": 1,
+    "guess": true
+   }
+  ],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46582894804,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 159.8,
+    "path": [
+     "unit",
+     "integration (macos-latest, 24.x)",
+     "coverage-notify"
+    ],
+    "topBlocker": "unit",
+    "jobs": [
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 11.6,
+      "endMin": 16.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 11.6,
+      "workMin": 5,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "basic",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 27.4,
+      "endMin": 34.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 27.4,
+      "workMin": 6.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "invariants",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 12.8,
+      "endMin": 21.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 12.8,
+      "workMin": 8.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "validate-legacy-node",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 21,
+      "endMin": 21.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 21,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 30.6,
+      "endMin": 39.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 30.6,
+      "workMin": 8.8,
+      "setupMin": 8.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-chunk-imports",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 51.8,
+      "endMin": 54.3,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 12.4,
+      "workMin": 2.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "runtimes (deno)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 53.3,
+      "endMin": 71.7,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 13.9,
+      "workMin": 18.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "runtimes (bun)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 64.2,
+      "endMin": 84.5,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 24.7,
+      "workMin": 20.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "spec",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 62.1,
+      "endMin": 90,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 22.7,
+      "workMin": 27.9,
+      "setupMin": 26.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test262",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 64.7,
+      "endMin": 85.3,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 25.3,
+      "workMin": 20.6,
+      "setupMin": 19.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "syntax-equivalence",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 64.4,
+      "endMin": 103.5,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 24.9,
+      "workMin": 39.2,
+      "setupMin": 38.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 63.2,
+      "endMin": 71.9,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 23.8,
+      "workMin": 8.7,
+      "setupMin": 8.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 47.4,
+      "endMin": 63.2,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 7.9,
+      "workMin": 15.9,
+      "setupMin": 14.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 18.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 78,
+      "endMin": 90.2,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 38.6,
+      "workMin": 12.2,
+      "setupMin": 11.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 54.3,
+      "endMin": 74.1,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 14.9,
+      "workMin": 19.8,
+      "setupMin": 18.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 14.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 66.1,
+      "endMin": 75.8,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 26.7,
+      "workMin": 9.6,
+      "setupMin": 9.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 78.5,
+      "endMin": 91.7,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 39,
+      "workMin": 13.2,
+      "setupMin": 12.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 48.8,
+      "endMin": 64.3,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 9.4,
+      "workMin": 15.5,
+      "setupMin": 14.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 20.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 77.9,
+      "endMin": 88.9,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 38.4,
+      "workMin": 11,
+      "setupMin": 10.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 92.5,
+      "endMin": 119.9,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 53,
+      "workMin": 27.4,
+      "setupMin": 26.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (ubuntu-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 79.2,
+      "endMin": 92.1,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 39.8,
+      "workMin": 12.9,
+      "setupMin": 12.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 96.9,
+      "endMin": 120.4,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 57.5,
+      "workMin": 23.5,
+      "setupMin": 22.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (ubuntu-latest, lts/*, 1)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 74.1,
+      "endMin": 87.6,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 34.7,
+      "workMin": 13.5,
+      "setupMin": 12.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 16.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 68.2,
+      "endMin": 79.2,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 28.7,
+      "workMin": 11,
+      "setupMin": 10.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 120.5,
+      "endMin": 159.5,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 81,
+      "workMin": 39.1,
+      "setupMin": 38.1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (ubuntu-latest, 10.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 69.2,
+      "endMin": 82.2,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 29.7,
+      "workMin": 13,
+      "setupMin": 12.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 12.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 69,
+      "endMin": 80.2,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 29.6,
+      "workMin": 11.2,
+      "setupMin": 10.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (1/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 64.6,
+      "endMin": 115.4,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 25.2,
+      "workMin": 50.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (4/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 50.5,
+      "endMin": 108.7,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 11,
+      "workMin": 58.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (5/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 58.4,
+      "endMin": 105.3,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 19,
+      "workMin": 46.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (2/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 58.7,
+      "endMin": 99.4,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 19.2,
+      "workMin": 40.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (3/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 79.7,
+      "endMin": 130.9,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 40.2,
+      "workMin": 51.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (8/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 67.6,
+      "endMin": 112.6,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 28.2,
+      "workMin": 45,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (6/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 79.5,
+      "endMin": 127.8,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 40,
+      "workMin": 48.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (7/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 39.4,
+      "createdMin": 39.4,
+      "startMin": 78.3,
+      "endMin": 132.7,
+      "blockedMin": 39.4,
+      "hiddenMin": 0,
+      "queueMin": 38.9,
+      "workMin": 54.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage-notify",
+      "needs": [
+       "unit",
+       "test262",
+       "spec",
+       "syntax-equivalence",
+       "integration"
+      ],
+      "readyMin": 159.5,
+      "createdMin": 159.5,
+      "startMin": 159.6,
+      "endMin": 159.8,
+      "blockedMin": 159.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46568687590,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 108.9,
+    "path": [
+     "unit",
+     "integration (macos-latest, 24.x)",
+     "coverage-notify"
+    ],
+    "topBlocker": "unit",
+    "jobs": [
+     {
+      "name": "unit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.6,
+      "endMin": 17,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.6,
+      "workMin": 15.4,
+      "setupMin": 14.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "validate-legacy-node",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.4,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.4,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "basic",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.4,
+      "endMin": 9.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.4,
+      "workMin": 7.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "invariants",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.4,
+      "endMin": 10.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.4,
+      "workMin": 8.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3,
+      "endMin": 9.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 6.6,
+      "setupMin": 2.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test262",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 24.6,
+      "endMin": 46.7,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 7.6,
+      "workMin": 22.1,
+      "setupMin": 21.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "runtimes (bun)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 20.9,
+      "endMin": 39,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 18.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "syntax-equivalence",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 47,
+      "endMin": 86.3,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 30,
+      "workMin": 39.3,
+      "setupMin": 38,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "spec",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 21.8,
+      "endMin": 42.9,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 21.2,
+      "setupMin": 19.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "runtimes (deno)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 36.5,
+      "endMin": 72.3,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 19.5,
+      "workMin": 35.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-chunk-imports",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 21.2,
+      "endMin": 24.6,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 4.2,
+      "workMin": 3.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 10.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 69.5,
+      "endMin": 87.6,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 52.5,
+      "workMin": 18.2,
+      "setupMin": 17.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 30.4,
+      "endMin": 50.8,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 13.4,
+      "workMin": 20.4,
+      "setupMin": 18.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 30.7,
+      "endMin": 46,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 13.7,
+      "workMin": 15.3,
+      "setupMin": 14,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 14.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 52.6,
+      "endMin": 62.4,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 35.6,
+      "workMin": 9.9,
+      "setupMin": 9.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 59.1,
+      "endMin": 71.3,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 42.1,
+      "workMin": 12.2,
+      "setupMin": 11.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 60.4,
+      "endMin": 70.1,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 43.4,
+      "workMin": 9.7,
+      "setupMin": 9.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 16.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 62.4,
+      "endMin": 73,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 45.4,
+      "workMin": 10.6,
+      "setupMin": 10,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 18.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 70.2,
+      "endMin": 81.8,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 53.2,
+      "workMin": 11.6,
+      "setupMin": 11,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, lts/*, 1)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 67.3,
+      "endMin": 85.1,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 50.3,
+      "workMin": 17.7,
+      "setupMin": 17,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 20.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 62.5,
+      "endMin": 70.3,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 45.5,
+      "workMin": 7.9,
+      "setupMin": 7.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 83.5,
+      "endMin": 105.8,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 66.5,
+      "workMin": 22.3,
+      "setupMin": 21.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (ubuntu-latest, 12.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 75.8,
+      "endMin": 84.9,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 58.8,
+      "workMin": 9.1,
+      "setupMin": 8.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 33.2,
+      "endMin": 55,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 16.2,
+      "workMin": 21.8,
+      "setupMin": 19.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 74.5,
+      "endMin": 103.9,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 57.5,
+      "workMin": 29.4,
+      "setupMin": 28.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (ubuntu-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 70.3,
+      "endMin": 81.7,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 53.3,
+      "workMin": 11.3,
+      "setupMin": 10.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 67.6,
+      "endMin": 107.3,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 50.6,
+      "workMin": 39.7,
+      "setupMin": 38.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "benchmarks / benchmark (4/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 24.8,
+      "endMin": 77.3,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 7.8,
+      "workMin": 52.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (3/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 31.5,
+      "endMin": 80,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 14.5,
+      "workMin": 48.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (1/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 26.4,
+      "endMin": 56.5,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 9.4,
+      "workMin": 30.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (2/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 44.9,
+      "endMin": 84.3,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 27.9,
+      "workMin": 39.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (6/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 30,
+      "endMin": 77.1,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 13,
+      "workMin": 47.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (7/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 33.7,
+      "endMin": 81.5,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 16.7,
+      "workMin": 47.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (5/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 47.5,
+      "endMin": 96.4,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 30.5,
+      "workMin": 48.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (8/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 17,
+      "createdMin": 17,
+      "startMin": 48.4,
+      "endMin": 82.6,
+      "blockedMin": 17,
+      "hiddenMin": 0,
+      "queueMin": 31.4,
+      "workMin": 34.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage-notify",
+      "needs": [
+       "unit",
+       "test262",
+       "spec",
+       "syntax-equivalence",
+       "integration"
+      ],
+      "readyMin": 107.3,
+      "createdMin": 107.3,
+      "startMin": 108.6,
+      "endMin": 108.9,
+      "blockedMin": 107.3,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46551572919,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 94.4,
+    "path": [
+     "unit",
+     "benchmarks / benchmark (3/8)"
+    ],
+    "topBlocker": "unit",
+    "jobs": [
+     {
+      "name": "invariants",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "validate-legacy-node",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.6,
+      "setupMin": 8.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "basic",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test262",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 16.5,
+      "endMin": 36.7,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 7.9,
+      "workMin": 20.3,
+      "setupMin": 19.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "spec",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 14.6,
+      "endMin": 36.1,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 6,
+      "workMin": 21.4,
+      "setupMin": 19.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "runtimes (bun)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 22.4,
+      "endMin": 41.7,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 13.8,
+      "workMin": 19.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "runtimes (deno)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 18.9,
+      "endMin": 52.1,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 10.3,
+      "workMin": 33.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-chunk-imports",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 14.2,
+      "endMin": 16.5,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 5.6,
+      "workMin": 2.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "syntax-equivalence",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 46.4,
+      "endMin": 86.3,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 37.8,
+      "workMin": 39.8,
+      "setupMin": 38.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 10.2,
+      "endMin": 18.9,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 1.6,
+      "workMin": 8.7,
+      "setupMin": 8.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (ubuntu-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 26.4,
+      "endMin": 35.2,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 17.8,
+      "workMin": 8.8,
+      "setupMin": 8.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 14.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 22.7,
+      "endMin": 35.2,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 14.1,
+      "workMin": 12.5,
+      "setupMin": 11.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 12.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 38,
+      "endMin": 52,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 29.4,
+      "workMin": 14.1,
+      "setupMin": 13.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 17.6,
+      "endMin": 33,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 9,
+      "workMin": 15.4,
+      "setupMin": 14,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 46,
+      "endMin": 58.6,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 37.4,
+      "workMin": 12.6,
+      "setupMin": 12.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 16.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 19.1,
+      "endMin": 29.1,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 10.5,
+      "workMin": 10,
+      "setupMin": 9.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 18.7,
+      "endMin": 32.1,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 10.1,
+      "workMin": 13.4,
+      "setupMin": 12,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 20.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 44.3,
+      "endMin": 51.7,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 35.7,
+      "workMin": 7.4,
+      "setupMin": 6.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 10.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 35.4,
+      "endMin": 54.1,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 26.8,
+      "workMin": 18.7,
+      "setupMin": 18.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 36.4,
+      "endMin": 50.7,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 27.8,
+      "workMin": 14.4,
+      "setupMin": 14,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 32.1,
+      "endMin": 56.2,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 23.5,
+      "workMin": 24.1,
+      "setupMin": 23.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (windows-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 13.1,
+      "endMin": 27.5,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 4.5,
+      "workMin": 14.4,
+      "setupMin": 13.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, lts/*, 1)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 36.8,
+      "endMin": 52.8,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 28.2,
+      "workMin": 16,
+      "setupMin": 15.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 27.5,
+      "endMin": 64.8,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 18.9,
+      "workMin": 37.3,
+      "setupMin": 36.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (ubuntu-latest, 18.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 42.7,
+      "endMin": 54.9,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 34.1,
+      "workMin": 12.2,
+      "setupMin": 11.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (1/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 43.6,
+      "endMin": 86.2,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 35,
+      "workMin": 42.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (7/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 11.1,
+      "endMin": 59.5,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 48.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (5/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 24.8,
+      "endMin": 65,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 16.2,
+      "workMin": 40.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (4/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 29.7,
+      "endMin": 82.6,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 21.1,
+      "workMin": 52.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (3/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 34.2,
+      "endMin": 94.4,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 25.6,
+      "workMin": 60.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (6/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 37.4,
+      "endMin": 74.7,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 28.8,
+      "workMin": 37.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (2/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 22.9,
+      "endMin": 74.1,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 14.3,
+      "workMin": 51.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (8/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 8.6,
+      "createdMin": 8.6,
+      "startMin": 35.2,
+      "endMin": 69.7,
+      "blockedMin": 8.6,
+      "hiddenMin": 0,
+      "queueMin": 26.6,
+      "workMin": 34.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage-notify",
+      "needs": [
+       "unit",
+       "test262",
+       "spec",
+       "syntax-equivalence",
+       "integration"
+      ],
+      "readyMin": 86.3,
+      "createdMin": 86.3,
+      "startMin": 86.3,
+      "endMin": 86.6,
+      "blockedMin": 86.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46518096735,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 134.6,
+    "path": [
+     "lint",
+     "benchmarks / benchmark (4/8)"
+    ],
+    "topBlocker": "lint",
+    "jobs": [
+     {
+      "name": "unit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.6,
+      "endMin": 16,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.6,
+      "workMin": 10.4,
+      "setupMin": 9.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 22.5,
+      "endMin": 26.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 22.5,
+      "workMin": 4.1,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "invariants",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 12.1,
+      "endMin": 23.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 12.1,
+      "workMin": 11.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "basic",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 17.5,
+      "endMin": 24.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 17.5,
+      "workMin": 7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "validate-legacy-node",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 20.3,
+      "endMin": 20.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 20.3,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-chunk-imports",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 43.9,
+      "endMin": 47,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 17.4,
+      "workMin": 3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "syntax-equivalence",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 42.8,
+      "endMin": 74.8,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 16.3,
+      "workMin": 32,
+      "setupMin": 30.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "spec",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 51.7,
+      "endMin": 75.5,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 25.2,
+      "workMin": 23.8,
+      "setupMin": 22.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "runtimes (deno)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 38.7,
+      "endMin": 59,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 12.2,
+      "workMin": 20.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test262",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 27.5,
+      "endMin": 42.3,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 14.8,
+      "setupMin": 14.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "runtimes (bun)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 39.8,
+      "endMin": 58.3,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 13.2,
+      "workMin": 18.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 70,
+      "endMin": 78.9,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 43.5,
+      "workMin": 8.9,
+      "setupMin": 8.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 62.8,
+      "endMin": 72.1,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 36.2,
+      "workMin": 9.4,
+      "setupMin": 9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 54.9,
+      "endMin": 64.8,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 28.4,
+      "workMin": 10,
+      "setupMin": 9.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 44.3,
+      "endMin": 69.9,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 17.8,
+      "workMin": 25.6,
+      "setupMin": 23.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 40.1,
+      "endMin": 62.6,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 13.6,
+      "workMin": 22.5,
+      "setupMin": 20.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 18.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 56,
+      "endMin": 66,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 29.5,
+      "workMin": 10,
+      "setupMin": 9.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 35.3,
+      "endMin": 52.4,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 8.8,
+      "workMin": 17.1,
+      "setupMin": 15.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, lts/*, 1)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 58.6,
+      "endMin": 71.7,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 32.1,
+      "workMin": 13.1,
+      "setupMin": 12.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 107.5,
+      "endMin": 130.5,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 81,
+      "workMin": 23,
+      "setupMin": 21.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (macos-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 77.4,
+      "endMin": 116.4,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 50.9,
+      "workMin": 39,
+      "setupMin": 37.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (macos-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 110,
+      "endMin": 118.9,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 83.5,
+      "workMin": 8.9,
+      "setupMin": 8.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (ubuntu-latest, 16.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 60.2,
+      "endMin": 70,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 33.7,
+      "workMin": 9.8,
+      "setupMin": 9.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 10.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 71.4,
+      "endMin": 89.8,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 44.8,
+      "workMin": 18.5,
+      "setupMin": 17.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 20.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 65,
+      "endMin": 76.5,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 38.4,
+      "workMin": 11.6,
+      "setupMin": 11.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 14.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 71.1,
+      "endMin": 82.3,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 44.6,
+      "workMin": 11.1,
+      "setupMin": 10.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 12.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 76.7,
+      "endMin": 90.4,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 50.2,
+      "workMin": 13.7,
+      "setupMin": 13.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (5/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 63.9,
+      "endMin": 102.8,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 37.3,
+      "workMin": 38.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (1/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 79,
+      "endMin": 124.1,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 52.5,
+      "workMin": 45,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (8/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 52.2,
+      "endMin": 97.5,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 25.7,
+      "workMin": 45.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (2/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 74.8,
+      "endMin": 123.6,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 48.3,
+      "workMin": 48.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (6/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 43.9,
+      "endMin": 85.7,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 17.3,
+      "workMin": 41.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (3/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 49.5,
+      "endMin": 95.2,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 23,
+      "workMin": 45.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (4/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 79.8,
+      "endMin": 134.6,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 53.3,
+      "workMin": 54.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (7/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 26.5,
+      "createdMin": 26.5,
+      "startMin": 80,
+      "endMin": 129,
+      "blockedMin": 26.5,
+      "hiddenMin": 0,
+      "queueMin": 53.4,
+      "workMin": 49,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage-notify",
+      "needs": [
+       "unit",
+       "test262",
+       "spec",
+       "syntax-equivalence",
+       "integration"
+      ],
+      "readyMin": 130.5,
+      "createdMin": 130.5,
+      "startMin": 130.5,
+      "endMin": 130.8,
+      "blockedMin": 130.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46513427442,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 129,
+    "path": [
+     "unit",
+     "integration (macos-latest, 26.x)",
+     "coverage-notify"
+    ],
+    "topBlocker": "unit",
+    "jobs": [
+     {
+      "name": "basic",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.4,
+      "endMin": 10.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.4,
+      "workMin": 7.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.1,
+      "endMin": 21,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.1,
+      "workMin": 5.9,
+      "setupMin": 2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "validate-legacy-node",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.9,
+      "endMin": 9.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.9,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "invariants",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.3,
+      "endMin": 26.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.3,
+      "workMin": 11,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.5,
+      "endMin": 25.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.4,
+      "workMin": 10.5,
+      "setupMin": 9.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "spec",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 42.5,
+      "endMin": 70.3,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 16.6,
+      "workMin": 27.8,
+      "setupMin": 26.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "syntax-equivalence",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 30.3,
+      "endMin": 55.8,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 4.3,
+      "workMin": 25.6,
+      "setupMin": 24.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "runtimes (deno)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 28.5,
+      "endMin": 49.3,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 20.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test262",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 31.2,
+      "endMin": 46,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 5.3,
+      "workMin": 14.8,
+      "setupMin": 14.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-chunk-imports",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 42.8,
+      "endMin": 46,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 16.9,
+      "workMin": 3.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "runtimes (bun)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 46,
+      "endMin": 63.8,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 20.1,
+      "workMin": 17.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 30,
+      "endMin": 51.7,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 21.7,
+      "setupMin": 20.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, lts/*, 1)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 39.8,
+      "endMin": 53.1,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 13.8,
+      "workMin": 13.3,
+      "setupMin": 12.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 20.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 47.3,
+      "endMin": 57,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 21.3,
+      "workMin": 9.7,
+      "setupMin": 9.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 18.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 69.1,
+      "endMin": 79.3,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 43.1,
+      "workMin": 10.2,
+      "setupMin": 9.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 106,
+      "endMin": 128.1,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 80,
+      "workMin": 22.2,
+      "setupMin": 21.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (ubuntu-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 63.3,
+      "endMin": 77.8,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 37.4,
+      "workMin": 14.5,
+      "setupMin": 14.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 10.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 69.5,
+      "endMin": 87.6,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 43.6,
+      "workMin": 18,
+      "setupMin": 17.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 80.1,
+      "endMin": 107,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 54.1,
+      "workMin": 26.9,
+      "setupMin": 26.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (ubuntu-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 79.1,
+      "endMin": 88.6,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 53.2,
+      "workMin": 9.5,
+      "setupMin": 9.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 70.1,
+      "endMin": 82.6,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 44.2,
+      "workMin": 12.5,
+      "setupMin": 12,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 30,
+      "endMin": 45.2,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 15.2,
+      "setupMin": 14,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 14.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 81.4,
+      "endMin": 89.6,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 55.5,
+      "workMin": 8.2,
+      "setupMin": 7.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 16.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 73,
+      "endMin": 84.5,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 47,
+      "workMin": 11.6,
+      "setupMin": 11.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 12.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 79.1,
+      "endMin": 89.2,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 53.1,
+      "workMin": 10.2,
+      "setupMin": 9.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 30.2,
+      "endMin": 46.2,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 4.2,
+      "workMin": 16.1,
+      "setupMin": 14.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 56.3,
+      "endMin": 92.3,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 30.4,
+      "workMin": 36,
+      "setupMin": 34.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "benchmarks / benchmark (2/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 37.5,
+      "endMin": 87.7,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 11.6,
+      "workMin": 50.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (6/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 40.8,
+      "endMin": 82.5,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 14.9,
+      "workMin": 41.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (4/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 31.2,
+      "endMin": 87,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 5.3,
+      "workMin": 55.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (5/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 61.2,
+      "endMin": 103.7,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 35.2,
+      "workMin": 42.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (3/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 32.6,
+      "endMin": 89.8,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 6.7,
+      "workMin": 57.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (1/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 49.5,
+      "endMin": 81.4,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 23.6,
+      "workMin": 31.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (7/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 63.2,
+      "endMin": 111.3,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 37.2,
+      "workMin": 48.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (8/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 31.6,
+      "endMin": 60.6,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 5.7,
+      "workMin": 29,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage-notify",
+      "needs": [
+       "unit",
+       "test262",
+       "spec",
+       "syntax-equivalence",
+       "integration"
+      ],
+      "readyMin": 128.1,
+      "createdMin": 128.1,
+      "startMin": 128.8,
+      "endMin": 129,
+      "blockedMin": 128.1,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46496863485,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 229.1,
+    "path": [
+     "unit",
+     "integration (macos-latest, 24.x)",
+     "coverage-notify"
+    ],
+    "topBlocker": "unit",
+    "jobs": [
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.6,
+      "endMin": 10,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.6,
+      "workMin": 5.5,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "validate-legacy-node",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.3,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.3,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "basic",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.9,
+      "endMin": 23.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.9,
+      "workMin": 7.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "invariants",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 11.8,
+      "endMin": 22.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 11.8,
+      "workMin": 11.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 19.3,
+      "endMin": 30.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 19.3,
+      "workMin": 10.8,
+      "setupMin": 10.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "spec",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 38,
+      "endMin": 65.7,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 7.9,
+      "workMin": 27.7,
+      "setupMin": 26,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "runtimes (bun)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 57.3,
+      "endMin": 72.5,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 27.2,
+      "workMin": 15.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test262",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 46.1,
+      "endMin": 64.9,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 16,
+      "workMin": 18.8,
+      "setupMin": 17.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "syntax-equivalence",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 67.7,
+      "endMin": 99,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 37.6,
+      "workMin": 31.3,
+      "setupMin": 30.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "runtimes (deno)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 59.6,
+      "endMin": 84.7,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 29.5,
+      "workMin": 25.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cross-chunk-imports",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 46,
+      "endMin": 48.8,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 15.9,
+      "workMin": 2.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 14.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 33.7,
+      "endMin": 41.8,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 3.6,
+      "workMin": 8.1,
+      "setupMin": 7.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 72.4,
+      "endMin": 81.1,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 42.3,
+      "workMin": 8.6,
+      "setupMin": 8.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 68.7,
+      "endMin": 78.8,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 38.6,
+      "workMin": 10.2,
+      "setupMin": 9.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 20.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 83.4,
+      "endMin": 92.9,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 53.3,
+      "workMin": 9.5,
+      "setupMin": 8.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 93.6,
+      "endMin": 129,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 63.5,
+      "workMin": 35.4,
+      "setupMin": 32.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (windows-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 35.9,
+      "endMin": 55.4,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 5.8,
+      "workMin": 19.5,
+      "setupMin": 17.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (windows-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 30.8,
+      "endMin": 45.2,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 14.4,
+      "setupMin": 12.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 129.1,
+      "endMin": 146.3,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 99,
+      "workMin": 17.2,
+      "setupMin": 16.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "integration (windows-latest, 22.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 41.8,
+      "endMin": 58.9,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 11.7,
+      "workMin": 17.1,
+      "setupMin": 15.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 16.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 70.8,
+      "endMin": 78.7,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 40.7,
+      "workMin": 7.9,
+      "setupMin": 7.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 26.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 82.7,
+      "endMin": 92.7,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 52.6,
+      "workMin": 10,
+      "setupMin": 9.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 10.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 72.5,
+      "endMin": 86.8,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 42.4,
+      "workMin": 14.3,
+      "setupMin": 13.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 12.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 70.5,
+      "endMin": 83.5,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 40.4,
+      "workMin": 13,
+      "setupMin": 12,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, 18.x, a)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 78.2,
+      "endMin": 88.1,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 48.1,
+      "workMin": 9.9,
+      "setupMin": 9.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (ubuntu-latest, lts/*, 1)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 85.9,
+      "endMin": 99.2,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 55.8,
+      "workMin": 13.3,
+      "setupMin": 12.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (8/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 76.3,
+      "endMin": 101.5,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 46.2,
+      "workMin": 25.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (7/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 83.5,
+      "endMin": 120,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 53.4,
+      "workMin": 36.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (2/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 74.5,
+      "endMin": 106.5,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 44.4,
+      "workMin": 31.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (5/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 83.8,
+      "endMin": 116.6,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 53.7,
+      "workMin": 32.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (3/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 76.1,
+      "endMin": 117.5,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 46,
+      "workMin": 41.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (6/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 58.1,
+      "endMin": 98,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 28,
+      "workMin": 39.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "benchmarks / benchmark (4/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 82.5,
+      "endMin": 136.8,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 52.4,
+      "workMin": 54.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration (macos-latest, 24.x)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 183.8,
+      "endMin": 228.8,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 153.7,
+      "workMin": 45,
+      "setupMin": 43.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "benchmarks / benchmark (1/8)",
+      "needs": [
+       "lint",
+       "basic",
+       "unit"
+      ],
+      "readyMin": 30.1,
+      "createdMin": 30.1,
+      "startMin": 79.6,
+      "endMin": 124,
+      "blockedMin": 30.1,
+      "hiddenMin": 0,
+      "queueMin": 49.5,
+      "workMin": 44.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage-notify",
+      "needs": [
+       "unit",
+       "test262",
+       "spec",
+       "syntax-equivalence",
+       "integration"
+      ],
+      "readyMin": 228.8,
+      "createdMin": 228.8,
+      "startMin": 228.8,
+      "endMin": 229.1,
+      "blockedMin": 228.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 19,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": null,
+  "draftSkip": null,
+  "mergeQueue": null,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": null,
+  "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": null,
+  "packageManager": null,
+  "fastLint": null,
+  "eslint": true,
+  "testRunner": "jest",
+  "testResults": true,
+  "artifactRetention": true,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": null,
+  "preCommit": true,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/benchmarks.yml",
+   "pathFilters": ".github/workflows/dependency-report.yml",
+   "scheduled": ".github/workflows/benchmarks.yml",
+   "depCache": ".github/workflows/benchmarks.yml",
+   "stableCacheKeys": ".github/workflows/test.yml",
+   "frozenInstall": ".github/workflows/benchmarks.yml",
+   "shardsConfigured": ".github/workflows/benchmarks.yml",
+   "timeouts": ".github/workflows/benchmarks.yml",
+   "eslint": "package.json",
+   "testResults": ".github/workflows/test.yml",
+   "artifactRetention": ".github/workflows/code-size.yml",
+   "depBotsBatched": ".github/dependabot.yml",
+   "preCommit": ".husky/pre-commit"
+  },
+  "unknown": [
+   "GitHub cut the file tree short, so a file past the cut can't be checked"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "JavaScript",
+    96
+   ],
+   [
+    "CSS",
+    2
+   ],
+   [
+    "TypeScript",
+    1
+   ],
+   [
+    "HTML",
+    1
+   ]
+  ],
+  "workspace": {
+   "packageManagers": null,
+   "tools": null
+  },
+  "packages": null,
+  "testRunners": [
+   "Jest"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Prettier"
+  ],
+  "libraries": [
+   {
+    "name": "@babel/core",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@babel/preset-react",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@changesets/cli",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@changesets/get-github-info",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@codspeed/core",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@mdn/browser-compat-data",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@swc-next/parser",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@webassemblyjs/ast",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@webassemblyjs/wasm-edit",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@webassemblyjs/wasm-parser",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@webdiscus/pug-loader",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@webref/elements",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@webref/idl",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "acorn",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "assemblyscript",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "babel-loader",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "browserslist",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "bundle-loader",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "chrome-trace-event",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "coffee-loader",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    216
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "webpack",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": null,
+   "edges": null,
+   "cycles": null,
+   "maxDepth": null,
+   "topFanIn": null
+  },
+  "unknown": [
+   "GitHub cut the file tree short, so a file past the cut can't be checked",
+   "Not every workflow file was read"
+  ]
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": null,
+    "edges": null
+   },
+   "nodes": [
+    {
+     "id": "webpack",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": null,
+   "chain": [],
+   "topFanIn": null,
+   "unknown": [
+    "Not every manifest, or a file that declares a workspace, was read, so packages or edges may be missing"
+   ]
+  },
+  "exports": {
+   "count": {
+    "nodes": 1,
+    "edges": null,
+    "packages": 1,
+    "packagesWithEntries": 1,
+    "filesRead": 1,
+    "undecided": 1
+   },
+   "nodes": [
+    {
+     "id": "webpack#.",
+     "pkg": "webpack",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "files": null
+     },
+     "dependents": null,
+     "loads": null,
+     "file": "lib/index.js",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "The package graph is unknown, so each entry's importers and overload count only what the files read show"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 101,
+    "edges": 60,
+    "cached": 0,
+    "trackedFiles": null
+   },
+   "nodes": [
+    {
+     "id": "webpack#benchmark",
+     "pkg": "webpack",
+     "name": "benchmark",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#benchmark:css-tools",
+     "pkg": "webpack",
+     "name": "benchmark:css-tools",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#benchmark:css-tools:setup",
+     "pkg": "webpack",
+     "name": "benchmark:css-tools:setup",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#benchmark:html-tools",
+     "pkg": "webpack",
+     "name": "benchmark:html-tools",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#benchmark:html-tools:setup",
+     "pkg": "webpack",
+     "name": "benchmark:html-tools:setup",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#benchmark:js-tools",
+     "pkg": "webpack",
+     "name": "benchmark:js-tools",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#benchmark:js-tools:setup",
+     "pkg": "webpack",
+     "name": "benchmark:js-tools:setup",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#benchmark:xml-tools",
+     "pkg": "webpack",
+     "name": "benchmark:xml-tools",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#benchmark:xml-tools:setup",
+     "pkg": "webpack",
+     "name": "benchmark:xml-tools:setup",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#build:examples",
+     "pkg": "webpack",
+     "name": "build:examples",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#cover",
+     "pkg": "webpack",
+     "name": "cover",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "webpack#cover:all",
+     "pkg": "webpack",
+     "name": "cover:all",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:base",
+     "pkg": "webpack",
+     "name": "cover:base",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#cover:basic",
+     "pkg": "webpack",
+     "name": "cover:basic",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:css-parsing",
+     "pkg": "webpack",
+     "name": "cover:css-parsing",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:html5lib",
+     "pkg": "webpack",
+     "name": "cover:html5lib",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:integration",
+     "pkg": "webpack",
+     "name": "cover:integration",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:integration:a",
+     "pkg": "webpack",
+     "name": "cover:integration:a",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:integration:b",
+     "pkg": "webpack",
+     "name": "cover:integration:b",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:minify",
+     "pkg": "webpack",
+     "name": "cover:minify",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:minify-fuzz",
+     "pkg": "webpack",
+     "name": "cover:minify-fuzz",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:spec",
+     "pkg": "webpack",
+     "name": "cover:spec",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:syntax-equivalence",
+     "pkg": "webpack",
+     "name": "cover:syntax-equivalence",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:test262",
+     "pkg": "webpack",
+     "name": "cover:test262",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#cover:test262-parser",
+     "pkg": "webpack",
+     "name": "cover:test262-parser",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:unit",
+     "pkg": "webpack",
+     "name": "cover:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#cover:xmlconf",
+     "pkg": "webpack",
+     "name": "cover:xmlconf",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#find-deep-imports",
+     "pkg": "webpack",
+     "name": "find-deep-imports",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#find-deep-imports:check",
+     "pkg": "webpack",
+     "name": "find-deep-imports:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#fix",
+     "pkg": "webpack",
+     "name": "fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "webpack#fix:code",
+     "pkg": "webpack",
+     "name": "fix:code",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#fix:serializables",
+     "pkg": "webpack",
+     "name": "fix:serializables",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#fix:special",
+     "pkg": "webpack",
+     "name": "fix:special",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#fmt",
+     "pkg": "webpack",
+     "name": "fmt",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#fmt:base",
+     "pkg": "webpack",
+     "name": "fmt:base",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#fmt:check",
+     "pkg": "webpack",
+     "name": "fmt:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#hash:css-outputs",
+     "pkg": "webpack",
+     "name": "hash:css-outputs",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint",
+     "pkg": "webpack",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "webpack#lint:agents",
+     "pkg": "webpack",
+     "name": "lint:agents",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:class-names",
+     "pkg": "webpack",
+     "name": "lint:class-names",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:code",
+     "pkg": "webpack",
+     "name": "lint:code",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:latin1",
+     "pkg": "webpack",
+     "name": "lint:latin1",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:module-loading",
+     "pkg": "webpack",
+     "name": "lint:module-loading",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:redundant-casts",
+     "pkg": "webpack",
+     "name": "lint:redundant-casts",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:special",
+     "pkg": "webpack",
+     "name": "lint:special",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:spellcheck",
+     "pkg": "webpack",
+     "name": "lint:spellcheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:syntax-test-inputs",
+     "pkg": "webpack",
+     "name": "lint:syntax-test-inputs",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:types",
+     "pkg": "webpack",
+     "name": "lint:types",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:types-all",
+     "pkg": "webpack",
+     "name": "lint:types-all",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:types-benchmark",
+     "pkg": "webpack",
+     "name": "lint:types-benchmark",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:types-hot",
+     "pkg": "webpack",
+     "name": "lint:types-hot",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:types-module-test",
+     "pkg": "webpack",
+     "name": "lint:types-module-test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#lint:types-test",
+     "pkg": "webpack",
+     "name": "lint:types-test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#measure:color-agreement",
+     "pkg": "webpack",
+     "name": "measure:color-agreement",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#playground",
+     "pkg": "webpack",
+     "name": "playground",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#prelint",
+     "pkg": "webpack",
+     "name": "prelint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#prepare",
+     "pkg": "webpack",
+     "name": "prepare",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#pretest",
+     "pkg": "webpack",
+     "name": "pretest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "webpack#report:cover",
+     "pkg": "webpack",
+     "name": "report:cover",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#report:cover:clean",
+     "pkg": "webpack",
+     "name": "report:cover:clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#report:cover:merge",
+     "pkg": "webpack",
+     "name": "report:cover:merge",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#report:dependencies",
+     "pkg": "webpack",
+     "name": "report:dependencies",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#setup",
+     "pkg": "webpack",
+     "name": "setup",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#setup:browsers",
+     "pkg": "webpack",
+     "name": "setup:browsers",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#test",
+     "pkg": "webpack",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 4
+    },
+    {
+     "id": "webpack#test:base",
+     "pkg": "webpack",
+     "name": "test:base",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#test:base:bun",
+     "pkg": "webpack",
+     "name": "test:base:bun",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#test:base:deno",
+     "pkg": "webpack",
+     "name": "test:base:deno",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#test:basic",
+     "pkg": "webpack",
+     "name": "test:basic",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:basic:bun",
+     "pkg": "webpack",
+     "name": "test:basic:bun",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:basic:deno",
+     "pkg": "webpack",
+     "name": "test:basic:deno",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:bun",
+     "pkg": "webpack",
+     "name": "test:bun",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:css-parsing",
+     "pkg": "webpack",
+     "name": "test:css-parsing",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:deno",
+     "pkg": "webpack",
+     "name": "test:deno",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:html5lib",
+     "pkg": "webpack",
+     "name": "test:html5lib",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:integration",
+     "pkg": "webpack",
+     "name": "test:integration",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:integration:a",
+     "pkg": "webpack",
+     "name": "test:integration:a",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:integration:b",
+     "pkg": "webpack",
+     "name": "test:integration:b",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:invariants",
+     "pkg": "webpack",
+     "name": "test:invariants",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:invariants:css",
+     "pkg": "webpack",
+     "name": "test:invariants:css",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#test:invariants:full",
+     "pkg": "webpack",
+     "name": "test:invariants:full",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:invariants:html",
+     "pkg": "webpack",
+     "name": "test:invariants:html",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#test:invariants:js",
+     "pkg": "webpack",
+     "name": "test:invariants:js",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#test:invariants:xml",
+     "pkg": "webpack",
+     "name": "test:invariants:xml",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#test:js-fuzz",
+     "pkg": "webpack",
+     "name": "test:js-fuzz",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:minify-corpora",
+     "pkg": "webpack",
+     "name": "test:minify-corpora",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:rebuild-fuzz",
+     "pkg": "webpack",
+     "name": "test:rebuild-fuzz",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:size",
+     "pkg": "webpack",
+     "name": "test:size",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#test:syntax-equivalence",
+     "pkg": "webpack",
+     "name": "test:syntax-equivalence",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:syntax-fuzz",
+     "pkg": "webpack",
+     "name": "test:syntax-fuzz",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:test262",
+     "pkg": "webpack",
+     "name": "test:test262",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:test262-parser",
+     "pkg": "webpack",
+     "name": "test:test262-parser",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:unit",
+     "pkg": "webpack",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:update-snapshots",
+     "pkg": "webpack",
+     "name": "test:update-snapshots",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:xml-fuzz",
+     "pkg": "webpack",
+     "name": "test:xml-fuzz",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#test:xmlconf",
+     "pkg": "webpack",
+     "name": "test:xmlconf",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#types:cover",
+     "pkg": "webpack",
+     "name": "types:cover",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#types:cover:report",
+     "pkg": "webpack",
+     "name": "types:cover:report",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "webpack#validate:changeset",
+     "pkg": "webpack",
+     "name": "validate:changeset",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#validate:types",
+     "pkg": "webpack",
+     "name": "validate:types",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "webpack#version:release",
+     "pkg": "webpack",
+     "name": "version:release",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "webpack#prelint",
+     "to": "webpack#setup",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#lint",
+     "to": "webpack#lint:agents",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#lint",
+     "to": "webpack#lint:special",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#lint",
+     "to": "webpack#prelint",
+     "how": "lifecycle"
+    },
+    {
+     "from": "webpack#fmt",
+     "to": "webpack#fmt:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#fmt:check",
+     "to": "webpack#fmt:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#fix",
+     "to": "webpack#fix:code",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#fix",
+     "to": "webpack#fix:special",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#fix",
+     "to": "webpack#fmt",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#fix:code",
+     "to": "webpack#lint:code",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:invariants",
+     "to": "webpack#test:invariants:css",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:invariants",
+     "to": "webpack#test:invariants:html",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:invariants",
+     "to": "webpack#test:invariants:js",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:invariants",
+     "to": "webpack#test:invariants:xml",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:invariants:full",
+     "to": "webpack#test:invariants:css",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:invariants:full",
+     "to": "webpack#test:invariants:html",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:invariants:full",
+     "to": "webpack#test:invariants:js",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:invariants:full",
+     "to": "webpack#test:invariants:xml",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#pretest",
+     "to": "webpack#lint",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test",
+     "to": "webpack#pretest",
+     "how": "lifecycle"
+    },
+    {
+     "from": "webpack#test:basic",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:basic:deno",
+     "to": "webpack#test:base:deno",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:basic:bun",
+     "to": "webpack#test:base:bun",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:unit",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:integration",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:integration:a",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:integration:b",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:test262",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:test262-parser",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:minify-corpora",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:js-fuzz",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:xml-fuzz",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:syntax-fuzz",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:rebuild-fuzz",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:html5lib",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:syntax-equivalence",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:css-parsing",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:xmlconf",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:deno",
+     "to": "webpack#test:base:deno",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:bun",
+     "to": "webpack#test:base:bun",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#test:update-snapshots",
+     "to": "webpack#test:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#types:cover:report",
+     "to": "webpack#types:cover",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#types:cover:report",
+     "to": "webpack#report:cover",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover",
+     "to": "webpack#cover:all",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover",
+     "to": "webpack#report:cover",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:all",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:unit",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:basic",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:integration",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:integration:a",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:integration:b",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:html5lib",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:syntax-equivalence",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:css-parsing",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:minify",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:minify-fuzz",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:test262-parser",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:xmlconf",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    },
+    {
+     "from": "webpack#cover:spec",
+     "to": "webpack#cover:base",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 5,
+   "chain": [
+    "webpack#test",
+    "webpack#pretest",
+    "webpack#lint",
+    "webpack#prelint",
+    "webpack#setup"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": [
+    "GitHub cut the file tree short, so how many files each task's inputs cover is unknown, and none is flagged wide"
+   ]
+  },
+  "jobs": {
+   "count": {
+    "nodes": 13,
+    "edges": 27,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "lint",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 11.6,
+     "workMin": 5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "basic",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 27.4,
+     "workMin": 6.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "invariants",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 12.8,
+     "workMin": 8.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "validate-legacy-node",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 21,
+     "workMin": 0.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "unit",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 30.6,
+     "workMin": 8.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "cross-chunk-imports",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 12.4,
+     "workMin": 2.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "runtimes (deno)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 13.9,
+     "workMin": 18.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "runtimes (bun)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 24.7,
+     "workMin": 20.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "spec",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 22.7,
+     "workMin": 27.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test262",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 25.3,
+     "workMin": 20.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "syntax-equivalence",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 24.9,
+     "workMin": 39.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (ubuntu-latest, 26.x)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 23.8,
+     "workMin": 8.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (windows-latest, 24.x)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 7.9,
+     "workMin": 15.9,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (ubuntu-latest, 18.x, a)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 38.6,
+     "workMin": 12.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (windows-latest, 22.x)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 14.9,
+     "workMin": 19.8,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (ubuntu-latest, 14.x, a)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 26.7,
+     "workMin": 9.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (ubuntu-latest, 22.x)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 39,
+     "workMin": 13.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (windows-latest, 26.x)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 9.4,
+     "workMin": 15.5,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (ubuntu-latest, 20.x, a)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 38.4,
+     "workMin": 11,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (macos-latest, 22.x)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 53,
+     "workMin": 27.4,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "integration (ubuntu-latest, 24.x)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 39.8,
+     "workMin": 12.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (macos-latest, 26.x)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 57.5,
+     "workMin": 23.5,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "integration (ubuntu-latest, lts/*, 1)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 34.7,
+     "workMin": 13.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (ubuntu-latest, 16.x, a)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 28.7,
+     "workMin": 11,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (macos-latest, 24.x)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": true,
+     "blockedMin": 39.4,
+     "queueMin": 81,
+     "workMin": 39.1,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "integration (ubuntu-latest, 10.x)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 29.7,
+     "workMin": 13,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration (ubuntu-latest, 12.x, a)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 29.6,
+     "workMin": 11.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "benchmarks / benchmark (1/8)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 25.2,
+     "workMin": 50.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "benchmarks / benchmark (4/8)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 11,
+     "workMin": 58.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "benchmarks / benchmark (5/8)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 19,
+     "workMin": 46.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "benchmarks / benchmark (2/8)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 19.2,
+     "workMin": 40.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "benchmarks / benchmark (3/8)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 40.2,
+     "workMin": 51.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "benchmarks / benchmark (8/8)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 28.2,
+     "workMin": 45,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "benchmarks / benchmark (6/8)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 40,
+     "workMin": 48.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "benchmarks / benchmark (7/8)",
+     "needs": [
+      "lint",
+      "basic",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 39.4,
+     "queueMin": 38.9,
+     "workMin": 54.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "coverage-notify",
+     "needs": [
+      "unit",
+      "test262",
+      "spec",
+      "syntax-equivalence",
+      "integration"
+     ],
+     "onPath": true,
+     "blockedMin": 159.5,
+     "queueMin": 0,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "cross-chunk-imports",
+     "to": "lint"
+    },
+    {
+     "from": "cross-chunk-imports",
+     "to": "basic"
+    },
+    {
+     "from": "cross-chunk-imports",
+     "to": "unit"
+    },
+    {
+     "from": "runtimes (deno)",
+     "to": "lint"
+    },
+    {
+     "from": "runtimes (deno)",
+     "to": "basic"
+    },
+    {
+     "from": "runtimes (deno)",
+     "to": "unit"
+    },
+    {
+     "from": "runtimes (bun)",
+     "to": "lint"
+    },
+    {
+     "from": "runtimes (bun)",
+     "to": "basic"
+    },
+    {
+     "from": "runtimes (bun)",
+     "to": "unit"
+    },
+    {
+     "from": "spec",
+     "to": "lint"
+    },
+    {
+     "from": "spec",
+     "to": "basic"
+    },
+    {
+     "from": "spec",
+     "to": "unit"
+    },
+    {
+     "from": "test262",
+     "to": "lint"
+    },
+    {
+     "from": "test262",
+     "to": "basic"
+    },
+    {
+     "from": "test262",
+     "to": "unit"
+    },
+    {
+     "from": "syntax-equivalence",
+     "to": "lint"
+    },
+    {
+     "from": "syntax-equivalence",
+     "to": "basic"
+    },
+    {
+     "from": "syntax-equivalence",
+     "to": "unit"
+    },
+    {
+     "from": "integration (ubuntu-latest, 26.x)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (ubuntu-latest, 26.x)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (ubuntu-latest, 26.x)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (windows-latest, 24.x)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (windows-latest, 24.x)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (windows-latest, 24.x)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (ubuntu-latest, 18.x, a)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (ubuntu-latest, 18.x, a)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (ubuntu-latest, 18.x, a)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (windows-latest, 22.x)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (windows-latest, 22.x)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (windows-latest, 22.x)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (ubuntu-latest, 14.x, a)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (ubuntu-latest, 14.x, a)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (ubuntu-latest, 14.x, a)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (ubuntu-latest, 22.x)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (ubuntu-latest, 22.x)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (ubuntu-latest, 22.x)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (windows-latest, 26.x)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (windows-latest, 26.x)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (windows-latest, 26.x)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (ubuntu-latest, 20.x, a)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (ubuntu-latest, 20.x, a)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (ubuntu-latest, 20.x, a)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (macos-latest, 22.x)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (macos-latest, 22.x)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (macos-latest, 22.x)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (ubuntu-latest, 24.x)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (ubuntu-latest, 24.x)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (ubuntu-latest, 24.x)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (macos-latest, 26.x)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (macos-latest, 26.x)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (macos-latest, 26.x)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (ubuntu-latest, lts/*, 1)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (ubuntu-latest, lts/*, 1)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (ubuntu-latest, lts/*, 1)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (ubuntu-latest, 16.x, a)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (ubuntu-latest, 16.x, a)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (ubuntu-latest, 16.x, a)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (macos-latest, 24.x)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (macos-latest, 24.x)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (macos-latest, 24.x)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (ubuntu-latest, 10.x)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (ubuntu-latest, 10.x)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (ubuntu-latest, 10.x)",
+     "to": "unit"
+    },
+    {
+     "from": "integration (ubuntu-latest, 12.x, a)",
+     "to": "lint"
+    },
+    {
+     "from": "integration (ubuntu-latest, 12.x, a)",
+     "to": "basic"
+    },
+    {
+     "from": "integration (ubuntu-latest, 12.x, a)",
+     "to": "unit"
+    },
+    {
+     "from": "benchmarks / benchmark (1/8)",
+     "to": "lint"
+    },
+    {
+     "from": "benchmarks / benchmark (1/8)",
+     "to": "basic"
+    },
+    {
+     "from": "benchmarks / benchmark (1/8)",
+     "to": "unit"
+    },
+    {
+     "from": "benchmarks / benchmark (4/8)",
+     "to": "lint"
+    },
+    {
+     "from": "benchmarks / benchmark (4/8)",
+     "to": "basic"
+    },
+    {
+     "from": "benchmarks / benchmark (4/8)",
+     "to": "unit"
+    },
+    {
+     "from": "benchmarks / benchmark (5/8)",
+     "to": "lint"
+    },
+    {
+     "from": "benchmarks / benchmark (5/8)",
+     "to": "basic"
+    },
+    {
+     "from": "benchmarks / benchmark (5/8)",
+     "to": "unit"
+    },
+    {
+     "from": "benchmarks / benchmark (2/8)",
+     "to": "lint"
+    },
+    {
+     "from": "benchmarks / benchmark (2/8)",
+     "to": "basic"
+    },
+    {
+     "from": "benchmarks / benchmark (2/8)",
+     "to": "unit"
+    },
+    {
+     "from": "benchmarks / benchmark (3/8)",
+     "to": "lint"
+    },
+    {
+     "from": "benchmarks / benchmark (3/8)",
+     "to": "basic"
+    },
+    {
+     "from": "benchmarks / benchmark (3/8)",
+     "to": "unit"
+    },
+    {
+     "from": "benchmarks / benchmark (8/8)",
+     "to": "lint"
+    },
+    {
+     "from": "benchmarks / benchmark (8/8)",
+     "to": "basic"
+    },
+    {
+     "from": "benchmarks / benchmark (8/8)",
+     "to": "unit"
+    },
+    {
+     "from": "benchmarks / benchmark (6/8)",
+     "to": "lint"
+    },
+    {
+     "from": "benchmarks / benchmark (6/8)",
+     "to": "basic"
+    },
+    {
+     "from": "benchmarks / benchmark (6/8)",
+     "to": "unit"
+    },
+    {
+     "from": "benchmarks / benchmark (7/8)",
+     "to": "lint"
+    },
+    {
+     "from": "benchmarks / benchmark (7/8)",
+     "to": "basic"
+    },
+    {
+     "from": "benchmarks / benchmark (7/8)",
+     "to": "unit"
+    },
+    {
+     "from": "coverage-notify",
+     "to": "unit"
+    },
+    {
+     "from": "coverage-notify",
+     "to": "test262"
+    },
+    {
+     "from": "coverage-notify",
+     "to": "spec"
+    },
+    {
+     "from": "coverage-notify",
+     "to": "syntax-equivalence"
+    },
+    {
+     "from": "coverage-notify",
+     "to": "integration"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "top-blocker",
+     "subject": "unit",
+     "numbers": {
+      "heldJobs": 31,
+      "jobs": 36,
+      "heldJobMin": 165.3,
+      "runs": 5,
+      "runsOf": 6
+     },
+     "threshold": null
+    },
+    {
+     "kind": "setup-in-path",
+     "subject": "unit → integration (macos-latest, 24.x) → coverage-notify",
+     "numbers": {
+      "setupMin": 21.5,
+      "pathMin": 129
+     },
+     "threshold": {
+      "setupMin": 1,
+      "shareOfPath": 0.1
+     }
+    }
+   ],
+   "chain": [
+    "unit",
+    "integration (macos-latest, 24.x)",
+    "coverage-notify"
+   ],
+   "pathMinP50": 129,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 1,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Each job spends 9.1 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "8% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Setup on the critical path: 21.5 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "A blocker most jobs wait on: \"unit\" holds up 31 of 36 jobs, 165.3 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "p90 is 2.3× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 3192 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jest: consider Vitest",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 111,
+ "read": {
+  "calls": 111,
+  "fromCache": 0
+ }
+}

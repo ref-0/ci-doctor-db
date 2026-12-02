@@ -1,0 +1,3351 @@
+{
+ "repo": "OnurGumus/zero-csharp",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 1,
+  "stars": 131,
+  "forks": 5,
+  "languages": [
+   [
+    "C#",
+    82
+   ],
+   [
+    "C",
+    7
+   ],
+   [
+    "Shell",
+    5
+   ],
+   [
+    "F#",
+    4
+   ]
+  ],
+  "linesOfCode": 238111,
+  "files": 1195,
+  "sourceFiles": 608,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 236129,
+   "tests": 638,
+   "integration": 0,
+   "support": 1345
+  },
+  "testShare": 0.00832426893339661,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 16.4,
+  "pace": 13,
+  "activeAuthors28d": "≥3",
+  "prsOpenedPerWeek": 198.5,
+  "prsMergedPerWeek": 190,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 4.6,
+   "p90": 11.6,
+   "n": 100
+  },
+  "prRunsPerDay": 198.5,
+  "runsPerMergedPr": 7.3
+ },
+ "window": {
+  "days": 5,
+  "runs": 983,
+  "runsInPeriod": 1405,
+  "truncated": true,
+  "mainDays": 4.4
+ },
+ "size": "large",
+ "headsPerWeek": 464,
+ "score": 29,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 8,
+  "reliability": 55,
+  "efficiency": 64
+ },
+ "detail": {
+  "speed": {
+   "wait": 15,
+   "forSize": 0,
+   "tail": 5
+  },
+  "reliability": {
+   "flakes": 38,
+   "mainRed": 80
+  },
+  "efficiency": {
+   "minutesPerPr": 41,
+   "runsPerPr": 85,
+   "setup": 100,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 10040.6,
+  "prBilledMinutesPerDay": 11107.1,
+  "jobMinutesPerMergedPr": 369.9,
+  "prVcpuMinutesPerDay": 38445.4,
+  "vcpuMinutesPerMergedPr": 1416.2,
+  "expectedVcpuMinutesPerMergedPr": 825.5,
+  "sizedShare": 1,
+  "usdPerMergedPr": 6.27,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.07,
+  "cancelledShare": 0.21,
+  "failedShare": 0.11,
+  "osMatrix": {
+   "minutesShare": 0.25,
+   "jobs": [
+    "*"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "SDK",
+    "job": "*",
+    "step": "Test",
+    "runs": 6,
+    "p50Sec": 1009,
+    "p90Sec": 1341
+   },
+   {
+    "workflow": "Test",
+    "job": "uefi",
+    "step": "Test in QEMU",
+    "runs": 6,
+    "p50Sec": 910,
+    "p90Sec": 1736
+   },
+   {
+    "workflow": "SDK",
+    "job": "test",
+    "step": "Test",
+    "runs": 18,
+    "p50Sec": 621,
+    "p90Sec": 871
+   },
+   {
+    "workflow": "Test",
+    "job": "*",
+    "step": "Link and test for the iOS simulator",
+    "runs": 2,
+    "p50Sec": 464,
+    "p90Sec": 739
+   },
+   {
+    "workflow": "Test",
+    "job": "c#",
+    "step": "Test with the stack check",
+    "runs": 1,
+    "p50Sec": 261,
+    "p90Sec": 261
+   },
+   {
+    "workflow": "Test",
+    "job": "dotnet",
+    "step": "Test",
+    "runs": 2,
+    "p50Sec": 252,
+    "p90Sec": 292
+   },
+   {
+    "workflow": "Test",
+    "job": "c#",
+    "step": "Test",
+    "runs": 3,
+    "p50Sec": 145,
+    "p90Sec": 306
+   },
+   {
+    "workflow": "Test",
+    "job": "microcontrollers",
+    "step": "Test the Pico 2",
+    "runs": 3,
+    "p50Sec": 138,
+    "p90Sec": 144
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04",
+    "jobs": 106,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 78,
+    "queueP90Sec": 334,
+    "setupMinPerJob": 0.33
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 206.4,
+  "expectedWait": 12.2,
+  "workflowsOnPrs": 3
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "11 reruns' first attempts weren't read"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 328,
+  "ranHeads": 328,
+  "timed": 166,
+  "p50": 46.333333333333336,
+  "p75": 86.03333333333333,
+  "p90": 124.2,
+  "redRate": 0.2225609756097561,
+  "rerunRate": 0.10365853658536585,
+  "passedOnRerunRate": 0.07859078590785908,
+  "rerunsUnread": 11,
+  "cancelledRate": 0.36890243902439024,
+  "botHeads": 0,
+  "lightHeads": 7,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "SDK",
+    143
+   ],
+   [
+    "Test",
+    23
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/sdk.yml",
+  "redBy": [
+   [
+    "Test",
+    65
+   ],
+   [
+    "SDK",
+    16
+   ],
+   [
+    "Docs",
+    5
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "SDK",
+   "Test"
+  ],
+  "allPushesP50": 44.36666666666667
+ },
+ "main": {
+  "heads": 100,
+  "p50": 47.833333333333336,
+  "p90": 109.26666666666667,
+  "redRate": 0.12,
+  "redBy": [
+   [
+    "Test",
+    11
+   ],
+   [
+    "SDK",
+    2
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 21,
+  "spanMin": 46.31666666666667,
+  "jobMinutes": 139.61666666666667,
+  "billedMinutes": 150,
+  "subMinuteJobs": 11,
+  "queueP50Sec": 5,
+  "queueP90Sec": 1569,
+  "setupShare": 0.0416021243637973,
+  "setupMinPerJob": 0.2706349206349207,
+  "critical": {
+   "name": "macos-built (linux-x64, ubuntu-24.04, .so)",
+   "minutes": 0.3,
+   "shareOfSpan": 0.00647715005397625
+  },
+  "longest": {
+   "name": "macos",
+   "minutes": 28.516666666666666
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    126
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/sdk.yml"
+  ],
+  "jobs": 13,
+  "edges": 23,
+  "matrixJobs": 4,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "macos-built (linux-x64, ubuntu-24.04, .so)",
+    "runs": 2
+   },
+   {
+    "name": "macos-built (win-x64, windows-latest, .exe, .dll)",
+    "runs": 2
+   },
+   {
+    "name": "mac-programs",
+    "runs": 2
+   }
+  ],
+  "chain": [
+   {
+    "name": "bflat",
+    "minutes": 0.1,
+    "share": 0,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.1,
+    "setupMin": 0
+   },
+   {
+    "name": "payload",
+    "minutes": 1.7,
+    "share": 0.05,
+    "blockedMin": 0.1,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 1.6,
+    "setupMin": 0.7
+   },
+   {
+    "name": "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+    "minutes": 0.7,
+    "share": 0.02,
+    "blockedMin": 1.8,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.7,
+    "setupMin": 0.2
+   },
+   {
+    "name": "bflat-macos",
+    "minutes": 0.5,
+    "share": 0.02,
+    "blockedMin": 2.5,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.5,
+    "setupMin": 0.2
+   },
+   {
+    "name": "pack",
+    "minutes": 1.2,
+    "share": 0.03,
+    "blockedMin": 2.9,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 1.1,
+    "setupMin": 0.2
+   },
+   {
+    "name": "macos",
+    "minutes": 28.6,
+    "share": 0.84,
+    "blockedMin": 4.1,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 28.5,
+    "setupMin": 0.6
+   },
+   {
+    "name": "macos-built (linux-x64, ubuntu-24.04, .so)",
+    "minutes": 0.8,
+    "share": 0.02,
+    "blockedMin": 33.2,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.6,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 3,
+  "pathJobsP50": 7,
+  "pathMinP50": 46.3,
+  "blockedMinP50": 41.1,
+  "queueMinP50": 5.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 31.8,
+  "setupInPathMinP50": 1.9,
+  "topBlockers": [
+   {
+    "name": "macos",
+    "runs": 3,
+    "heldJobs": 3,
+    "jobs": 21,
+    "tookMin": 28.6,
+    "heldJobMin": 85.8
+   },
+   {
+    "name": "trim",
+    "runs": 2,
+    "heldJobs": 17,
+    "jobs": 21,
+    "tookMin": 19.4,
+    "heldJobMin": 165.9
+   },
+   {
+    "name": "pack",
+    "runs": 1,
+    "heldJobs": 14,
+    "jobs": 21,
+    "tookMin": 23.3,
+    "heldJobMin": 324.8
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46607198777,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 46.3,
+    "path": [
+     "bflat",
+     "payload",
+     "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+     "bflat-macos",
+     "pack",
+     "macos",
+     "macos-built (linux-x64, ubuntu-24.04, .so)"
+    ],
+    "topBlocker": "macos",
+    "jobs": [
+     {
+      "name": "bflat",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "payload",
+      "needs": [
+       "bflat"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 1.8,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+      "needs": [
+       "bflat",
+       "payload"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.8,
+      "endMin": 2.5,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "trim (linux-x64, x64, ubuntu-24.04)",
+      "needs": [
+       "bflat",
+       "payload"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.8,
+      "endMin": 2.5,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "bflat-macos",
+      "needs": [
+       "bflat",
+       "trim"
+      ],
+      "readyMin": 2.5,
+      "createdMin": 2.5,
+      "startMin": 2.5,
+      "endMin": 2.9,
+      "blockedMin": 2.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "trim-windows",
+      "needs": [
+       "bflat",
+       "trim"
+      ],
+      "readyMin": 2.5,
+      "createdMin": 2.5,
+      "startMin": 2.5,
+      "endMin": 2.8,
+      "blockedMin": 2.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "pack",
+      "needs": [
+       "trim",
+       "trim-windows",
+       "bflat-macos"
+      ],
+      "readyMin": 2.9,
+      "createdMin": 3,
+      "startMin": 3,
+      "endMin": 4.1,
+      "blockedMin": 2.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "macos",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.1,
+      "createdMin": 4.1,
+      "startMin": 4.1,
+      "endMin": 41.1,
+      "blockedMin": 4.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 37,
+      "setupMin": 0.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "windows",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.1,
+      "createdMin": 4.1,
+      "startMin": 4.1,
+      "endMin": 22.1,
+      "blockedMin": 4.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 18,
+      "setupMin": 0.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (fedora-41 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.1,
+      "createdMin": 4.1,
+      "startMin": 4.1,
+      "endMin": 17.1,
+      "blockedMin": 4.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 13,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-24.04 arm64)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.1,
+      "createdMin": 4.1,
+      "startMin": 4.2,
+      "endMin": 23.5,
+      "blockedMin": 4.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-24.04 x64)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.1,
+      "createdMin": 4.1,
+      "startMin": 4.1,
+      "endMin": 24.6,
+      "blockedMin": 4.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 20.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-22.04 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.1,
+      "createdMin": 4.1,
+      "startMin": 4.1,
+      "endMin": 14.8,
+      "blockedMin": 4.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (newest .NET SDK)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.1,
+      "createdMin": 4.1,
+      "startMin": 4.1,
+      "endMin": 20.4,
+      "blockedMin": 4.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 16.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (debian-12 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.1,
+      "createdMin": 4.1,
+      "startMin": 4.1,
+      "endMin": 13.7,
+      "blockedMin": 4.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-built-linux (linux-arm64, ubuntu-24.04-arm)",
+      "needs": [
+       "windows"
+      ],
+      "readyMin": 22.1,
+      "createdMin": 22.1,
+      "startMin": 22.2,
+      "endMin": 22.6,
+      "blockedMin": 22.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-built-linux (linux-x64, ubuntu-24.04)",
+      "needs": [
+       "windows"
+      ],
+      "readyMin": 22.1,
+      "createdMin": 22.1,
+      "startMin": 23.5,
+      "endMin": 23.9,
+      "blockedMin": 22.1,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "mac-programs",
+      "needs": [
+       "test",
+       "windows"
+      ],
+      "readyMin": 24.6,
+      "createdMin": 24.6,
+      "startMin": 24.6,
+      "endMin": 25,
+      "blockedMin": 24.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "macos-built (linux-x64, ubuntu-24.04, .so)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 41.1,
+      "createdMin": 41.1,
+      "startMin": 46,
+      "endMin": 46.3,
+      "blockedMin": 41.1,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (linux-arm64, ubuntu-24.04-arm, .so)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 41.1,
+      "createdMin": 41.1,
+      "startMin": 44.5,
+      "endMin": 44.8,
+      "blockedMin": 41.1,
+      "hiddenMin": 0,
+      "queueMin": 3.4,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (win-x64, windows-latest, .exe, .dll)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 41.1,
+      "createdMin": 41.1,
+      "startMin": 41.5,
+      "endMin": 42,
+      "blockedMin": 41.1,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46597509220,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 32.1,
+    "path": [
+     "bflat",
+     "payload",
+     "trim (linux-x64, x64, ubuntu-24.04)",
+     "bflat-macos",
+     "pack",
+     "macos",
+     "macos-built (win-x64, windows-latest, .exe, .dll)"
+    ],
+    "topBlocker": "macos",
+    "jobs": [
+     {
+      "name": "bflat",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "payload",
+      "needs": [
+       "bflat"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 1.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+      "needs": [
+       "bflat",
+       "payload"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 1.7,
+      "endMin": 2.4,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "trim (linux-x64, x64, ubuntu-24.04)",
+      "needs": [
+       "bflat",
+       "payload"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 1.7,
+      "endMin": 2.4,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "bflat-macos",
+      "needs": [
+       "bflat",
+       "trim"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.5,
+      "endMin": 2.9,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "trim-windows",
+      "needs": [
+       "bflat",
+       "trim"
+      ],
+      "readyMin": 2.4,
+      "createdMin": 2.4,
+      "startMin": 2.5,
+      "endMin": 2.9,
+      "blockedMin": 2.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "pack",
+      "needs": [
+       "trim",
+       "trim-windows",
+       "bflat-macos"
+      ],
+      "readyMin": 2.9,
+      "createdMin": 2.9,
+      "startMin": 2.9,
+      "endMin": 3.9,
+      "blockedMin": 2.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 3.9,
+      "createdMin": 3.9,
+      "startMin": 4,
+      "endMin": 25.9,
+      "blockedMin": 3.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 22,
+      "setupMin": 0.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 3.9,
+      "createdMin": 3.9,
+      "startMin": 4,
+      "endMin": 31.4,
+      "blockedMin": 3.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 27.5,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "test (ubuntu-22.04 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 3.9,
+      "createdMin": 3.9,
+      "startMin": 4,
+      "endMin": 18.4,
+      "blockedMin": 3.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (fedora-41 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 3.9,
+      "createdMin": 3.9,
+      "startMin": 4,
+      "endMin": 13.3,
+      "blockedMin": 3.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (debian-12 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 3.9,
+      "createdMin": 3.9,
+      "startMin": 4,
+      "endMin": 15.4,
+      "blockedMin": 3.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-24.04 arm64)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 3.9,
+      "createdMin": 3.9,
+      "startMin": 4,
+      "endMin": 23.9,
+      "blockedMin": 3.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-24.04 x64)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 3.9,
+      "createdMin": 3.9,
+      "startMin": 4,
+      "endMin": 20.3,
+      "blockedMin": 3.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 16.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (newest .NET SDK)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 3.9,
+      "createdMin": 3.9,
+      "startMin": 4,
+      "endMin": 18.7,
+      "blockedMin": 3.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-built-linux (linux-x64, ubuntu-24.04)",
+      "needs": [
+       "windows"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 25.9,
+      "endMin": 26.2,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-built-linux (linux-arm64, ubuntu-24.04-arm)",
+      "needs": [
+       "windows"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 26,
+      "endMin": 26.2,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "mac-programs",
+      "needs": [
+       "test",
+       "windows"
+      ],
+      "readyMin": 25.9,
+      "createdMin": 25.9,
+      "startMin": 26,
+      "endMin": 26.4,
+      "blockedMin": 25.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "macos-built (win-x64, windows-latest, .exe, .dll)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 31.4,
+      "createdMin": 31.4,
+      "startMin": 31.5,
+      "endMin": 32.1,
+      "blockedMin": 31.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (linux-x64, ubuntu-24.04, .so)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 31.4,
+      "createdMin": 31.4,
+      "startMin": 31.5,
+      "endMin": 31.8,
+      "blockedMin": 31.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (linux-arm64, ubuntu-24.04-arm, .so)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 31.4,
+      "createdMin": 31.4,
+      "startMin": 31.5,
+      "endMin": 31.9,
+      "blockedMin": 31.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46589537649,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 33.9,
+    "path": [
+     "bflat",
+     "payload",
+     "trim (linux-x64, x64, ubuntu-24.04)",
+     "bflat-macos",
+     "pack",
+     "macos",
+     "macos-built (linux-x64, ubuntu-24.04, .so)"
+    ],
+    "topBlocker": "macos",
+    "jobs": [
+     {
+      "name": "bflat",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "payload",
+      "needs": [
+       "bflat"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 1.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+      "needs": [
+       "bflat",
+       "payload"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 2.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "trim (linux-x64, x64, ubuntu-24.04)",
+      "needs": [
+       "bflat",
+       "payload"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2,
+      "endMin": 2.7,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "bflat-macos",
+      "needs": [
+       "bflat",
+       "trim"
+      ],
+      "readyMin": 2.7,
+      "createdMin": 2.7,
+      "startMin": 2.7,
+      "endMin": 3.3,
+      "blockedMin": 2.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "trim-windows",
+      "needs": [
+       "bflat",
+       "trim"
+      ],
+      "readyMin": 2.7,
+      "createdMin": 2.7,
+      "startMin": 2.7,
+      "endMin": 3.2,
+      "blockedMin": 2.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "pack",
+      "needs": [
+       "trim",
+       "trim-windows",
+       "bflat-macos"
+      ],
+      "readyMin": 3.3,
+      "createdMin": 3.3,
+      "startMin": 3.3,
+      "endMin": 4.6,
+      "blockedMin": 3.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.6,
+      "createdMin": 4.6,
+      "startMin": 4.6,
+      "endMin": 26.2,
+      "blockedMin": 4.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 21.6,
+      "setupMin": 0.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.6,
+      "createdMin": 4.6,
+      "startMin": 4.7,
+      "endMin": 33.2,
+      "blockedMin": 4.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 28.5,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "test (fedora-41 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.6,
+      "createdMin": 4.6,
+      "startMin": 4.6,
+      "endMin": 15.6,
+      "blockedMin": 4.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-24.04 x64)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.6,
+      "createdMin": 4.6,
+      "startMin": 4.6,
+      "endMin": 20.3,
+      "blockedMin": 4.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 15.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (newest .NET SDK)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.6,
+      "createdMin": 4.6,
+      "startMin": 4.6,
+      "endMin": 19.5,
+      "blockedMin": 4.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-24.04 arm64)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.6,
+      "createdMin": 4.6,
+      "startMin": 4.7,
+      "endMin": 24.1,
+      "blockedMin": 4.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-22.04 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.6,
+      "createdMin": 4.6,
+      "startMin": 4.6,
+      "endMin": 14.8,
+      "blockedMin": 4.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (debian-12 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 4.6,
+      "createdMin": 4.6,
+      "startMin": 4.6,
+      "endMin": 14.7,
+      "blockedMin": 4.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-built-linux (linux-x64, ubuntu-24.04)",
+      "needs": [
+       "windows"
+      ],
+      "readyMin": 26.2,
+      "createdMin": 26.2,
+      "startMin": 26.3,
+      "endMin": 26.7,
+      "blockedMin": 26.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "mac-programs",
+      "needs": [
+       "test",
+       "windows"
+      ],
+      "readyMin": 26.2,
+      "createdMin": 26.2,
+      "startMin": 26.3,
+      "endMin": 26.7,
+      "blockedMin": 26.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "windows-built-linux (linux-arm64, ubuntu-24.04-arm)",
+      "needs": [
+       "windows"
+      ],
+      "readyMin": 26.2,
+      "createdMin": 26.2,
+      "startMin": 26.3,
+      "endMin": 26.5,
+      "blockedMin": 26.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (linux-x64, ubuntu-24.04, .so)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 33.2,
+      "createdMin": 33.2,
+      "startMin": 33.2,
+      "endMin": 33.9,
+      "blockedMin": 33.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (linux-arm64, ubuntu-24.04-arm, .so)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 33.2,
+      "createdMin": 33.2,
+      "startMin": 33.2,
+      "endMin": 33.5,
+      "blockedMin": 33.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (win-x64, windows-latest, .exe, .dll)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 33.2,
+      "createdMin": 33.2,
+      "startMin": 33.2,
+      "endMin": 33.8,
+      "blockedMin": 33.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46575533525,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 104.3,
+    "path": [
+     "bflat",
+     "payload",
+     "trim (linux-x64, x64, ubuntu-24.04)",
+     "bflat-macos",
+     "pack",
+     "test (newest .NET SDK)",
+     "mac-programs"
+    ],
+    "topBlocker": "trim",
+    "jobs": [
+     {
+      "name": "bflat",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "payload",
+      "needs": [
+       "bflat"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 8,
+      "endMin": 9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 7.8,
+      "workMin": 1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "trim (linux-x64, x64, ubuntu-24.04)",
+      "needs": [
+       "bflat",
+       "payload"
+      ],
+      "readyMin": 9,
+      "createdMin": 9,
+      "startMin": 42.3,
+      "endMin": 42.9,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 33.3,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+      "needs": [
+       "bflat",
+       "payload"
+      ],
+      "readyMin": 9,
+      "createdMin": 9,
+      "startMin": 11.1,
+      "endMin": 11.7,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 0.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "trim-windows",
+      "needs": [
+       "bflat",
+       "trim"
+      ],
+      "readyMin": 42.9,
+      "createdMin": 42.9,
+      "startMin": 43,
+      "endMin": 43.6,
+      "blockedMin": 42.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "bflat-macos",
+      "needs": [
+       "bflat",
+       "trim"
+      ],
+      "readyMin": 42.9,
+      "createdMin": 42.9,
+      "startMin": 49.5,
+      "endMin": 50.1,
+      "blockedMin": 42.9,
+      "hiddenMin": 0,
+      "queueMin": 6.6,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "pack",
+      "needs": [
+       "trim",
+       "trim-windows",
+       "bflat-macos"
+      ],
+      "readyMin": 50.1,
+      "createdMin": 50.1,
+      "startMin": 60.2,
+      "endMin": 61.3,
+      "blockedMin": 50.1,
+      "hiddenMin": 0,
+      "queueMin": 10,
+      "workMin": 1.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 61.3,
+      "createdMin": 61.3,
+      "startMin": 64.1,
+      "endMin": 85.3,
+      "blockedMin": 61.3,
+      "hiddenMin": 0,
+      "queueMin": 2.8,
+      "workMin": 21.3,
+      "setupMin": 0.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 61.3,
+      "createdMin": 61.3,
+      "startMin": 65.7,
+      "endMin": 83.3,
+      "blockedMin": 61.3,
+      "hiddenMin": 0,
+      "queueMin": 4.4,
+      "workMin": 17.6,
+      "setupMin": 0.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "test (fedora-41 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 61.3,
+      "createdMin": 61.3,
+      "startMin": 85.7,
+      "endMin": 98.9,
+      "blockedMin": 61.3,
+      "hiddenMin": 0,
+      "queueMin": 24.4,
+      "workMin": 13.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-24.04 arm64)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 61.3,
+      "createdMin": 61.3,
+      "startMin": 69.1,
+      "endMin": 87.4,
+      "blockedMin": 61.3,
+      "hiddenMin": 0,
+      "queueMin": 7.8,
+      "workMin": 18.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test (debian-12 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 61.3,
+      "createdMin": 61.3,
+      "startMin": 86.7,
+      "endMin": 96.1,
+      "blockedMin": 61.3,
+      "hiddenMin": 0,
+      "queueMin": 25.4,
+      "workMin": 9.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (newest .NET SDK)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 61.3,
+      "createdMin": 61.3,
+      "startMin": 87.5,
+      "endMin": 103.8,
+      "blockedMin": 61.3,
+      "hiddenMin": 0,
+      "queueMin": 26.2,
+      "workMin": 16.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-24.04 x64)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 61.3,
+      "createdMin": 61.3,
+      "startMin": 87.3,
+      "endMin": 99.8,
+      "blockedMin": 61.3,
+      "hiddenMin": 0,
+      "queueMin": 26,
+      "workMin": 12.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-22.04 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 61.3,
+      "createdMin": 61.3,
+      "startMin": 87.5,
+      "endMin": 97.8,
+      "blockedMin": 61.3,
+      "hiddenMin": 0,
+      "queueMin": 26.2,
+      "workMin": 10.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (linux-x64, ubuntu-24.04, .so)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 83.3,
+      "createdMin": 83.3,
+      "startMin": 88.8,
+      "endMin": 89.1,
+      "blockedMin": 83.3,
+      "hiddenMin": 0,
+      "queueMin": 5.5,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (win-x64, windows-latest, .exe, .dll)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 83.3,
+      "createdMin": 83.3,
+      "startMin": 85.9,
+      "endMin": 86.4,
+      "blockedMin": 83.3,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (linux-arm64, ubuntu-24.04-arm, .so)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 83.3,
+      "createdMin": 83.3,
+      "startMin": 87.7,
+      "endMin": 88,
+      "blockedMin": 83.3,
+      "hiddenMin": 0,
+      "queueMin": 4.4,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-built-linux (linux-arm64, ubuntu-24.04-arm)",
+      "needs": [
+       "windows"
+      ],
+      "readyMin": 85.3,
+      "createdMin": 85.3,
+      "startMin": 91.8,
+      "endMin": 92.1,
+      "blockedMin": 85.3,
+      "hiddenMin": 0,
+      "queueMin": 6.5,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-built-linux (linux-x64, ubuntu-24.04)",
+      "needs": [
+       "windows"
+      ],
+      "readyMin": 85.3,
+      "createdMin": 85.3,
+      "startMin": 92.5,
+      "endMin": 93,
+      "blockedMin": 85.3,
+      "hiddenMin": 0,
+      "queueMin": 7.2,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "mac-programs",
+      "needs": [
+       "test",
+       "windows"
+      ],
+      "readyMin": 103.8,
+      "createdMin": 103.8,
+      "startMin": 103.9,
+      "endMin": 104.3,
+      "blockedMin": 103.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     }
+    ]
+   },
+   {
+    "id": 46575526855,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 109.9,
+    "path": [
+     "bflat",
+     "payload",
+     "trim (linux-x64, x64, ubuntu-24.04)",
+     "trim-windows",
+     "pack",
+     "test (newest .NET SDK)",
+     "mac-programs"
+    ],
+    "topBlocker": "pack",
+    "jobs": [
+     {
+      "name": "bflat",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.8,
+      "endMin": 15.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.8,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "payload",
+      "needs": [
+       "bflat"
+      ],
+      "readyMin": 15.9,
+      "createdMin": 15.9,
+      "startMin": 20.2,
+      "endMin": 21.7,
+      "blockedMin": 15.9,
+      "hiddenMin": 0,
+      "queueMin": 4.4,
+      "workMin": 1.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "trim (linux-x64, x64, ubuntu-24.04)",
+      "needs": [
+       "bflat",
+       "payload"
+      ],
+      "readyMin": 21.7,
+      "createdMin": 21.7,
+      "startMin": 25.7,
+      "endMin": 26.4,
+      "blockedMin": 21.7,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+      "needs": [
+       "bflat",
+       "payload"
+      ],
+      "readyMin": 21.7,
+      "createdMin": 21.7,
+      "startMin": 21.9,
+      "endMin": 22.5,
+      "blockedMin": 21.7,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "trim-windows",
+      "needs": [
+       "bflat",
+       "trim"
+      ],
+      "readyMin": 26.4,
+      "createdMin": 26.4,
+      "startMin": 38.9,
+      "endMin": 39.3,
+      "blockedMin": 26.4,
+      "hiddenMin": 0,
+      "queueMin": 12.5,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "bflat-macos",
+      "needs": [
+       "bflat",
+       "trim"
+      ],
+      "readyMin": 26.4,
+      "createdMin": 26.4,
+      "startMin": 26.6,
+      "endMin": 27.1,
+      "blockedMin": 26.4,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "pack",
+      "needs": [
+       "trim",
+       "trim-windows",
+       "bflat-macos"
+      ],
+      "readyMin": 39.3,
+      "createdMin": 39.3,
+      "startMin": 61.1,
+      "endMin": 62.5,
+      "blockedMin": 39.3,
+      "hiddenMin": 0,
+      "queueMin": 21.8,
+      "workMin": 1.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 62.5,
+      "createdMin": 62.5,
+      "startMin": 65.1,
+      "endMin": 87.3,
+      "blockedMin": 62.5,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 22.2,
+      "setupMin": 0.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 62.5,
+      "createdMin": 62.5,
+      "startMin": 62.7,
+      "endMin": 85.7,
+      "blockedMin": 62.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 23,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "test (ubuntu-24.04 arm64)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 62.5,
+      "createdMin": 62.5,
+      "startMin": 76.8,
+      "endMin": 95.9,
+      "blockedMin": 62.5,
+      "hiddenMin": 0,
+      "queueMin": 14.3,
+      "workMin": 19.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-22.04 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 62.5,
+      "createdMin": 62.5,
+      "startMin": 90.4,
+      "endMin": 100.7,
+      "blockedMin": 62.5,
+      "hiddenMin": 0,
+      "queueMin": 27.9,
+      "workMin": 10.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-24.04 x64)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 62.5,
+      "createdMin": 62.5,
+      "startMin": 67.6,
+      "endMin": 82.6,
+      "blockedMin": 62.5,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 15,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (fedora-41 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 62.5,
+      "createdMin": 62.5,
+      "startMin": 89.7,
+      "endMin": 99.2,
+      "blockedMin": 62.5,
+      "hiddenMin": 0,
+      "queueMin": 27.1,
+      "workMin": 9.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (debian-12 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 62.5,
+      "createdMin": 62.5,
+      "startMin": 89.4,
+      "endMin": 104.1,
+      "blockedMin": 62.5,
+      "hiddenMin": 0,
+      "queueMin": 26.9,
+      "workMin": 14.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (newest .NET SDK)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 62.5,
+      "createdMin": 62.5,
+      "startMin": 90.6,
+      "endMin": 109.4,
+      "blockedMin": 62.5,
+      "hiddenMin": 0,
+      "queueMin": 28.1,
+      "workMin": 18.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (linux-arm64, ubuntu-24.04-arm, .so)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 85.7,
+      "createdMin": 85.7,
+      "startMin": 93.1,
+      "endMin": 93.5,
+      "blockedMin": 85.7,
+      "hiddenMin": 0,
+      "queueMin": 7.4,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (win-x64, windows-latest, .exe, .dll)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 85.7,
+      "createdMin": 85.7,
+      "startMin": 86.7,
+      "endMin": 87.3,
+      "blockedMin": 85.7,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (linux-x64, ubuntu-24.04, .so)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 85.7,
+      "createdMin": 85.7,
+      "startMin": 93.9,
+      "endMin": 94.3,
+      "blockedMin": 85.7,
+      "hiddenMin": 0,
+      "queueMin": 8.2,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-built-linux (linux-x64, ubuntu-24.04)",
+      "needs": [
+       "windows"
+      ],
+      "readyMin": 87.3,
+      "createdMin": 87.3,
+      "startMin": 94.4,
+      "endMin": 94.9,
+      "blockedMin": 87.3,
+      "hiddenMin": 0,
+      "queueMin": 7.1,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-built-linux (linux-arm64, ubuntu-24.04-arm)",
+      "needs": [
+       "windows"
+      ],
+      "readyMin": 87.3,
+      "createdMin": 87.3,
+      "startMin": 93.5,
+      "endMin": 94,
+      "blockedMin": 87.3,
+      "hiddenMin": 0,
+      "queueMin": 6.3,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "mac-programs",
+      "needs": [
+       "test",
+       "windows"
+      ],
+      "readyMin": 109.4,
+      "createdMin": 109.4,
+      "startMin": 109.4,
+      "endMin": 109.9,
+      "blockedMin": 109.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     }
+    ]
+   },
+   {
+    "id": 46574879942,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 107.6,
+    "path": [
+     "bflat",
+     "payload",
+     "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+     "trim-windows",
+     "pack",
+     "macos",
+     "macos-built (win-x64, windows-latest, .exe, .dll)"
+    ],
+    "topBlocker": "trim",
+    "jobs": [
+     {
+      "name": "bflat",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.2,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.2,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "payload",
+      "needs": [
+       "bflat"
+      ],
+      "readyMin": 4.3,
+      "createdMin": 4.3,
+      "startMin": 7.1,
+      "endMin": 8.9,
+      "blockedMin": 4.3,
+      "hiddenMin": 0,
+      "queueMin": 2.8,
+      "workMin": 1.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "trim (linux-x64, x64, ubuntu-24.04)",
+      "needs": [
+       "bflat",
+       "payload"
+      ],
+      "readyMin": 8.9,
+      "createdMin": 8.9,
+      "startMin": 26.4,
+      "endMin": 27.2,
+      "blockedMin": 8.9,
+      "hiddenMin": 0,
+      "queueMin": 17.4,
+      "workMin": 0.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+      "needs": [
+       "bflat",
+       "payload"
+      ],
+      "readyMin": 8.9,
+      "createdMin": 8.9,
+      "startMin": 27.6,
+      "endMin": 28.3,
+      "blockedMin": 8.9,
+      "hiddenMin": 0,
+      "queueMin": 18.7,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "bflat-macos",
+      "needs": [
+       "bflat",
+       "trim"
+      ],
+      "readyMin": 28.3,
+      "createdMin": 28.3,
+      "startMin": 28.9,
+      "endMin": 29.5,
+      "blockedMin": 28.3,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "trim-windows",
+      "needs": [
+       "bflat",
+       "trim"
+      ],
+      "readyMin": 28.3,
+      "createdMin": 28.3,
+      "startMin": 42.6,
+      "endMin": 43,
+      "blockedMin": 28.3,
+      "hiddenMin": 0,
+      "queueMin": 14.3,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "pack",
+      "needs": [
+       "trim",
+       "trim-windows",
+       "bflat-macos"
+      ],
+      "readyMin": 43,
+      "createdMin": 43,
+      "startMin": 46.1,
+      "endMin": 47.7,
+      "blockedMin": 43,
+      "hiddenMin": 0,
+      "queueMin": 3.1,
+      "workMin": 1.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "macos",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 47.7,
+      "createdMin": 47.7,
+      "startMin": 77.8,
+      "endMin": 107.1,
+      "blockedMin": 47.7,
+      "hiddenMin": 0,
+      "queueMin": 30.1,
+      "workMin": 29.3,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "test (ubuntu-24.04 arm64)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 47.7,
+      "createdMin": 47.7,
+      "startMin": 53.1,
+      "endMin": 73.3,
+      "blockedMin": 47.7,
+      "hiddenMin": 0,
+      "queueMin": 5.4,
+      "workMin": 20.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "windows",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 47.7,
+      "createdMin": 47.7,
+      "startMin": 58.1,
+      "endMin": 75.8,
+      "blockedMin": 47.7,
+      "hiddenMin": 0,
+      "queueMin": 10.5,
+      "workMin": 17.7,
+      "setupMin": 0.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-24.04 x64)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 47.7,
+      "createdMin": 47.7,
+      "startMin": 75.8,
+      "endMin": 92.2,
+      "blockedMin": 47.7,
+      "hiddenMin": 0,
+      "queueMin": 28.1,
+      "workMin": 16.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (fedora-41 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 47.7,
+      "createdMin": 47.7,
+      "startMin": 86.2,
+      "endMin": 96.9,
+      "blockedMin": 47.7,
+      "hiddenMin": 0,
+      "queueMin": 38.6,
+      "workMin": 10.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-22.04 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 47.7,
+      "createdMin": 47.7,
+      "startMin": 87.1,
+      "endMin": 96,
+      "blockedMin": 47.7,
+      "hiddenMin": 0,
+      "queueMin": 39.4,
+      "workMin": 8.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (newest .NET SDK)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 47.7,
+      "createdMin": 47.7,
+      "startMin": 89.8,
+      "endMin": 106.4,
+      "blockedMin": 47.7,
+      "hiddenMin": 0,
+      "queueMin": 42.2,
+      "workMin": 16.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "test (debian-12 container)",
+      "needs": [
+       "pack"
+      ],
+      "readyMin": 47.7,
+      "createdMin": 47.7,
+      "startMin": 91.4,
+      "endMin": 101,
+      "blockedMin": 47.7,
+      "hiddenMin": 0,
+      "queueMin": 43.7,
+      "workMin": 9.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-built-linux (linux-arm64, ubuntu-24.04-arm)",
+      "needs": [
+       "windows"
+      ],
+      "readyMin": 75.8,
+      "createdMin": 75.8,
+      "startMin": 91.9,
+      "endMin": 92.1,
+      "blockedMin": 75.8,
+      "hiddenMin": 0,
+      "queueMin": 16.2,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-built-linux (linux-x64, ubuntu-24.04)",
+      "needs": [
+       "windows"
+      ],
+      "readyMin": 75.8,
+      "createdMin": 75.8,
+      "startMin": 92.6,
+      "endMin": 92.9,
+      "blockedMin": 75.8,
+      "hiddenMin": 0,
+      "queueMin": 16.8,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "mac-programs",
+      "needs": [
+       "test",
+       "windows"
+      ],
+      "readyMin": 106.4,
+      "createdMin": 106.4,
+      "startMin": 106.4,
+      "endMin": 106.8,
+      "blockedMin": 106.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "macos-built (linux-arm64, ubuntu-24.04-arm, .so)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 107.1,
+      "createdMin": 107.1,
+      "startMin": 107.2,
+      "endMin": 107.5,
+      "blockedMin": 107.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (win-x64, windows-latest, .exe, .dll)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 107.1,
+      "createdMin": 107.1,
+      "startMin": 107.1,
+      "endMin": 107.6,
+      "blockedMin": 107.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-built (linux-x64, ubuntu-24.04, .so)",
+      "needs": [
+       "macos"
+      ],
+      "readyMin": 107.1,
+      "createdMin": 107.1,
+      "startMin": 107.1,
+      "endMin": 107.4,
+      "blockedMin": 107.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 4,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": false,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "CLAUDE.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/docs.yml",
+   "pathFilters": ".github/workflows/sdk.yml",
+   "affected": ".github/workflows/test.yml",
+   "depCache": ".github/workflows/docs.yml",
+   "stableCacheKeys": ".github/workflows/docs.yml",
+   "timeouts": ".github/workflows/test.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C#",
+    82
+   ],
+   [
+    "C",
+    7
+   ],
+   [
+    "Shell",
+    5
+   ],
+   [
+    "F#",
+    4
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [],
+  "libraries": [],
+  "runners": [
+   [
+    "GitHub-hosted",
+    126
+   ]
+  ],
+  "agentFiles": [
+   "CLAUDE.md"
+  ],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 1195
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 13,
+    "edges": 23,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "bflat",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-22.04",
+     "vcpus": 4
+    },
+    {
+     "id": "payload",
+     "needs": [
+      "bflat"
+     ],
+     "onPath": true,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 1.6,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+     "needs": [
+      "bflat",
+      "payload"
+     ],
+     "onPath": true,
+     "blockedMin": 1.8,
+     "queueMin": 0.1,
+     "workMin": 0.7,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "trim (linux-x64, x64, ubuntu-24.04)",
+     "needs": [
+      "bflat",
+      "payload"
+     ],
+     "onPath": false,
+     "blockedMin": 1.8,
+     "queueMin": 0,
+     "workMin": 0.7,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "bflat-macos",
+     "needs": [
+      "bflat",
+      "trim"
+     ],
+     "onPath": true,
+     "blockedMin": 2.5,
+     "queueMin": 0,
+     "workMin": 0.4,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "trim-windows",
+     "needs": [
+      "bflat",
+      "trim"
+     ],
+     "onPath": false,
+     "blockedMin": 2.5,
+     "queueMin": 0,
+     "workMin": 0.3,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "pack",
+     "needs": [
+      "trim",
+      "trim-windows",
+      "bflat-macos"
+     ],
+     "onPath": true,
+     "blockedMin": 2.9,
+     "queueMin": 0,
+     "workMin": 1.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "macos",
+     "needs": [
+      "pack"
+     ],
+     "onPath": true,
+     "blockedMin": 4.1,
+     "queueMin": 0,
+     "workMin": 37,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "windows",
+     "needs": [
+      "pack"
+     ],
+     "onPath": false,
+     "blockedMin": 4.1,
+     "queueMin": 0,
+     "workMin": 18,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (fedora-41 container)",
+     "needs": [
+      "pack"
+     ],
+     "onPath": false,
+     "blockedMin": 4.1,
+     "queueMin": 0,
+     "workMin": 13,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "test (ubuntu-24.04 arm64)",
+     "needs": [
+      "pack"
+     ],
+     "onPath": false,
+     "blockedMin": 4.1,
+     "queueMin": 0.1,
+     "workMin": 19.3,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "test (ubuntu-24.04 x64)",
+     "needs": [
+      "pack"
+     ],
+     "onPath": false,
+     "blockedMin": 4.1,
+     "queueMin": 0,
+     "workMin": 20.5,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "test (ubuntu-22.04 container)",
+     "needs": [
+      "pack"
+     ],
+     "onPath": false,
+     "blockedMin": 4.1,
+     "queueMin": 0,
+     "workMin": 10.7,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "test (newest .NET SDK)",
+     "needs": [
+      "pack"
+     ],
+     "onPath": false,
+     "blockedMin": 4.1,
+     "queueMin": 0,
+     "workMin": 16.3,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "test (debian-12 container)",
+     "needs": [
+      "pack"
+     ],
+     "onPath": false,
+     "blockedMin": 4.1,
+     "queueMin": 0,
+     "workMin": 9.6,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "windows-built-linux (linux-arm64, ubuntu-24.04-arm)",
+     "needs": [
+      "windows"
+     ],
+     "onPath": false,
+     "blockedMin": 22.1,
+     "queueMin": 0.1,
+     "workMin": 0.3,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "windows-built-linux (linux-x64, ubuntu-24.04)",
+     "needs": [
+      "windows"
+     ],
+     "onPath": false,
+     "blockedMin": 22.1,
+     "queueMin": 1.4,
+     "workMin": 0.4,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "mac-programs",
+     "needs": [
+      "test",
+      "windows"
+     ],
+     "onPath": false,
+     "blockedMin": 24.6,
+     "queueMin": 0,
+     "workMin": 0.4,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "macos-built (linux-x64, ubuntu-24.04, .so)",
+     "needs": [
+      "macos"
+     ],
+     "onPath": true,
+     "blockedMin": 41.1,
+     "queueMin": 4.9,
+     "workMin": 0.3,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "macos-built (linux-arm64, ubuntu-24.04-arm, .so)",
+     "needs": [
+      "macos"
+     ],
+     "onPath": false,
+     "blockedMin": 41.1,
+     "queueMin": 3.4,
+     "workMin": 0.3,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "macos-built (win-x64, windows-latest, .exe, .dll)",
+     "needs": [
+      "macos"
+     ],
+     "onPath": false,
+     "blockedMin": 41.1,
+     "queueMin": 0.3,
+     "workMin": 0.6,
+     "runner": "windows-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "payload",
+     "to": "bflat"
+    },
+    {
+     "from": "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+     "to": "bflat"
+    },
+    {
+     "from": "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+     "to": "payload"
+    },
+    {
+     "from": "trim (linux-x64, x64, ubuntu-24.04)",
+     "to": "bflat"
+    },
+    {
+     "from": "trim (linux-x64, x64, ubuntu-24.04)",
+     "to": "payload"
+    },
+    {
+     "from": "bflat-macos",
+     "to": "bflat"
+    },
+    {
+     "from": "bflat-macos",
+     "to": "trim"
+    },
+    {
+     "from": "trim-windows",
+     "to": "bflat"
+    },
+    {
+     "from": "trim-windows",
+     "to": "trim"
+    },
+    {
+     "from": "pack",
+     "to": "trim"
+    },
+    {
+     "from": "pack",
+     "to": "trim-windows"
+    },
+    {
+     "from": "pack",
+     "to": "bflat-macos"
+    },
+    {
+     "from": "macos",
+     "to": "pack"
+    },
+    {
+     "from": "windows",
+     "to": "pack"
+    },
+    {
+     "from": "test (fedora-41 container)",
+     "to": "pack"
+    },
+    {
+     "from": "test (ubuntu-24.04 arm64)",
+     "to": "pack"
+    },
+    {
+     "from": "test (ubuntu-24.04 x64)",
+     "to": "pack"
+    },
+    {
+     "from": "test (ubuntu-22.04 container)",
+     "to": "pack"
+    },
+    {
+     "from": "test (newest .NET SDK)",
+     "to": "pack"
+    },
+    {
+     "from": "test (debian-12 container)",
+     "to": "pack"
+    },
+    {
+     "from": "windows-built-linux (linux-arm64, ubuntu-24.04-arm)",
+     "to": "windows"
+    },
+    {
+     "from": "windows-built-linux (linux-x64, ubuntu-24.04)",
+     "to": "windows"
+    },
+    {
+     "from": "mac-programs",
+     "to": "test"
+    },
+    {
+     "from": "mac-programs",
+     "to": "windows"
+    },
+    {
+     "from": "macos-built (linux-x64, ubuntu-24.04, .so)",
+     "to": "macos"
+    },
+    {
+     "from": "macos-built (linux-arm64, ubuntu-24.04-arm, .so)",
+     "to": "macos"
+    },
+    {
+     "from": "macos-built (win-x64, windows-latest, .exe, .dll)",
+     "to": "macos"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "bflat",
+    "payload",
+    "trim (linux-arm64, arm64, ubuntu-24.04-arm)",
+    "bflat-macos",
+    "pack",
+    "macos",
+    "macos-built (linux-x64, ubuntu-24.04, .so)"
+   ],
+   "pathMinP50": 46.3,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"macos\" runs 29 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "8% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "p90 is 2.7× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 1569 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Move broad checks to a scheduled sweep",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C# it applies the principles, without a C#-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 92,
+ "read": {
+  "calls": 92,
+  "fromCache": 0
+ }
+}

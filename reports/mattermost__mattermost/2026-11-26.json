@@ -2987,38 +2987,35 @@
   "top": []
  },
  "practices": {
-  "workflows": 62,
+  "workflows": 63,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
   "draftSkip": true,
-  "mergeQueue": null,
+  "mergeQueue": false,
   "scheduled": true,
   "depCache": true,
-  "remoteCache": null,
-  "compilerCache": null,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
   "frozenInstall": true,
-  "shardsConfigured": null,
+  "shardsConfigured": true,
   "timeouts": true,
   "taskRunner": false,
   "packageManager": false,
   "fastLint": false,
   "eslint": false,
-  "testRunner": null,
-  "testResults": null,
+  "testRunner": false,
+  "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": true,
   "agentsMd": [
    "AGENTS.md"
   ],
-  "agentRules": false,
+  "agentRules": true,
   "preCommit": false,
-  "hints": [
-   {
-    "practice": "testResults",
-    "path": ".github/actions/save-junit-report-tms/action.yaml",
-    "kind": "word"
-   }
-  ],
+  "hints": [],
   "where": {
    "cancelInProgress": ".github/workflows/changelog-link-check.yml",
    "pathFilters": ".github/workflows/build-server-image.yml",
@@ -3026,14 +3023,15 @@
    "draftSkip": ".github/workflows/docs-editor-review-label.yml",
    "scheduled": ".github/workflows/codeql-analysis.yml",
    "depCache": ".github/workflows/docs-cd.yml",
+   "stableCacheKeys": ".github/workflows/e2e-ci-cache-warm-cypress-deps.yml",
    "frozenInstall": ".github/workflows/docs-cd.yml",
+   "shardsConfigured": ".github/workflows/server-ci.yml",
    "timeouts": ".github/workflows/conflicts-babysit.yml",
-   "depBotsBatched": ".github/dependabot.yml"
+   "testResults": ".github/workflows/mmctl-test-template.yml",
+   "depBotsBatched": ".github/dependabot.yml",
+   "agentRules": ".claude/agents/i18n-describer.md"
   },
-  "unknown": [
-   "Read the first 40 of 62 workflow files",
-   "testResults: .github/actions/save-junit-report-tms/action.yaml hints at it, in a form the scorer doesn't check (word)"
-  ]
+  "unknown": []
  },
  "stack": {
   "languages": [
@@ -7445,15 +7443,27 @@
  "fixes": [
   {
    "text": "Setup on the critical path: 1.9 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "A blocker most jobs wait on: \"Build Environment\" holds up 23 of 24 jobs, 31.1 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "A chain of 7 tasks runs one after another on a cache miss: cut the `dependsOn` edges a task doesn't need",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#workspace-tasks",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -7461,5 +7471,6 @@
  "read": {
   "calls": 133,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

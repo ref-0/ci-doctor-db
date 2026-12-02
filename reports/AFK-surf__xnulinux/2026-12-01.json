@@ -1,0 +1,1076 @@
+{
+ "repo": "AFK-surf/xnulinux",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0,
+  "stars": 4913,
+  "forks": 268,
+  "languages": [
+   [
+    "C",
+    41
+   ],
+   [
+    "Python",
+    17
+   ],
+   [
+    "Objective-C++",
+    15
+   ],
+   [
+    "Shell",
+    12
+   ]
+  ],
+  "linesOfCode": 51008,
+  "files": 355,
+  "sourceFiles": 151,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 33529,
+   "tests": 17479,
+   "integration": 0,
+   "support": 0
+  },
+  "testShare": 0.3426645493517357,
+  "packages": {
+   "npm": 0,
+   "cargo": 1,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 93.8,
+  "commitsPerWeekYear": 7.2,
+  "pace": 13,
+  "activeAuthors28d": 11,
+  "prsOpenedPerWeek": 127.7,
+  "prsMergedPerWeek": 50,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 3.6,
+   "p90": 25.4,
+   "n": 54
+  },
+  "prRunsPerDay": 98.5,
+  "runsPerMergedPr": 13.8
+ },
+ "window": {
+  "days": 7.6,
+  "runs": 745,
+  "runsInPeriod": 745,
+  "truncated": false,
+  "mainDays": 7.6
+ },
+ "size": "medium",
+ "headsPerWeek": 248,
+ "score": 95,
+ "grade": "S+",
+ "band": "excellent",
+ "parts": {
+  "speed": 98,
+  "reliability": 100,
+  "efficiency": 83
+ },
+ "detail": {
+  "speed": {
+   "wait": 100,
+   "forSize": 100,
+   "tail": 83
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 59,
+   "setup": 100,
+   "queue": 44,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 91.1,
+  "prBilledMinutesPerDay": 217.8,
+  "jobMinutesPerMergedPr": 12.8,
+  "prVcpuMinutesPerDay": 362.4,
+  "vcpuMinutesPerMergedPr": 50.8,
+  "expectedVcpuMinutesPerMergedPr": 496.5,
+  "sizedShare": 1,
+  "usdPerMergedPr": 0.21,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.58,
+  "cancelledShare": 0,
+  "failedShare": 0.08,
+  "osMatrix": {
+   "minutesShare": 0.02,
+   "jobs": [
+    "disk",
+    "test",
+    "fp"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "xnu-kernel",
+    "job": "kernel",
+    "step": "scripts/vm-xnu-build.sh",
+    "runs": 3,
+    "p50Sec": 622,
+    "p90Sec": 623
+   },
+   {
+    "workflow": "xnu-kernel",
+    "job": "kernel",
+    "step": "The collection without Apple's kexts",
+    "runs": 3,
+    "p50Sec": 42,
+    "p90Sec": 42
+   },
+   {
+    "workflow": "scripts",
+    "job": "test",
+    "step": "The shell scripts' tests",
+    "runs": 3,
+    "p50Sec": 40,
+    "p90Sec": 47
+   },
+   {
+    "workflow": "modules on Ubuntu 24.04's kernels",
+    "job": "build",
+    "step": "fki.ko and xnu.ko against each",
+    "runs": 3,
+    "p50Sec": 39,
+    "p90Sec": 46
+   },
+   {
+    "workflow": "modules on Ubuntu 24.04's kernels",
+    "job": "build",
+    "step": "The newest headers of each series",
+    "runs": 3,
+    "p50Sec": 34,
+    "p90Sec": 34
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04-arm",
+    "jobs": 57,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 5,
+    "queueP90Sec": 26,
+    "setupMinPerJob": 0.07
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 124.1,
+  "expectedWait": 15.3,
+  "workflowsOnPrs": 15
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 268,
+  "ranHeads": 212,
+  "timed": 206,
+  "p50": 0.7833333333333333,
+  "p75": 1.3333333333333333,
+  "p90": 10.616666666666667,
+  "redRate": 0.02830188679245283,
+  "rerunRate": 0.02830188679245283,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 19,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "modules",
+    146
+   ],
+   [
+    "modules on Ubuntu 24.04's kernels",
+    28
+   ],
+   [
+    "xnu-kernel",
+    23
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/modules.yml",
+  "redBy": [
+   [
+    "puredarwin-disk",
+    3
+   ],
+   [
+    "xnu-kernel",
+    3
+   ],
+   [
+    "modules",
+    2
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "xnu-kernel",
+   "modules",
+   "modules on Ubuntu 24.04's kernels",
+   "scripts"
+  ],
+  "allPushesP50": 0.7833333333333333
+ },
+ "main": {
+  "heads": 57,
+  "p50": 0.8333333333333334,
+  "p90": 10.566666666666666,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 4,
+  "spanMin": 0.55,
+  "jobMinutes": 0.9333333333333333,
+  "billedMinutes": 4,
+  "subMinuteJobs": 4,
+  "queueP50Sec": 5,
+  "queueP90Sec": 67,
+  "setupShare": 0.2978723404255319,
+  "setupMinPerJob": 0.058333333333333334,
+  "critical": {
+   "name": "build",
+   "minutes": 0.4666666666666667,
+   "shareOfSpan": 0.8285714285714285
+  },
+  "longest": {
+   "name": "build",
+   "minutes": 0.4666666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    24
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/modules.yml"
+  ],
+  "jobs": 4,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "build",
+    "runs": 5
+   },
+   {
+    "name": "apple-kc",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "build",
+    "minutes": 0.6,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.5,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 5,
+  "pathJobsP50": 1,
+  "pathMinP50": 0.6,
+  "blockedMinP50": 0,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 0.5,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46637010403,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 1,
+    "path": [
+     "apple-kc"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "apple-kc",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.8,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.8,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "spdx",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "chan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 0.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46635334291,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.6,
+    "path": [
+     "build"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "chan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "apple-kc",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "spdx",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46578530631,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 1.8,
+    "path": [
+     "build"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "apple-kc",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "chan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "spdx",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.1,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 0.7,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46567668947,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.5,
+    "path": [
+     "build"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "chan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "apple-kc",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "spdx",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46565636485,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.6,
+    "path": [
+     "build"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "apple-kc",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "spdx",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "chan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46540734257,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.6,
+    "path": [
+     "build"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "spdx",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "apple-kc",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "chan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 15,
+  "cancelInProgress": false,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": false,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/metal-plugin.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "pathFilters": ".github/workflows/corecrypto.yml",
+   "depCache": ".github/workflows/metal-plugin.yml",
+   "stableCacheKeys": ".github/workflows/metal-plugin.yml",
+   "timeouts": ".github/workflows/metal-plugin.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "shardsConfigured: .github/workflows/metal-plugin.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C",
+    41
+   ],
+   [
+    "Python",
+    17
+   ],
+   [
+    "Objective-C++",
+    15
+   ],
+   [
+    "Shell",
+    12
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Cargo"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 1,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [],
+  "libraries": [
+   {
+    "name": "libc",
+    "ecosystem": "cargo",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    24
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "xnu-m2v-bridge",
+     "path": "gpu/xnu-cpu-metal/src/xnu-m2v-bridge/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    }
+   ],
+   "count": 1,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 1,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "xnu-m2v-bridge",
+     "dir": "gpu/xnu-cpu-metal/src/xnu-m2v-bridge",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "xnu-m2v-bridge"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 355
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 4,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "apple-kc",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.8,
+     "workMin": 0.2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "spdx",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.6,
+     "workMin": 0.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "chan",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.6,
+     "workMin": 0.2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.5,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "build"
+   ],
+   "pathMinP50": 0.6,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "p90 is 13.6× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 67 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C it applies the principles, without a C-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 109,
+ "read": {
+  "calls": 109,
+  "fromCache": 0
+ }
+}

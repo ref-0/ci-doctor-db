@@ -1,0 +1,3664 @@
+{
+ "repo": "TencentBlueKing/bk-ci",
+ "date": "2026-12-01",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 7.5,
+  "stars": 2537,
+  "forks": 529,
+  "languages": [
+   [
+    "Kotlin",
+    72
+   ],
+   [
+    "Vue",
+    14
+   ],
+   [
+    "JavaScript",
+    4
+   ],
+   [
+    "TypeScript",
+    4
+   ]
+  ],
+  "linesOfCode": 1893046,
+  "files": 12720,
+  "sourceFiles": 10344,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 1793230,
+   "tests": 98852,
+   "integration": 964,
+   "support": 0
+  },
+  "testShare": 0.05272767304414928,
+  "packages": {
+   "npm": 21,
+   "cargo": 0,
+   "go": 3,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 62.3,
+  "commitsPerWeekYear": 91.4,
+  "pace": 0.7,
+  "activeAuthors28d": 17,
+  "prsOpenedPerWeek": 23.2,
+  "prsMergedPerWeek": 22.3,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 144.1,
+   "p90": 520.3,
+   "n": 24
+  },
+  "prRunsPerDay": 19.1,
+  "runsPerMergedPr": 6
+ },
+ "window": {
+  "days": 7.5,
+  "runs": 144,
+  "runsInPeriod": 144,
+  "truncated": false,
+  "mainDays": 7.5
+ },
+ "size": "large",
+ "headsPerWeek": 89,
+ "score": 85,
+ "grade": "B+",
+ "band": "fast",
+ "parts": {
+  "speed": 79,
+  "reliability": 100,
+  "efficiency": 89
+ },
+ "detail": {
+  "speed": {
+   "wait": 70,
+   "forSize": 92,
+   "tail": 78
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 93,
+   "setup": 100,
+   "queue": 35,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 186.4,
+  "prBilledMinutesPerDay": 201.7,
+  "jobMinutesPerMergedPr": 58.5,
+  "prVcpuMinutesPerDay": 745.5,
+  "vcpuMinutesPerMergedPr": 233.9,
+  "expectedVcpuMinutesPerMergedPr": 1636.3,
+  "sizedShare": 1,
+  "usdPerMergedPr": 0.38,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.08,
+  "cancelledShare": 0,
+  "failedShare": 0.07,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Backend CI",
+    "job": "Build backend -- Docker",
+    "step": "Gradle Build Backend Service",
+    "runs": 3,
+    "p50Sec": 567,
+    "p90Sec": 573
+   },
+   {
+    "workflow": "Backend CI",
+    "job": "Build backend -- JAR",
+    "step": "Gradle Build Backend Service",
+    "runs": 3,
+    "p50Sec": 394,
+    "p90Sec": 401
+   },
+   {
+    "workflow": "Frontend CI",
+    "job": "Build frontend",
+    "step": "Run pnpm install",
+    "runs": 3,
+    "p50Sec": 206,
+    "p90Sec": 211
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 14,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 3,
+    "setupMinPerJob": 1.13
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 409.1,
+  "expectedWait": 18.4,
+  "workflowsOnPrs": 4
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 96,
+  "ranHeads": 93,
+  "timed": 64,
+  "p50": 10.466666666666667,
+  "p75": 11.033333333333333,
+  "p90": 13.416666666666666,
+  "redRate": 0.08602150537634409,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0,
+  "botHeads": 0,
+  "lightHeads": 29,
+  "neverRan": 2,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Backend CI",
+    62
+   ],
+   [
+    "Frontend CI",
+    2
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/backend.yml",
+  "redBy": [
+   [
+    "Frontend CI",
+    5
+   ],
+   [
+    "Backend CI",
+    3
+   ],
+   [
+    "Agent CI",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Backend CI"
+  ],
+  "allPushesP50": 8.95
+ },
+ "main": {
+  "heads": 22,
+  "p50": 9.933333333333334,
+  "p90": 16.6,
+  "redRate": 0.045454545454545456,
+  "redBy": [
+   [
+    "Backend CI",
+    1
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 2,
+  "spanMin": 10.183333333333334,
+  "jobMinutes": 17.416666666666668,
+  "billedMinutes": 19,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 2,
+  "queueP90Sec": 90,
+  "setupShare": 0.05308880308880309,
+  "setupMinPerJob": 0.4583333333333333,
+  "critical": {
+   "name": "Build backend -- JAR",
+   "minutes": 10.016666666666667,
+   "shareOfSpan": 0.9948275862068967
+  },
+  "longest": {
+   "name": "Build backend -- JAR",
+   "minutes": 10.016666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    12
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/backend.yml"
+  ],
+  "jobs": 2,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Build backend -- JAR",
+    "runs": 3
+   },
+   {
+    "name": "Build backend -- Docker",
+    "runs": 3
+   }
+  ],
+  "chain": [
+   {
+    "name": "Build backend -- JAR",
+    "minutes": 10.2,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 10,
+    "setupMin": 0.4
+   }
+  ],
+  "chainRuns": 3,
+  "pathJobsP50": 1,
+  "pathMinP50": 10.2,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 0,
+  "workMinP50": 10,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46640508073,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.7,
+    "path": [
+     "Build backend -- JAR"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Build backend -- JAR",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build backend -- Docker",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46603681469,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 12.3,
+    "path": [
+     "Build backend -- Docker"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Build backend -- JAR",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 11.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build backend -- Docker",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 12.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 12.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46595634428,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 10.2,
+    "path": [
+     "Build backend -- JAR"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Build backend -- JAR",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 10.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build backend -- Docker",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46594948038,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.8,
+    "path": [
+     "Build backend -- Docker"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Build backend -- Docker",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build backend -- JAR",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46591082090,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 11.7,
+    "path": [
+     "Build backend -- JAR"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Build backend -- Docker",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.5,
+      "endMin": 8.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 7.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build backend -- JAR",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.7,
+      "endMin": 11.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.7,
+      "workMin": 10,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46576894935,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 14.2,
+    "path": [
+     "Build backend -- Docker"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Build backend -- JAR",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build backend -- Docker",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 14.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 7,
+  "cancelInProgress": false,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "pathFilters": ".github/workflows/agent.yml",
+   "scheduled": ".github/workflows/dailyCache.yml",
+   "depCache": ".github/workflows/agent.yml",
+   "stableCacheKeys": ".github/workflows/agent.yml",
+   "frozenInstall": ".github/workflows/frontend.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Kotlin",
+    72
+   ],
+   [
+    "Vue",
+    14
+   ],
+   [
+    "JavaScript",
+    4
+   ],
+   [
+    "TypeScript",
+    4
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Go modules"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 21,
+   "cargo": 0,
+   "go": 3,
+   "python": 0
+  },
+  "testRunners": [
+   "Vitest",
+   "Jest",
+   "Playwright"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Oxlint",
+   "Prettier",
+   "Stylelint"
+  ],
+  "libraries": [
+   {
+    "name": "eslint-plugin-vue",
+    "ecosystem": "npm",
+    "packages": 20
+   },
+   {
+    "name": "vue",
+    "ecosystem": "npm",
+    "packages": 19
+   },
+   {
+    "name": "@babel/runtime",
+    "ecosystem": "npm",
+    "packages": 16
+   },
+   {
+    "name": "cross-env",
+    "ecosystem": "npm",
+    "packages": 16
+   },
+   {
+    "name": "eslint-import-resolver-node",
+    "ecosystem": "npm",
+    "packages": 14
+   },
+   {
+    "name": "css-minimizer-webpack-plugin",
+    "ecosystem": "npm",
+    "packages": 13
+   },
+   {
+    "name": "eslint-plugin-promise",
+    "ecosystem": "npm",
+    "packages": 13
+   },
+   {
+    "name": "webpack",
+    "ecosystem": "npm",
+    "packages": 13
+   },
+   {
+    "name": "babel-loader",
+    "ecosystem": "npm",
+    "packages": 12
+   },
+   {
+    "name": "css-loader",
+    "ecosystem": "npm",
+    "packages": 12
+   },
+   {
+    "name": "mini-css-extract-plugin",
+    "ecosystem": "npm",
+    "packages": 12
+   },
+   {
+    "name": "sass",
+    "ecosystem": "npm",
+    "packages": 12
+   },
+   {
+    "name": "terser-webpack-plugin",
+    "ecosystem": "npm",
+    "packages": 12
+   },
+   {
+    "name": "vue-loader",
+    "ecosystem": "npm",
+    "packages": 12
+   },
+   {
+    "name": "@babel/core",
+    "ecosystem": "npm",
+    "packages": 11
+   },
+   {
+    "name": "@babel/eslint-parser",
+    "ecosystem": "npm",
+    "packages": 11
+   },
+   {
+    "name": "@babel/plugin-syntax-jsx",
+    "ecosystem": "npm",
+    "packages": 11
+   },
+   {
+    "name": "@vue/babel-preset-jsx",
+    "ecosystem": "npm",
+    "packages": 11
+   },
+   {
+    "name": "html-webpack-plugin",
+    "ecosystem": "npm",
+    "packages": 11
+   },
+   {
+    "name": "sass-loader",
+    "ecosystem": "npm",
+    "packages": 11
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    12
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [
+    {
+     "name": "github.com/TencentBlueKing/bk-ci/agentslim",
+     "path": "src/agent/agent-slim/go.mod",
+     "ecosystem": "go",
+     "internal": [
+      "github.com/TencentBlueKing/bk-ci/agentcommon"
+     ]
+    },
+    {
+     "name": "github.com/TencentBlueKing/bk-ci/agent",
+     "path": "src/agent/agent/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/TencentBlueKing/bk-ci/agentcommon",
+     "path": "src/agent/common/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "bk-permission",
+     "path": "src/frontend/bk-permission/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "bkui-pipeline-vue2-build",
+     "path": "src/frontend/bk-pipeline-vue2/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "bkui-pipeline",
+     "path": "src/frontend/bk-pipeline/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 5,
+      "root": true
+     }
+    },
+    {
+     "name": "common-lib",
+     "path": "src/frontend/common-lib/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "devops-atomstore",
+     "path": "src/frontend/devops-atomstore/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "devops-codelib",
+     "path": "src/frontend/devops-codelib/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "devops-environment",
+     "path": "src/frontend/devops-environment/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "devops-flow",
+     "path": "src/frontend/devops-flow/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "bk-permission"
+     ],
+     "exports": false
+    },
+    {
+     "name": "devops-manage",
+     "path": "src/frontend/devops-manage/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "bk-permission"
+     ],
+     "exports": false
+    },
+    {
+     "name": "devops-metrics",
+     "path": "src/frontend/devops-metrics/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "devops-nav",
+     "path": "src/frontend/devops-nav/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "bk-permission"
+     ],
+     "exports": false
+    },
+    {
+     "name": "devops-permission",
+     "path": "src/frontend/devops-permission/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "devops-pipeline",
+     "path": "src/frontend/devops-pipeline/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "bk-permission"
+     ],
+     "exports": false
+    },
+    {
+     "name": "devops-platform",
+     "path": "src/frontend/devops-platform/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "devops-quality",
+     "path": "src/frontend/devops-quality/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "devops-stream",
+     "path": "src/frontend/devops-stream/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "devops-ticket",
+     "path": "src/frontend/devops-ticket/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "devops-turbo",
+     "path": "src/frontend/devops-turbo/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "common-locale",
+     "path": "src/frontend/locale/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "root",
+     "path": "src/frontend/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 23,
+   "edges": 5,
+   "cycles": [],
+   "maxDepth": 1,
+   "topFanIn": [
+    {
+     "name": "bk-permission",
+     "ecosystem": "npm",
+     "dependents": 4
+    },
+    {
+     "name": "github.com/TencentBlueKing/bk-ci/agentcommon",
+     "ecosystem": "go",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 23,
+    "edges": 5
+   },
+   "nodes": [
+    {
+     "id": "bk-permission",
+     "dir": "src/frontend/bk-permission",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "github.com/TencentBlueKing/bk-ci/agentcommon",
+     "dir": "src/agent/common",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "bkui-pipeline",
+     "dir": "src/frontend/bk-pipeline",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "bkui-pipeline-vue2-build",
+     "dir": "src/frontend/bk-pipeline-vue2",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "common-lib",
+     "dir": "src/frontend/common-lib",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "common-locale",
+     "dir": "src/frontend/locale",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "devops-atomstore",
+     "dir": "src/frontend/devops-atomstore",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "devops-codelib",
+     "dir": "src/frontend/devops-codelib",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "devops-environment",
+     "dir": "src/frontend/devops-environment",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "devops-flow",
+     "dir": "src/frontend/devops-flow",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "devops-manage",
+     "dir": "src/frontend/devops-manage",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "devops-metrics",
+     "dir": "src/frontend/devops-metrics",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "devops-nav",
+     "dir": "src/frontend/devops-nav",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "devops-permission",
+     "dir": "src/frontend/devops-permission",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "devops-pipeline",
+     "dir": "src/frontend/devops-pipeline",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "devops-platform",
+     "dir": "src/frontend/devops-platform",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "devops-quality",
+     "dir": "src/frontend/devops-quality",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "devops-stream",
+     "dir": "src/frontend/devops-stream",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "devops-ticket",
+     "dir": "src/frontend/devops-ticket",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "devops-turbo",
+     "dir": "src/frontend/devops-turbo",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/TencentBlueKing/bk-ci/agent",
+     "dir": "src/agent/agent",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/TencentBlueKing/bk-ci/agentslim",
+     "dir": "src/agent/agent-slim",
+     "ecosystem": "go",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "root",
+     "dir": "src/frontend",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "github.com/TencentBlueKing/bk-ci/agentslim",
+     "to": "github.com/TencentBlueKing/bk-ci/agentcommon",
+     "ecosystem": "go"
+    },
+    {
+     "from": "devops-flow",
+     "to": "bk-permission",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "devops-manage",
+     "to": "bk-permission",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "devops-nav",
+     "to": "bk-permission",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "devops-pipeline",
+     "to": "bk-permission",
+     "ecosystem": "npm"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "github.com/TencentBlueKing/bk-ci/agentslim",
+    "github.com/TencentBlueKing/bk-ci/agentcommon"
+   ],
+   "topFanIn": [
+    {
+     "name": "bk-permission",
+     "ecosystem": "npm",
+     "dependents": 4
+    },
+    {
+     "name": "github.com/TencentBlueKing/bk-ci/agentcommon",
+     "ecosystem": "go",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 7,
+    "edges": 4,
+    "packages": 20,
+    "packagesWithEntries": 3,
+    "filesRead": 7,
+    "undecided": 5
+   },
+   "nodes": [
+    {
+     "id": "bk-permission#.",
+     "pkg": "bk-permission",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 4,
+      "files": null
+     },
+     "dependents": 4,
+     "loads": null,
+     "file": "src/frontend/bk-permission/src/main.js",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "devops-nav#.",
+     "pkg": "devops-nav",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "src/frontend/devops-nav/src/index.ts",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "bkui-pipeline#.",
+     "pkg": "bkui-pipeline",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "bkui-pipeline#./dist/bk-pipeline.css",
+     "pkg": "bkui-pipeline",
+     "key": "./dist/bk-pipeline.css",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "bkui-pipeline#./dist/bkui-pipeline.css",
+     "pkg": "bkui-pipeline",
+     "key": "./dist/bkui-pipeline.css",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "bkui-pipeline#./vue2",
+     "pkg": "bkui-pipeline",
+     "key": "./vue2",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "bkui-pipeline#./vue3",
+     "pkg": "bkui-pipeline",
+     "key": "./vue3",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    }
+   ],
+   "edges": [
+    {
+     "from": "devops-flow",
+     "to": "bk-permission",
+     "files": null
+    },
+    {
+     "from": "devops-manage",
+     "to": "bk-permission",
+     "files": null
+    },
+    {
+     "from": "devops-nav",
+     "to": "bk-permission",
+     "files": null
+    },
+    {
+     "from": "devops-pipeline",
+     "to": "bk-permission",
+     "files": null
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "1 entry of 7 belong to packages with more than one entry, so which entry each importer imports shows only in the files read: their importers are at least those seen, at most the package's, and only those seen raise a flag",
+    "5 entries of 7 unknown, such as bkui-pipeline#.: every target is build output that isn't in the tree, with no source beside it"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 123,
+    "edges": 87,
+    "cached": 0,
+    "trackedFiles": 12720
+   },
+   "nodes": [
+    {
+     "id": "bk-permission#build",
+     "pkg": "bk-permission",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bk-permission#dev",
+     "pkg": "bk-permission",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bk-permission#lint:style",
+     "pkg": "bk-permission",
+     "name": "lint:style",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bk-permission#public",
+     "pkg": "bk-permission",
+     "name": "public",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bk-permission#public:dev",
+     "pkg": "bk-permission",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bk-permission#public:external",
+     "pkg": "bk-permission",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bk-permission#public:master",
+     "pkg": "bk-permission",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bk-permission#public:test",
+     "pkg": "bk-permission",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bkui-pipeline-vue2-build#build",
+     "pkg": "bkui-pipeline-vue2-build",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bkui-pipeline-vue2-build#build:watch",
+     "pkg": "bkui-pipeline-vue2-build",
+     "name": "build:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bkui-pipeline-vue2-build#dev",
+     "pkg": "bkui-pipeline-vue2-build",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bkui-pipeline#build",
+     "pkg": "bkui-pipeline",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "bkui-pipeline#build:vue2",
+     "pkg": "bkui-pipeline",
+     "name": "build:vue2",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "bkui-pipeline#build:vue3",
+     "pkg": "bkui-pipeline",
+     "name": "build:vue3",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bkui-pipeline#dev",
+     "pkg": "bkui-pipeline",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bkui-pipeline#patch",
+     "pkg": "bkui-pipeline",
+     "name": "patch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bkui-pipeline#preview",
+     "pkg": "bkui-pipeline",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "bkui-pipeline#public",
+     "pkg": "bkui-pipeline",
+     "name": "public",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "bkui-pipeline#public:master",
+     "pkg": "bkui-pipeline",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "bkui-pipeline#test",
+     "pkg": "bkui-pipeline",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-atomstore#dev",
+     "pkg": "devops-atomstore",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-atomstore#public:dev",
+     "pkg": "devops-atomstore",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-atomstore#public:external",
+     "pkg": "devops-atomstore",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-atomstore#public:master",
+     "pkg": "devops-atomstore",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-atomstore#public:test",
+     "pkg": "devops-atomstore",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-codelib#dev",
+     "pkg": "devops-codelib",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-codelib#public:dev",
+     "pkg": "devops-codelib",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-codelib#public:external",
+     "pkg": "devops-codelib",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-codelib#public:master",
+     "pkg": "devops-codelib",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-codelib#public:test",
+     "pkg": "devops-codelib",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-environment#dev",
+     "pkg": "devops-environment",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-environment#public:dev",
+     "pkg": "devops-environment",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-environment#public:external",
+     "pkg": "devops-environment",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-environment#public:master",
+     "pkg": "devops-environment",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-environment#public:test",
+     "pkg": "devops-environment",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-flow#build",
+     "pkg": "devops-flow",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "devops-flow#build-only",
+     "pkg": "devops-flow",
+     "name": "build-only",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-flow#dev",
+     "pkg": "devops-flow",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-flow#format",
+     "pkg": "devops-flow",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-flow#lint",
+     "pkg": "devops-flow",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "devops-flow#lint:eslint",
+     "pkg": "devops-flow",
+     "name": "lint:eslint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-flow#lint:oxlint",
+     "pkg": "devops-flow",
+     "name": "lint:oxlint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-flow#preview",
+     "pkg": "devops-flow",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-flow#public:master",
+     "pkg": "devops-flow",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "devops-flow#test:e2e",
+     "pkg": "devops-flow",
+     "name": "test:e2e",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-flow#test:unit",
+     "pkg": "devops-flow",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-flow#type-check",
+     "pkg": "devops-flow",
+     "name": "type-check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-manage#build",
+     "pkg": "devops-manage",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-manage#dev",
+     "pkg": "devops-manage",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-manage#lint:style",
+     "pkg": "devops-manage",
+     "name": "lint:style",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-manage#public",
+     "pkg": "devops-manage",
+     "name": "public",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-manage#public:dev",
+     "pkg": "devops-manage",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-manage#public:external",
+     "pkg": "devops-manage",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-manage#public:master",
+     "pkg": "devops-manage",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-manage#public:test",
+     "pkg": "devops-manage",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-manage#server",
+     "pkg": "devops-manage",
+     "name": "server",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-metrics#dev",
+     "pkg": "devops-metrics",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-metrics#lint:style",
+     "pkg": "devops-metrics",
+     "name": "lint:style",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-metrics#preview",
+     "pkg": "devops-metrics",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-metrics#public:dev",
+     "pkg": "devops-metrics",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-metrics#public:external",
+     "pkg": "devops-metrics",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-metrics#public:master",
+     "pkg": "devops-metrics",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-metrics#public:test",
+     "pkg": "devops-metrics",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-nav#dev",
+     "pkg": "devops-nav",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-nav#dll",
+     "pkg": "devops-nav",
+     "name": "dll",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-nav#public",
+     "pkg": "devops-nav",
+     "name": "public",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "devops-nav#public:dev",
+     "pkg": "devops-nav",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "devops-nav#public:external",
+     "pkg": "devops-nav",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "devops-nav#public:master",
+     "pkg": "devops-nav",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "devops-nav#public:test",
+     "pkg": "devops-nav",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "devops-permission#build",
+     "pkg": "devops-permission",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-permission#dev",
+     "pkg": "devops-permission",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-permission#lint:style",
+     "pkg": "devops-permission",
+     "name": "lint:style",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-permission#public",
+     "pkg": "devops-permission",
+     "name": "public",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-permission#public:dev",
+     "pkg": "devops-permission",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-permission#public:external",
+     "pkg": "devops-permission",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-permission#public:master",
+     "pkg": "devops-permission",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-permission#public:test",
+     "pkg": "devops-permission",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-permission#server",
+     "pkg": "devops-permission",
+     "name": "server",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-pipeline#dev",
+     "pkg": "devops-pipeline",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-pipeline#dll",
+     "pkg": "devops-pipeline",
+     "name": "dll",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-pipeline#public",
+     "pkg": "devops-pipeline",
+     "name": "public",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "devops-pipeline#public:dev",
+     "pkg": "devops-pipeline",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "devops-pipeline#public:external",
+     "pkg": "devops-pipeline",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "devops-pipeline#public:master",
+     "pkg": "devops-pipeline",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "devops-pipeline#public:test",
+     "pkg": "devops-pipeline",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "devops-platform#build",
+     "pkg": "devops-platform",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-platform#dev",
+     "pkg": "devops-platform",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-platform#preview",
+     "pkg": "devops-platform",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-platform#public:master",
+     "pkg": "devops-platform",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-quality#dev",
+     "pkg": "devops-quality",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-quality#public:dev",
+     "pkg": "devops-quality",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-quality#public:external",
+     "pkg": "devops-quality",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-quality#public:master",
+     "pkg": "devops-quality",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-quality#public:test",
+     "pkg": "devops-quality",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-stream#build",
+     "pkg": "devops-stream",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-stream#build:analyzer",
+     "pkg": "devops-stream",
+     "name": "build:analyzer",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-stream#clean",
+     "pkg": "devops-stream",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-stream#dev",
+     "pkg": "devops-stream",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-stream#dll",
+     "pkg": "devops-stream",
+     "name": "dll",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-stream#public",
+     "pkg": "devops-stream",
+     "name": "public",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-stream#public:dev",
+     "pkg": "devops-stream",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-stream#public:external",
+     "pkg": "devops-stream",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-stream#public:master",
+     "pkg": "devops-stream",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-stream#public:test",
+     "pkg": "devops-stream",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-ticket#dev",
+     "pkg": "devops-ticket",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-ticket#public:dev",
+     "pkg": "devops-ticket",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-ticket#public:external",
+     "pkg": "devops-ticket",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-ticket#public:master",
+     "pkg": "devops-ticket",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-ticket#public:test",
+     "pkg": "devops-ticket",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-turbo#dev",
+     "pkg": "devops-turbo",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-turbo#public:dev",
+     "pkg": "devops-turbo",
+     "name": "public:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-turbo#public:external",
+     "pkg": "devops-turbo",
+     "name": "public:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-turbo#public:master",
+     "pkg": "devops-turbo",
+     "name": "public:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "devops-turbo#public:test",
+     "pkg": "devops-turbo",
+     "name": "public:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "root#build:dev",
+     "pkg": "root",
+     "name": "build:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "root#build:external",
+     "pkg": "root",
+     "name": "build:external",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "root#build:master",
+     "pkg": "root",
+     "name": "build:master",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 4
+    },
+    {
+     "id": "root#build:test",
+     "pkg": "root",
+     "name": "build:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "root#changelog",
+     "pkg": "root",
+     "name": "changelog",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "root#preinstall",
+     "pkg": "root",
+     "name": "preinstall",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "root#prepare",
+     "pkg": "root",
+     "name": "prepare",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "root#public",
+     "pkg": "root",
+     "name": "public",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "devops-pipeline#public",
+     "to": "devops-pipeline#dll",
+     "how": "calls"
+    },
+    {
+     "from": "devops-pipeline#public:dev",
+     "to": "devops-pipeline#public",
+     "how": "calls"
+    },
+    {
+     "from": "devops-pipeline#public:test",
+     "to": "devops-pipeline#public",
+     "how": "calls"
+    },
+    {
+     "from": "devops-pipeline#public:master",
+     "to": "devops-pipeline#public",
+     "how": "calls"
+    },
+    {
+     "from": "devops-pipeline#public:external",
+     "to": "devops-pipeline#public",
+     "how": "calls"
+    },
+    {
+     "from": "bkui-pipeline#build",
+     "to": "devops-permission#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build",
+     "to": "bkui-pipeline-vue2-build#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build",
+     "to": "devops-platform#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build",
+     "to": "bk-permission#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build",
+     "to": "devops-manage#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build",
+     "to": "devops-stream#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build",
+     "to": "devops-flow#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build:vue2",
+     "to": "devops-permission#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build:vue2",
+     "to": "bkui-pipeline-vue2-build#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build:vue2",
+     "to": "devops-platform#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build:vue2",
+     "to": "bk-permission#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build:vue2",
+     "to": "devops-manage#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build:vue2",
+     "to": "devops-stream#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build:vue2",
+     "to": "bkui-pipeline#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#build:vue2",
+     "to": "devops-flow#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "bkui-pipeline#public",
+     "to": "bkui-pipeline#build",
+     "how": "calls"
+    },
+    {
+     "from": "bkui-pipeline#public:master",
+     "to": "bkui-pipeline#build",
+     "how": "calls"
+    },
+    {
+     "from": "devops-flow#build",
+     "to": "devops-flow#type-check",
+     "how": "calls"
+    },
+    {
+     "from": "devops-flow#build",
+     "to": "devops-flow#build-only",
+     "how": "calls"
+    },
+    {
+     "from": "devops-flow#lint",
+     "to": "devops-flow#lint:oxlint",
+     "how": "calls"
+    },
+    {
+     "from": "devops-flow#lint",
+     "to": "devops-flow#lint:eslint",
+     "how": "calls"
+    },
+    {
+     "from": "devops-flow#public:master",
+     "to": "devops-flow#build",
+     "how": "calls"
+    },
+    {
+     "from": "devops-nav#public",
+     "to": "devops-nav#dll",
+     "how": "calls"
+    },
+    {
+     "from": "devops-nav#public:dev",
+     "to": "devops-nav#public",
+     "how": "calls"
+    },
+    {
+     "from": "devops-nav#public:test",
+     "to": "devops-nav#public",
+     "how": "calls"
+    },
+    {
+     "from": "devops-nav#public:master",
+     "to": "devops-nav#public",
+     "how": "calls"
+    },
+    {
+     "from": "devops-nav#public:external",
+     "to": "devops-nav#public",
+     "how": "calls"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "devops-environment#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "devops-permission#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "devops-atomstore#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "devops-pipeline#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "devops-codelib#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "devops-metrics#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "devops-quality#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "bk-permission#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "devops-manage#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "devops-stream#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "devops-ticket#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "devops-turbo#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:dev",
+     "to": "devops-nav#public:dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "devops-environment#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "devops-permission#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "devops-atomstore#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "devops-pipeline#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "devops-codelib#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "devops-metrics#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "devops-quality#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "bk-permission#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "devops-manage#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "devops-stream#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "devops-ticket#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "devops-turbo#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:test",
+     "to": "devops-nav#public:test",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-environment#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-permission#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-atomstore#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-pipeline#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-platform#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-codelib#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-metrics#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-quality#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "bk-permission#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-manage#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-stream#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-ticket#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-turbo#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "bkui-pipeline#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-flow#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:master",
+     "to": "devops-nav#public:master",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "devops-environment#public:external",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "devops-permission#public:external",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "devops-atomstore#public:external",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "devops-pipeline#public:external",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "devops-codelib#public:external",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "devops-metrics#public:external",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "devops-quality#public:external",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "bk-permission#public:external",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "devops-manage#public:external",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "devops-stream#public:external",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "devops-ticket#public:external",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "devops-turbo#public:external",
+     "how": "fan-out"
+    },
+    {
+     "from": "root#build:external",
+     "to": "devops-nav#public:external",
+     "how": "fan-out"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 5,
+   "chain": [
+    "root#build:master",
+    "bkui-pipeline#public:master",
+    "bkui-pipeline#build",
+    "devops-flow#build",
+    "devops-flow#type-check"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 2,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Build backend -- JAR",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 9.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build backend -- Docker",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "Build backend -- JAR"
+   ],
+   "pathMinP50": 10.2,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 7,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"Build backend -- JAR\" runs 10 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "Jobs wait 90 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
+  },
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Kotlin it applies the principles, without a Kotlin-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 42,
+ "read": {
+  "calls": 42,
+  "fromCache": 0
+ }
+}

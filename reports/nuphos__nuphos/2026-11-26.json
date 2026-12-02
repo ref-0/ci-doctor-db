@@ -907,7 +907,7 @@
   "top": []
  },
  "practices": {
-  "workflows": 21,
+  "workflows": 24,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": true,
@@ -917,6 +917,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
   "frozenInstall": true,
   "shardsConfigured": null,
   "timeouts": true,
@@ -926,6 +928,7 @@
   "eslint": true,
   "testRunner": false,
   "testResults": true,
+  "artifactRetention": false,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md",
@@ -957,6 +960,8 @@
    "mergeQueue": ".github/workflows/ci.yml",
    "scheduled": ".github/workflows/openab-cache.yml",
    "depCache": ".github/workflows/ci.yml",
+   "stableCacheKeys": ".github/workflows/openab-cache.yml",
+   "dockerLayerCache": ".github/workflows/runtime-ci.yml",
    "frozenInstall": ".github/workflows/ci.yml",
    "timeouts": ".github/workflows/android-release.yml",
    "eslint": "package.json",
@@ -2479,11 +2484,15 @@
  "fixes": [
   {
    "text": "5% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Lint with Oxlint or Biome",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -2491,5 +2500,6 @@
  "read": {
   "calls": 110,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }

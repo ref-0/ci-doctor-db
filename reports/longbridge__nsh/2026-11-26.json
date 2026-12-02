@@ -765,7 +765,7 @@
   "top": []
  },
  "practices": {
-  "workflows": 14,
+  "workflows": 16,
   "cancelInProgress": true,
   "pathFilters": true,
   "affected": false,
@@ -775,6 +775,8 @@
   "depCache": true,
   "remoteCache": false,
   "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
   "frozenInstall": true,
   "shardsConfigured": false,
   "timeouts": true,
@@ -784,6 +786,7 @@
   "eslint": false,
   "testRunner": false,
   "testResults": false,
+  "artifactRetention": true,
   "depBotsBatched": null,
   "agentsMd": [
    "AGENTS.md",
@@ -800,8 +803,10 @@
    "scheduled": ".github/workflows/compat.yml",
    "depCache": ".github/workflows/linux.yml",
    "compilerCache": ".github/workflows/linux.yml",
+   "stableCacheKeys": ".github/workflows/release.yml",
    "frozenInstall": ".github/workflows/gpui.yml",
-   "timeouts": ".github/workflows/linux.yml"
+   "timeouts": ".github/workflows/linux.yml",
+   "artifactRetention": ".github/workflows/packages.yml"
   },
   "unknown": [
    "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
@@ -2654,19 +2659,27 @@
  "fixes": [
   {
    "text": "\"web\" runs 26 min in one job: shard it",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
   },
   {
    "text": "5% of PR heads went green only on a rerun: track and fix flakes",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
   },
   {
    "text": "Jobs wait 1550 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
   },
   {
    "text": "Packages depend on each other in a cycle, nsh-base ↔ nsh-bundler ↔ nsh-engine ↔ nsh-js ↔ nsh-testing: break it, so an edit to one stops reaching the rest",
-   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked"
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
   }
  ],
  "notes": [],
@@ -2674,5 +2687,6 @@
  "read": {
   "calls": 98,
   "fromCache": 0
- }
+ },
+ "practicesDate": "2026-12-01"
 }
