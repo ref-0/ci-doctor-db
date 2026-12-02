@@ -1,0 +1,976 @@
+{
+ "repo": "apache/hudi",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 10,
+  "stars": 6400,
+  "forks": 2552,
+  "languages": [
+   [
+    "Java",
+    70
+   ],
+   [
+    "Scala",
+    17
+   ],
+   [
+    "Jupyter Notebook",
+    10
+   ],
+   [
+    "Python",
+    2
+   ]
+  ],
+  "linesOfCode": 1783316,
+  "files": 6846,
+  "sourceFiles": 5536,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 844058,
+   "tests": 894938,
+   "integration": 325,
+   "support": 43996
+  },
+  "testShare": 0.5266921993720762,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 2
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 42.8,
+  "commitsPerWeekYear": 27.4,
+  "pace": 1.6,
+  "activeAuthors28d": 21,
+  "prsOpenedPerWeek": 50.6,
+  "prsMergedPerWeek": 80.8,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 134.1,
+   "p90": 334.7,
+   "n": 83
+  },
+  "prRunsPerDay": 157.7,
+  "runsPerMergedPr": 13.7
+ },
+ "window": {
+  "days": 6.3,
+  "runs": 1000,
+  "runsInPeriod": 1070,
+  "truncated": true,
+  "mainDays": 7.2
+ },
+ "size": "large",
+ "headsPerWeek": 371,
+ "score": 81,
+ "grade": "B",
+ "band": "fast",
+ "parts": {
+  "speed": 82,
+  "reliability": 98,
+  "efficiency": 57
+ },
+ "detail": {
+  "speed": {
+   "wait": 77,
+   "forSize": 100,
+   "tail": 54
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 95
+  },
+  "efficiency": {
+   "minutesPerPr": 14,
+   "runsPerPr": 59,
+   "setup": 100,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 13934.1,
+  "prBilledMinutesPerDay": 14197.3,
+  "jobMinutesPerMergedPr": 1206.8,
+  "prVcpuMinutesPerDay": 55723.1,
+  "vcpuMinutesPerMergedPr": 4826.1,
+  "expectedVcpuMinutesPerMergedPr": 1604.3,
+  "sizedShare": 0.05,
+  "usdPerMergedPr": 0.37,
+  "pricedShare": 0.05,
+  "standardRunnersFree": true,
+  "roundingShare": 0.1,
+  "cancelledShare": 0.09,
+  "failedShare": 0.03,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Hudi Trino E2E",
+    "job": "trino-e#e",
+    "step": "Build and install Hudi artifacts (JDK 17)",
+    "runs": 3,
+    "p50Sec": 687,
+    "p90Sec": 733
+   },
+   {
+    "workflow": "Hudi Trino E2E",
+    "job": "trino-e#e",
+    "step": "Run Trino E2E ITs (JDK 17)",
+    "runs": 3,
+    "p50Sec": 636,
+    "p90Sec": 656
+   },
+   {
+    "workflow": "asf-site CI",
+    "job": "Apache Hudi asf-site CI",
+    "step": "Build website",
+    "runs": 3,
+    "p50Sec": 456,
+    "p90Sec": 457
+   },
+   {
+    "workflow": "Hudi Trino Connector CI",
+    "job": "test-hudi-trino-plugin",
+    "step": "Test connector (JDK 25)",
+    "runs": 3,
+    "p50Sec": 326,
+    "p90Sec": 331
+   },
+   {
+    "workflow": "Hudi Trino Connector CI",
+    "job": "test-hudi-trino-plugin",
+    "step": "Build Trino artifacts from source (JDK 25)",
+    "runs": 3,
+    "p50Sec": 159,
+    "p90Sec": 160
+   },
+   {
+    "workflow": "Hudi Trino E2E",
+    "job": "trino-e#e",
+    "step": "Build Trino artifacts from source (JDK 25)",
+    "runs": 3,
+    "p50Sec": 146,
+    "p90Sec": 150
+   },
+   {
+    "workflow": "Hudi Trino E2E",
+    "job": "trino-e#e",
+    "step": "Build the Trino server image from the pinned commit (JDK 25)",
+    "runs": 3,
+    "p50Sec": 143,
+    "p90Sec": 149
+   },
+   {
+    "workflow": "PR and Source Validation",
+    "job": "validate-pr-and-source",
+    "step": "RAT check",
+    "runs": 3,
+    "p50Sec": 109,
+    "p90Sec": 114
+   }
+  ],
+  "runners": [
+   {
+    "name": "unknown",
+    "label": "unknown",
+    "jobs": 13,
+    "minutesShare": 0.95,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 0,
+    "queueP90Sec": 0,
+    "setupMinPerJob": null
+   },
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04",
+    "jobs": 34,
+    "minutesShare": 0.05,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 5,
+    "queueP90Sec": 198,
+    "setupMinPerJob": 1.6
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 401.1,
+  "expectedWait": 20.7,
+  "workflowsOnPrs": 7
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "the runners' sizes are known for 5% of job minutes, and the rest count as standard runners"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [
+    {
+     "ci": "Azure Pipelines",
+     "path": "azure-pipelines-20230430.yml"
+    }
+   ],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 336,
+  "ranHeads": 325,
+  "timed": 179,
+  "p50": 8.783333333333333,
+  "p75": 12.6,
+  "p90": 26.583333333333332,
+  "redRate": 0.08307692307692308,
+  "rerunRate": 0.024615384615384615,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.3415384615384615,
+  "botHeads": 0,
+  "lightHeads": 27,
+  "neverRan": 1,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "PR and Source Validation",
+    79
+   ],
+   [
+    "Hudi Trino Connector CI",
+    72
+   ],
+   [
+    "Hudi Trino E2E",
+    18
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/validate_source.yml",
+  "redBy": [
+   [
+    "asf-site CI",
+    11
+   ],
+   [
+    "Hudi Trino Connector CI",
+    7
+   ],
+   [
+    "Hudi Trino E2E",
+    5
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "PR and Source Validation",
+   "Hudi Trino Connector CI"
+  ],
+  "allPushesP50": 8.6
+ },
+ "main": {
+  "heads": 76,
+  "p50": null,
+  "p90": null,
+  "redRate": 0.06578947368421052,
+  "redBy": [
+   [
+    "Java CI",
+    5
+   ]
+  ]
+ },
+ "botRunShare": 0.17081260364842454,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 1,
+  "spanMin": 2.3833333333333333,
+  "jobMinutes": 2.1666666666666665,
+  "billedMinutes": 3,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 5,
+  "queueP90Sec": 309,
+  "setupShare": 0.051470588235294115,
+  "setupMinPerJob": 0.11666666666666667,
+  "critical": {
+   "name": "validate-pr-and-source",
+   "minutes": 2.1666666666666665,
+   "shareOfSpan": 0.9230769230769231
+  },
+  "longest": {
+   "name": "validate-pr-and-source",
+   "minutes": 2.1666666666666665
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    6
+   ],
+   [
+    "unknown",
+    2
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 5,
+  "runsLeftOut": 1,
+  "leftOutBecause": [
+   {
+    "why": "a job the YAML doesn't name, or could name two ways",
+    "runs": 1
+   }
+  ],
+  "workflows": [
+   ".github/workflows/validate_source.yml"
+  ],
+  "jobs": 1,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "validate-pr-and-source",
+    "runs": 5
+   }
+  ],
+  "chain": [
+   {
+    "name": "validate-pr-and-source",
+    "minutes": 2.4,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.2,
+    "workMin": 2.2,
+    "setupMin": 0.2
+   }
+  ],
+  "chainRuns": 5,
+  "pathJobsP50": 1,
+  "pathMinP50": 2.4,
+  "blockedMinP50": 0,
+  "queueMinP50": 0.2,
+  "hiddenMinP50": 0,
+  "workMinP50": 2.2,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [
+   "CI (fork)",
+   "Coverage (fork)"
+  ],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46807845556,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 3.4,
+    "path": [
+     "validate-pr-and-source"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "validate-pr-and-source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 2.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46805152360,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.3,
+    "path": [
+     "validate-pr-and-source"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "validate-pr-and-source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46805100371,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.4,
+    "path": [
+     "validate-pr-and-source"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "validate-pr-and-source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 2.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46783331868,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.4,
+    "path": [
+     "validate-pr-and-source"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "validate-pr-and-source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46759067255,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 6.7,
+    "path": [
+     "validate-pr-and-source"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "validate-pr-and-source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.2,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.2,
+      "workMin": 1.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46747451302,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 68.6,
+    "path": [
+     "Coverage (fork)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "validate-pr-and-source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.5,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 2.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "CI (fork)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.8,
+      "startMin": 5.8,
+      "endMin": 36.5,
+      "blockedMin": 0,
+      "hiddenMin": 5.8,
+      "queueMin": 0,
+      "workMin": 30.8,
+      "setupMin": 0,
+      "runner": null,
+      "vcpus": null
+     },
+     {
+      "name": "Coverage (fork)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 68.6,
+      "startMin": 68.6,
+      "endMin": 68.6,
+      "blockedMin": 0,
+      "hiddenMin": 68.6,
+      "queueMin": 0,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": null,
+      "vcpus": null
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 14,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
+  "frozenInstall": false,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/fork_ci_status.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/agent_gateway_ci.yml",
+   "pathFilters": ".github/workflows/agent_gateway_ci.yml",
+   "affected": ".github/workflows/bot.yml",
+   "mergeQueue": ".github/workflows/bot.yml",
+   "scheduled": ".github/workflows/fork_ci_status.yml",
+   "depCache": ".github/workflows/agent_gateway_ci.yml",
+   "stableCacheKeys": ".github/workflows/hudi_trino_ci.yml",
+   "timeouts": ".github/workflows/bot.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "shardsConfigured: .github/workflows/fork_ci_status.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Java",
+    70
+   ],
+   [
+    "Scala",
+    17
+   ],
+   [
+    "Jupyter Notebook",
+    10
+   ],
+   [
+    "Python",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pip"
+   ],
+   "tools": [
+    "Maven"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 2
+  },
+  "testRunners": [
+   "node:test",
+   "pytest"
+  ],
+  "lintFormat": [
+   "Ruff"
+  ],
+  "libraries": [
+   {
+    "name": "pyarrow",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "adbc-driver-manager",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "fastapi",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "fastmcp",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "httpx",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "langchain-anthropic",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "langchain-core",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "langchain-ollama",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "langchain-openai",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "langgraph",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "mypy",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "pydantic",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "pydantic-settings",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "pyspark-client",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "pytest-asyncio",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "sqlalchemy",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "sqlglot",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "sse-starlette",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "trino",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "uvicorn",
+    "ecosystem": "python",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    6
+   ],
+   [
+    "unknown",
+    2
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [
+    {
+     "name": "hudi-agent-gateway",
+     "path": "hudi-agent-gateway/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "hudi-spark-connect-superset",
+     "path": "hudi-lakehouse/superset-spark-connect/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    }
+   ],
+   "count": 2,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 2,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "hudi-agent-gateway",
+     "dir": "hudi-agent-gateway",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "hudi-spark-connect-superset",
+     "dir": "hudi-lakehouse/superset-spark-connect",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "hudi-agent-gateway"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 6846
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 5,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "validate-pr-and-source",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 1.4,
+     "workMin": 2.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "validate-pr-and-source"
+   ],
+   "pathMinP50": 2.4,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "p90 is 3.0× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 309 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Java it applies the principles, without a Java-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 78,
+ "read": {
+  "calls": 78,
+  "fromCache": 0
+ }
+}

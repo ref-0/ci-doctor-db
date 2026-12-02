@@ -1,0 +1,483 @@
+{
+ "repo": "dotnet/maui",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 6.6,
+  "stars": 23320,
+  "forks": 2005,
+  "languages": [
+   [
+    "C#",
+    97
+   ],
+   [
+    "PowerShell",
+    2
+   ],
+   [
+    "Shell",
+    1
+   ],
+   [
+    "Python",
+    0
+   ]
+  ],
+  "linesOfCode": 1316858,
+  "files": 26297,
+  "sourceFiles": 10486,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 601291,
+   "tests": 684448,
+   "integration": 0,
+   "support": 31118
+  },
+  "testShare": 0.5433892248035918,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 120.5,
+  "commitsPerWeekYear": 67.6,
+  "pace": 1.8,
+  "activeAuthors28d": 40,
+  "prsOpenedPerWeek": 296.5,
+  "prsMergedPerWeek": 254,
+  "botShareOfMergedPrs": 2,
+  "openToMergeHours": {
+   "p50": 5.9,
+   "p90": 103.9,
+   "n": 98
+  },
+  "prRunsPerDay": 807.2,
+  "runsPerMergedPr": 22.2
+ },
+ "window": {
+  "days": 1.4,
+  "runs": 512,
+  "runsInPeriod": 512,
+  "truncated": false,
+  "mainDays": 4.3
+ },
+ "size": "large",
+ "headsPerWeek": 1849,
+ "score": 91,
+ "grade": "A",
+ "band": "excellent",
+ "parts": {
+  "speed": 100,
+  "reliability": 81,
+  "efficiency": 76
+ },
+ "detail": {
+  "speed": {
+   "wait": 100,
+   "forSize": 100,
+   "tail": 100
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 54
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 40,
+   "setup": null,
+   "queue": null,
+   "shardIdle": null,
+   "path": null,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 262.7,
+  "prBilledMinutesPerDay": 492.7,
+  "jobMinutesPerMergedPr": 7.2,
+  "prVcpuMinutesPerDay": 1050.8,
+  "vcpuMinutesPerMergedPr": 29,
+  "expectedVcpuMinutesPerMergedPr": 1451.6,
+  "sizedShare": 1,
+  "usdPerMergedPr": 0.08,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.46,
+  "cancelledShare": 0.05,
+  "failedShare": 0.54,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "PowerShell Script Tests",
+    "job": "Pester scripts",
+    "step": "Run Pester",
+    "runs": 3,
+    "p50Sec": 121,
+    "p90Sec": 124
+   },
+   {
+    "workflow": "Milestone Management",
+    "job": "manage-milestones",
+    "step": "Checkout with full history",
+    "runs": 3,
+    "p50Sec": 50,
+    "p90Sec": 52
+   },
+   {
+    "workflow": "Bump global.json for dotnet/dotnet bumps",
+    "job": "Bump global.json",
+    "step": "Checkout repo",
+    "runs": 3,
+    "p50Sec": 48,
+    "p90Sec": 101
+   },
+   {
+    "workflow": "Skill Validation",
+    "job": "Static validation",
+    "step": "Validate safe Vally specs",
+    "runs": 3,
+    "p50Sec": 44,
+    "p90Sec": 48
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 33,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 2,
+    "setupMinPerJob": 0.26
+   },
+   {
+    "name": "unknown",
+    "label": "unknown",
+    "jobs": 2,
+    "minutesShare": 0,
+    "usdShare": 0,
+    "pricedShare": null,
+    "queueP50Sec": 0,
+    "queueP90Sec": 0,
+    "setupMinPerJob": null
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 362.9,
+  "expectedWait": 18.1,
+  "workflowsOnPrs": 6
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "setup time, queue time and how the jobs are wired couldn't be measured"
+  ],
+  "measured": 0.9,
+  "missing": [
+   "efficiency.setup",
+   "efficiency.queue",
+   "efficiency.path"
+  ],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [
+    {
+     "ci": "Azure Pipelines",
+     "path": ".azuredevops/dependabot.yml"
+    }
+   ],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 375,
+  "ranHeads": 234,
+  "timed": 114,
+  "p50": 2.4833333333333334,
+  "p75": 2.816666666666667,
+  "p90": 3.066666666666667,
+  "redRate": 0.3547008547008547,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.05982905982905983,
+  "botHeads": 1,
+  "lightHeads": 105,
+  "neverRan": 3,
+  "botPushes": 39,
+  "bots": [
+   [
+    "github-actions[bot]",
+    34
+   ],
+   [
+    "dotnet-maestro[bot]",
+    4
+   ],
+   [
+    "dotnet-oneloc-localization[bot]",
+    1
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "PowerShell Script Tests",
+    68
+   ],
+   [
+    "Milestone Management",
+    45
+   ],
+   [
+    "Skill Validation",
+    1
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/powershell-script-tests.yml",
+  "redBy": [
+   [
+    "PowerShell Script Tests",
+    72
+   ],
+   [
+    "Documentation Checks",
+    13
+   ],
+   [
+    "Skill Validation",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Add Dogfooding Comment",
+   "Agentic Labeler",
+   "Release tracking PRs"
+  ],
+  "heavyWorkflows": [
+   "PowerShell Script Tests",
+   "Milestone Management"
+  ],
+  "allPushesP50": 1
+ },
+ "main": {
+  "heads": 19,
+  "p50": 0.6166666666666667,
+  "p90": 0.8833333333333333,
+  "redRate": 0.21052631578947367,
+  "redBy": [
+   [
+    "Documentation Checks",
+    4
+   ]
+  ]
+ },
+ "botRunShare": 0.04080221300138313,
+ "practices": {
+  "workflows": 55,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": null,
+  "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": null,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": null,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   ".github/copilot-instructions.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/copilot-review-expert.lock.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/daily-template-size-tracking.yml",
+   "pathFilters": ".github/workflows/copilot-setup-steps.yml",
+   "affected": ".github/workflows/copilot-evaluate-tests.lock.yml",
+   "draftSkip": ".github/workflows/ci-status-fix-net11.lock.yml",
+   "scheduled": ".github/workflows/agentics-maintenance.yml",
+   "depCache": ".github/workflows/agentic-labeler.lock.yml",
+   "stableCacheKeys": ".github/workflows/agentic-labeler.lock.yml",
+   "timeouts": ".github/workflows/agentic-labeler.lock.yml",
+   "testResults": ".github/workflows/daily-leak-hunter.lock.yml",
+   "depBotsBatched": ".github/dependabot.yml",
+   "agentRules": ".github/instructions/android.instructions.md"
+  },
+  "unknown": [
+   ".github/workflows/locker.yml calls a local action that isn't in the tree",
+   "shardsConfigured: .github/workflows/copilot-review-expert.lock.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C#",
+    97
+   ],
+   [
+    "PowerShell",
+    2
+   ],
+   [
+    "Shell",
+    1
+   ],
+   [
+    "Python",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [],
+  "libraries": [],
+  "runners": null,
+  "agentFiles": [
+   "AGENTS.md",
+   ".github/copilot-instructions.md",
+   ".github/instructions"
+  ],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 26297
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": null,
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C# it applies the principles, without a C#-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 60,
+ "read": {
+  "calls": 60,
+  "fromCache": 0
+ }
+}

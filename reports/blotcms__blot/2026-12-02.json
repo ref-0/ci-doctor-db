@@ -1,0 +1,3158 @@
+{
+ "repo": "blotcms/blot",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 10.8,
+  "stars": 1985,
+  "forks": 97,
+  "languages": [
+   [
+    "JavaScript",
+    73
+   ],
+   [
+    "CSS",
+    13
+   ],
+   [
+    "HTML",
+    8
+   ],
+   [
+    "Shell",
+    5
+   ]
+  ],
+  "linesOfCode": 492698,
+  "files": 6311,
+  "sourceFiles": 2706,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 319204,
+   "tests": 163385,
+   "integration": 10109,
+   "support": 0
+  },
+  "testShare": 0.35213004425903444,
+  "packages": {
+   "npm": 88,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 46,
+  "pace": 3.5,
+  "activeAuthors28d": "≥1",
+  "prsOpenedPerWeek": 84.4,
+  "prsMergedPerWeek": 78.6,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 0.5,
+   "p90": 3.3,
+   "n": 81
+  },
+  "prRunsPerDay": 268.5,
+  "runsPerMergedPr": 23.9
+ },
+ "window": {
+  "days": 3.7,
+  "runs": 1000,
+  "runsInPeriod": 1745,
+  "truncated": true,
+  "mainDays": 5.7
+ },
+ "size": "large",
+ "headsPerWeek": 327,
+ "score": 85,
+ "grade": "B+",
+ "band": "fast",
+ "parts": {
+  "speed": 82,
+  "reliability": 90,
+  "efficiency": 89
+ },
+ "detail": {
+  "speed": {
+   "wait": 80,
+   "forSize": 84,
+   "tail": 83
+  },
+  "reliability": {
+   "flakes": 83,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 37,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 1033.6,
+  "prBilledMinutesPerDay": 1200.7,
+  "jobMinutesPerMergedPr": 92.1,
+  "prVcpuMinutesPerDay": 4126.3,
+  "vcpuMinutesPerMergedPr": 367.6,
+  "expectedVcpuMinutesPerMergedPr": 1049.4,
+  "sizedShare": 1,
+  "usdPerMergedPr": 0.58,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.13,
+  "cancelledShare": 0.27,
+  "failedShare": 0.1,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "integration",
+    "job": "proxy-parity",
+    "step": "Parity with origin/master",
+    "runs": 3,
+    "p50Sec": 314,
+    "p90Sec": 316
+   },
+   {
+    "workflow": "node",
+    "job": "test #",
+    "step": "Run tests",
+    "runs": 12,
+    "p50Sec": 181,
+    "p90Sec": 405
+   },
+   {
+    "workflow": "host-setup",
+    "job": "setup",
+    "step": "setup.sh on Amazon Linux 2023 and 2",
+    "runs": 1,
+    "p50Sec": 150,
+    "p90Sec": 150
+   },
+   {
+    "workflow": "integration",
+    "job": "proxy-matrix",
+    "step": "Request matrix",
+    "runs": 3,
+    "p50Sec": 116,
+    "p90Sec": 118
+   },
+   {
+    "workflow": "unit-image",
+    "job": "unit",
+    "step": "Build and push the unit image",
+    "runs": 3,
+    "p50Sec": 84,
+    "p90Sec": 94
+   },
+   {
+    "workflow": "host-setup",
+    "job": "setup",
+    "step": "deploy.sh on Amazon Linux 2023",
+    "runs": 1,
+    "p50Sec": 72,
+    "p90Sec": 72
+   },
+   {
+    "workflow": "integration",
+    "job": "proxy-behaviour",
+    "step": "Wildcard certificate from Redis",
+    "runs": 3,
+    "p50Sec": 68,
+    "p90Sec": 68
+   },
+   {
+    "workflow": "integration",
+    "job": "cert-issuance",
+    "step": "Redis stopped, a newer certificate in Redis, READONLY and NOREPLICAS",
+    "runs": 3,
+    "p50Sec": 66,
+    "p90Sec": 66
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04-arm",
+    "jobs": 49,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 5,
+    "queueP90Sec": 27,
+    "setupMinPerJob": 0.45
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 262.4,
+  "expectedWait": 12.4,
+  "workflowsOnPrs": 7
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 174,
+  "ranHeads": 174,
+  "timed": 86,
+  "p50": 8.05,
+  "p75": 8.516666666666667,
+  "p90": 10.583333333333334,
+  "redRate": 0.14942528735632185,
+  "rerunRate": 0.040229885057471264,
+  "passedOnRerunRate": 0.028735632183908046,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.46551724137931033,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "node",
+    84
+   ],
+   [
+    "app-e2e",
+    2
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/node.yml",
+  "redBy": [
+   [
+    "node",
+    22
+   ],
+   [
+    "app-e2e",
+    5
+   ],
+   [
+    "Screenshots",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "no-claude-coauthor",
+   "benchmarks",
+   "benchmarks-mega",
+   ".github/workflows/proxy-deploy-e2e.yml",
+   "benchmarks-converters"
+  ],
+  "heavyWorkflows": [
+   "node",
+   "app-e2e"
+  ],
+  "allPushesP50": 8.05
+ },
+ "main": {
+  "heads": 87,
+  "p50": 7.533333333333333,
+  "p90": 9.183333333333334,
+  "redRate": 0.034482758620689655,
+  "redBy": [
+   [
+    "node",
+    3
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 6,
+  "spanMin": 7.833333333333333,
+  "jobMinutes": 20.46666666666667,
+  "billedMinutes": 24,
+  "subMinuteJobs": 2,
+  "queueP50Sec": 5,
+  "queueP90Sec": 6,
+  "setupShare": 0.03970223325062035,
+  "setupMinPerJob": 0.1361111111111111,
+  "critical": {
+   "name": "node ok",
+   "minutes": 0.06666666666666667,
+   "shareOfSpan": 0.00851063829787234
+  },
+  "longest": {
+   "name": "test 2",
+   "minutes": 7.333333333333333
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    36
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/node.yml"
+  ],
+  "jobs": 3,
+  "edges": 2,
+  "matrixJobs": 1,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "node ok",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "test 2",
+    "minutes": 7.4,
+    "share": 0.98,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 7.3,
+    "setupMin": 0.2
+   },
+   {
+    "name": "node ok",
+    "minutes": 0.2,
+    "share": 0.02,
+    "blockedMin": 7.4,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 2,
+  "pathMinP50": 7.8,
+  "blockedMinP50": 7.4,
+  "queueMinP50": 0.2,
+  "hiddenMinP50": 0,
+  "workMinP50": 7.4,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "test …",
+    "runs": 6,
+    "heldJobs": 1,
+    "jobs": 6,
+    "tookMin": 7.4,
+    "heldJobMin": 6.4
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46748491744,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 8,
+    "path": [
+     "test 2",
+     "node ok"
+    ],
+    "topBlocker": "test …",
+    "jobs": [
+     {
+      "name": "test 2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 4",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 1",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 3",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "node ok",
+      "needs": [
+       "lint",
+       "test"
+      ],
+      "readyMin": 7.8,
+      "createdMin": 7.8,
+      "startMin": 7.9,
+      "endMin": 8,
+      "blockedMin": 7.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46744422876,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.8,
+    "path": [
+     "test 2",
+     "node ok"
+    ],
+    "topBlocker": "test …",
+    "jobs": [
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 3",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 1",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 4",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "node ok",
+      "needs": [
+       "lint",
+       "test"
+      ],
+      "readyMin": 7.7,
+      "createdMin": 7.7,
+      "startMin": 7.8,
+      "endMin": 7.8,
+      "blockedMin": 7.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46741829835,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 8.6,
+    "path": [
+     "test 2",
+     "node ok"
+    ],
+    "topBlocker": "test …",
+    "jobs": [
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 3",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 4",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 3.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.9,
+      "endMin": 8.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 7.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 1",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "node ok",
+      "needs": [
+       "lint",
+       "test"
+      ],
+      "readyMin": 8.4,
+      "createdMin": 8.4,
+      "startMin": 8.5,
+      "endMin": 8.6,
+      "blockedMin": 8.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46741647946,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.4,
+    "path": [
+     "test 2",
+     "node ok"
+    ],
+    "topBlocker": "test …",
+    "jobs": [
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 1",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 3",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 4",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "node ok",
+      "needs": [
+       "lint",
+       "test"
+      ],
+      "readyMin": 7.3,
+      "createdMin": 7.3,
+      "startMin": 7.4,
+      "endMin": 7.4,
+      "blockedMin": 7.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46739776622,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 8,
+    "path": [
+     "test 2",
+     "node ok"
+    ],
+    "topBlocker": "test …",
+    "jobs": [
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 3",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 1",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 4",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "node ok",
+      "needs": [
+       "lint",
+       "test"
+      ],
+      "readyMin": 7.4,
+      "createdMin": 7.4,
+      "startMin": 7.9,
+      "endMin": 8,
+      "blockedMin": 7.4,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46715291785,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.6,
+    "path": [
+     "test 2",
+     "node ok"
+    ],
+    "topBlocker": "test …",
+    "jobs": [
+     {
+      "name": "test 3",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 4",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test 1",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "node ok",
+      "needs": [
+       "lint",
+       "test"
+      ],
+      "readyMin": 7.4,
+      "createdMin": 7.4,
+      "startMin": 7.5,
+      "endMin": 7.6,
+      "blockedMin": 7.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 19,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
+  "frozenInstall": true,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "npm",
+  "fastLint": false,
+  "eslint": true,
+  "testRunner": false,
+  "testResults": null,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "compilerCache",
+    "path": ".github/workflows/benchmarks-corpus.yml",
+    "kind": "word"
+   },
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/benchmarks-converters.yml",
+    "kind": "word"
+   },
+   {
+    "practice": "testResults",
+    "path": ".github/workflows/node.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/app-e2e.yml",
+   "pathFilters": ".github/workflows/benchmarks-converters.yml",
+   "affected": ".github/workflows/benchmarks-converters.yml",
+   "draftSkip": ".github/workflows/benchmarks-converters.yml",
+   "scheduled": ".github/workflows/benchmarks-corpus.yml",
+   "depCache": ".github/workflows/app-e2e.yml",
+   "stableCacheKeys": ".github/workflows/app-e2e.yml",
+   "dockerLayerCache": ".github/workflows/benchmarks-corpus.yml",
+   "frozenInstall": ".github/workflows/benchmarks-converters.yml",
+   "timeouts": ".github/workflows/benchmarks-converters.yml",
+   "eslint": "package.json"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "compilerCache: .github/workflows/benchmarks-corpus.yml hints at it, in a form the scorer doesn't check (word)",
+   "shardsConfigured: .github/workflows/benchmarks-converters.yml hints at it, in a form the scorer doesn't check (word)",
+   "testResults: .github/workflows/node.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "JavaScript",
+    73
+   ],
+   [
+    "CSS",
+    13
+   ],
+   [
+    "HTML",
+    8
+   ],
+   [
+    "Shell",
+    5
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "npm"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 88,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [
+   "ESLint",
+   "Prettier"
+  ],
+  "libraries": [
+   {
+    "name": "bottleneck",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "express",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "fs-extra",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "node-fetch",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@aws-sdk/client-route-53",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@aws-sdk/client-s3",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@eslint/js",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@googleapis/docs",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@googleapis/drive",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@googleapis/driveactivity",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "acme-client",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "archiver",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "bcryptjs",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "body-parser",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "bplist-parser",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "cheerio",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "chokidar",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "clean-css",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "codemirror",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "colors",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    36
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "Abel",
+     "path": "app/blog/static/fonts/abel/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Agbalumo",
+     "path": "app/blog/static/fonts/agbalumo/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Alegreya Sans",
+     "path": "app/blog/static/fonts/alegreya-sans/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Alegreya",
+     "path": "app/blog/static/fonts/alegreya/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Arial",
+     "path": "app/blog/static/fonts/arial/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Averia Serif Libre",
+     "path": "app/blog/static/fonts/averia-serif-libre/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Baskervville",
+     "path": "app/blog/static/fonts/baskervville/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Bio Rhyme",
+     "path": "app/blog/static/fonts/bio-rhyme/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Charter",
+     "path": "app/blog/static/fonts/charter/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Chivo",
+     "path": "app/blog/static/fonts/chivo/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Comic Sans",
+     "path": "app/blog/static/fonts/comic-sans/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Computer Modern Bright",
+     "path": "app/blog/static/fonts/computer-modern-bright/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Computer Modern Sans",
+     "path": "app/blog/static/fonts/computer-modern-sans/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Computer Modern Typewriter",
+     "path": "app/blog/static/fonts/computer-modern-typewriter/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Computer Modern",
+     "path": "app/blog/static/fonts/computer-modern/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Cooper Hewitt",
+     "path": "app/blog/static/fonts/cooper-hewitt/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Cormorant",
+     "path": "app/blog/static/fonts/cormorant/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Courier New",
+     "path": "app/blog/static/fonts/courier-new/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Crimson Text",
+     "path": "app/blog/static/fonts/crimson-text/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "D Din Condensed",
+     "path": "app/blog/static/fonts/d-din-condensed/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "D Din Expanded",
+     "path": "app/blog/static/fonts/d-din-expanded/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "D Din",
+     "path": "app/blog/static/fonts/d-din/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "EB Garamond",
+     "path": "app/blog/static/fonts/eb-garamond/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "ET Book",
+     "path": "app/blog/static/fonts/et-book/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Fira Code",
+     "path": "app/blog/static/fonts/fira-code/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Fira Sans",
+     "path": "app/blog/static/fonts/fira-sans/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Fondamento",
+     "path": "app/blog/static/fonts/fondamento/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Garamond",
+     "path": "app/blog/static/fonts/garamond/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Geist Mono",
+     "path": "app/blog/static/fonts/geist-mono/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Geist",
+     "path": "app/blog/static/fonts/geist/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Georgia",
+     "path": "app/blog/static/fonts/georgia/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Gill Sans",
+     "path": "app/blog/static/fonts/gill-sans/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Golos Text",
+     "path": "app/blog/static/fonts/golos-text/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Goudy Bookletter 1911",
+     "path": "app/blog/static/fonts/goudy-bookletter-1911/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Helvetica",
+     "path": "app/blog/static/fonts/helvetica/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "iA Writer Duospace",
+     "path": "app/blog/static/fonts/ia-writer/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Impact",
+     "path": "app/blog/static/fonts/impact/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Inconsolata Condensed",
+     "path": "app/blog/static/fonts/inconsolata-condensed/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Inconsolata Expanded",
+     "path": "app/blog/static/fonts/inconsolata-expanded/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Inconsolata",
+     "path": "app/blog/static/fonts/inconsolata/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Infini",
+     "path": "app/blog/static/fonts/infini/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Inknut Antiqua",
+     "path": "app/blog/static/fonts/inknut-antiqua/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Inria Sans",
+     "path": "app/blog/static/fonts/inria-sans/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Inria Serif",
+     "path": "app/blog/static/fonts/inria-serif/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Intel One Mono",
+     "path": "app/blog/static/fonts/intel-one-mono/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Inter",
+     "path": "app/blog/static/fonts/inter/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Junicode Condensed",
+     "path": "app/blog/static/fonts/junicode-condensed/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Junicode",
+     "path": "app/blog/static/fonts/junicode/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Karla",
+     "path": "app/blog/static/fonts/karla/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Menlo",
+     "path": "app/blog/static/fonts/menlo/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Michroma",
+     "path": "app/blog/static/fonts/michroma/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Nanum Myeongjo",
+     "path": "app/blog/static/fonts/nanum-myeongjo/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Neuton",
+     "path": "app/blog/static/fonts/neuton/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Newsreader",
+     "path": "app/blog/static/fonts/newsreader/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Oswald",
+     "path": "app/blog/static/fonts/oswald/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Palatino",
+     "path": "app/blog/static/fonts/palatino/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Piazzolla",
+     "path": "app/blog/static/fonts/piazzolla/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Pinyon Script",
+     "path": "app/blog/static/fonts/pinyon-script/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Plex Mono",
+     "path": "app/blog/static/fonts/plex-mono/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Plex Sans",
+     "path": "app/blog/static/fonts/plex-sans/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Plex Serif",
+     "path": "app/blog/static/fonts/plex-serif/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Quicksand",
+     "path": "app/blog/static/fonts/quicksand/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Rosario",
+     "path": "app/blog/static/fonts/rosario/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Selavy",
+     "path": "app/blog/static/fonts/selavy/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Server Mono",
+     "path": "app/blog/static/fonts/server-mono/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Sorts Mill Goudy",
+     "path": "app/blog/static/fonts/sorts-mill-goudy/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Source Code",
+     "path": "app/blog/static/fonts/source-code/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Source Sans",
+     "path": "app/blog/static/fonts/source-sans/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Source Serif",
+     "path": "app/blog/static/fonts/source-serif/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Space Grotesk",
+     "path": "app/blog/static/fonts/space-grotesk/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Space Mono",
+     "path": "app/blog/static/fonts/space-mono/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Spectral",
+     "path": "app/blog/static/fonts/spectral/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Standard",
+     "path": "app/blog/static/fonts/standard/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Syne",
+     "path": "app/blog/static/fonts/syne/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "System mono",
+     "path": "app/blog/static/fonts/system-mono/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "System sans-serif",
+     "path": "app/blog/static/fonts/system-sans/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "System serif",
+     "path": "app/blog/static/fonts/system-serif/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "TeX Gyre Heros",
+     "path": "app/blog/static/fonts/tex-gyre-heros/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Times",
+     "path": "app/blog/static/fonts/times/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Trebuchet",
+     "path": "app/blog/static/fonts/trebuchet-ms/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Unifraktur Maguntia",
+     "path": "app/blog/static/fonts/unifraktur-maguntia/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "VCR OSD Mono",
+     "path": "app/blog/static/fonts/vcr-osd-mono/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Verdana",
+     "path": "app/blog/static/fonts/verdana/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Violet Sans",
+     "path": "app/blog/static/fonts/violet-sans/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Vollkorn",
+     "path": "app/blog/static/fonts/vollkorn/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Work Sans",
+     "path": "app/blog/static/fonts/work-sans/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "macserver",
+     "path": "app/clients/icloud/macserver/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "Blot",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 88,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 88,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "Abel",
+     "dir": "app/blog/static/fonts/abel",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Agbalumo",
+     "dir": "app/blog/static/fonts/agbalumo",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Alegreya",
+     "dir": "app/blog/static/fonts/alegreya",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Alegreya Sans",
+     "dir": "app/blog/static/fonts/alegreya-sans",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Arial",
+     "dir": "app/blog/static/fonts/arial",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Averia Serif Libre",
+     "dir": "app/blog/static/fonts/averia-serif-libre",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Baskervville",
+     "dir": "app/blog/static/fonts/baskervville",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Bio Rhyme",
+     "dir": "app/blog/static/fonts/bio-rhyme",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Blot",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Charter",
+     "dir": "app/blog/static/fonts/charter",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Chivo",
+     "dir": "app/blog/static/fonts/chivo",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Comic Sans",
+     "dir": "app/blog/static/fonts/comic-sans",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Computer Modern",
+     "dir": "app/blog/static/fonts/computer-modern",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Computer Modern Bright",
+     "dir": "app/blog/static/fonts/computer-modern-bright",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Computer Modern Sans",
+     "dir": "app/blog/static/fonts/computer-modern-sans",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Computer Modern Typewriter",
+     "dir": "app/blog/static/fonts/computer-modern-typewriter",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Cooper Hewitt",
+     "dir": "app/blog/static/fonts/cooper-hewitt",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Cormorant",
+     "dir": "app/blog/static/fonts/cormorant",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Courier New",
+     "dir": "app/blog/static/fonts/courier-new",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Crimson Text",
+     "dir": "app/blog/static/fonts/crimson-text",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "D Din",
+     "dir": "app/blog/static/fonts/d-din",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "D Din Condensed",
+     "dir": "app/blog/static/fonts/d-din-condensed",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "D Din Expanded",
+     "dir": "app/blog/static/fonts/d-din-expanded",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "EB Garamond",
+     "dir": "app/blog/static/fonts/eb-garamond",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "ET Book",
+     "dir": "app/blog/static/fonts/et-book",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Fira Code",
+     "dir": "app/blog/static/fonts/fira-code",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Fira Sans",
+     "dir": "app/blog/static/fonts/fira-sans",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Fondamento",
+     "dir": "app/blog/static/fonts/fondamento",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Garamond",
+     "dir": "app/blog/static/fonts/garamond",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Geist",
+     "dir": "app/blog/static/fonts/geist",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Geist Mono",
+     "dir": "app/blog/static/fonts/geist-mono",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Georgia",
+     "dir": "app/blog/static/fonts/georgia",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Gill Sans",
+     "dir": "app/blog/static/fonts/gill-sans",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Golos Text",
+     "dir": "app/blog/static/fonts/golos-text",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Goudy Bookletter 1911",
+     "dir": "app/blog/static/fonts/goudy-bookletter-1911",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Helvetica",
+     "dir": "app/blog/static/fonts/helvetica",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "iA Writer Duospace",
+     "dir": "app/blog/static/fonts/ia-writer",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Impact",
+     "dir": "app/blog/static/fonts/impact",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Inconsolata",
+     "dir": "app/blog/static/fonts/inconsolata",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Inconsolata Condensed",
+     "dir": "app/blog/static/fonts/inconsolata-condensed",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Inconsolata Expanded",
+     "dir": "app/blog/static/fonts/inconsolata-expanded",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Infini",
+     "dir": "app/blog/static/fonts/infini",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Inknut Antiqua",
+     "dir": "app/blog/static/fonts/inknut-antiqua",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Inria Sans",
+     "dir": "app/blog/static/fonts/inria-sans",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Inria Serif",
+     "dir": "app/blog/static/fonts/inria-serif",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Intel One Mono",
+     "dir": "app/blog/static/fonts/intel-one-mono",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Inter",
+     "dir": "app/blog/static/fonts/inter",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Junicode",
+     "dir": "app/blog/static/fonts/junicode",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Junicode Condensed",
+     "dir": "app/blog/static/fonts/junicode-condensed",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Karla",
+     "dir": "app/blog/static/fonts/karla",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "macserver",
+     "dir": "app/clients/icloud/macserver",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Menlo",
+     "dir": "app/blog/static/fonts/menlo",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Michroma",
+     "dir": "app/blog/static/fonts/michroma",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Nanum Myeongjo",
+     "dir": "app/blog/static/fonts/nanum-myeongjo",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Neuton",
+     "dir": "app/blog/static/fonts/neuton",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Newsreader",
+     "dir": "app/blog/static/fonts/newsreader",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Oswald",
+     "dir": "app/blog/static/fonts/oswald",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Palatino",
+     "dir": "app/blog/static/fonts/palatino",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Piazzolla",
+     "dir": "app/blog/static/fonts/piazzolla",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Pinyon Script",
+     "dir": "app/blog/static/fonts/pinyon-script",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Plex Mono",
+     "dir": "app/blog/static/fonts/plex-mono",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Plex Sans",
+     "dir": "app/blog/static/fonts/plex-sans",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Plex Serif",
+     "dir": "app/blog/static/fonts/plex-serif",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Quicksand",
+     "dir": "app/blog/static/fonts/quicksand",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Rosario",
+     "dir": "app/blog/static/fonts/rosario",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Selavy",
+     "dir": "app/blog/static/fonts/selavy",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Server Mono",
+     "dir": "app/blog/static/fonts/server-mono",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Sorts Mill Goudy",
+     "dir": "app/blog/static/fonts/sorts-mill-goudy",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Source Code",
+     "dir": "app/blog/static/fonts/source-code",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Source Sans",
+     "dir": "app/blog/static/fonts/source-sans",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Source Serif",
+     "dir": "app/blog/static/fonts/source-serif",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Space Grotesk",
+     "dir": "app/blog/static/fonts/space-grotesk",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Space Mono",
+     "dir": "app/blog/static/fonts/space-mono",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Spectral",
+     "dir": "app/blog/static/fonts/spectral",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Standard",
+     "dir": "app/blog/static/fonts/standard",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Syne",
+     "dir": "app/blog/static/fonts/syne",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "System mono",
+     "dir": "app/blog/static/fonts/system-mono",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "System sans-serif",
+     "dir": "app/blog/static/fonts/system-sans",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "System serif",
+     "dir": "app/blog/static/fonts/system-serif",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "TeX Gyre Heros",
+     "dir": "app/blog/static/fonts/tex-gyre-heros",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Times",
+     "dir": "app/blog/static/fonts/times",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Trebuchet",
+     "dir": "app/blog/static/fonts/trebuchet-ms",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Unifraktur Maguntia",
+     "dir": "app/blog/static/fonts/unifraktur-maguntia",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "VCR OSD Mono",
+     "dir": "app/blog/static/fonts/vcr-osd-mono",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Verdana",
+     "dir": "app/blog/static/fonts/verdana",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Violet Sans",
+     "dir": "app/blog/static/fonts/violet-sans",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Vollkorn",
+     "dir": "app/blog/static/fonts/vollkorn",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Work Sans",
+     "dir": "app/blog/static/fonts/work-sans",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "Abel"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 2,
+    "edges": 0,
+    "packages": 88,
+    "packagesWithEntries": 2,
+    "filesRead": 2,
+    "undecided": 0
+   },
+   "nodes": [
+    {
+     "id": "Blot#.",
+     "pkg": "Blot",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "app/index.js",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "macserver#.",
+     "pkg": "macserver",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "app/clients/icloud/macserver/index.js",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 26,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 6311
+   },
+   "nodes": [
+    {
+     "id": "Blot#benchmark",
+     "pkg": "Blot",
+     "name": "benchmark",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#benchmark:ci",
+     "pkg": "Blot",
+     "name": "benchmark:ci",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#build-probe",
+     "pkg": "Blot",
+     "name": "build-probe",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#client",
+     "pkg": "Blot",
+     "name": "client",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#debug",
+     "pkg": "Blot",
+     "name": "debug",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#demo-folders:commit",
+     "pkg": "Blot",
+     "name": "demo-folders:commit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#deploy-demo-folders",
+     "pkg": "Blot",
+     "name": "deploy-demo-folders",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#deploy-host",
+     "pkg": "Blot",
+     "name": "deploy-host",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#deploy-localmacserver",
+     "pkg": "Blot",
+     "name": "deploy-localmacserver",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#deploy-macserver",
+     "pkg": "Blot",
+     "name": "deploy-macserver",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#deploy-units",
+     "pkg": "Blot",
+     "name": "deploy-units",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#download-folder",
+     "pkg": "Blot",
+     "name": "download-folder",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#featured",
+     "pkg": "Blot",
+     "name": "featured",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#fix",
+     "pkg": "Blot",
+     "name": "fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#fix-probe",
+     "pkg": "Blot",
+     "name": "fix-probe",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#folder",
+     "pkg": "Blot",
+     "name": "folder",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#fork",
+     "pkg": "Blot",
+     "name": "fork",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#lint",
+     "pkg": "Blot",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#login",
+     "pkg": "Blot",
+     "name": "login",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#preview-newsletter",
+     "pkg": "Blot",
+     "name": "preview-newsletter",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#render-probe",
+     "pkg": "Blot",
+     "name": "render-probe",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#render-time-chart",
+     "pkg": "Blot",
+     "name": "render-time-chart",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#start",
+     "pkg": "Blot",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#test",
+     "pkg": "Blot",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "Blot#translate",
+     "pkg": "Blot",
+     "name": "translate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "macserver#test",
+     "pkg": "macserver",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "macserver#test"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 3,
+    "edges": 2,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "test 2",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 7.7,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "test 4",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 3.2,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "test 1",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 3.2,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "lint",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.8,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "test 3",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 5.4,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "node ok",
+     "needs": [
+      "lint",
+      "test"
+     ],
+     "onPath": true,
+     "blockedMin": 7.8,
+     "queueMin": 0.1,
+     "workMin": 0.1,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "node ok",
+     "to": "lint"
+    },
+    {
+     "from": "node ok",
+     "to": "test"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "test 2",
+    "node ok"
+   ],
+   "pathMinP50": 7.8,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 2,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Lint with Oxlint or Biome",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 67,
+ "read": {
+  "calls": 67,
+  "fromCache": 0
+ }
+}

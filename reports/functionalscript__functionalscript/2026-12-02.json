@@ -1,0 +1,2345 @@
+{
+ "repo": "functionalscript/functionalscript",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 5.1,
+  "stars": 76,
+  "forks": 6,
+  "languages": [
+   [
+    "JavaScript",
+    89
+   ],
+   [
+    "Rust",
+    6
+   ],
+   [
+    "TypeScript",
+    5
+   ],
+   [
+    "Shell",
+    0
+   ]
+  ],
+  "linesOfCode": 686143,
+  "files": 3771,
+  "sourceFiles": 2774,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 642948,
+   "tests": 32279,
+   "integration": 7115,
+   "support": 3801
+  },
+  "testShare": 0.06295286086102134,
+  "packages": {
+   "npm": 1,
+   "cargo": 7,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 333,
+  "pace": 2.1,
+  "activeAuthors28d": "≥4",
+  "prsOpenedPerWeek": 101.3,
+  "prsMergedPerWeek": 102.3,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 6.6,
+   "p90": 16.1,
+   "n": 100
+  },
+  "prRunsPerDay": 315.4,
+  "runsPerMergedPr": 21.6
+ },
+ "window": {
+  "days": 5.3,
+  "runs": 1000,
+  "runsInPeriod": 1198,
+  "truncated": true,
+  "mainDays": 7.1
+ },
+ "size": "large",
+ "headsPerWeek": 654,
+ "score": 40,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 15,
+  "reliability": 96,
+  "efficiency": 60
+ },
+ "detail": {
+  "speed": {
+   "wait": 22,
+   "forSize": 0,
+   "tail": 27
+  },
+  "reliability": {
+   "flakes": 92,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 38,
+   "runsPerPr": 41,
+   "setup": 100,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 7990.9,
+  "prBilledMinutesPerDay": 8468.7,
+  "jobMinutesPerMergedPr": 547,
+  "prVcpuMinutesPerDay": 31268.3,
+  "vcpuMinutesPerMergedPr": 2140.6,
+  "expectedVcpuMinutesPerMergedPr": 1170.6,
+  "sizedShare": 1,
+  "usdPerMergedPr": 6.95,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.08,
+  "cancelledShare": 0.4,
+  "failedShare": 0.07,
+  "osMatrix": {
+   "minutesShare": 0.22,
+   "jobs": [
+    "*"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "bun",
+    "step": "Run mise exec -- bun test --timeout 30000 ./fjs/emergent_testing/fjs-only.mjs",
+    "runs": 3,
+    "p50Sec": 492,
+    "p90Sec": 503
+   },
+   {
+    "workflow": "CI",
+    "job": "spidermonkey",
+    "step": "Run mise -E spidermonkey exec -- npm run sm t",
+    "runs": 3,
+    "p50Sec": 466,
+    "p90Sec": 523
+   },
+   {
+    "workflow": "CI",
+    "job": "node",
+    "step": "Run mise exec -- npm start t",
+    "runs": 3,
+    "p50Sec": 446,
+    "p90Sec": 462
+   },
+   {
+    "workflow": "CI",
+    "job": "deno",
+    "step": "Run mise exec -- deno test -A ./fjs/emergent_testing/fjs-only.mjs",
+    "runs": 3,
+    "p50Sec": 408,
+    "p90Sec": 436
+   },
+   {
+    "workflow": "CI",
+    "job": "node",
+    "step": "Run mise exec -- npm start compile",
+    "runs": 3,
+    "p50Sec": 366,
+    "p90Sec": 395
+   },
+   {
+    "workflow": "CI",
+    "job": "spidermonkey",
+    "step": "Run mise -E spidermonkey exec -- npm run sm c",
+    "runs": 3,
+    "p50Sec": 354,
+    "p90Sec": 376
+   },
+   {
+    "workflow": "CI",
+    "job": "cov",
+    "step": "Run mise exec -- npm start -- cov node --sync",
+    "runs": 3,
+    "p50Sec": 248,
+    "p90Sec": 288
+   },
+   {
+    "workflow": "CI",
+    "job": "node",
+    "step": "Run mise exec -- npm start r \"$RUNNER_TEMP/self\"/first.f.js c ./fjs/module.f.js ",
+    "runs": 2,
+    "p50Sec": 246,
+    "p90Sec": 248
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-26.04-arm",
+    "jobs": 43,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 255,
+    "queueP90Sec": 1067,
+    "setupMinPerJob": 0.26
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 292.6,
+  "expectedWait": 13.4,
+  "workflowsOnPrs": 3
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 491,
+  "ranHeads": 491,
+  "timed": 157,
+  "p50": 36.93333333333333,
+  "p75": 45.083333333333336,
+  "p90": 56.78333333333333,
+  "redRate": 0.08961303462321792,
+  "rerunRate": 0.02240325865580448,
+  "passedOnRerunRate": 0.018329938900203666,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.6069246435845214,
+  "botHeads": 21,
+  "lightHeads": 4,
+  "neverRan": 0,
+  "botPushes": 114,
+  "bots": [
+   [
+    "cursor[bot]",
+    114
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CI",
+    157
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/gen.ci.yml",
+  "redBy": [
+   [
+    "CI",
+    34
+   ],
+   [
+    "Website",
+    11
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 36.233333333333334
+ },
+ "main": {
+  "heads": 84,
+  "p50": null,
+  "p90": null,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.30503833515881706,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 13,
+  "spanMin": 51.18333333333333,
+  "jobMinutes": 158.95000000000002,
+  "billedMinutes": 166,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 408,
+  "queueP90Sec": 1751,
+  "setupShare": 0.02292383036365531,
+  "setupMinPerJob": 0.28717948717948716,
+  "critical": {
+   "name": "self-compile",
+   "minutes": 39.266666666666666,
+   "shareOfSpan": 0.6260450975424373
+  },
+  "longest": {
+   "name": "self-compile",
+   "minutes": 39.516666666666666
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    78
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/gen.ci.yml"
+  ],
+  "jobs": 13,
+  "edges": 1,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "self-compile",
+    "runs": 4
+   },
+   {
+    "name": "ubuntu-arm",
+    "runs": 1
+   },
+   {
+    "name": "spidermonkey",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "self-compile",
+    "minutes": 55.4,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 16.1,
+    "workMin": 39.3,
+    "setupMin": 0.2
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 1,
+  "pathMinP50": 51.2,
+  "blockedMinP50": 0,
+  "queueMinP50": 16.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 37.5,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "node",
+    "runs": 6,
+    "heldJobs": 1,
+    "jobs": 13,
+    "tookMin": 26.2,
+    "heldJobMin": 26.2
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46794608700,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 24.9,
+    "path": [
+     "ubuntu-arm"
+    ],
+    "topBlocker": "node",
+    "jobs": [
+     {
+      "name": "windows-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 11,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11,
+      "setupMin": 0.4,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.4,
+      "runner": "macos-26-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "deno",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "bun",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 10.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 24.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 24.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.9,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "spidermonkey",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 17.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 17.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 11.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "self-compile",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "node",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 18.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 18.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-26.04",
+      "vcpus": 4
+     },
+     {
+      "name": "cov",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "package",
+      "needs": [
+       "node"
+      ],
+      "readyMin": 18.2,
+      "createdMin": 18.2,
+      "startMin": 18.3,
+      "endMin": 18.6,
+      "blockedMin": 18.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46750928576,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 65.8,
+    "path": [
+     "self-compile"
+    ],
+    "topBlocker": "node",
+    "jobs": [
+     {
+      "name": "ubuntu-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.8,
+      "endMin": 27.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 26.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "node",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 28,
+      "endMin": 49,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 28,
+      "workMin": 21,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "self-compile",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 24.6,
+      "endMin": 65.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 24.6,
+      "workMin": 41.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "cov",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 32.6,
+      "endMin": 53.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 32.6,
+      "workMin": 20.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.3,
+      "endMin": 20,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.3,
+      "workMin": 15.7,
+      "setupMin": 0.4,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "bun",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 33.9,
+      "endMin": 45,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 33.9,
+      "workMin": 11,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 23.6,
+      "endMin": 36.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 23.6,
+      "workMin": 13.3,
+      "setupMin": 0.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "windows-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.9,
+      "endMin": 15.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 13.3,
+      "setupMin": 0.5,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 7.7,
+      "endMin": 18.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 7.7,
+      "workMin": 10.9,
+      "setupMin": 0.4,
+      "runner": "macos-26-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "spidermonkey",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 22,
+      "endMin": 40.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 22,
+      "workMin": 18.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "deno",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 22,
+      "endMin": 31.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 22,
+      "workMin": 9.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9.2,
+      "endMin": 18.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9.2,
+      "workMin": 9.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-26.04",
+      "vcpus": 4
+     },
+     {
+      "name": "package",
+      "needs": [
+       "node"
+      ],
+      "readyMin": 49,
+      "createdMin": 49,
+      "startMin": 49.1,
+      "endMin": 49.4,
+      "blockedMin": 49,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46750865089,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 51.2,
+    "path": [
+     "self-compile"
+    ],
+    "topBlocker": "node",
+    "jobs": [
+     {
+      "name": "windows-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.6,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 1.7,
+      "setupMin": 0.5,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "bun",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4,
+      "endMin": 16.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4,
+      "workMin": 12,
+      "setupMin": 0.6,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "self-compile",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 13.7,
+      "endMin": 51.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 13.7,
+      "workMin": 37.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 18.3,
+      "endMin": 27.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 18.3,
+      "workMin": 9.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "cov",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 11.8,
+      "endMin": 36.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 11.8,
+      "workMin": 24.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9.6,
+      "endMin": 10.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9.6,
+      "workMin": 1.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-26.04",
+      "vcpus": 4
+     },
+     {
+      "name": "deno",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 24.5,
+      "endMin": 35.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 24.5,
+      "workMin": 11,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.8,
+      "setupMin": 0.4,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "spidermonkey",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9,
+      "endMin": 27.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9,
+      "workMin": 18.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 3.8,
+      "setupMin": 0.7,
+      "runner": "macos-26-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "node",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 22.4,
+      "endMin": 44.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 22.4,
+      "workMin": 21.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 26.3,
+      "endMin": 34.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 26.3,
+      "workMin": 8.5,
+      "setupMin": 0.6,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "package",
+      "needs": [
+       "node"
+      ],
+      "readyMin": 44.3,
+      "createdMin": 44.3,
+      "startMin": 44.4,
+      "endMin": 44.7,
+      "blockedMin": 44.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46750820026,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 48,
+    "path": [
+     "spidermonkey"
+    ],
+    "topBlocker": "node",
+    "jobs": [
+     {
+      "name": "windows-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.7,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.7,
+      "workMin": 1.6,
+      "setupMin": 0.4,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.3,
+      "endMin": 13.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.3,
+      "workMin": 11.3,
+      "setupMin": 0.5,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 7.6,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 7.6,
+      "workMin": 1.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-26.04",
+      "vcpus": 4
+     },
+     {
+      "name": "self-compile",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.7,
+      "endMin": 40.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 39.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "bun",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 13.4,
+      "endMin": 24.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 13.4,
+      "workMin": 11.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "cov",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9,
+      "endMin": 33.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9,
+      "workMin": 24.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 2.3,
+      "setupMin": 0.5,
+      "runner": "macos-26-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 12,
+      "endMin": 20.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 12,
+      "workMin": 8.7,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "node",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.3,
+      "endMin": 26.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.3,
+      "workMin": 22.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.6,
+      "endMin": 10.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.6,
+      "workMin": 9.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "deno",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 14.1,
+      "endMin": 23.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 14.1,
+      "workMin": 9.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "spidermonkey",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 30.3,
+      "endMin": 48,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 30.3,
+      "workMin": 17.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "package",
+      "needs": [
+       "node"
+      ],
+      "readyMin": 26.2,
+      "createdMin": 26.2,
+      "startMin": 36.7,
+      "endMin": 37,
+      "blockedMin": 26.2,
+      "hiddenMin": 0,
+      "queueMin": 10.5,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46749928027,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 55.4,
+    "path": [
+     "self-compile"
+    ],
+    "topBlocker": "node",
+    "jobs": [
+     {
+      "name": "windows-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.8,
+      "endMin": 13.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 9,
+      "setupMin": 0.4,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "node",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.7,
+      "endMin": 22.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 21.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.7,
+      "endMin": 16,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.7,
+      "workMin": 10.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "cov",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.8,
+      "endMin": 33.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.8,
+      "workMin": 24.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.3,
+      "endMin": 10.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.3,
+      "workMin": 1.8,
+      "setupMin": 0.4,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "deno",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.4,
+      "endMin": 16.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.4,
+      "workMin": 11.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9.2,
+      "endMin": 10.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9.2,
+      "workMin": 1.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04",
+      "vcpus": 4
+     },
+     {
+      "name": "bun",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 16.1,
+      "endMin": 27.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 16.1,
+      "workMin": 11.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 10.4,
+      "endMin": 16.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 10.4,
+      "workMin": 6.4,
+      "setupMin": 0.3,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "self-compile",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 16.1,
+      "endMin": 55.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 16.1,
+      "workMin": 39.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.3,
+      "endMin": 8.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.3,
+      "workMin": 4.4,
+      "setupMin": 0.7,
+      "runner": "macos-26-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "spidermonkey",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 25.7,
+      "endMin": 43.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 25.7,
+      "workMin": 17.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "package",
+      "needs": [
+       "node"
+      ],
+      "readyMin": 22.3,
+      "createdMin": 22.3,
+      "startMin": 41.4,
+      "endMin": 41.7,
+      "blockedMin": 22.3,
+      "hiddenMin": 0,
+      "queueMin": 19.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46749882666,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 76.6,
+    "path": [
+     "self-compile"
+    ],
+    "topBlocker": "node",
+    "jobs": [
+     {
+      "name": "ubuntu-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 7.4,
+      "endMin": 17,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 7.4,
+      "workMin": 9.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "deno",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 24.7,
+      "endMin": 33.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 24.7,
+      "workMin": 9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 1.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04",
+      "vcpus": 4
+     },
+     {
+      "name": "spidermonkey",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 29.6,
+      "endMin": 47,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 29.6,
+      "workMin": 17.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 3.2,
+      "setupMin": 0.4,
+      "runner": "macos-26-intel",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-intel",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 1.6,
+      "setupMin": 0.4,
+      "runner": "windows-2025",
+      "vcpus": 4
+     },
+     {
+      "name": "cov",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 29.2,
+      "endMin": 54,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 29.2,
+      "workMin": 24.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "bun",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 34.7,
+      "endMin": 44.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 34.7,
+      "workMin": 9.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "node",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 34.3,
+      "endMin": 54.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 34.3,
+      "workMin": 19.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.3,
+      "endMin": 14.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.3,
+      "workMin": 9.4,
+      "setupMin": 0.4,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "self-compile",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 34.6,
+      "endMin": 76.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 34.6,
+      "workMin": 42,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-arm",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.8,
+      "endMin": 15.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.8,
+      "workMin": 8.9,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "package",
+      "needs": [
+       "node"
+      ],
+      "readyMin": 54.1,
+      "createdMin": 54.1,
+      "startMin": 54.1,
+      "endMin": 54.4,
+      "blockedMin": 54.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-26.04-arm",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 4,
+  "cancelInProgress": false,
+  "pathFilters": false,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": true,
+  "scheduled": false,
+  "depCache": null,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "bun",
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "depCache",
+    "path": ".github/workflows/gen.ci.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "mergeQueue": ".github/workflows/gen.ci.yml",
+   "frozenInstall": ".github/workflows/gen.ci.yml",
+   "timeouts": ".github/workflows/gen.ci.yml"
+  },
+  "unknown": [
+   "The window's merged pull requests run past one page of search, so a bot's grouped update may be on a page not read",
+   "depCache: .github/workflows/gen.ci.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "JavaScript",
+    89
+   ],
+   [
+    "Rust",
+    6
+   ],
+   [
+    "TypeScript",
+    5
+   ],
+   [
+    "Shell",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Bun",
+    "npm",
+    "Cargo"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 1,
+   "cargo": 7,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "node:test",
+   "Bun test",
+   "Deno test",
+   "cargo test"
+  ],
+  "lintFormat": [
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [],
+  "runners": [
+   [
+    "GitHub-hosted",
+    78
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "nanvm-demos",
+     "path": "nanvm/demos/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "nanvm-effects-node",
+      "nanvm-lib"
+     ]
+    },
+    {
+     "name": "nanvm-effects-node",
+     "path": "nanvm/effects-node/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "nanvm-lib"
+     ]
+    },
+    {
+     "name": "nanvm-fjsrs",
+     "path": "nanvm/fjsrs/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "nanvm-effects-node",
+      "nanvm-lib"
+     ]
+    },
+    {
+     "name": "nanvm-harness",
+     "path": "nanvm/harness/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "nanvm-effects-node",
+      "nanvm-lib"
+     ]
+    },
+    {
+     "name": "nanvm-l0-wasm",
+     "path": "nanvm/l0-wasm/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "nanvm-lib"
+     ]
+    },
+    {
+     "name": "nanvm-lib",
+     "path": "nanvm/lib/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "functionalscript",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 8,
+   "edges": 8,
+   "cycles": [],
+   "maxDepth": 2,
+   "topFanIn": [
+    {
+     "name": "nanvm-lib",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "nanvm-effects-node",
+     "ecosystem": "cargo",
+     "dependents": 3
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 8,
+    "edges": 8
+   },
+   "nodes": [
+    {
+     "id": "nanvm-lib",
+     "dir": "nanvm/lib",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 5,
+     "depth": 0
+    },
+    {
+     "id": "nanvm-effects-node",
+     "dir": "nanvm/effects-node",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 3,
+     "depth": 1
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "functionalscript",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "nanvm-demos",
+     "dir": "nanvm/demos",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "nanvm-fjsrs",
+     "dir": "nanvm/fjsrs",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "nanvm-harness",
+     "dir": "nanvm/harness",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "nanvm-l0-wasm",
+     "dir": "nanvm/l0-wasm",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "nanvm-demos",
+     "to": "nanvm-effects-node",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nanvm-demos",
+     "to": "nanvm-lib",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nanvm-effects-node",
+     "to": "nanvm-lib",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nanvm-fjsrs",
+     "to": "nanvm-effects-node",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nanvm-fjsrs",
+     "to": "nanvm-lib",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nanvm-harness",
+     "to": "nanvm-effects-node",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nanvm-harness",
+     "to": "nanvm-lib",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nanvm-l0-wasm",
+     "to": "nanvm-lib",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "nanvm-demos",
+    "nanvm-effects-node",
+    "nanvm-lib"
+   ],
+   "topFanIn": [
+    {
+     "name": "nanvm-lib",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "nanvm-effects-node",
+     "ecosystem": "cargo",
+     "dependents": 3
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 1,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 9,
+    "edges": 1,
+    "cached": 0,
+    "trackedFiles": 3771
+   },
+   "nodes": [
+    {
+     "id": "functionalscript#gen",
+     "pkg": "functionalscript",
+     "name": "gen",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "functionalscript#gen:clean",
+     "pkg": "functionalscript",
+     "name": "gen:clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "functionalscript#lock-update",
+     "pkg": "functionalscript",
+     "name": "lock-update",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "functionalscript#prepack",
+     "pkg": "functionalscript",
+     "name": "prepack",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "functionalscript#rustdoc-bars",
+     "pkg": "functionalscript",
+     "name": "rustdoc-bars",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "functionalscript#sm",
+     "pkg": "functionalscript",
+     "name": "sm",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "functionalscript#start",
+     "pkg": "functionalscript",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "functionalscript#test",
+     "pkg": "functionalscript",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "functionalscript#website",
+     "pkg": "functionalscript",
+     "name": "website",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "functionalscript#lock-update",
+     "to": "functionalscript#gen",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "functionalscript#lock-update",
+    "functionalscript#gen"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 13,
+    "edges": 1,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "windows-arm",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 11,
+     "runner": "windows-11-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "macos-intel",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 2.8,
+     "runner": "macos-26-intel",
+     "vcpus": 4
+    },
+    {
+     "id": "deno",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 8.5,
+     "runner": "ubuntu-26.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "bun",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 10.5,
+     "runner": "ubuntu-26.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "ubuntu-arm",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 24.8,
+     "runner": "ubuntu-26.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "windows-intel",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 2.3,
+     "runner": "windows-2025",
+     "vcpus": 4
+    },
+    {
+     "id": "spidermonkey",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 17.8,
+     "runner": "ubuntu-26.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "macos-arm",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 11,
+     "runner": "macos-26",
+     "vcpus": 3
+    },
+    {
+     "id": "self-compile",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 1.5,
+     "runner": "ubuntu-26.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "node",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 18.2,
+     "runner": "ubuntu-26.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "ubuntu-intel",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.7,
+     "runner": "ubuntu-26.04",
+     "vcpus": 4
+    },
+    {
+     "id": "cov",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 2.9,
+     "runner": "ubuntu-26.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "package",
+     "needs": [
+      "node"
+     ],
+     "onPath": false,
+     "blockedMin": 18.2,
+     "queueMin": 0.1,
+     "workMin": 0.3,
+     "runner": "ubuntu-26.04-arm",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "package",
+     "to": "node"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "self-compile"
+   ],
+   "pathMinP50": 51.2,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Run only what a change can reach: no path filters or affected-only selection on PR workflows",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "\"self-compile\" runs 40 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "Jobs wait 1751 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
+  },
+  {
+   "text": "Move broad checks to a scheduled sweep",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 69,
+ "read": {
+  "calls": 69,
+  "fromCache": 0
+ }
+}

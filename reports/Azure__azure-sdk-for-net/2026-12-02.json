@@ -1,0 +1,3095 @@
+{
+ "repo": "Azure/azure-sdk-for-net",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "unscored": "The repo keeps a config for Azure Pipelines (`eng/pipelines/.prettierrc.yml`), and its GitHub Actions checks on pull requests are small for its size: a wait of 1.6 minutes, where about 33 minutes is typical for 18,041,000 lines. Its main checks likely run outside GitHub Actions, where the score can't read them.",
+ "profile": {
+  "ageYears": 15,
+  "stars": 6077,
+  "forks": 5230,
+  "languages": [
+   [
+    "C#",
+    99
+   ],
+   [
+    "PowerShell",
+    0
+   ],
+   [
+    "TypeScript",
+    0
+   ],
+   [
+    "TypeSpec",
+    0
+   ]
+  ],
+  "linesOfCode": 18040708,
+  "files": 41319,
+  "sourceFiles": 6256,
+  "treeTruncated": true,
+  "sourceLines": {
+   "implementation": 2687602,
+   "tests": 710080,
+   "integration": 8782,
+   "support": 11492
+  },
+  "testShare": 0.21368156733367613,
+  "packages": {
+   "npm": 11,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "languages",
+  "commitsPerWeek": 71.3,
+  "commitsPerWeekYear": 98.5,
+  "pace": 0.7,
+  "activeAuthors28d": 42,
+  "prsOpenedPerWeek": 112.8,
+  "prsMergedPerWeek": 60.8,
+  "botShareOfMergedPrs": 43.5,
+  "openToMergeHours": {
+   "p50": 68.8,
+   "p90": 933.2,
+   "n": 35
+  },
+  "prRunsPerDay": 1237.4,
+  "runsPerMergedPr": 142.5
+ },
+ "window": {
+  "days": 1,
+  "runs": 752,
+  "runsInPeriod": 752,
+  "truncated": false,
+  "mainDays": 7.1
+ },
+ "size": "large",
+ "headsPerWeek": 1076,
+ "score": null,
+ "grade": null,
+ "band": null,
+ "parts": {},
+ "detail": {
+  "speed": {
+   "wait": 100,
+   "forSize": 100,
+   "tail": 89
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": null
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 0,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 67,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 651.6,
+  "prBilledMinutesPerDay": 1548.9,
+  "jobMinutesPerMergedPr": 75,
+  "prVcpuMinutesPerDay": 2138.4,
+  "vcpuMinutesPerMergedPr": 246.2,
+  "expectedVcpuMinutesPerMergedPr": 3443.1,
+  "sizedShare": 1,
+  "usdPerMergedPr": 0.97,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.61,
+  "cancelledShare": 0,
+  "failedShare": 0.08,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Re-review PR #65288 at e01691aa9efc44a002a44827e2dcc08471390fed",
+    "job": "activation",
+    "step": "Check daily workflow token guardrail",
+    "runs": 3,
+    "p50Sec": 75,
+    "p90Sec": 81
+   },
+   {
+    "workflow": "Verify Links",
+    "job": "Verify Links",
+    "step": "Checkout",
+    "runs": 3,
+    "p50Sec": 70,
+    "p90Sec": 75
+   },
+   {
+    "workflow": "Re-review PR #65288 at e01691aa9efc44a002a44827e2dcc08471390fed",
+    "job": "agent",
+    "step": "Execute GitHub Copilot CLI",
+    "runs": 3,
+    "p50Sec": 66,
+    "p90Sec": 125
+   },
+   {
+    "workflow": "Re-review PR #65288 at e01691aa9efc44a002a44827e2dcc08471390fed",
+    "job": "agent",
+    "step": "Checkout repository (gh-aw default)",
+    "runs": 3,
+    "p50Sec": 40,
+    "p90Sec": 43
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 33,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 4,
+    "queueP90Sec": 4,
+    "setupMinPerJob": 0.35
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 860.8,
+  "expectedWait": 33.1,
+  "workflowsOnPrs": 4
+ },
+ "evidence": {
+  "confidence": null,
+  "reasons": [],
+  "measured": 0.92,
+  "missing": [
+   "reliability.mainRed"
+  ],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [
+    {
+     "ci": "Azure Pipelines",
+     "path": "eng/pipelines/.prettierrc.yml"
+    }
+   ],
+   "pushes": [
+    {
+     "sha": "4bbc5b0ee983e400594a15ea363d349e062b658b",
+     "actionsMin": 0.5,
+     "ci": [
+      {
+       "name": "Azure Pipelines",
+       "minutes": null
+      }
+     ]
+    },
+    {
+     "sha": "b2f2dcb804edc2caa874faef6d8942800081d647",
+     "actionsMin": 1.4,
+     "ci": [
+      {
+       "name": "Azure Pipelines",
+       "minutes": 17.5
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "wait": {
+  "heads": 150,
+  "ranHeads": 148,
+  "timed": 93,
+  "p50": 1.6333333333333333,
+  "p75": 6.766666666666667,
+  "p90": 8.516666666666667,
+  "redRate": 0.06756756756756757,
+  "rerunRate": 0.060810810810810814,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0,
+  "botHeads": 46,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 44,
+  "bots": [
+   [
+    "azure-sdk-automation[bot]",
+    37
+   ],
+   [
+    "dependabot[bot]",
+    7
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "Re-review PR #64140 at 440082589d247c5c93ab38e3316639ebb8230d68",
+    37
+   ],
+   [
+    "GitHub Event Processor",
+    36
+   ],
+   [
+    "Verify Links",
+    20
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/pr-re-review.lock.yml",
+  "redBy": [
+   [
+    "PR Re-Review Tests",
+    2
+   ],
+   [
+    "Verify Links",
+    2
+   ],
+   [
+    "Re-review PR #65288 at 393c972d5e5c95e0b18b3579166a004f934e8383",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Close Stale Generator Upgrade PRs"
+  ],
+  "heavyWorkflows": [
+   "Re-review PR #65288 at e01691aa9efc44a002a44827e2dcc08471390fed",
+   "GitHub Event Processor",
+   "Verify Links"
+  ],
+  "allPushesP50": 1.6333333333333333
+ },
+ "main": {
+  "heads": 0,
+  "p50": null,
+  "p90": null,
+  "redRate": null,
+  "redBy": []
+ },
+ "botRunShare": 0.5899339933993399,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 8,
+  "spanMin": 7.416666666666667,
+  "jobMinutes": 6.8999999999999995,
+  "billedMinutes": 12,
+  "subMinuteJobs": 6,
+  "queueP50Sec": 4,
+  "queueP90Sec": 9,
+  "setupShare": 0.3464373464373464,
+  "setupMinPerJob": 0.29375,
+  "critical": {
+   "name": "conclusion",
+   "minutes": 0.26666666666666666,
+   "shareOfSpan": 0.03508771929824561
+  },
+  "longest": {
+   "name": "agent",
+   "minutes": 3.033333333333333
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    48
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/pr-re-review.lock.yml"
+  ],
+  "jobs": 9,
+  "edges": 21,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "conclusion",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "pre_activation",
+    "minutes": 0.2,
+    "share": 0.03,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.2,
+    "setupMin": 0.1
+   },
+   {
+    "name": "size_gate",
+    "minutes": 0.3,
+    "share": 0.04,
+    "blockedMin": 0.2,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.2,
+    "setupMin": 0.1
+   },
+   {
+    "name": "activation",
+    "minutes": 1.7,
+    "share": 0.18,
+    "blockedMin": 0.5,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 1.7,
+    "setupMin": 0.2
+   },
+   {
+    "name": "agent",
+    "minutes": 3.1,
+    "share": 0.42,
+    "blockedMin": 2.3,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 3,
+    "setupMin": 1.2
+   },
+   {
+    "name": "detection",
+    "minutes": 1.1,
+    "share": 0.14,
+    "blockedMin": 5.6,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 1,
+    "setupMin": 0.5
+   },
+   {
+    "name": "safe_outputs",
+    "minutes": 0.5,
+    "share": 0.07,
+    "blockedMin": 6.5,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.5,
+    "setupMin": 0.2
+   },
+   {
+    "name": "conclusion",
+    "minutes": 0.3,
+    "share": 0.04,
+    "blockedMin": 7,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.3,
+    "setupMin": 0.2
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 7,
+  "pathMinP50": 7.4,
+  "blockedMinP50": 7,
+  "queueMinP50": 0.4,
+  "hiddenMinP50": 0,
+  "workMinP50": 6.8,
+  "setupInPathMinP50": 2.2,
+  "topBlockers": [
+   {
+    "name": "agent",
+    "runs": 5,
+    "heldJobs": 3,
+    "jobs": 8,
+    "tookMin": 3.2,
+    "heldJobMin": 7.4
+   },
+   {
+    "name": "activation",
+    "runs": 1,
+    "heldJobs": 4,
+    "jobs": 8,
+    "tookMin": 2.5,
+    "heldJobMin": 8.1
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46791207042,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.7,
+    "path": [
+     "pre_activation",
+     "size_gate",
+     "activation",
+     "agent",
+     "detection",
+     "safe_outputs",
+     "conclusion"
+    ],
+    "topBlocker": "agent",
+    "jobs": [
+     {
+      "name": "pre_activation",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "size_gate",
+      "needs": [
+       "pre_activation"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "activation",
+      "needs": [
+       "pre_activation",
+       "size_gate"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 0.9,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "agent",
+      "needs": [
+       "activation",
+       "size_gate"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1,
+      "endMin": 3.9,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.9,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "validate_agent_output",
+      "needs": [
+       "agent"
+      ],
+      "readyMin": 3.9,
+      "createdMin": 3.9,
+      "startMin": 3.9,
+      "endMin": 4,
+      "blockedMin": 3.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "detection",
+      "needs": [
+       "activation",
+       "agent"
+      ],
+      "readyMin": 3.9,
+      "createdMin": 3.9,
+      "startMin": 3.9,
+      "endMin": 5,
+      "blockedMin": 3.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "safe_outputs",
+      "needs": [
+       "activation",
+       "agent",
+       "detection"
+      ],
+      "readyMin": 5,
+      "createdMin": 5,
+      "startMin": 5.1,
+      "endMin": 5.5,
+      "blockedMin": 5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "activation",
+       "agent",
+       "detection",
+       "safe_outputs",
+       "size_gate",
+       "unresolve_review_thread",
+       "validate_agent_output"
+      ],
+      "readyMin": 5.5,
+      "createdMin": 5.5,
+      "startMin": 5.5,
+      "endMin": 5.7,
+      "blockedMin": 5.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46769649359,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 8.5,
+    "path": [
+     "pre_activation",
+     "size_gate",
+     "activation",
+     "agent",
+     "detection",
+     "safe_outputs",
+     "conclusion"
+    ],
+    "topBlocker": "agent",
+    "jobs": [
+     {
+      "name": "pre_activation",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "size_gate",
+      "needs": [
+       "pre_activation"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 0.5,
+      "endMin": 0.8,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "activation",
+      "needs": [
+       "pre_activation",
+       "size_gate"
+      ],
+      "readyMin": 0.8,
+      "createdMin": 0.8,
+      "startMin": 0.9,
+      "endMin": 2.3,
+      "blockedMin": 0.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "agent",
+      "needs": [
+       "activation",
+       "size_gate"
+      ],
+      "readyMin": 2.3,
+      "createdMin": 2.4,
+      "startMin": 2.4,
+      "endMin": 6.2,
+      "blockedMin": 2.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.8,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "detection",
+      "needs": [
+       "activation",
+       "agent"
+      ],
+      "readyMin": 6.2,
+      "createdMin": 6.2,
+      "startMin": 6.3,
+      "endMin": 7.3,
+      "blockedMin": 6.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "validate_agent_output",
+      "needs": [
+       "agent"
+      ],
+      "readyMin": 6.2,
+      "createdMin": 6.2,
+      "startMin": 6.3,
+      "endMin": 6.4,
+      "blockedMin": 6.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "safe_outputs",
+      "needs": [
+       "activation",
+       "agent",
+       "detection"
+      ],
+      "readyMin": 7.3,
+      "createdMin": 7.4,
+      "startMin": 7.5,
+      "endMin": 8,
+      "blockedMin": 7.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "activation",
+       "agent",
+       "detection",
+       "safe_outputs",
+       "size_gate",
+       "unresolve_review_thread",
+       "validate_agent_output"
+      ],
+      "readyMin": 8,
+      "createdMin": 8,
+      "startMin": 8.2,
+      "endMin": 8.5,
+      "blockedMin": 8,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46769458440,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.4,
+    "path": [
+     "pre_activation",
+     "size_gate",
+     "activation",
+     "agent",
+     "detection",
+     "safe_outputs",
+     "conclusion"
+    ],
+    "topBlocker": "activation",
+    "jobs": [
+     {
+      "name": "pre_activation",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "size_gate",
+      "needs": [
+       "pre_activation"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.6,
+      "endMin": 0.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "activation",
+      "needs": [
+       "pre_activation",
+       "size_gate"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 1.4,
+      "endMin": 3.4,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "agent",
+      "needs": [
+       "activation",
+       "size_gate"
+      ],
+      "readyMin": 3.4,
+      "createdMin": 3.4,
+      "startMin": 3.5,
+      "endMin": 5.6,
+      "blockedMin": 3.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "validate_agent_output",
+      "needs": [
+       "agent"
+      ],
+      "readyMin": 5.6,
+      "createdMin": 5.6,
+      "startMin": 5.6,
+      "endMin": 5.7,
+      "blockedMin": 5.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "detection",
+      "needs": [
+       "activation",
+       "agent"
+      ],
+      "readyMin": 5.6,
+      "createdMin": 5.6,
+      "startMin": 5.6,
+      "endMin": 6.5,
+      "blockedMin": 5.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "safe_outputs",
+      "needs": [
+       "activation",
+       "agent",
+       "detection"
+      ],
+      "readyMin": 6.5,
+      "createdMin": 6.6,
+      "startMin": 6.6,
+      "endMin": 7,
+      "blockedMin": 6.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "activation",
+       "agent",
+       "detection",
+       "safe_outputs",
+       "size_gate",
+       "unresolve_review_thread",
+       "validate_agent_output"
+      ],
+      "readyMin": 7,
+      "createdMin": 7,
+      "startMin": 7.1,
+      "endMin": 7.4,
+      "blockedMin": 7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46767766158,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.3,
+    "path": [
+     "pre_activation",
+     "size_gate",
+     "activation",
+     "agent",
+     "detection",
+     "safe_outputs",
+     "conclusion"
+    ],
+    "topBlocker": "agent",
+    "jobs": [
+     {
+      "name": "pre_activation",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "size_gate",
+      "needs": [
+       "pre_activation"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 0.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "activation",
+      "needs": [
+       "pre_activation",
+       "size_gate"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.6,
+      "endMin": 2.2,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "agent",
+      "needs": [
+       "activation",
+       "size_gate"
+      ],
+      "readyMin": 2.2,
+      "createdMin": 2.2,
+      "startMin": 2.3,
+      "endMin": 5.3,
+      "blockedMin": 2.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "detection",
+      "needs": [
+       "activation",
+       "agent"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.4,
+      "startMin": 5.4,
+      "endMin": 6.4,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "validate_agent_output",
+      "needs": [
+       "agent"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.4,
+      "startMin": 5.4,
+      "endMin": 5.5,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "safe_outputs",
+      "needs": [
+       "activation",
+       "agent",
+       "detection"
+      ],
+      "readyMin": 6.4,
+      "createdMin": 6.4,
+      "startMin": 6.5,
+      "endMin": 6.9,
+      "blockedMin": 6.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "activation",
+       "agent",
+       "detection",
+       "safe_outputs",
+       "size_gate",
+       "unresolve_review_thread",
+       "validate_agent_output"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 7,
+      "endMin": 7.3,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46765663043,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.6,
+    "path": [
+     "pre_activation",
+     "size_gate",
+     "activation",
+     "agent",
+     "detection",
+     "safe_outputs",
+     "conclusion"
+    ],
+    "topBlocker": "agent",
+    "jobs": [
+     {
+      "name": "pre_activation",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "size_gate",
+      "needs": [
+       "pre_activation"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "activation",
+      "needs": [
+       "pre_activation",
+       "size_gate"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 2.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "agent",
+      "needs": [
+       "activation",
+       "size_gate"
+      ],
+      "readyMin": 2.5,
+      "createdMin": 2.5,
+      "startMin": 2.6,
+      "endMin": 5.7,
+      "blockedMin": 2.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.1,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "validate_agent_output",
+      "needs": [
+       "agent"
+      ],
+      "readyMin": 5.7,
+      "createdMin": 5.7,
+      "startMin": 5.7,
+      "endMin": 5.8,
+      "blockedMin": 5.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "detection",
+      "needs": [
+       "activation",
+       "agent"
+      ],
+      "readyMin": 5.7,
+      "createdMin": 5.7,
+      "startMin": 5.7,
+      "endMin": 6.7,
+      "blockedMin": 5.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "safe_outputs",
+      "needs": [
+       "activation",
+       "agent",
+       "detection"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.8,
+      "startMin": 6.8,
+      "endMin": 7.3,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "activation",
+       "agent",
+       "detection",
+       "safe_outputs",
+       "size_gate",
+       "unresolve_review_thread",
+       "validate_agent_output"
+      ],
+      "readyMin": 7.3,
+      "createdMin": 7.3,
+      "startMin": 7.3,
+      "endMin": 7.6,
+      "blockedMin": 7.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46761751308,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.8,
+    "path": [
+     "pre_activation",
+     "size_gate",
+     "activation",
+     "agent",
+     "detection",
+     "safe_outputs",
+     "conclusion"
+    ],
+    "topBlocker": "agent",
+    "jobs": [
+     {
+      "name": "pre_activation",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "size_gate",
+      "needs": [
+       "pre_activation"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "activation",
+      "needs": [
+       "pre_activation",
+       "size_gate"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 2.3,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "agent",
+      "needs": [
+       "activation",
+       "size_gate"
+      ],
+      "readyMin": 2.3,
+      "createdMin": 2.3,
+      "startMin": 2.4,
+      "endMin": 8.1,
+      "blockedMin": 2.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "validate_agent_output",
+      "needs": [
+       "agent"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 8.1,
+      "endMin": 8.2,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "detection",
+      "needs": [
+       "activation",
+       "agent"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 8.1,
+      "endMin": 9,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "safe_outputs",
+      "needs": [
+       "activation",
+       "agent",
+       "detection"
+      ],
+      "readyMin": 9,
+      "createdMin": 9,
+      "startMin": 9.1,
+      "endMin": 9.5,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "conclusion",
+      "needs": [
+       "activation",
+       "agent",
+       "detection",
+       "safe_outputs",
+       "size_gate",
+       "unresolve_review_thread",
+       "validate_agent_output"
+      ],
+      "readyMin": 9.5,
+      "createdMin": 9.5,
+      "startMin": 9.6,
+      "endMin": 9.8,
+      "blockedMin": 9.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 18,
+  "cancelInProgress": null,
+  "pathFilters": true,
+  "affected": null,
+  "draftSkip": true,
+  "mergeQueue": null,
+  "scheduled": true,
+  "depCache": null,
+  "remoteCache": null,
+  "compilerCache": null,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": null,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": null,
+  "packageManager": "npm",
+  "fastLint": null,
+  "eslint": null,
+  "testRunner": null,
+  "testResults": null,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   ".github/copilot-instructions.md"
+  ],
+  "agentRules": null,
+  "preCommit": null,
+  "hints": [
+   {
+    "practice": "affected",
+    "path": ".github/workflows/ci-failure-analysis.lock.yml",
+    "kind": "job"
+   },
+   {
+    "practice": "depCache",
+    "path": ".github/workflows/ci-failure-analysis.lock.yml",
+    "kind": "word"
+   },
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/close-stale-generator-upgrade-prs.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "pathFilters": ".github/workflows/ci-failure-analysis-tests.yml",
+   "draftSkip": ".github/workflows/pr-re-review.lock.yml",
+   "scheduled": ".github/workflows/close-stale-generator-upgrade-prs.yml",
+   "timeouts": ".github/workflows/ci-failure-analysis-tests.yml",
+   "depBotsBatched": ".github/dependabot.yml"
+  },
+  "unknown": [
+   "GitHub cut the file tree short, so a file past the cut can't be checked",
+   "affected: .github/workflows/ci-failure-analysis.lock.yml hints at it, in a form the scorer doesn't check (job)",
+   "depCache: .github/workflows/ci-failure-analysis.lock.yml hints at it, in a form the scorer doesn't check (word)",
+   "shardsConfigured: .github/workflows/close-stale-generator-upgrade-prs.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C#",
+    99
+   ],
+   [
+    "PowerShell",
+    0
+   ],
+   [
+    "TypeScript",
+    0
+   ],
+   [
+    "TypeSpec",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "npm"
+   ],
+   "tools": null
+  },
+  "packages": null,
+  "testRunners": [
+   "Vitest",
+   "node:test"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Prettier"
+  ],
+  "libraries": [
+   {
+    "name": "@azure-tools/typespec-azure-core",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@azure-tools/typespec-azure-resource-manager",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@azure-tools/typespec-client-generator-core",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@eslint/js",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@typespec/compiler",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@typespec/http",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@typespec/http-client-csharp",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@typespec/openapi",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@typespec/rest",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@typespec/versioning",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@vitest/coverage-v8",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@vitest/ui",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "rimraf",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "typescript-eslint",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@azure-tools/typespec-autorest",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "@azure-tools/typespec-azure-rulesets",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "@typespec/events",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "@typespec/http-client",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "@typespec/sse",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "@typespec/streams",
+    "ecosystem": "npm",
+    "packages": 3
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    48
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   ".github/copilot-instructions.md",
+   ".mcp.json"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "@azure-tools/eval-scripts",
+     "path": "eng/common/scripts/eval/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@azure-tools/eval-result-publisher",
+     "path": "eng/common/scripts/eval/publisher/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@azure-tools/skill-eval-coverage",
+     "path": "eng/common/scripts/skill-eval-coverage/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "cspell-version-pin",
+     "path": "eng/common/spelling/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "eng/common/tsp-client/package.json",
+     "path": "eng/common/tsp-client/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@azure-typespec/http-client-csharp-mgmt",
+     "path": "eng/packages/http-client-csharp-mgmt/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@azure-typespec/http-client-csharp"
+     ],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "@azure-typespec/http-client-csharp-provisioning",
+     "path": "eng/packages/http-client-csharp-provisioning/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@azure-typespec/http-client-csharp",
+      "@azure-typespec/http-client-csharp-mgmt"
+     ],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "@azure-typespec/http-client-csharp",
+     "path": "eng/packages/http-client-csharp/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "@azure-typespec/http-server-csharp-aspnet",
+     "path": "eng/packages/http-server-csharp-aspnet/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "client-plugin",
+     "path": "eng/packages/plugins/client/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "azure-sdk-for-net",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": null,
+   "edges": null,
+   "cycles": null,
+   "maxDepth": null,
+   "topFanIn": null
+  },
+  "unknown": [
+   "GitHub cut the file tree short, so a file past the cut can't be checked",
+   "Not every workflow file was read"
+  ]
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": null,
+    "edges": null
+   },
+   "nodes": [
+    {
+     "id": "@azure-typespec/http-client-csharp",
+     "dir": "eng/packages/http-client-csharp",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt",
+     "dir": "eng/packages/http-client-csharp-mgmt",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 1
+    },
+    {
+     "id": "@azure-tools/eval-result-publisher",
+     "dir": "eng/common/scripts/eval/publisher",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eval-scripts",
+     "dir": "eng/common/scripts/eval",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/skill-eval-coverage",
+     "dir": "eng/common/scripts/skill-eval-coverage",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning",
+     "dir": "eng/packages/http-client-csharp-provisioning",
+     "ecosystem": "npm",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet",
+     "dir": "eng/packages/http-server-csharp-aspnet",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-for-net",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "client-plugin",
+     "dir": "eng/packages/plugins/client",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cspell-version-pin",
+     "dir": "eng/common/spelling",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "eng/common/tsp-client/package.json",
+     "dir": "eng/common/tsp-client",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "@azure-typespec/http-client-csharp-mgmt",
+     "to": "@azure-typespec/http-client-csharp",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-provisioning",
+     "to": "@azure-typespec/http-client-csharp",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-provisioning",
+     "to": "@azure-typespec/http-client-csharp-mgmt",
+     "ecosystem": "npm"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": null,
+   "chain": [],
+   "topFanIn": null,
+   "unknown": [
+    "Not every manifest, or a file that declares a workspace, was read, so packages or edges may be missing"
+   ]
+  },
+  "exports": {
+   "count": {
+    "nodes": 5,
+    "edges": null,
+    "packages": 11,
+    "packagesWithEntries": 5,
+    "filesRead": 0,
+    "undecided": 6
+   },
+   "nodes": [
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#.",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "files": null
+     },
+     "dependents": null,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning#.",
+     "pkg": "@azure-typespec/http-client-csharp-provisioning",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "files": null
+     },
+     "dependents": null,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#.",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "files": null
+     },
+     "dependents": null,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet#.",
+     "pkg": "@azure-typespec/http-server-csharp-aspnet",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "files": null
+     },
+     "dependents": null,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "client-plugin#.",
+     "pkg": "client-plugin",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "files": null
+     },
+     "dependents": null,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    }
+   ],
+   "edges": [
+    {
+     "from": "@azure-typespec/http-client-csharp-mgmt",
+     "to": "@azure-typespec/http-client-csharp",
+     "files": null
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-provisioning",
+     "to": "@azure-typespec/http-client-csharp",
+     "files": null
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-provisioning",
+     "to": "@azure-typespec/http-client-csharp-mgmt",
+     "files": null
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "The package graph is unknown, so each entry's importers and overload count only what the files read show",
+    "5 entries of 5 unknown, such as @azure-typespec/http-client-csharp-mgmt#.: every target is build output that isn't in the tree, with no source beside it"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 51,
+    "edges": 20,
+    "cached": 0,
+    "trackedFiles": null
+   },
+   "nodes": [
+    {
+     "id": "@azure-tools/eval-result-publisher#test",
+     "pkg": "@azure-tools/eval-result-publisher",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eval-scripts#test",
+     "pkg": "@azure-tools/eval-scripts",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/skill-eval-coverage#test",
+     "pkg": "@azure-tools/skill-eval-coverage",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#build",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#build:emitter",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "build:emitter",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#build:generator",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "build:generator",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#clean",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#lint",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#lint:fix",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#prettier",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "prettier",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#prettier:fix",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "prettier:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#regen-docs",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "regen-docs",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#regen-docs:only",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "regen-docs:only",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#test",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#test:emitter",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "test:emitter",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-mgmt#test:generator",
+     "pkg": "@azure-typespec/http-client-csharp-mgmt",
+     "name": "test:generator",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning#build",
+     "pkg": "@azure-typespec/http-client-csharp-provisioning",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning#build:emitter",
+     "pkg": "@azure-typespec/http-client-csharp-provisioning",
+     "name": "build:emitter",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning#build:generator",
+     "pkg": "@azure-typespec/http-client-csharp-provisioning",
+     "name": "build:generator",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning#clean",
+     "pkg": "@azure-typespec/http-client-csharp-provisioning",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning#lint",
+     "pkg": "@azure-typespec/http-client-csharp-provisioning",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning#lint:fix",
+     "pkg": "@azure-typespec/http-client-csharp-provisioning",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning#prettier",
+     "pkg": "@azure-typespec/http-client-csharp-provisioning",
+     "name": "prettier",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning#prettier:fix",
+     "pkg": "@azure-typespec/http-client-csharp-provisioning",
+     "name": "prettier:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning#test",
+     "pkg": "@azure-typespec/http-client-csharp-provisioning",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning#test:emitter",
+     "pkg": "@azure-typespec/http-client-csharp-provisioning",
+     "name": "test:emitter",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp-provisioning#test:generator",
+     "pkg": "@azure-typespec/http-client-csharp-provisioning",
+     "name": "test:generator",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#build",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#build:emitter",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "build:emitter",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#build:generator",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "build:generator",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#clean",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#lint",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#lint:fix",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#prettier",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "prettier",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#prettier:fix",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "prettier:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#regen-docs",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "regen-docs",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#regen-docs:only",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "regen-docs:only",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#test",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#test:emitter",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "test:emitter",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-client-csharp#test:generator",
+     "pkg": "@azure-typespec/http-client-csharp",
+     "name": "test:generator",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet#build",
+     "pkg": "@azure-typespec/http-server-csharp-aspnet",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet#build:emitter",
+     "pkg": "@azure-typespec/http-server-csharp-aspnet",
+     "name": "build:emitter",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet#build:generator",
+     "pkg": "@azure-typespec/http-server-csharp-aspnet",
+     "name": "build:generator",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet#clean",
+     "pkg": "@azure-typespec/http-server-csharp-aspnet",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet#lint",
+     "pkg": "@azure-typespec/http-server-csharp-aspnet",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet#lint:fix",
+     "pkg": "@azure-typespec/http-server-csharp-aspnet",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet#prettier",
+     "pkg": "@azure-typespec/http-server-csharp-aspnet",
+     "name": "prettier",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet#prettier:fix",
+     "pkg": "@azure-typespec/http-server-csharp-aspnet",
+     "name": "prettier:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet#test",
+     "pkg": "@azure-typespec/http-server-csharp-aspnet",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet#test:emitter",
+     "pkg": "@azure-typespec/http-server-csharp-aspnet",
+     "name": "test:emitter",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-typespec/http-server-csharp-aspnet#test:generator",
+     "pkg": "@azure-typespec/http-server-csharp-aspnet",
+     "name": "test:generator",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "@azure-typespec/http-client-csharp-provisioning#build",
+     "to": "@azure-typespec/http-client-csharp-provisioning#build:emitter",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-provisioning#build",
+     "to": "@azure-typespec/http-client-csharp-provisioning#build:generator",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-provisioning#test",
+     "to": "@azure-typespec/http-client-csharp-provisioning#test:generator",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-provisioning#test",
+     "to": "@azure-typespec/http-client-csharp-provisioning#test:emitter",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-server-csharp-aspnet#build",
+     "to": "@azure-typespec/http-server-csharp-aspnet#build:emitter",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-server-csharp-aspnet#build",
+     "to": "@azure-typespec/http-server-csharp-aspnet#build:generator",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-server-csharp-aspnet#test",
+     "to": "@azure-typespec/http-server-csharp-aspnet#test:generator",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-server-csharp-aspnet#test",
+     "to": "@azure-typespec/http-server-csharp-aspnet#test:emitter",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-mgmt#build",
+     "to": "@azure-typespec/http-client-csharp-mgmt#build:emitter",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-mgmt#build",
+     "to": "@azure-typespec/http-client-csharp-mgmt#build:generator",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-mgmt#test",
+     "to": "@azure-typespec/http-client-csharp-mgmt#test:generator",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-mgmt#test",
+     "to": "@azure-typespec/http-client-csharp-mgmt#test:emitter",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-mgmt#regen-docs",
+     "to": "@azure-typespec/http-client-csharp-mgmt#build:emitter",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp-mgmt#regen-docs",
+     "to": "@azure-typespec/http-client-csharp-mgmt#regen-docs:only",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp#build",
+     "to": "@azure-typespec/http-client-csharp#build:emitter",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp#build",
+     "to": "@azure-typespec/http-client-csharp#build:generator",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp#test",
+     "to": "@azure-typespec/http-client-csharp#test:generator",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp#test",
+     "to": "@azure-typespec/http-client-csharp#test:emitter",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp#regen-docs",
+     "to": "@azure-typespec/http-client-csharp#build:emitter",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-typespec/http-client-csharp#regen-docs",
+     "to": "@azure-typespec/http-client-csharp#regen-docs:only",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "@azure-typespec/http-client-csharp-provisioning#build",
+    "@azure-typespec/http-client-csharp-provisioning#build:emitter"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": [
+    "GitHub cut the file tree short, so how many files each task's inputs cover is unknown, and none is flagged wide"
+   ]
+  },
+  "jobs": {
+   "count": {
+    "nodes": 9,
+    "edges": 21,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "pre_activation",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "size_gate",
+     "needs": [
+      "pre_activation"
+     ],
+     "onPath": true,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "activation",
+     "needs": [
+      "pre_activation",
+      "size_gate"
+     ],
+     "onPath": true,
+     "blockedMin": 0.5,
+     "queueMin": 0,
+     "workMin": 0.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "agent",
+     "needs": [
+      "activation",
+      "size_gate"
+     ],
+     "onPath": true,
+     "blockedMin": 0.9,
+     "queueMin": 0.1,
+     "workMin": 2.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "validate_agent_output",
+     "needs": [
+      "agent"
+     ],
+     "onPath": false,
+     "blockedMin": 3.9,
+     "queueMin": 0.1,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "detection",
+     "needs": [
+      "activation",
+      "agent"
+     ],
+     "onPath": true,
+     "blockedMin": 3.9,
+     "queueMin": 0.1,
+     "workMin": 1.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "safe_outputs",
+     "needs": [
+      "activation",
+      "agent",
+      "detection"
+     ],
+     "onPath": true,
+     "blockedMin": 5,
+     "queueMin": 0.1,
+     "workMin": 0.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "conclusion",
+     "needs": [
+      "activation",
+      "agent",
+      "detection",
+      "safe_outputs",
+      "size_gate",
+      "unresolve_review_thread",
+      "validate_agent_output"
+     ],
+     "onPath": true,
+     "blockedMin": 5.5,
+     "queueMin": 0.1,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "size_gate",
+     "to": "pre_activation"
+    },
+    {
+     "from": "activation",
+     "to": "pre_activation"
+    },
+    {
+     "from": "activation",
+     "to": "size_gate"
+    },
+    {
+     "from": "agent",
+     "to": "activation"
+    },
+    {
+     "from": "agent",
+     "to": "size_gate"
+    },
+    {
+     "from": "validate_agent_output",
+     "to": "agent"
+    },
+    {
+     "from": "detection",
+     "to": "activation"
+    },
+    {
+     "from": "detection",
+     "to": "agent"
+    },
+    {
+     "from": "safe_outputs",
+     "to": "activation"
+    },
+    {
+     "from": "safe_outputs",
+     "to": "agent"
+    },
+    {
+     "from": "safe_outputs",
+     "to": "detection"
+    },
+    {
+     "from": "conclusion",
+     "to": "activation"
+    },
+    {
+     "from": "conclusion",
+     "to": "agent"
+    },
+    {
+     "from": "conclusion",
+     "to": "detection"
+    },
+    {
+     "from": "conclusion",
+     "to": "safe_outputs"
+    },
+    {
+     "from": "conclusion",
+     "to": "size_gate"
+    },
+    {
+     "from": "conclusion",
+     "to": "unresolve_review_thread"
+    },
+    {
+     "from": "conclusion",
+     "to": "validate_agent_output"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "setup-in-path",
+     "subject": "pre_activation → size_gate → activation → agent → detection → safe_outputs → conclusion",
+     "numbers": {
+      "setupMin": 2.2,
+      "pathMin": 7.4
+     },
+     "threshold": {
+      "setupMin": 1,
+      "shareOfPath": 0.1
+     }
+    }
+   ],
+   "chain": [
+    "pre_activation",
+    "size_gate",
+    "activation",
+    "agent",
+    "detection",
+    "safe_outputs",
+    "conclusion"
+   ],
+   "pathMinP50": 7.4,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Setup on the critical path: 2.2 min of setup in jobs that first wait on others; start it while they wait, and wait only for the step you need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md#shorten-the-critical-path-before-buying-cores",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C# it applies the principles, without a C#-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 80,
+ "read": {
+  "calls": 80,
+  "fromCache": 0
+ }
+}

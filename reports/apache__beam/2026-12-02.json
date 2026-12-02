@@ -1,0 +1,1898 @@
+{
+ "repo": "apache/beam",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 10.8,
+  "stars": 8732,
+  "forks": 4770,
+  "languages": [
+   [
+    "Java",
+    66
+   ],
+   [
+    "Python",
+    19
+   ],
+   [
+    "Go",
+    8
+   ],
+   [
+    "TypeScript",
+    2
+   ]
+  ],
+  "linesOfCode": 3010877,
+  "files": 15951,
+  "sourceFiles": 10859,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 1683281,
+   "tests": 1229459,
+   "integration": 16470,
+   "support": 81668
+  },
+  "testShare": 0.44093337226477003,
+  "packages": {
+   "npm": 5,
+   "cargo": 3,
+   "go": 4,
+   "python": 3
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 60.8,
+  "pace": 2.1,
+  "activeAuthors28d": "≥77",
+  "prsOpenedPerWeek": 181.2,
+  "prsMergedPerWeek": 120.8,
+  "botShareOfMergedPrs": 13,
+  "openToMergeHours": {
+   "p50": 153,
+   "p90": 567,
+   "n": 87
+  },
+  "prRunsPerDay": 2262,
+  "runsPerMergedPr": 131.1
+ },
+ "window": {
+  "days": 0.5,
+  "runs": 972,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 1
+ },
+ "size": "large",
+ "headsPerWeek": 1050,
+ "score": 48,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 43,
+  "reliability": 70,
+  "efficiency": 40
+ },
+ "detail": {
+  "speed": {
+   "wait": 39,
+   "forSize": 57,
+   "tail": 22
+  },
+  "reliability": {
+   "flakes": 66,
+   "mainRed": 75
+  },
+  "efficiency": {
+   "minutesPerPr": 18,
+   "runsPerPr": 0,
+   "setup": 100,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 23065.1,
+  "prBilledMinutesPerDay": 23494,
+  "jobMinutesPerMergedPr": 1336.8,
+  "prVcpuMinutesPerDay": 90655.5,
+  "vcpuMinutesPerMergedPr": 5254.2,
+  "expectedVcpuMinutesPerMergedPr": 1907,
+  "sizedShare": 1,
+  "usdPerMergedPr": 7.11,
+  "pricedShare": 0.43,
+  "standardRunnersFree": true,
+  "roundingShare": 0.02,
+  "cancelledShare": 0.03,
+  "failedShare": 0.08,
+  "osMatrix": {
+   "minutesShare": 0.23,
+   "jobs": [
+    "Java Wordcount Direct Runner",
+    "Java Unit Tests"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "PreCommit Python PVR Flink",
+    "job": "beam_PreCommit_Python_PVR_Flink",
+    "step": "run Python PVR Flink PreCommit script",
+    "runs": 3,
+    "p50Sec": 1973,
+    "p90Sec": 2259
+   },
+   {
+    "workflow": "PreCommit Java Examples Dataflow",
+    "job": "beam_PreCommit_Java_Examples_Dataflow",
+    "step": "run javaExamplesDataflowPrecommit script",
+    "runs": 3,
+    "p50Sec": 1777,
+    "p90Sec": 1797
+   },
+   {
+    "workflow": "CodeQL Advanced",
+    "job": "Analyze",
+    "step": "Perform CodeQL Analysis",
+    "runs": 3,
+    "p50Sec": 1482,
+    "p90Sec": 1772
+   },
+   {
+    "workflow": "PreCommit Java PVR Flink Docker",
+    "job": "beam_PreCommit_Java_PVR_Flink_Docker",
+    "step": "run PreCommit Java PVR Flink Docker script",
+    "runs": 3,
+    "p50Sec": 1214,
+    "p90Sec": 1220
+   },
+   {
+    "workflow": "Java Tests",
+    "job": "Java Wordcount Direct Runner",
+    "step": "Run WordCount Unix",
+    "runs": 9,
+    "p50Sec": 1031,
+    "p90Sec": 1787
+   },
+   {
+    "workflow": "PreCommit Kotlin Examples",
+    "job": "beam_PreCommit_Kotlin_Examples",
+    "step": "run Kotlin Examples script",
+    "runs": 3,
+    "p50Sec": 825,
+    "p90Sec": 986
+   },
+   {
+    "workflow": "PreCommit Java Hadoop IO Direct",
+    "job": "beam_PreCommit_Java_Hadoop_IO_Direct",
+    "step": "run Hadoop IO build script",
+    "runs": 3,
+    "p50Sec": 782,
+    "p90Sec": 828
+   },
+   {
+    "workflow": "PreCommit Xlang Generated Transforms",
+    "job": "beam_PreCommit_Xlang_Generated_Transforms",
+    "step": "run Cross-Language Wrapper Validation script",
+    "runs": 3,
+    "p50Sec": 765,
+    "p90Sec": 833
+   }
+  ],
+  "runners": [
+   {
+    "name": "self-hosted",
+    "label": "ubuntu-24.04",
+    "jobs": 33,
+    "minutesShare": 0.62,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 4,
+    "queueP90Sec": 99,
+    "setupMinPerJob": 1.43
+   },
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 21,
+    "minutesShare": 0.38,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 101,
+    "queueP90Sec": 963,
+    "setupMinPerJob": 0.42
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 476.8,
+  "expectedWait": 23.4,
+  "workflowsOnPrs": 88
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "7 reruns' first attempts weren't read"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 75,
+  "ranHeads": 71,
+  "timed": 49,
+  "p50": 23.533333333333335,
+  "p75": 42.083333333333336,
+  "p90": 64.23333333333333,
+  "redRate": 0.16901408450704225,
+  "rerunRate": 0.14084507042253522,
+  "passedOnRerunRate": 0.04694835680751174,
+  "rerunsUnread": 7,
+  "cancelledRate": 0.1267605633802817,
+  "botHeads": 3,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 3,
+  "bots": [
+   [
+    "dependabot[bot]",
+    3
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "pr-bot-pr-updates",
+    20
+   ],
+   [
+    "CodeQL Advanced",
+    13
+   ],
+   [
+    "PreCommit Java",
+    4
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/pr-bot-pr-updates.yml",
+  "redBy": [
+   [
+    "Python tests",
+    6
+   ],
+   [
+    "PreCommit Python Coverage",
+    6
+   ],
+   [
+    "PreCommit Python Transforms",
+    5
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "LabelPrs",
+   "Gemini Enterprise Code Review"
+  ],
+  "heavyWorkflows": [
+   "Java Tests",
+   "CodeQL Advanced",
+   "PreCommit Java Examples Dataflow",
+   "PreCommit Python PVR Flink",
+   "PreCommit Xlang Generated Transforms",
+   "PreCommit Java PVR Flink Docker",
+   "PreCommit Whitespace",
+   "PreCommit Kotlin Examples",
+   "PreCommit Java Hadoop IO Direct",
+   "PreCommit RAT",
+   "PreCommit Spotless",
+   "pr-bot-pr-updates"
+  ],
+  "allPushesP50": 23.533333333333335
+ },
+ "main": {
+  "heads": 22,
+  "p50": 54.6,
+  "p90": 66.61666666666666,
+  "redRate": 0.13636363636363635,
+  "redBy": [
+   [
+    "PreCommit Python Coverage",
+    2
+   ],
+   [
+    "Python tests",
+    1
+   ],
+   [
+    "PostCommit Python Versions",
+    1
+   ]
+  ]
+ },
+ "botRunShare": 0.006289308176100629,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 1,
+  "spanMin": 0.55,
+  "jobMinutes": 0.4,
+  "billedMinutes": 1,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 7,
+  "queueP90Sec": 509,
+  "setupShare": 0.6190476190476191,
+  "setupMinPerJob": 0.23333333333333334,
+  "critical": {
+   "name": "process-pr-update",
+   "minutes": 0.4,
+   "shareOfSpan": 0.186046511627907
+  },
+  "longest": {
+   "name": "process-pr-update",
+   "minutes": 0.4
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/pr-bot-pr-updates.yml"
+  ],
+  "jobs": 1,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "process-pr-update",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "process-pr-update",
+    "minutes": 0.6,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.4,
+    "setupMin": 0.2
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 0.6,
+  "blockedMinP50": 0,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 0.4,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46809735116,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.4,
+    "path": [
+     "process-pr-update"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "process-pr-update",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46803741307,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9,
+    "path": [
+     "process-pr-update"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "process-pr-update",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.5,
+      "endMin": 9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.5,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46803592490,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.4,
+    "path": [
+     "process-pr-update"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "process-pr-update",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46801594406,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.2,
+    "path": [
+     "process-pr-update"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "process-pr-update",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.8,
+      "endMin": 2.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46796176193,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.5,
+    "path": [
+     "process-pr-update"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "process-pr-update",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46794703951,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.6,
+    "path": [
+     "process-pr-update"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "process-pr-update",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 343,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": null,
+  "draftSkip": null,
+  "mergeQueue": null,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": true,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": null,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": null,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": true,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/IO_Iceberg_Integration_Tests.yml",
+   "pathFilters": ".github/workflows/IO_Iceberg_Integration_Tests.yml",
+   "scheduled": ".github/workflows/IO_Iceberg_Integration_Tests.yml",
+   "depCache": ".github/actions/setup-environment-action/action.yml",
+   "remoteCache": ".github/workflows/IO_Iceberg_Integration_Tests.yml",
+   "compilerCache": ".github/actions/setup-environment-action/action.yml",
+   "stableCacheKeys": ".github/actions/setup-environment-action/action.yml",
+   "shardsConfigured": ".github/workflows/beam_PerformanceTests_xlang_KafkaIO_Python.yml",
+   "timeouts": ".github/workflows/IO_Iceberg_Integration_Tests.yml",
+   "testResults": ".github/workflows/IO_Iceberg_Unit_Tests.yml",
+   "preCommit": ".pre-commit-config.yaml"
+  },
+  "unknown": [
+   "Read the first 200 of 343 workflow files",
+   "The window's merged pull requests run past one page of search, so a bot's grouped update may be on a page not read"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Java",
+    66
+   ],
+   [
+    "Python",
+    19
+   ],
+   [
+    "Go",
+    8
+   ],
+   [
+    "TypeScript",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Poetry",
+    "pip",
+    "Cargo",
+    "Go modules"
+   ],
+   "tools": [
+    "Gradle"
+   ]
+  },
+  "packages": {
+   "npm": 5,
+   "cargo": 3,
+   "go": 4,
+   "python": 3
+  },
+  "testRunners": [
+   "Jest",
+   "Mocha",
+   "pytest"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Prettier",
+   "Ruff",
+   "Pylint",
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "cloud.google.com/go/datastore",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "github.com/google/go-cmp",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "google.golang.org/grpc",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "google.golang.org/protobuf",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "gopkg.in/yaml.v3",
+    "ecosystem": "go",
+    "packages": 2
+   },
+   {
+    "name": "@octokit/rest",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@typescript-eslint/eslint-plugin",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@typescript-eslint/parser",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "js-yaml",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "proc-macro2",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "prost",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "prost-types",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "quote",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "syn",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "tonic",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "tonic-prost",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "tonic-prost-build",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "cloud.google.com/go",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "cloud.google.com/go/bigquery",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "cloud.google.com/go/bigtable",
+    "ecosystem": "go",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [
+    {
+     "name": "beam.apache.org/learning/katas",
+     "path": "learning/katas/go/go.mod",
+     "ecosystem": "go",
+     "internal": [
+      "github.com/apache/beam/sdks/v2"
+     ]
+    },
+    {
+     "name": "beam.apache.org/learning/tour-of-beam/backend",
+     "path": "learning/tour-of-beam/backend/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/apache/beam/release/go-licenses",
+     "path": "release/go-licenses/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "scripts/ci/issue-report/package.json",
+     "path": "scripts/ci/issue-report/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "pr-bot",
+     "path": "scripts/ci/pr-bot/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "github.com/apache/beam/sdks/v2",
+     "path": "sdks/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "apache-beam-jupyterlab-sidepanel",
+     "path": "sdks/python/apache_beam/runners/interactive/extensions/apache-beam-jupyterlab-sidepanel/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "apache-beam-jupyterlab-sidepanel",
+     "path": "sdks/python/apache_beam/runners/interactive/extensions/apache-beam-jupyterlab-sidepanel/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "sdks/python/pyproject.toml",
+     "path": "sdks/python/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "sdks/rust/Cargo.toml",
+     "path": "sdks/rust/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "apache-beam-derive",
+     "path": "sdks/rust/beam/derive/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "apache-beam-model",
+     "path": "sdks/rust/beam/model/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "apache-beam",
+     "path": "sdks/typescript/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 5,
+      "root": true
+     }
+    },
+    {
+     "name": "apache-beam-website",
+     "path": "website/www/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 14,
+   "edges": 1,
+   "cycles": [],
+   "maxDepth": 1,
+   "topFanIn": [
+    {
+     "name": "github.com/apache/beam/sdks/v2",
+     "ecosystem": "go",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": [
+   "Not every workflow file was read"
+  ]
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 14,
+    "edges": 1
+   },
+   "nodes": [
+    {
+     "id": "github.com/apache/beam/sdks/v2",
+     "dir": "sdks",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "apache-beam",
+     "dir": "sdks/typescript",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-derive",
+     "dir": "sdks/rust/beam/derive",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel",
+     "dir": "sdks/python/apache_beam/runners/interactive/extensions/apache-beam-jupyterlab-sidepanel",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel",
+     "dir": "sdks/python/apache_beam/runners/interactive/extensions/apache-beam-jupyterlab-sidepanel",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-model",
+     "dir": "sdks/rust/beam/model",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-website",
+     "dir": "website/www",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "beam.apache.org/learning/katas",
+     "dir": "learning/katas/go",
+     "ecosystem": "go",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "beam.apache.org/learning/tour-of-beam/backend",
+     "dir": "learning/tour-of-beam/backend",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/apache/beam/release/go-licenses",
+     "dir": "release/go-licenses",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "pr-bot",
+     "dir": "scripts/ci/pr-bot",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "scripts/ci/issue-report/package.json",
+     "dir": "scripts/ci/issue-report",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "sdks/python/pyproject.toml",
+     "dir": "sdks/python",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "sdks/rust/Cargo.toml",
+     "dir": "sdks/rust",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "beam.apache.org/learning/katas",
+     "to": "github.com/apache/beam/sdks/v2",
+     "ecosystem": "go"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "beam.apache.org/learning/katas",
+    "github.com/apache/beam/sdks/v2"
+   ],
+   "topFanIn": [
+    {
+     "name": "github.com/apache/beam/sdks/v2",
+     "ecosystem": "go",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 7,
+    "edges": 0,
+    "packages": 5,
+    "packagesWithEntries": 3,
+    "filesRead": 2,
+    "undecided": 4
+   },
+   "nodes": [
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#.",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "sdks/python/apache_beam/runners/interactive/extensions/apache-beam-jupyterlab-sidepanel/src/index.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "pr-bot#.",
+     "pkg": "pr-bot",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "scripts/ci/pr-bot/processNewPrs.ts",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "apache-beam#.",
+     "pkg": "apache-beam",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "apache-beam#./*",
+     "pkg": "apache-beam",
+     "key": "./*",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "pattern": "./*",
+     "subpaths": 0,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null
+    },
+    {
+     "id": "apache-beam#./io",
+     "pkg": "apache-beam",
+     "key": "./io",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "apache-beam#./runners",
+     "pkg": "apache-beam",
+     "key": "./runners",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "apache-beam#./transforms",
+     "pkg": "apache-beam",
+     "key": "./transforms",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "4 entries of 7 unknown, such as apache-beam#.: every target is build output that isn't in the tree, with no source beside it"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 39,
+    "edges": 11,
+    "cached": 0,
+    "trackedFiles": 15951
+   },
+   "nodes": [
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#build",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#build:labextension",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "build:labextension",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#build:labextension:dev",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "build:labextension:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#build:lib",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "build:lib",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#build:prod",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "build:prod",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#clean",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#clean:all",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "clean:all",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#clean:labextension",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "clean:labextension",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#clean:lib",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "clean:lib",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#eslint",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "eslint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#eslint:check",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "eslint:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#install:extension",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "install:extension",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#prepare",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "prepare",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#watch",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#watch:labextension",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "watch:labextension",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-jupyterlab-sidepanel#watch:src",
+     "pkg": "apache-beam-jupyterlab-sidepanel",
+     "name": "watch:src",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-website#build",
+     "pkg": "apache-beam-website",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-website#build_code_samples",
+     "pkg": "apache-beam-website",
+     "name": "build_code_samples",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-website#develop",
+     "pkg": "apache-beam-website",
+     "name": "develop",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam-website#start",
+     "pkg": "apache-beam-website",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam#build",
+     "pkg": "apache-beam",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam#clean",
+     "pkg": "apache-beam",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam#codecovTest",
+     "pkg": "apache-beam",
+     "name": "codecovTest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam#docs",
+     "pkg": "apache-beam",
+     "name": "docs",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "apache-beam#lint",
+     "pkg": "apache-beam",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam#predocs",
+     "pkg": "apache-beam",
+     "name": "predocs",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "apache-beam#pretest",
+     "pkg": "apache-beam",
+     "name": "pretest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "apache-beam#prettier",
+     "pkg": "apache-beam",
+     "name": "prettier",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam#prettier-check",
+     "pkg": "apache-beam",
+     "name": "prettier-check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "apache-beam#test",
+     "pkg": "apache-beam",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "apache-beam#worker",
+     "pkg": "apache-beam",
+     "name": "worker",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "pr-bot#build",
+     "pkg": "pr-bot",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "pr-bot#findPrsNeedingAttention",
+     "pkg": "pr-bot",
+     "name": "findPrsNeedingAttention",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "pr-bot#format",
+     "pkg": "pr-bot",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "pr-bot#gatherMetrics",
+     "pkg": "pr-bot",
+     "name": "gatherMetrics",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "pr-bot#processNewPrs",
+     "pkg": "pr-bot",
+     "name": "processNewPrs",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "pr-bot#processPrUpdate",
+     "pkg": "pr-bot",
+     "name": "processPrUpdate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "pr-bot#test",
+     "pkg": "pr-bot",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "pr-bot#updateReviewers",
+     "pkg": "pr-bot",
+     "name": "updateReviewers",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "apache-beam-jupyterlab-sidepanel#watch",
+     "to": "apache-beam-jupyterlab-sidepanel#watch:src",
+     "how": "calls"
+    },
+    {
+     "from": "apache-beam-jupyterlab-sidepanel#watch",
+     "to": "apache-beam-jupyterlab-sidepanel#watch:labextension",
+     "how": "calls"
+    },
+    {
+     "from": "pr-bot#processNewPrs",
+     "to": "pr-bot#build",
+     "how": "calls"
+    },
+    {
+     "from": "pr-bot#processPrUpdate",
+     "to": "pr-bot#build",
+     "how": "calls"
+    },
+    {
+     "from": "pr-bot#gatherMetrics",
+     "to": "pr-bot#build",
+     "how": "calls"
+    },
+    {
+     "from": "pr-bot#updateReviewers",
+     "to": "pr-bot#build",
+     "how": "calls"
+    },
+    {
+     "from": "pr-bot#findPrsNeedingAttention",
+     "to": "pr-bot#build",
+     "how": "calls"
+    },
+    {
+     "from": "apache-beam#pretest",
+     "to": "apache-beam#build",
+     "how": "calls"
+    },
+    {
+     "from": "apache-beam#test",
+     "to": "apache-beam#pretest",
+     "how": "lifecycle"
+    },
+    {
+     "from": "apache-beam#predocs",
+     "to": "apache-beam#build",
+     "how": "calls"
+    },
+    {
+     "from": "apache-beam#docs",
+     "to": "apache-beam#predocs",
+     "how": "lifecycle"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 3,
+   "chain": [
+    "apache-beam#test",
+    "apache-beam#pretest",
+    "apache-beam#build"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "process-pr-update",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "process-pr-update"
+   ],
+   "pathMinP50": 0.6,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 2,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "5% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "p90 is 2.7× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 509 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Java it applies the principles, without a Java-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 109,
+ "read": {
+  "calls": 109,
+  "fromCache": 0
+ }
+}

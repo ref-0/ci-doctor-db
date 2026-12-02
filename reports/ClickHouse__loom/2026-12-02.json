@@ -1,0 +1,4269 @@
+{
+ "repo": "ClickHouse/loom",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "unscored": "Only 3 PR pushes in the window ran the main workflows; 5 are needed.",
+ "profile": {
+  "ageYears": 0.1,
+  "stars": 262,
+  "forks": 46,
+  "languages": [
+   [
+    "Python",
+    80
+   ],
+   [
+    "TypeScript",
+    11
+   ],
+   [
+    "Rust",
+    4
+   ],
+   [
+    "JavaScript",
+    3
+   ]
+  ],
+  "linesOfCode": 2629761,
+  "files": 8795,
+  "sourceFiles": 6730,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 1212812,
+   "tests": 1227668,
+   "integration": 185880,
+   "support": 3400
+  },
+  "testShare": 0.538812673045675,
+  "packages": {
+   "npm": 6,
+   "cargo": 1,
+   "go": 1,
+   "python": 5
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 31.3,
+  "pace": 11.4,
+  "activeAuthors28d": "≥13",
+  "prsOpenedPerWeek": 512.1,
+  "prsMergedPerWeek": 487.6,
+  "botShareOfMergedPrs": 5,
+  "openToMergeHours": {
+   "p50": 0.6,
+   "p90": 251.5,
+   "n": 95
+  },
+  "prRunsPerDay": 1970,
+  "runsPerMergedPr": 28.3
+ },
+ "window": {
+  "days": 0.1,
+  "runs": 985,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 0.6
+ },
+ "size": "large",
+ "headsPerWeek": 1288,
+ "score": null,
+ "grade": null,
+ "band": null,
+ "parts": {},
+ "detail": {
+  "speed": {
+   "wait": 15,
+   "forSize": 9,
+   "tail": 34
+  },
+  "reliability": {
+   "flakes": 59,
+   "mainRed": 0
+  },
+  "efficiency": {
+   "minutesPerPr": 53,
+   "runsPerPr": 30,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 42018.5,
+  "prBilledMinutesPerDay": 46024,
+  "jobMinutesPerMergedPr": 603.2,
+  "prVcpuMinutesPerDay": 168073.9,
+  "vcpuMinutesPerMergedPr": 2412.7,
+  "expectedVcpuMinutesPerMergedPr": 1823.7,
+  "sizedShare": 1,
+  "usdPerMergedPr": 3.93,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.09,
+  "cancelledShare": 0.59,
+  "failedShare": 0.07,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "ci",
+    "job": "pytest integration part # of #",
+    "step": "pytest (this part of tests/integration)",
+    "runs": 12,
+    "p50Sec": 1203,
+    "p90Sec": 1685
+   },
+   {
+    "workflow": "docker-smoke",
+    "job": "Quickstart",
+    "step": "Fresh installer, compiler indexing and dashboard provider recovery",
+    "runs": 6,
+    "p50Sec": 980,
+    "p90Sec": 1014
+   },
+   {
+    "workflow": "ci",
+    "job": "pytest integration isolation gates",
+    "step": "pytest isolation gates (auth on)",
+    "runs": 3,
+    "p50Sec": 709,
+    "p90Sec": 787
+   },
+   {
+    "workflow": "ci",
+    "job": "pytest unit part #",
+    "step": "pytest unit (this part, random order)",
+    "runs": 18,
+    "p50Sec": 451,
+    "p90Sec": 654
+   },
+   {
+    "workflow": "ci",
+    "job": "builds N-# and N on one ClickHouse",
+    "step": "Mixed-version gate",
+    "runs": 3,
+    "p50Sec": 379,
+    "p90Sec": 411
+   },
+   {
+    "workflow": "ci",
+    "job": "Dashboard changed-line coverage",
+    "step": "Collect dashboard unit coverage",
+    "runs": 3,
+    "p50Sec": 333,
+    "p90Sec": 422
+   },
+   {
+    "workflow": "ci",
+    "job": "builds N-# and N on one ClickHouse",
+    "step": "Published build event-view compatibility",
+    "runs": 3,
+    "p50Sec": 332,
+    "p90Sec": 356
+   },
+   {
+    "workflow": "docker-smoke",
+    "job": "Quickstart",
+    "step": "The one-line installer in clean containers",
+    "runs": 6,
+    "p50Sec": 303,
+    "p90Sec": 329
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 212,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 3,
+    "setupMinPerJob": 0.89
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 455.9,
+  "expectedWait": 21,
+  "workflowsOnPrs": 18
+ },
+ "evidence": {
+  "confidence": null,
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 0,
+   "read": 0,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 92,
+  "ranHeads": 78,
+  "timed": 3,
+  "p50": 45.38333333333333,
+  "p75": 46.96666666666667,
+  "p90": 46.96666666666667,
+  "redRate": 0.44871794871794873,
+  "rerunRate": 0.1794871794871795,
+  "passedOnRerunRate": 0.055555555555555566,
+  "rerunsUnread": 10,
+  "cancelledRate": 0.7051282051282052,
+  "botHeads": 0,
+  "lightHeads": 6,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "ci",
+    3
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "dependency review",
+    23
+   ],
+   [
+    "plugin platforms",
+    9
+   ],
+   [
+    "ci",
+    5
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "ci"
+  ],
+  "allPushesP50": 5.45
+ },
+ "main": {
+  "heads": 31,
+  "p50": 46.5,
+  "p90": 52.05,
+  "redRate": 0.41935483870967744,
+  "redBy": [
+   [
+    "ci",
+    9
+   ],
+   [
+    "docs site",
+    4
+   ],
+   [
+    "plugin platforms",
+    2
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 2,
+  "jobs": 47,
+  "spanMin": 43.21666666666667,
+  "jobMinutes": 382,
+  "billedMinutes": 406,
+  "subMinuteJobs": 15,
+  "queueP50Sec": 2,
+  "queueP90Sec": 3,
+  "setupShare": 0.037043501025350145,
+  "setupMinPerJob": 0.30106382978723406,
+  "critical": {
+   "name": "pytest integration (Postgres 16, storage)",
+   "minutes": 42.983333333333334,
+   "shareOfSpan": 0.9946008484381026
+  },
+  "longest": {
+   "name": "pytest integration (Postgres 16, storage)",
+   "minutes": 42.983333333333334
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    94
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 2,
+  "runsUsed": 2,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 23,
+  "edges": 29,
+  "matrixJobs": 9,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "pytest integration (Postgres 16, storage)",
+    "runs": 2
+   }
+  ],
+  "chain": [
+   {
+    "name": "validate requested commit",
+    "minutes": 0.1,
+    "share": 0,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0,
+    "setupMin": 0
+   },
+   {
+    "name": "the ClickHouse release this run tests",
+    "minutes": 0.1,
+    "share": 0,
+    "blockedMin": 0.1,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.1,
+    "setupMin": 0
+   },
+   {
+    "name": "pytest integration (Postgres 16, storage)",
+    "minutes": 43,
+    "share": 1,
+    "blockedMin": 0.2,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 43,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 2,
+  "pathJobsP50": 3,
+  "pathMinP50": 43.2,
+  "blockedMinP50": 0.2,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 43.1,
+  "setupInPathMinP50": 0.2,
+  "topBlockers": [
+   {
+    "name": "pytest unit part …",
+    "runs": 2,
+    "heldJobs": 2,
+    "jobs": 47,
+    "tookMin": 11.5,
+    "heldJobMin": 22.9
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46787712590,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 43.2,
+    "path": [
+     "validate requested commit",
+     "the ClickHouse release this run tests",
+     "pytest integration (Postgres 16, storage)"
+    ],
+    "topBlocker": "pytest unit part …",
+    "jobs": [
+     {
+      "name": "validate requested commit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "format (biome, prettier, taplo, shfmt)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.8,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "tsc (frontend)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "repository-job sandbox (real bubblewrap)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "the ClickHouse release this run tests",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Dashboard changed-line coverage (report only)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "frontend playwright part 2",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 4.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Langflow extension wheel (py 3.12)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coding-agent plugins (node --test)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 1.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "helm chart (lint, kubeconform)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "typescript sdk (generated types in sync, lint, tsc, vitest, dist)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 2.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "frontend playwright part 3",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 6.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ruff + mypy-gate",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 1.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk adapters (py 3.12)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 4.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "frontend playwright part 1",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 5.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Langflow extension wheel (py 3.11)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk adapters (py 3.11, lowest deps)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 2.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "frontend vitest part 2",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 3.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "rust sdk (stable, blocking, fmt, tests, clippy, docs, package)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 6.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.6,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "rust sdk (stable, async, fmt, tests, clippy, docs, package)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 5.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.8,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "rust sdk (1.85.1, blocking, fmt, tests, clippy, docs, package)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 8.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "frontend vitest part 1",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 3.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk wheel (py 3.12)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk wheel (py 3.11)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk wheel (py 3.14, lowest deps)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "rust sdk (1.85.1, async, fmt, tests, clippy, docs, package)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 4.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk wheel (py 3.14)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk wheel (py 3.11, lowest deps)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "builds N-1 and N on one ClickHouse",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 13.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 13.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "schema.sql in sync with migrations",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration isolation gates",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 15.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 15.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration (Postgres 16, isolation)",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 28.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 28.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration part 1 of 4",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 23.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 23.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration part 3 of 4",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 17.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 17.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration (Postgres 18, isolation)",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 26.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 26.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit part 3",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 12.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit part 2",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 9.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration part 2 of 4",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 18.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 18.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration (Postgres 18, storage)",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 35.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 35.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit part 4",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 11,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit part 1",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 11.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit part 5",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 7.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration part 4 of 4",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 29.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 29.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration (Postgres 16, storage)",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 43.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 43,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit part 6",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 7.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Python changed-line coverage (report only)",
+      "needs": [
+       "validate-ref",
+       "unit"
+      ],
+      "readyMin": 12.2,
+      "createdMin": 12.2,
+      "startMin": 12.2,
+      "endMin": 12.9,
+      "blockedMin": 12.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit coverage, floors and bench",
+      "needs": [
+       "validate-ref",
+       "unit"
+      ],
+      "readyMin": 12.2,
+      "createdMin": 12.2,
+      "startMin": 12.2,
+      "endMin": 15,
+      "blockedMin": 12.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46782965675,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 46.7,
+    "path": [
+     "validate requested commit",
+     "the ClickHouse release this run tests",
+     "pytest integration (Postgres 16, storage)"
+    ],
+    "topBlocker": "pytest unit part …",
+    "jobs": [
+     {
+      "name": "validate requested commit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "format (biome, prettier, taplo, shfmt)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coding-agent plugins (node --test)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 1.8,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "repository-job sandbox (real bubblewrap)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "tsc (frontend)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "frontend playwright part 1",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 5.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "the ClickHouse release this run tests",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ruff + mypy-gate",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 2.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Langflow extension wheel (py 3.12)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "helm chart (lint, kubeconform)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "frontend vitest part 2",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 4.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk adapters (py 3.12)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 2.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk adapters (py 3.11, lowest deps)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 4.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Dashboard changed-line coverage (report only)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 5.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "rust sdk (stable, blocking, fmt, tests, clippy, docs, package)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 7.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.8,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Langflow extension wheel (py 3.11)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "frontend playwright part 2",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 3.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk wheel (py 3.11, lowest deps)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk wheel (py 3.12)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk wheel (py 3.11)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "rust sdk (1.85.1, blocking, fmt, tests, clippy, docs, package)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 6.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk wheel (py 3.14)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "frontend vitest part 1",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 2.8,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "typescript sdk (generated types in sync, lint, tsc, vitest, dist)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 2.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "rust sdk (1.85.1, async, fmt, tests, clippy, docs, package)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 6.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "frontend playwright part 3",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 6.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python sdk wheel (py 3.14, lowest deps)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 0.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "rust sdk (stable, async, fmt, tests, clippy, docs, package)",
+      "needs": [
+       "validate-ref"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 6.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.5,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration part 3 of 4",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 16.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 16.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration part 1 of 4",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 25.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 24.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration part 2 of 4",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 18.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 18,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration (Postgres 18, storage)",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 42.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 42,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration (Postgres 16, storage)",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 46.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 46.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration (Postgres 16, isolation)",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 25.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 25.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit part 3",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 11.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration (Postgres 18, isolation)",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 26.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 26.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration isolation gates",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 17.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 17.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "builds N-1 and N on one ClickHouse",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 11.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit part 2",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 7.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit part 1",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 11.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit part 4",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 7.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit part 5",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 6.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest integration part 4 of 4",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 31.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 31,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "schema.sql in sync with migrations",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit part 6",
+      "needs": [
+       "validate-ref",
+       "clickhouse"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 5.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pytest unit coverage, floors and bench",
+      "needs": [
+       "validate-ref",
+       "unit"
+      ],
+      "readyMin": 11.7,
+      "createdMin": 11.7,
+      "startMin": 11.7,
+      "endMin": 13.6,
+      "blockedMin": 11.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Python changed-line coverage (report only)",
+      "needs": [
+       "validate-ref",
+       "unit"
+      ],
+      "readyMin": 11.7,
+      "createdMin": 11.7,
+      "startMin": 11.7,
+      "endMin": 12.4,
+      "blockedMin": 11.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 34,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": true,
+  "frozenInstall": true,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": true,
+  "eslint": false,
+  "testRunner": "pytest-xdist",
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/browser-smoke.yml",
+   "pathFilters": ".github/workflows/browser-smoke.yml",
+   "scheduled": ".github/workflows/browser-smoke.yml",
+   "depCache": ".github/workflows/cell-nightly.yml",
+   "dockerLayerCache": ".github/workflows/docker-smoke.yml",
+   "frozenInstall": ".github/workflows/browser-smoke.yml",
+   "shardsConfigured": ".github/workflows/ci.yml",
+   "timeouts": ".github/workflows/browser-smoke.yml",
+   "fastLint": "biome.json",
+   "testResults": ".github/workflows/ci.yml",
+   "depBotsBatched": "renovate.json",
+   "agentRules": ".agents/skills/loom-address-review"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "Python",
+    80
+   ],
+   [
+    "TypeScript",
+    11
+   ],
+   [
+    "Rust",
+    4
+   ],
+   [
+    "JavaScript",
+    3
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "uv",
+    "pip",
+    "Cargo",
+    "Go modules",
+    "Bundler"
+   ],
+   "tools": [
+    "Make"
+   ]
+  },
+  "packages": {
+   "npm": 6,
+   "cargo": 1,
+   "go": 1,
+   "python": 5
+  },
+  "testRunners": [
+   "Vitest",
+   "Playwright",
+   "node:test",
+   "cargo test",
+   "go test",
+   "pytest",
+   "Minitest"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Biome",
+   "Prettier",
+   "Ruff",
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "@clickhouse/click-ui",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@fontsource-variable/inter",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@langchain/core",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@radix-ui/react-tooltip",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@vitest/coverage-v8",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "react",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "react-dom",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "zod",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "boto3",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "cryptography",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "httpx",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "pyarrow",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "pyjwt",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "pypdf",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "sqlglot",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "uvicorn",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "base64",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "derive_more",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "httpdate",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "log",
+    "ecosystem": "cargo",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    94
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".claude/skills",
+   ".agents/skills",
+   ".claude/agents"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "clickhouse-loom-docs",
+     "path": "docs/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "loom-extractor",
+     "path": "extractor/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "loom-dashboard",
+     "path": "frontend/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "loom-dify-plugin",
+     "path": "integrations/dify/pyproject.toml",
+     "ecosystem": "python",
+     "internal": [
+      "clickhouse-loom"
+     ]
+    },
+    {
+     "name": "lfx-loom",
+     "path": "integrations/langflow/pyproject.toml",
+     "ecosystem": "python",
+     "internal": [
+      "clickhouse-loom"
+     ]
+    },
+    {
+     "name": "@clickhouse/n8n-nodes-loom",
+     "path": "integrations/n8n/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@clickhouse/loom"
+     ],
+     "exports": false
+    },
+    {
+     "name": "clickhouse-loom-server",
+     "path": "pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "loom-scripts-code-toolchains",
+     "path": "scripts/code-toolchains/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "loom-scripts-code-toolchains-yarn-modern",
+     "path": "scripts/code-toolchains/yarn-modern/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "github.com/ClickHouse/loom/sdk/go",
+     "path": "sdk/go/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "clickhouse-loom",
+     "path": "sdk/python/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "clickhouse-loom",
+     "path": "sdk/rust/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "@clickhouse/loom",
+     "path": "sdk/typescript/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 10,
+      "root": true
+     }
+    }
+   ],
+   "count": 13,
+   "edges": 3,
+   "cycles": [],
+   "maxDepth": 1,
+   "topFanIn": [
+    {
+     "name": "clickhouse-loom",
+     "ecosystem": "python",
+     "dependents": 2
+    },
+    {
+     "name": "@clickhouse/loom",
+     "ecosystem": "npm",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 13,
+    "edges": 3
+   },
+   "nodes": [
+    {
+     "id": "clickhouse-loom",
+     "dir": "sdk/python",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/loom",
+     "dir": "sdk/typescript",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/n8n-nodes-loom",
+     "dir": "integrations/n8n",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "clickhouse-loom",
+     "dir": "sdk/rust",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "clickhouse-loom-docs",
+     "dir": "docs",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "clickhouse-loom-server",
+     "dir": "",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/ClickHouse/loom/sdk/go",
+     "dir": "sdk/go",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "lfx-loom",
+     "dir": "integrations/langflow",
+     "ecosystem": "python",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "loom-dashboard",
+     "dir": "frontend",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "loom-dify-plugin",
+     "dir": "integrations/dify",
+     "ecosystem": "python",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "loom-extractor",
+     "dir": "extractor",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "loom-scripts-code-toolchains",
+     "dir": "scripts/code-toolchains",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "loom-scripts-code-toolchains-yarn-modern",
+     "dir": "scripts/code-toolchains/yarn-modern",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "loom-dify-plugin",
+     "to": "clickhouse-loom",
+     "ecosystem": "python"
+    },
+    {
+     "from": "lfx-loom",
+     "to": "clickhouse-loom",
+     "ecosystem": "python"
+    },
+    {
+     "from": "@clickhouse/n8n-nodes-loom",
+     "to": "@clickhouse/loom",
+     "ecosystem": "npm"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "loom-dify-plugin",
+    "clickhouse-loom"
+   ],
+   "topFanIn": [
+    {
+     "name": "clickhouse-loom",
+     "ecosystem": "python",
+     "dependents": 2
+    },
+    {
+     "name": "@clickhouse/loom",
+     "ecosystem": "npm",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 10,
+    "edges": 1,
+    "packages": 6,
+    "packagesWithEntries": 1,
+    "filesRead": 32,
+    "undecided": 0
+   },
+   "nodes": [
+    {
+     "id": "@clickhouse/loom#.",
+     "pkg": "@clickhouse/loom",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdk/typescript/src/index.ts",
+     "guessed": true,
+     "reexports": 21,
+     "stars": 0,
+     "barrel": true,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 21
+    },
+    {
+     "id": "@clickhouse/loom#./integrations/mastra",
+     "pkg": "@clickhouse/loom",
+     "key": "./integrations/mastra",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdk/typescript/src/integrations/mastra.ts",
+     "guessed": true,
+     "reexports": 1,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 1
+    },
+    {
+     "id": "@clickhouse/loom#./integrations/ai-sdk",
+     "pkg": "@clickhouse/loom",
+     "key": "./integrations/ai-sdk",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdk/typescript/src/integrations/ai-sdk.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@clickhouse/loom#./integrations/claude-memory",
+     "pkg": "@clickhouse/loom",
+     "key": "./integrations/claude-memory",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdk/typescript/src/integrations/claude-memory.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@clickhouse/loom#./integrations/google-adk",
+     "pkg": "@clickhouse/loom",
+     "key": "./integrations/google-adk",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdk/typescript/src/integrations/google-adk.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@clickhouse/loom#./integrations/langchain",
+     "pkg": "@clickhouse/loom",
+     "key": "./integrations/langchain",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdk/typescript/src/integrations/langchain.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@clickhouse/loom#./integrations/langgraph",
+     "pkg": "@clickhouse/loom",
+     "key": "./integrations/langgraph",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdk/typescript/src/integrations/langgraph.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@clickhouse/loom#./integrations/openai-agents",
+     "pkg": "@clickhouse/loom",
+     "key": "./integrations/openai-agents",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdk/typescript/src/integrations/openai-agents.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@clickhouse/loom#./integrations/strands",
+     "pkg": "@clickhouse/loom",
+     "key": "./integrations/strands",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdk/typescript/src/integrations/strands.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@clickhouse/loom#./package.json",
+     "pkg": "@clickhouse/loom",
+     "key": "./package.json",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdk/typescript/package.json",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "@clickhouse/n8n-nodes-loom",
+     "to": "@clickhouse/loom",
+     "files": null
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "10 entries of 10 belong to packages with more than one entry, so which entry each importer imports shows only in the files read: their importers are at least those seen, at most the package's, and only those seen raise a flag"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 34,
+    "edges": 16,
+    "cached": 0,
+    "trackedFiles": 8795
+   },
+   "nodes": [
+    {
+     "id": "@clickhouse/loom#build",
+     "pkg": "@clickhouse/loom",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/loom#check",
+     "pkg": "@clickhouse/loom",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@clickhouse/loom#check:dist",
+     "pkg": "@clickhouse/loom",
+     "name": "check:dist",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@clickhouse/loom#check:package",
+     "pkg": "@clickhouse/loom",
+     "name": "check:package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/loom#check:readme",
+     "pkg": "@clickhouse/loom",
+     "name": "check:readme",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/loom#check:version",
+     "pkg": "@clickhouse/loom",
+     "name": "check:version",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/loom#docs",
+     "pkg": "@clickhouse/loom",
+     "name": "docs",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/loom#lint",
+     "pkg": "@clickhouse/loom",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/loom#lint:fix",
+     "pkg": "@clickhouse/loom",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/loom#prepublishOnly",
+     "pkg": "@clickhouse/loom",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@clickhouse/loom#test",
+     "pkg": "@clickhouse/loom",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/loom#test:dist",
+     "pkg": "@clickhouse/loom",
+     "name": "test:dist",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/loom#test:integ",
+     "pkg": "@clickhouse/loom",
+     "name": "test:integ",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/loom#test:watch",
+     "pkg": "@clickhouse/loom",
+     "name": "test:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/loom#type-check",
+     "pkg": "@clickhouse/loom",
+     "name": "type-check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/n8n-nodes-loom#build",
+     "pkg": "@clickhouse/n8n-nodes-loom",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/n8n-nodes-loom#check",
+     "pkg": "@clickhouse/n8n-nodes-loom",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@clickhouse/n8n-nodes-loom#dev",
+     "pkg": "@clickhouse/n8n-nodes-loom",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/n8n-nodes-loom#lint",
+     "pkg": "@clickhouse/n8n-nodes-loom",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@clickhouse/n8n-nodes-loom#test",
+     "pkg": "@clickhouse/n8n-nodes-loom",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clickhouse-loom-docs#build",
+     "pkg": "clickhouse-loom-docs",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "clickhouse-loom-docs#check",
+     "pkg": "clickhouse-loom-docs",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clickhouse-loom-docs#dev",
+     "pkg": "clickhouse-loom-docs",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "clickhouse-loom-docs#prepare-content",
+     "pkg": "clickhouse-loom-docs",
+     "name": "prepare-content",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clickhouse-loom-docs#preview",
+     "pkg": "clickhouse-loom-docs",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clickhouse-loom-docs#validate",
+     "pkg": "clickhouse-loom-docs",
+     "name": "validate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "loom-dashboard#budget",
+     "pkg": "loom-dashboard",
+     "name": "budget",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "loom-dashboard#build",
+     "pkg": "loom-dashboard",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "loom-dashboard#dev",
+     "pkg": "loom-dashboard",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "loom-dashboard#e2e",
+     "pkg": "loom-dashboard",
+     "name": "e2e",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "loom-dashboard#e2e:serve",
+     "pkg": "loom-dashboard",
+     "name": "e2e:serve",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "loom-dashboard#preview",
+     "pkg": "loom-dashboard",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "loom-dashboard#test",
+     "pkg": "loom-dashboard",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "loom-dashboard#test:watch",
+     "pkg": "loom-dashboard",
+     "name": "test:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "@clickhouse/n8n-nodes-loom#check",
+     "to": "@clickhouse/n8n-nodes-loom#build",
+     "how": "calls"
+    },
+    {
+     "from": "@clickhouse/n8n-nodes-loom#check",
+     "to": "@clickhouse/n8n-nodes-loom#lint",
+     "how": "calls"
+    },
+    {
+     "from": "@clickhouse/n8n-nodes-loom#check",
+     "to": "@clickhouse/n8n-nodes-loom#test",
+     "how": "calls"
+    },
+    {
+     "from": "@clickhouse/loom#check",
+     "to": "@clickhouse/loom#lint",
+     "how": "calls"
+    },
+    {
+     "from": "@clickhouse/loom#check",
+     "to": "@clickhouse/loom#type-check",
+     "how": "calls"
+    },
+    {
+     "from": "@clickhouse/loom#check",
+     "to": "@clickhouse/loom#check:version",
+     "how": "calls"
+    },
+    {
+     "from": "@clickhouse/loom#check",
+     "to": "@clickhouse/loom#check:readme",
+     "how": "calls"
+    },
+    {
+     "from": "@clickhouse/loom#check",
+     "to": "@clickhouse/loom#test",
+     "how": "calls"
+    },
+    {
+     "from": "@clickhouse/loom#check:dist",
+     "to": "@clickhouse/loom#build",
+     "how": "calls"
+    },
+    {
+     "from": "@clickhouse/loom#check:dist",
+     "to": "@clickhouse/loom#test:dist",
+     "how": "calls"
+    },
+    {
+     "from": "@clickhouse/loom#check:dist",
+     "to": "@clickhouse/loom#check:package",
+     "how": "calls"
+    },
+    {
+     "from": "@clickhouse/loom#prepublishOnly",
+     "to": "@clickhouse/loom#check",
+     "how": "calls"
+    },
+    {
+     "from": "@clickhouse/loom#prepublishOnly",
+     "to": "@clickhouse/loom#check:dist",
+     "how": "calls"
+    },
+    {
+     "from": "clickhouse-loom-docs#dev",
+     "to": "clickhouse-loom-docs#prepare-content",
+     "how": "calls"
+    },
+    {
+     "from": "clickhouse-loom-docs#build",
+     "to": "clickhouse-loom-docs#prepare-content",
+     "how": "calls"
+    },
+    {
+     "from": "clickhouse-loom-docs#validate",
+     "to": "clickhouse-loom-docs#prepare-content",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 3,
+   "chain": [
+    "@clickhouse/loom#prepublishOnly",
+    "@clickhouse/loom#check",
+    "@clickhouse/loom#lint"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 23,
+    "edges": 29,
+    "runs": 2,
+    "runsOf": 2
+   },
+   "nodes": [
+    {
+     "id": "validate requested commit",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "format (biome, prettier, taplo, shfmt)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 0.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "tsc (frontend)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 0.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "repository-job sandbox (real bubblewrap)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 0.5,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "the ClickHouse release this run tests",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": true,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Dashboard changed-line coverage (report only)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 5.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "frontend playwright part 2",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 4.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Langflow extension wheel (py 3.12)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 0.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "coding-agent plugins (node --test)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 1.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "helm chart (lint, kubeconform)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "typescript sdk (generated types in sync, lint, tsc, vitest, dist)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 2.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "frontend playwright part 3",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 6.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "ruff + mypy-gate",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 1.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "python sdk adapters (py 3.12)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 4.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "frontend playwright part 1",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 5.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Langflow extension wheel (py 3.11)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 0.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "python sdk adapters (py 3.11, lowest deps)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 2.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "frontend vitest part 2",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 3.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "rust sdk (stable, blocking, fmt, tests, clippy, docs, package)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 6.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "rust sdk (stable, async, fmt, tests, clippy, docs, package)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 5.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "rust sdk (1.85.1, blocking, fmt, tests, clippy, docs, package)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "frontend vitest part 1",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 3.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "python sdk wheel (py 3.12)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "python sdk wheel (py 3.11)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "python sdk wheel (py 3.14, lowest deps)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "rust sdk (1.85.1, async, fmt, tests, clippy, docs, package)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 4.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "python sdk wheel (py 3.14)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "python sdk wheel (py 3.11, lowest deps)",
+     "needs": [
+      "validate-ref"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "builds N-1 and N on one ClickHouse",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 13.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "schema.sql in sync with migrations",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 0.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest integration isolation gates",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 15.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest integration (Postgres 16, isolation)",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 28.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest integration part 1 of 4",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 23.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest integration part 3 of 4",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 17.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest integration (Postgres 18, isolation)",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 26.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest unit part 3",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 11.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest unit part 2",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 8.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest integration part 2 of 4",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 18.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest integration (Postgres 18, storage)",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 35.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest unit part 4",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 10.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest unit part 1",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 11.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest unit part 5",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 7.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest integration part 4 of 4",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 29.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest integration (Postgres 16, storage)",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": true,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 43,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest unit part 6",
+     "needs": [
+      "validate-ref",
+      "clickhouse"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 6.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Python changed-line coverage (report only)",
+     "needs": [
+      "validate-ref",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 12.2,
+     "queueMin": 0,
+     "workMin": 0.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pytest unit coverage, floors and bench",
+     "needs": [
+      "validate-ref",
+      "unit"
+     ],
+     "onPath": false,
+     "blockedMin": 12.2,
+     "queueMin": 0,
+     "workMin": 2.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "format (biome, prettier, taplo, shfmt)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "tsc (frontend)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "repository-job sandbox (real bubblewrap)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "the ClickHouse release this run tests",
+     "to": "validate-ref"
+    },
+    {
+     "from": "Dashboard changed-line coverage (report only)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "frontend playwright part 2",
+     "to": "validate-ref"
+    },
+    {
+     "from": "Langflow extension wheel (py 3.12)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "coding-agent plugins (node --test)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "helm chart (lint, kubeconform)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "typescript sdk (generated types in sync, lint, tsc, vitest, dist)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "frontend playwright part 3",
+     "to": "validate-ref"
+    },
+    {
+     "from": "ruff + mypy-gate",
+     "to": "validate-ref"
+    },
+    {
+     "from": "python sdk adapters (py 3.12)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "frontend playwright part 1",
+     "to": "validate-ref"
+    },
+    {
+     "from": "Langflow extension wheel (py 3.11)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "python sdk adapters (py 3.11, lowest deps)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "frontend vitest part 2",
+     "to": "validate-ref"
+    },
+    {
+     "from": "rust sdk (stable, blocking, fmt, tests, clippy, docs, package)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "rust sdk (stable, async, fmt, tests, clippy, docs, package)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "rust sdk (1.85.1, blocking, fmt, tests, clippy, docs, package)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "frontend vitest part 1",
+     "to": "validate-ref"
+    },
+    {
+     "from": "python sdk wheel (py 3.12)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "python sdk wheel (py 3.11)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "python sdk wheel (py 3.14, lowest deps)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "rust sdk (1.85.1, async, fmt, tests, clippy, docs, package)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "python sdk wheel (py 3.14)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "python sdk wheel (py 3.11, lowest deps)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "builds N-1 and N on one ClickHouse",
+     "to": "validate-ref"
+    },
+    {
+     "from": "builds N-1 and N on one ClickHouse",
+     "to": "clickhouse"
+    },
+    {
+     "from": "schema.sql in sync with migrations",
+     "to": "validate-ref"
+    },
+    {
+     "from": "schema.sql in sync with migrations",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest integration isolation gates",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest integration isolation gates",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest integration (Postgres 16, isolation)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest integration (Postgres 16, isolation)",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest integration part 1 of 4",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest integration part 1 of 4",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest integration part 3 of 4",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest integration part 3 of 4",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest integration (Postgres 18, isolation)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest integration (Postgres 18, isolation)",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest unit part 3",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest unit part 3",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest unit part 2",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest unit part 2",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest integration part 2 of 4",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest integration part 2 of 4",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest integration (Postgres 18, storage)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest integration (Postgres 18, storage)",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest unit part 4",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest unit part 4",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest unit part 1",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest unit part 1",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest unit part 5",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest unit part 5",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest integration part 4 of 4",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest integration part 4 of 4",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest integration (Postgres 16, storage)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest integration (Postgres 16, storage)",
+     "to": "clickhouse"
+    },
+    {
+     "from": "pytest unit part 6",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest unit part 6",
+     "to": "clickhouse"
+    },
+    {
+     "from": "Python changed-line coverage (report only)",
+     "to": "validate-ref"
+    },
+    {
+     "from": "Python changed-line coverage (report only)",
+     "to": "unit"
+    },
+    {
+     "from": "pytest unit coverage, floors and bench",
+     "to": "validate-ref"
+    },
+    {
+     "from": "pytest unit coverage, floors and bench",
+     "to": "unit"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "validate requested commit",
+    "the ClickHouse release this run tests",
+    "pytest integration (Postgres 16, storage)"
+   ],
+   "pathMinP50": 43.2,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 32,
+   "calls": 2
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "6% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Python it applies the principles, without a Python-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 94,
+ "read": {
+  "calls": 94,
+  "fromCache": 0
+ }
+}

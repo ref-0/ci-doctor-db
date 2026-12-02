@@ -1,0 +1,1518 @@
+{
+ "repo": "apache/maven-surefire",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 16.3,
+  "stars": 466,
+  "forks": 596,
+  "languages": [
+   [
+    "Java",
+    100
+   ],
+   [
+    "Groovy",
+    0
+   ],
+   [
+    "HTML",
+    0
+   ],
+   [
+    "Shell",
+    0
+   ]
+  ],
+  "linesOfCode": 163892,
+  "files": 2073,
+  "sourceFiles": 1456,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 59101,
+   "tests": 101830,
+   "integration": 3,
+   "support": 2957
+  },
+  "testShare": 0.6393882704584413,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 15,
+  "commitsPerWeekYear": 4.5,
+  "pace": 3,
+  "activeAuthors28d": 8,
+  "prsOpenedPerWeek": 22.7,
+  "prsMergedPerWeek": 18,
+  "botShareOfMergedPrs": 21.1,
+  "openToMergeHours": {
+   "p50": 46.7,
+   "p90": 77.8,
+   "n": 15
+  },
+  "prRunsPerDay": 22.7,
+  "runsPerMergedPr": 8.8
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 168,
+  "runsInPeriod": 168,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "medium",
+ "headsPerWeek": 80,
+ "score": 36,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 15,
+  "reliability": 92,
+  "efficiency": 43
+ },
+ "detail": {
+  "speed": {
+   "wait": 21,
+   "forSize": 0,
+   "tail": 37
+  },
+  "reliability": {
+   "flakes": 86,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 8,
+   "runsPerPr": 77,
+   "setup": 91,
+   "queue": 3,
+   "shardIdle": null,
+   "path": null,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 1662.9,
+  "prBilledMinutesPerDay": 1737.5,
+  "jobMinutesPerMergedPr": 646.8,
+  "prVcpuMinutesPerDay": 6312.2,
+  "vcpuMinutesPerMergedPr": 2455,
+  "expectedVcpuMinutesPerMergedPr": 729.8,
+  "sizedShare": 1,
+  "usdPerMergedPr": 12.25,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.01,
+  "cancelledShare": 0.03,
+  "failedShare": 0.07,
+  "osMatrix": {
+   "minutesShare": 0.53,
+   "jobs": [
+    "Verify / * jdk-21-zulu 3.10.1",
+    "Verify / * jdk-21-zulu 3.10.2",
+    "Verify / * jdk-8-zulu 3.10.1"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Verify",
+    "job": "Verify / * jdk-#-zulu #",
+    "step": "Build with Maven",
+    "runs": 24,
+    "p50Sec": 1191,
+    "p90Sec": 1896
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 30,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 25,
+    "setupMinPerJob": 0.52
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 182.4,
+  "expectedWait": 12,
+  "workflowsOnPrs": 2
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "how the jobs are wired couldn't be measured"
+  ],
+  "measured": 0.97,
+  "missing": [
+   "efficiency.path"
+  ],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [
+    {
+     "ci": "Jenkins",
+     "path": "Jenkinsfile"
+    }
+   ],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 84,
+  "ranHeads": 79,
+  "timed": 63,
+  "p50": 38.516666666666666,
+  "p75": 41.25,
+  "p90": 42.833333333333336,
+  "redRate": 0.08860759493670886,
+  "rerunRate": 0.08860759493670886,
+  "passedOnRerunRate": 0.02531645569620253,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.06329113924050633,
+  "botHeads": 0,
+  "lightHeads": 4,
+  "neverRan": 0,
+  "botPushes": 4,
+  "bots": [
+   [
+    "dependabot[bot]",
+    4
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "Verify",
+    63
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/maven-verify.yml",
+  "redBy": [
+   [
+    "Verify",
+    7
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Verify"
+  ],
+  "allPushesP50": 38.516666666666666
+ },
+ "main": {
+  "heads": 19,
+  "p50": 39.13333333333333,
+  "p90": 46.36666666666667,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.03571428571428571,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 9,
+  "spanMin": 41.36666666666667,
+  "jobMinutes": 170.71666666666664,
+  "billedMinutes": 175,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 18,
+  "queueP90Sec": 270,
+  "setupShare": 0.03202115158636898,
+  "setupMinPerJob": 0.6055555555555556,
+  "critical": {
+   "name": "Verify / macos-latest jdk-21-zulu 3.10.2",
+   "minutes": 34.63333333333333,
+   "shareOfSpan": 0.8604554865424431
+  },
+  "longest": {
+   "name": "Verify / macos-latest jdk-21-zulu 3.10.2",
+   "minutes": 33.416666666666664
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    54
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/maven-verify.yml"
+  ],
+  "jobs": 1,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 1,
+  "gateEnd": [
+   {
+    "name": "Verify / macos-latest jdk-21-zulu 3.10.2",
+    "runs": 3
+   },
+   {
+    "name": "Verify / windows-latest jdk-8-zulu 3.10.2",
+    "runs": 2
+   },
+   {
+    "name": "Verify / windows-latest jdk-21-zulu 3.10.2",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "Verify / windows-latest jdk-8-zulu 3.10.2",
+    "minutes": 41.4,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 5.6,
+    "queueMin": 0.1,
+    "workMin": 32.9,
+    "setupMin": 1.1
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 41.4,
+  "blockedMinP50": 0,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 5.6,
+  "workMinP50": 32.9,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [
+   "\"Verify\" calls apache/maven-gh-actions-shared/.github/workflows/maven-verify.yml, in another repo, so the jobs inside it are taken as one"
+  ],
+  "perRun": [
+   {
+    "id": 46812394153,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 43.4,
+    "path": [
+     "Verify / windows-latest jdk-8-zulu 3.10.2"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Verify / setup-maven-version",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "Verify / ubuntu-26.04 jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.4,
+      "startMin": 0.5,
+      "endMin": 6.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.4,
+      "queueMin": 0.1,
+      "workMin": 6.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-26.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / windows-latest jdk-8-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 10.5,
+      "endMin": 43.4,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 4,
+      "workMin": 32.9,
+      "setupMin": 1.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-11-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 6.7,
+      "endMin": 28.9,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 0.1,
+      "workMin": 22.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / macos-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 9.6,
+      "endMin": 43,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 3,
+      "workMin": 33.4,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-8-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 15.4,
+      "endMin": 37.9,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 8.8,
+      "workMin": 22.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / windows-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 15.4,
+      "endMin": 42.7,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 8.9,
+      "workMin": 27.3,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-17-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 15.4,
+      "endMin": 38.6,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 8.8,
+      "workMin": 23.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 11.2,
+      "endMin": 33.2,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 4.7,
+      "workMin": 22,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46787131565,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 40.3,
+    "path": [
+     "Verify / macos-latest jdk-21-zulu 3.10.2"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Verify / setup-maven-version",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "Verify / ubuntu-26.04 jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 0,
+      "workMin": 5.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-26.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-17-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.6,
+      "startMin": 5.6,
+      "endMin": 28.3,
+      "blockedMin": 0,
+      "hiddenMin": 5.6,
+      "queueMin": 0,
+      "workMin": 22.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-11-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.6,
+      "startMin": 5.6,
+      "endMin": 29.6,
+      "blockedMin": 0,
+      "hiddenMin": 5.6,
+      "queueMin": 0.1,
+      "workMin": 24,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.6,
+      "startMin": 5.6,
+      "endMin": 23.7,
+      "blockedMin": 0,
+      "hiddenMin": 5.6,
+      "queueMin": 0,
+      "workMin": 18.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / macos-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.6,
+      "startMin": 5.6,
+      "endMin": 40.3,
+      "blockedMin": 0,
+      "hiddenMin": 5.6,
+      "queueMin": 0.1,
+      "workMin": 34.6,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Verify / windows-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.6,
+      "startMin": 5.6,
+      "endMin": 38.3,
+      "blockedMin": 0,
+      "hiddenMin": 5.6,
+      "queueMin": 0.1,
+      "workMin": 32.6,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / windows-latest jdk-8-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.6,
+      "startMin": 5.6,
+      "endMin": 25.8,
+      "blockedMin": 0,
+      "hiddenMin": 5.6,
+      "queueMin": 0,
+      "workMin": 20.2,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-8-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.6,
+      "startMin": 5.6,
+      "endMin": 23.6,
+      "blockedMin": 0,
+      "hiddenMin": 5.6,
+      "queueMin": 0.1,
+      "workMin": 17.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46778764179,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 42.8,
+    "path": [
+     "Verify / macos-latest jdk-21-zulu 3.10.2"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Verify / setup-maven-version",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "Verify / ubuntu-26.04 jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.1,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-26.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-11-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 4.3,
+      "startMin": 4.3,
+      "endMin": 24.4,
+      "blockedMin": 0,
+      "hiddenMin": 4.3,
+      "queueMin": 0,
+      "workMin": 20.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / windows-latest jdk-8-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 4.3,
+      "startMin": 4.3,
+      "endMin": 29.8,
+      "blockedMin": 0,
+      "hiddenMin": 4.3,
+      "queueMin": 0,
+      "workMin": 25.5,
+      "setupMin": 1.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-17-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 4.3,
+      "startMin": 4.3,
+      "endMin": 28.4,
+      "blockedMin": 0,
+      "hiddenMin": 4.3,
+      "queueMin": 0,
+      "workMin": 24.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-8-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 4.3,
+      "startMin": 4.3,
+      "endMin": 21.3,
+      "blockedMin": 0,
+      "hiddenMin": 4.3,
+      "queueMin": 0,
+      "workMin": 17,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / windows-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 4.3,
+      "startMin": 4.3,
+      "endMin": 30.5,
+      "blockedMin": 0,
+      "hiddenMin": 4.3,
+      "queueMin": 0,
+      "workMin": 26.2,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 4.3,
+      "startMin": 4.3,
+      "endMin": 23.8,
+      "blockedMin": 0,
+      "hiddenMin": 4.3,
+      "queueMin": 0,
+      "workMin": 19.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / macos-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 4.3,
+      "startMin": 4.3,
+      "endMin": 42.8,
+      "blockedMin": 0,
+      "hiddenMin": 4.3,
+      "queueMin": 0.1,
+      "workMin": 38.5,
+      "setupMin": 1.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     }
+    ]
+   },
+   {
+    "id": 46760973977,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 41.4,
+    "path": [
+     "Verify / windows-latest jdk-8-zulu 3.10.2"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Verify / setup-maven-version",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.1,
+      "endMin": 2.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "Verify / ubuntu-26.04 jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 2.2,
+      "startMin": 2.2,
+      "endMin": 6.6,
+      "blockedMin": 0,
+      "hiddenMin": 2.2,
+      "queueMin": 0.1,
+      "workMin": 4.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-26.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / windows-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 7,
+      "endMin": 33.7,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 0.5,
+      "workMin": 26.7,
+      "setupMin": 1.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 6.9,
+      "endMin": 24.7,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 0.4,
+      "workMin": 17.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-8-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 11.3,
+      "endMin": 27.4,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 4.8,
+      "workMin": 16.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-11-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 10.8,
+      "endMin": 30.7,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 4.2,
+      "workMin": 20,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / macos-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 8,
+      "endMin": 37.6,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 1.4,
+      "workMin": 29.6,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-17-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 7.7,
+      "endMin": 31.5,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 1.1,
+      "workMin": 23.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / windows-latest jdk-8-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.6,
+      "startMin": 8.9,
+      "endMin": 41.4,
+      "blockedMin": 0,
+      "hiddenMin": 6.6,
+      "queueMin": 2.3,
+      "workMin": 32.5,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46726603783,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 41.7,
+    "path": [
+     "Verify / windows-latest jdk-21-zulu 3.10.2"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Verify / setup-maven-version",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.8,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "Verify / ubuntu-26.04 jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 1.9,
+      "startMin": 2.3,
+      "endMin": 7.5,
+      "blockedMin": 0,
+      "hiddenMin": 1.9,
+      "queueMin": 0.4,
+      "workMin": 5.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-26.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7.5,
+      "startMin": 10.8,
+      "endMin": 29.5,
+      "blockedMin": 0,
+      "hiddenMin": 7.5,
+      "queueMin": 3.3,
+      "workMin": 18.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / windows-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7.5,
+      "startMin": 10,
+      "endMin": 41.7,
+      "blockedMin": 0,
+      "hiddenMin": 7.5,
+      "queueMin": 2.4,
+      "workMin": 31.8,
+      "setupMin": 1.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-11-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7.5,
+      "startMin": 11,
+      "endMin": 34.7,
+      "blockedMin": 0,
+      "hiddenMin": 7.5,
+      "queueMin": 3.4,
+      "workMin": 23.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / macos-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7.5,
+      "startMin": 8.3,
+      "endMin": 24,
+      "blockedMin": 0,
+      "hiddenMin": 7.5,
+      "queueMin": 0.8,
+      "workMin": 15.7,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-8-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7.5,
+      "startMin": 11.2,
+      "endMin": 33.9,
+      "blockedMin": 0,
+      "hiddenMin": 7.5,
+      "queueMin": 3.7,
+      "workMin": 22.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / windows-latest jdk-8-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7.5,
+      "startMin": 10,
+      "endMin": 31.4,
+      "blockedMin": 0,
+      "hiddenMin": 7.5,
+      "queueMin": 2.5,
+      "workMin": 21.4,
+      "setupMin": 1.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-17-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7.5,
+      "startMin": 12,
+      "endMin": 35.1,
+      "blockedMin": 0,
+      "hiddenMin": 7.5,
+      "queueMin": 4.5,
+      "workMin": 23.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46610963350,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 38.5,
+    "path": [
+     "Verify / macos-latest jdk-21-zulu 3.10.2"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Verify / setup-maven-version",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-slim",
+      "vcpus": 1
+     },
+     {
+      "name": "Verify / ubuntu-26.04 jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0,
+      "workMin": 5.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-26.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-8-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.5,
+      "startMin": 5.5,
+      "endMin": 22.1,
+      "blockedMin": 0,
+      "hiddenMin": 5.5,
+      "queueMin": 0.1,
+      "workMin": 16.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.5,
+      "startMin": 5.8,
+      "endMin": 28,
+      "blockedMin": 0,
+      "hiddenMin": 5.5,
+      "queueMin": 0.4,
+      "workMin": 22.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-11-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.5,
+      "startMin": 5.8,
+      "endMin": 24.3,
+      "blockedMin": 0,
+      "hiddenMin": 5.5,
+      "queueMin": 0.3,
+      "workMin": 18.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / windows-latest jdk-8-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.5,
+      "startMin": 5.8,
+      "endMin": 27,
+      "blockedMin": 0,
+      "hiddenMin": 5.5,
+      "queueMin": 0.4,
+      "workMin": 21.1,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / windows-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.5,
+      "startMin": 5.8,
+      "endMin": 36.3,
+      "blockedMin": 0,
+      "hiddenMin": 5.5,
+      "queueMin": 0.4,
+      "workMin": 30.4,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Verify / macos-latest jdk-21-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.5,
+      "startMin": 5.6,
+      "endMin": 38.5,
+      "blockedMin": 0,
+      "hiddenMin": 5.5,
+      "queueMin": 0.1,
+      "workMin": 33,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Verify / ubuntu-latest jdk-17-zulu 3.10.2",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.5,
+      "startMin": 5.9,
+      "endMin": 26.5,
+      "blockedMin": 0,
+      "hiddenMin": 5.5,
+      "queueMin": 0.5,
+      "workMin": 20.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 6,
+  "cancelInProgress": false,
+  "pathFilters": false,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": false,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": null,
+  "depBotsBatched": false,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "scheduled": ".github/workflows/stale.yml",
+   "timeouts": ".github/workflows/maven-verify.yml"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "Java",
+    100
+   ],
+   [
+    "Groovy",
+    0
+   ],
+   [
+    "HTML",
+    0
+   ],
+   [
+    "Shell",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [],
+   "tools": [
+    "Maven"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [],
+  "libraries": [],
+  "runners": [
+   [
+    "GitHub-hosted",
+    54
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 2073
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Verify / setup-maven-version",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.3,
+     "workMin": 0.1,
+     "runner": "ubuntu-slim",
+     "vcpus": 1
+    },
+    {
+     "id": "Verify / ubuntu-26.04 jdk-21-zulu 3.10.2",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 6.1,
+     "runner": "ubuntu-26.04",
+     "vcpus": 4
+    },
+    {
+     "id": "Verify / windows-latest jdk-8-zulu 3.10.2",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 4,
+     "workMin": 32.9,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Verify / ubuntu-latest jdk-11-zulu 3.10.2",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 22.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Verify / macos-latest jdk-21-zulu 3.10.2",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 3,
+     "workMin": 33.4,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Verify / ubuntu-latest jdk-8-zulu 3.10.2",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 8.8,
+     "workMin": 22.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Verify / windows-latest jdk-21-zulu 3.10.2",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 8.9,
+     "workMin": 27.3,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Verify / ubuntu-latest jdk-17-zulu 3.10.2",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 8.8,
+     "workMin": 23.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Verify / ubuntu-latest jdk-21-zulu 3.10.2",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 4.7,
+     "workMin": 22,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "Verify / windows-latest jdk-8-zulu 3.10.2"
+   ],
+   "pathMinP50": 41.4,
+   "unknown": [
+    "\"Verify\" calls apache/maven-gh-actions-shared/.github/workflows/maven-verify.yml, in another repo, so the jobs inside it are taken as one"
+   ]
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Run only what a change can reach: no path filters or affected-only selection on PR workflows",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "\"Verify / macos-latest jdk-21-zulu 3.10.2\" runs 33 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "Jobs wait 270 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Java it applies the principles, without a Java-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 40,
+ "read": {
+  "calls": 40,
+  "fromCache": 0
+ }
+}

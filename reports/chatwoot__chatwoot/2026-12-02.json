@@ -1,0 +1,1279 @@
+{
+ "repo": "chatwoot/chatwoot",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "develop",
+ "profile": {
+  "ageYears": 7.3,
+  "stars": 40893,
+  "forks": 9973,
+  "languages": [
+   [
+    "Ruby",
+    53
+   ],
+   [
+    "Vue",
+    24
+   ],
+   [
+    "JavaScript",
+    21
+   ],
+   [
+    "HTML",
+    1
+   ]
+  ],
+  "linesOfCode": 726985,
+  "files": 10205,
+  "sourceFiles": 5847,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 375449,
+   "tests": 339715,
+   "integration": 1664,
+   "support": 10157
+  },
+  "testShare": 0.48355270669091416,
+  "packages": {
+   "npm": 1,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 56.5,
+  "commitsPerWeekYear": 32.2,
+  "pace": 1.8,
+  "activeAuthors28d": 17,
+  "prsOpenedPerWeek": 98.8,
+  "prsMergedPerWeek": 59.1,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 22.3,
+   "p90": 143.4,
+   "n": 61
+  },
+  "prRunsPerDay": 248.1,
+  "runsPerMergedPr": 29.4
+ },
+ "window": {
+  "days": 4.9,
+  "runs": 1000,
+  "runsInPeriod": 1844,
+  "truncated": true,
+  "mainDays": 7.2
+ },
+ "size": "medium",
+ "headsPerWeek": 235,
+ "score": 60,
+ "grade": "C",
+ "band": "ok",
+ "parts": {
+  "speed": 45,
+  "reliability": 96,
+  "efficiency": 67
+ },
+ "detail": {
+  "speed": {
+   "wait": 44,
+   "forSize": 46,
+   "tail": 51
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 91
+  },
+  "efficiency": {
+   "minutesPerPr": 53,
+   "runsPerPr": 29,
+   "setup": 76,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 3351.5,
+  "prBilledMinutesPerDay": 3763.1,
+  "jobMinutesPerMergedPr": 397.1,
+  "prVcpuMinutesPerDay": 13405.9,
+  "vcpuMinutesPerMergedPr": 1588.3,
+  "expectedVcpuMinutesPerMergedPr": 1193.2,
+  "sizedShare": 1,
+  "usdPerMergedPr": 2.6,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.12,
+  "cancelledShare": 0,
+  "failedShare": 0.11,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Test Docker Build",
+    "job": "test-build",
+    "step": "Build Docker image",
+    "runs": 6,
+    "p50Sec": 1091,
+    "p90Sec": 1190
+   },
+   {
+    "workflow": "Frontend Lint & Test",
+    "job": "test",
+    "step": "Run frontend tests with coverage",
+    "runs": 3,
+    "p50Sec": 301,
+    "p90Sec": 302
+   },
+   {
+    "workflow": "Run Chatwoot CE spec",
+    "job": "frontend-tests",
+    "step": "Run frontend tests",
+    "runs": 3,
+    "p50Sec": 257,
+    "p90Sec": 258
+   },
+   {
+    "workflow": "Run Chatwoot CE spec",
+    "job": "backend-tests",
+    "step": "Run backend tests (parallelized)",
+    "runs": 48,
+    "p50Sec": 98,
+    "p90Sec": 131
+   },
+   {
+    "workflow": "Run Chatwoot CE spec",
+    "job": "lint-backend",
+    "step": "Run Rubocop",
+    "runs": 3,
+    "p50Sec": 62,
+    "p90Sec": 83
+   },
+   {
+    "workflow": "Run MFA Tests",
+    "job": "test",
+    "step": "Run MFA-related backend tests",
+    "runs": 3,
+    "p50Sec": 59,
+    "p90Sec": 60
+   },
+   {
+    "workflow": "Run Chatwoot CE spec",
+    "job": "lint-frontend",
+    "step": "Run ESLint",
+    "runs": 3,
+    "p50Sec": 50,
+    "p90Sec": 53
+   },
+   {
+    "workflow": "Frontend Lint & Test",
+    "job": "test",
+    "step": "Run eslint",
+    "runs": 3,
+    "p50Sec": 46,
+    "p90Sec": 46
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04",
+    "jobs": 81,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 2,
+    "setupMinPerJob": 0.62
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 298.3,
+  "expectedWait": 17.2,
+  "workflowsOnPrs": 7
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [
+    {
+     "ci": "CircleCI",
+     "path": ".circleci/config.yml"
+    }
+   ],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 164,
+  "ranHeads": 163,
+  "timed": 146,
+  "p50": 20.65,
+  "p75": 25.883333333333333,
+  "p90": 28.866666666666667,
+  "redRate": 0.2085889570552147,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.049079754601226995,
+  "botHeads": 2,
+  "lightHeads": 7,
+  "neverRan": 0,
+  "botPushes": 3,
+  "bots": [
+   [
+    "dependabot[bot]",
+    2
+   ],
+   [
+    "github-actions[bot]",
+    1
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "Test Docker Build",
+    115
+   ],
+   [
+    "Frontend Lint & Test",
+    23
+   ],
+   [
+    "Run Chatwoot CE spec",
+    8
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/test_docker_build.yml",
+  "redBy": [
+   [
+    "Run Chatwoot CE spec",
+    31
+   ],
+   [
+    "Lint PR",
+    8
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Run Size Limit Check",
+   "Auto-assign PR to Author"
+  ],
+  "heavyWorkflows": [
+   "Run Chatwoot CE spec",
+   "Test Docker Build"
+  ],
+  "allPushesP50": 20.333333333333332
+ },
+ "main": {
+  "heads": 62,
+  "p50": 6.466666666666667,
+  "p90": 7.333333333333333,
+  "redRate": 0.08064516129032258,
+  "redBy": [
+   [
+    "Run Chatwoot CE spec",
+    5
+   ]
+  ]
+ },
+ "botRunShare": 0.015058179329226557,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 2,
+  "spanMin": 20.316666666666666,
+  "jobMinutes": 39.516666666666666,
+  "billedMinutes": 41,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 2,
+  "queueP90Sec": 5,
+  "setupShare": 0.03635695923613661,
+  "setupMinPerJob": 0.825,
+  "critical": {
+   "name": "test-build (linux/amd64, ubuntu-latest)",
+   "minutes": 23.166666666666668,
+   "shareOfSpan": 0.9985632183908046
+  },
+  "longest": {
+   "name": "test-build (linux/amd64, ubuntu-latest)",
+   "minutes": 23.166666666666668
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    12
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/test_docker_build.yml"
+  ],
+  "jobs": 1,
+  "edges": 0,
+  "matrixJobs": 1,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "test-build (linux/amd64, ubuntu-latest)",
+    "runs": 5
+   },
+   {
+    "name": "test-build (linux/arm64, ubuntu-22.04-arm)",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "test-build (linux/amd64, ubuntu-latest)",
+    "minutes": 20.3,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 20.3,
+    "setupMin": 0.7
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 20.3,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 0,
+  "workMinP50": 20.3,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46777546277,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 26.3,
+    "path": [
+     "test-build (linux/amd64, ubuntu-latest)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "test-build (linux/arm64, ubuntu-22.04-arm)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 19.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.2,
+      "setupMin": 1.1,
+      "runner": "ubuntu-22.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-build (linux/amd64, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 26.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 26.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46753356696,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 20.2,
+    "path": [
+     "test-build (linux/amd64, ubuntu-latest)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "test-build (linux/arm64, ubuntu-22.04-arm)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 17.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 17.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-22.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-build (linux/amd64, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 20.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 20.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46752872514,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 29.4,
+    "path": [
+     "test-build (linux/amd64, ubuntu-latest)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "test-build (linux/arm64, ubuntu-22.04-arm)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 20.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 20.2,
+      "setupMin": 1.1,
+      "runner": "ubuntu-22.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "test-build (linux/amd64, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 29.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 29.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46751215453,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 23.2,
+    "path": [
+     "test-build (linux/amd64, ubuntu-latest)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "test-build (linux/amd64, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 23.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 23.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-build (linux/arm64, ubuntu-22.04-arm)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 19.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.2,
+      "setupMin": 1,
+      "runner": "ubuntu-22.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46694951372,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 6.4,
+    "path": [
+     "test-build (linux/arm64, ubuntu-22.04-arm)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "test-build (linux/amd64, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-build (linux/arm64, ubuntu-22.04-arm)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.3,
+      "setupMin": 0.9,
+      "runner": "ubuntu-22.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46694144264,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 20.3,
+    "path": [
+     "test-build (linux/amd64, ubuntu-latest)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "test-build (linux/amd64, ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 20.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 20.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-build (linux/arm64, ubuntu-22.04-arm)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 19.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-22.04-arm",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 17,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": true,
+  "frozenInstall": true,
+  "shardsConfigured": true,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": "pnpm",
+  "fastLint": false,
+  "eslint": true,
+  "testRunner": "vitest",
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": true,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/deploy_check.yml",
+   "pathFilters": ".github/workflows/migration_version_check.yml",
+   "scheduled": ".github/workflows/ghsa-linear-sync.yml",
+   "depCache": ".github/workflows/frontend-fe.yml",
+   "dockerLayerCache": ".github/workflows/test_docker_build.yml",
+   "frozenInstall": ".github/workflows/frontend-fe.yml",
+   "shardsConfigured": ".github/workflows/run_foss_spec.yml",
+   "eslint": "package.json",
+   "agentRules": ".windsurf/rules/chatwoot.md",
+   "preCommit": ".husky/pre-commit"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Ruby",
+    53
+   ],
+   [
+    "Vue",
+    24
+   ],
+   [
+    "JavaScript",
+    21
+   ],
+   [
+    "HTML",
+    1
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pnpm",
+    "Bundler"
+   ],
+   "tools": [
+    "Make"
+   ]
+  },
+  "packages": {
+   "npm": 1,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "Vitest",
+   "Playwright",
+   "RSpec"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Prettier",
+   "RuboCop"
+  ],
+  "libraries": [
+   {
+    "name": "@amplitude/analytics-browser",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@breezystack/lamejs",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@chatwoot/captain-avatar",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@chatwoot/jumpbar",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@chatwoot/natural-date",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@chatwoot/ninja-keys",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@chatwoot/pico-search",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@chatwoot/prosemirror-schema",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@chatwoot/utils",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@chatwoot/viz",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@egoist/tailwindcss-icons",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@formkit/core",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@formkit/vue",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@hcaptcha/vue3-hcaptcha",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@highlightjs/vue-plugin",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@histoire/plugin-vue",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@hotwired/turbo-rails",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@iconify-json/fluent",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@iconify-json/logos",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@iconify-json/lucide",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    12
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".windsurf/rules"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "@chatwoot/chatwoot",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 1,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 1,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "@chatwoot/chatwoot",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "@chatwoot/chatwoot"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 1,
+    "packagesWithEntries": 0,
+    "filesRead": 1,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 18,
+    "edges": 2,
+    "cached": 0,
+    "trackedFiles": 10205
+   },
+   "nodes": [
+    {
+     "id": "@chatwoot/chatwoot#analyze:bundle:sdk",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "analyze:bundle:sdk",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#analyze:bundle:widget",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "analyze:bundle:widget",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#analyze:bundles",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "analyze:bundles",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@chatwoot/chatwoot#build:sdk",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "build:sdk",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#dev",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#eslint",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "eslint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#eslint:fix",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "eslint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#prepare",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "prepare",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#ruby:prettier",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "ruby:prettier",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#size",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "size",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#start:dev",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "start:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#start:test",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "start:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#story:build",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "story:build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#story:dev",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "story:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#story:preview",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "story:preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#test",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#test:coverage",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "test:coverage",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@chatwoot/chatwoot#test:watch",
+     "pkg": "@chatwoot/chatwoot",
+     "name": "test:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "@chatwoot/chatwoot#analyze:bundles",
+     "to": "@chatwoot/chatwoot#analyze:bundle:sdk",
+     "how": "calls"
+    },
+    {
+     "from": "@chatwoot/chatwoot#analyze:bundles",
+     "to": "@chatwoot/chatwoot#analyze:bundle:widget",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "@chatwoot/chatwoot#analyze:bundles",
+    "@chatwoot/chatwoot#analyze:bundle:sdk"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "test-build (linux/arm64, ubuntu-22.04-arm)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 19.2,
+     "runner": "ubuntu-22.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "test-build (linux/amd64, ubuntu-latest)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 26.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "test-build (linux/amd64, ubuntu-latest)"
+   ],
+   "pathMinP50": 20.3,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 1,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  },
+  {
+   "text": "Lint with Oxlint or Biome",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Ruby it applies the principles, without a Ruby-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 63,
+ "read": {
+  "calls": 63,
+  "fromCache": 0
+ }
+}

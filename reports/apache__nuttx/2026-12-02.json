@@ -1,0 +1,3271 @@
+{
+ "repo": "apache/nuttx",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 7,
+  "stars": 4139,
+  "forks": 1792,
+  "languages": [
+   [
+    "C",
+    95
+   ],
+   [
+    "Linker Script",
+    1
+   ],
+   [
+    "Assembly",
+    1
+   ],
+   [
+    "CMake",
+    1
+   ]
+  ],
+  "linesOfCode": 7464111,
+  "files": 29428,
+  "sourceFiles": 18847,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 7462617,
+   "tests": 337,
+   "integration": 1158,
+   "support": 0
+  },
+  "testShare": 0.00020021584083099224,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 1
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 136.9,
+  "pace": 3,
+  "activeAuthors28d": "≥88",
+  "prsOpenedPerWeek": 366.8,
+  "prsMergedPerWeek": 379.5,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 14.3,
+   "p90": 55.3,
+   "n": 100
+  },
+  "prRunsPerDay": 574.4,
+  "runsPerMergedPr": 10.6
+ },
+ "window": {
+  "days": 1.7,
+  "runs": 980,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 2.1
+ },
+ "size": "large",
+ "headsPerWeek": 632,
+ "score": 27,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 0,
+  "reliability": 100,
+  "efficiency": 35
+ },
+ "detail": {
+  "speed": {
+   "wait": 0,
+   "forSize": 0,
+   "tail": 0
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 0,
+   "runsPerPr": 70,
+   "setup": 57,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 67,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 160159,
+  "prBilledMinutesPerDay": 162016.3,
+  "jobMinutesPerMergedPr": 2954.3,
+  "prVcpuMinutesPerDay": 640636,
+  "vcpuMinutesPerMergedPr": 11817,
+  "expectedVcpuMinutesPerMergedPr": 2573.2,
+  "sizedShare": 1,
+  "usdPerMergedPr": 18.05,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.01,
+  "cancelledShare": 0.21,
+  "failedShare": 0.27,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Build",
+    "job": "*",
+    "step": "Run builds",
+    "runs": 73,
+    "p50Sec": 4171,
+    "p90Sec": 7140
+   },
+   {
+    "workflow": "Build",
+    "job": "msys#",
+    "step": "Run Builds",
+    "runs": 2,
+    "p50Sec": 686,
+    "p90Sec": 760
+   },
+   {
+    "workflow": "Build",
+    "job": "msvc",
+    "step": "Run Builds",
+    "runs": 2,
+    "p50Sec": 342,
+    "p90Sec": 389
+   },
+   {
+    "workflow": "Build Documentation",
+    "job": "build-html",
+    "step": "Generate Documentation",
+    "runs": 3,
+    "p50Sec": 187,
+    "p90Sec": 191
+   },
+   {
+    "workflow": "Build",
+    "job": "OOT-Build",
+    "step": "Run Out-of-Tree Build Test",
+    "runs": 3,
+    "p50Sec": 187,
+    "p90Sec": 192
+   },
+   {
+    "workflow": "MemBrowse Memory Report",
+    "job": "analyze (mps#-an#-citest-protected, mps#-an#:citest_protected, nuttx, boards/arm/mps/mps#-an#...",
+    "step": "Docker Pull",
+    "runs": 3,
+    "p50Sec": 148,
+    "p90Sec": 160
+   },
+   {
+    "workflow": "MemBrowse Memory Report",
+    "job": "analyze (esp#-devkitc, esp#-devkitc:nsh, nuttx, boards/xtensa/esp#/common/scripts/flat_memory....",
+    "step": "Docker Pull",
+    "runs": 3,
+    "p50Sec": 145,
+    "p90Sec": 158
+   },
+   {
+    "workflow": "MemBrowse Memory Report",
+    "job": "analyze (arduino-mega#, arduino-mega#:nsh, nuttx.elf, boards/avr/atmega/arduino-mega#/sc...",
+    "step": "Docker Pull",
+    "runs": 3,
+    "p50Sec": 143,
+    "p90Sec": 147
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 152,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 538,
+    "queueP90Sec": 5258,
+    "setupMinPerJob": 2.16
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 643.3,
+  "expectedWait": 48.2,
+  "workflowsOnPrs": 6
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 154,
+  "ranHeads": 154,
+  "timed": 84,
+  "p50": 394.6333333333333,
+  "p75": 547.35,
+  "p90": 632.1166666666667,
+  "redRate": 0.34415584415584416,
+  "rerunRate": 0.032467532467532464,
+  "passedOnRerunRate": 0.006493506493506494,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.2987012987012987,
+  "botHeads": 0,
+  "lightHeads": 19,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Build",
+    84
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/build.yml",
+  "redBy": [
+   [
+    "Build",
+    34
+   ],
+   [
+    "Check",
+    17
+   ],
+   [
+    "MemBrowse Memory Report",
+    3
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Pull Request Labeler"
+  ],
+  "heavyWorkflows": [
+   "Build"
+  ],
+  "allPushesP50": 350.3833333333333
+ },
+ "main": {
+  "heads": 140,
+  "p50": 38.45,
+  "p90": 260.96666666666664,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 9,
+  "spanMin": 192.68333333333334,
+  "jobMinutes": 369.85,
+  "billedMinutes": 376,
+  "subMinuteJobs": 4,
+  "queueP50Sec": 2341,
+  "queueP90Sec": 8666,
+  "setupShare": 0.03986324888852235,
+  "setupMinPerJob": 1.2129629629629628,
+  "critical": {
+   "name": "OOT-Build",
+   "minutes": 3.5,
+   "shareOfSpan": 0.00750655334021765
+  },
+  "longest": {
+   "name": "Linux (xtensa-03)",
+   "minutes": 187.03333333333333
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    139
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/build.yml"
+  ],
+  "jobs": 10,
+  "edges": 13,
+  "matrixJobs": 3,
+  "reusableCalls": 4,
+  "gateEnd": [
+   {
+    "name": "OOT-Build",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "Fetch-Source",
+    "minutes": 4.2,
+    "share": 0.12,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 2.6,
+    "workMin": 1.6,
+    "setupMin": 0.9
+   },
+   {
+    "name": "Linux-Arch / Select-Builds",
+    "minutes": 7.5,
+    "share": 0.07,
+    "blockedMin": 4.2,
+    "hiddenMin": 0,
+    "queueMin": 7.5,
+    "workMin": 0.1,
+    "setupMin": 0
+   },
+   {
+    "name": "Linux (sim-03)",
+    "minutes": 187.1,
+    "share": 0.76,
+    "blockedMin": 11.7,
+    "hiddenMin": 0,
+    "queueMin": 8.4,
+    "workMin": 161,
+    "setupMin": 2.9
+   },
+   {
+    "name": "OOT-Build",
+    "minutes": 3.6,
+    "share": 0.02,
+    "blockedMin": 189.1,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 3.5,
+    "setupMin": 0.2
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 4,
+  "pathMinP50": 192.7,
+  "blockedMinP50": 189.1,
+  "queueMinP50": 22.9,
+  "hiddenMinP50": 0,
+  "workMinP50": 165.9,
+  "setupInPathMinP50": 3,
+  "topBlockers": [
+   {
+    "name": "Fetch-Source",
+    "runs": 4,
+    "heldJobs": 37,
+    "jobs": 38,
+    "tookMin": 51.4,
+    "heldJobMin": 1901.8
+   },
+   {
+    "name": "Linux",
+    "runs": 2,
+    "heldJobs": 1,
+    "jobs": 9,
+    "tookMin": 56.1,
+    "heldJobMin": 56.1
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46799114945,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 75.9,
+    "path": [
+     "Fetch-Source",
+     "Linux-Arch / Select-Builds",
+     "Linux (sim-03)",
+     "OOT-Build"
+    ],
+    "topBlocker": "Linux",
+    "jobs": [
+     {
+      "name": "Fetch-Source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.6,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 1.6,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 4.2,
+      "createdMin": 4.2,
+      "startMin": 11.7,
+      "endMin": 11.7,
+      "blockedMin": 4.2,
+      "hiddenMin": 0,
+      "queueMin": 7.5,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msys2-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 4.2,
+      "createdMin": 4.2,
+      "startMin": 11.4,
+      "endMin": 11.5,
+      "blockedMin": 4.2,
+      "hiddenMin": 0,
+      "queueMin": 7.2,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 4.2,
+      "createdMin": 4.2,
+      "startMin": 12.2,
+      "endMin": 12.2,
+      "blockedMin": 4.2,
+      "hiddenMin": 0,
+      "queueMin": 8,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msvc-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 4.2,
+      "createdMin": 4.2,
+      "startMin": 13.3,
+      "endMin": 13.4,
+      "blockedMin": 4.2,
+      "hiddenMin": 0,
+      "queueMin": 9.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (sim-03)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 11.7,
+      "createdMin": 11.7,
+      "startMin": 20.1,
+      "endMin": 67.8,
+      "blockedMin": 11.7,
+      "hiddenMin": 0,
+      "queueMin": 8.4,
+      "workMin": 47.7,
+      "setupMin": 4.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (sim-02)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 11.7,
+      "createdMin": 11.7,
+      "startMin": 20.2,
+      "endMin": 58,
+      "blockedMin": 11.7,
+      "hiddenMin": 0,
+      "queueMin": 8.4,
+      "workMin": 37.8,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (sim-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 11.7,
+      "createdMin": 11.7,
+      "startMin": 21.2,
+      "endMin": 58.4,
+      "blockedMin": 11.7,
+      "hiddenMin": 0,
+      "queueMin": 9.5,
+      "workMin": 37.2,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "OOT-Build",
+      "needs": [
+       "Linux"
+      ],
+      "readyMin": 67.8,
+      "createdMin": 67.8,
+      "startMin": 72.2,
+      "endMin": 75.9,
+      "blockedMin": 67.8,
+      "hiddenMin": 0,
+      "queueMin": 4.4,
+      "workMin": 3.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46796671274,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 16.4,
+    "path": [
+     "Fetch-Source",
+     "Linux-Arch / Select-Builds",
+     "Linux (tricore-01)",
+     "OOT-Build"
+    ],
+    "topBlocker": "Fetch-Source",
+    "jobs": [
+     {
+      "name": "Fetch-Source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1,
+      "endMin": 2.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 1.4,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 2.3,
+      "createdMin": 2.3,
+      "startMin": 2.9,
+      "endMin": 3,
+      "blockedMin": 2.3,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 2.3,
+      "createdMin": 2.3,
+      "startMin": 3.2,
+      "endMin": 3.2,
+      "blockedMin": 2.3,
+      "hiddenMin": 0,
+      "queueMin": 0.8,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msvc-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 2.3,
+      "createdMin": 2.3,
+      "startMin": 3.3,
+      "endMin": 3.3,
+      "blockedMin": 2.3,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msys2-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 2.3,
+      "createdMin": 2.3,
+      "startMin": 3.2,
+      "endMin": 3.3,
+      "blockedMin": 2.3,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (tricore-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 3.2,
+      "createdMin": 3.2,
+      "startMin": 4.5,
+      "endMin": 11.4,
+      "blockedMin": 3.2,
+      "hiddenMin": 0,
+      "queueMin": 1.2,
+      "workMin": 6.9,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "OOT-Build",
+      "needs": [
+       "Linux"
+      ],
+      "readyMin": 11.4,
+      "createdMin": 11.4,
+      "startMin": 12.8,
+      "endMin": 16.4,
+      "blockedMin": 11.4,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 3.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46785312373,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 192.7,
+    "path": [
+     "Fetch-Source",
+     "Linux-Arch / Select-Builds",
+     "Linux (xtensa-03)",
+     "OOT-Build"
+    ],
+    "topBlocker": "Linux",
+    "jobs": [
+     {
+      "name": "Fetch-Source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msvc-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 2.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 2.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msys2-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 2.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 2.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (xtensa-02)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 45.9,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 43.8,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (xtensa-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 135.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 133.3,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (xtensa-03)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 189.1,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 187,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "OOT-Build",
+      "needs": [
+       "Linux"
+      ],
+      "readyMin": 189.1,
+      "createdMin": 189.2,
+      "startMin": 189.2,
+      "endMin": 192.7,
+      "blockedMin": 189.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46726877940,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 419.6,
+    "path": [
+     "Fetch-Source",
+     "Linux-Arch / Select-Builds",
+     "Linux (arm-other)",
+     "OOT-Build"
+    ],
+    "topBlocker": "Fetch-Source",
+    "jobs": [
+     {
+      "name": "Fetch-Source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 49.8,
+      "endMin": 51.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 49.8,
+      "workMin": 1.7,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msvc-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 51.4,
+      "createdMin": 51.4,
+      "startMin": 80.5,
+      "endMin": 80.6,
+      "blockedMin": 51.4,
+      "hiddenMin": 0,
+      "queueMin": 29.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 51.4,
+      "createdMin": 51.4,
+      "startMin": 81.1,
+      "endMin": 81.2,
+      "blockedMin": 51.4,
+      "hiddenMin": 0,
+      "queueMin": 29.7,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 51.4,
+      "createdMin": 51.4,
+      "startMin": 81.2,
+      "endMin": 81.3,
+      "blockedMin": 51.4,
+      "hiddenMin": 0,
+      "queueMin": 29.8,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msys2-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 51.4,
+      "createdMin": 51.4,
+      "startMin": 81.2,
+      "endMin": 81.2,
+      "blockedMin": 51.4,
+      "hiddenMin": 0,
+      "queueMin": 29.7,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msvc",
+      "needs": [
+       "msvc-Arch"
+      ],
+      "readyMin": 80.6,
+      "createdMin": 80.6,
+      "startMin": 84.2,
+      "endMin": 95.2,
+      "blockedMin": 80.6,
+      "hiddenMin": 0,
+      "queueMin": 3.6,
+      "workMin": 11,
+      "setupMin": 1.9,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "msys2 (msys2)",
+      "needs": [
+       "msys2-Arch"
+      ],
+      "readyMin": 81.2,
+      "createdMin": 81.3,
+      "startMin": 86.3,
+      "endMin": 105.9,
+      "blockedMin": 81.2,
+      "hiddenMin": 0,
+      "queueMin": 5,
+      "workMin": 19.6,
+      "setupMin": 1.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (other)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 114.3,
+      "endMin": 147.6,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 33,
+      "workMin": 33.4,
+      "setupMin": 3.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-nrf)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 111.8,
+      "endMin": 174,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 30.5,
+      "workMin": 62.2,
+      "setupMin": 3.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 121,
+      "endMin": 145.3,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 39.7,
+      "workMin": 24.4,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (sim-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 118.4,
+      "endMin": 154.2,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 37.1,
+      "workMin": 35.8,
+      "setupMin": 3.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-nxp)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 146,
+      "endMin": 237.5,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 64.7,
+      "workMin": 91.5,
+      "setupMin": 3.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (xtensa-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 119.8,
+      "endMin": 254.5,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 38.5,
+      "workMin": 134.7,
+      "setupMin": 2.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (tricore-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 117,
+      "endMin": 123.6,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 35.7,
+      "workMin": 6.6,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (x86_64-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 121,
+      "endMin": 198.4,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 39.7,
+      "workMin": 77.4,
+      "setupMin": 3.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (xtensa-02)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 146,
+      "endMin": 183.1,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 64.7,
+      "workMin": 37.1,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (sim-02)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 120.3,
+      "endMin": 162.3,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 39,
+      "workMin": 42,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-imx)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 118.4,
+      "endMin": 214,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 37.1,
+      "workMin": 95.6,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-03)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 151.1,
+      "endMin": 307.5,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 69.8,
+      "workMin": 156.4,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-rp2xxx)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 162.3,
+      "endMin": 255.4,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 81,
+      "workMin": 93.1,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (sim-03)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 153.5,
+      "endMin": 210.9,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 72.2,
+      "workMin": 57.4,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-04)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 174.1,
+      "endMin": 243.5,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 92.8,
+      "workMin": 69.5,
+      "setupMin": 2.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (rh850-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 118.6,
+      "endMin": 127.5,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 37.3,
+      "workMin": 8.9,
+      "setupMin": 3.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-sam)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 185,
+      "endMin": 280.4,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 103.7,
+      "workMin": 95.4,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-ti)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 213.9,
+      "endMin": 273.1,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 132.6,
+      "workMin": 59.3,
+      "setupMin": 2.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (xtensa-03)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 158.1,
+      "endMin": 349.1,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 76.8,
+      "workMin": 191,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-05)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 203.5,
+      "endMin": 231,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 122.2,
+      "workMin": 27.5,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm64-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 121,
+      "endMin": 228.8,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 39.7,
+      "workMin": 107.8,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-02)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 121.1,
+      "endMin": 219.3,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 39.8,
+      "workMin": 98.2,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-06)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 217.7,
+      "endMin": 275.2,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 136.4,
+      "workMin": 57.5,
+      "setupMin": 3.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32f4-1)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 219.4,
+      "endMin": 269.4,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 138.1,
+      "workMin": 50,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32f4-2)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 229.6,
+      "endMin": 282.7,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 148.3,
+      "workMin": 53.1,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32l-u-g)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 244.1,
+      "endMin": 348.1,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 162.8,
+      "workMin": 104,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32-other)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 254.6,
+      "endMin": 309.6,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 173.3,
+      "workMin": 55.1,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32h7)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 237.6,
+      "endMin": 331.7,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 156.3,
+      "workMin": 94.2,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32f0-f3)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 231.3,
+      "endMin": 290.2,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 150,
+      "workMin": 58.9,
+      "setupMin": 3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-other)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 81.3,
+      "createdMin": 81.3,
+      "startMin": 255.5,
+      "endMin": 416.5,
+      "blockedMin": 81.3,
+      "hiddenMin": 0,
+      "queueMin": 174.2,
+      "workMin": 161,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "OOT-Build",
+      "needs": [
+       "Linux"
+      ],
+      "readyMin": 416.5,
+      "createdMin": 416.5,
+      "startMin": 416.5,
+      "endMin": 419.6,
+      "blockedMin": 416.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46714766149,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 476.3,
+    "path": [
+     "Fetch-Source",
+     "Linux-Arch / Select-Builds",
+     "Linux (arm-other)",
+     "OOT-Build"
+    ],
+    "topBlocker": "Fetch-Source",
+    "jobs": [
+     {
+      "name": "Fetch-Source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 59.3,
+      "endMin": 61.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 59.3,
+      "workMin": 1.8,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 61.1,
+      "createdMin": 61.1,
+      "startMin": 109.9,
+      "endMin": 110,
+      "blockedMin": 61.1,
+      "hiddenMin": 0,
+      "queueMin": 48.8,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 61.1,
+      "createdMin": 61.1,
+      "startMin": 111,
+      "endMin": 111,
+      "blockedMin": 61.1,
+      "hiddenMin": 0,
+      "queueMin": 49.8,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msvc-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 61.1,
+      "createdMin": 61.1,
+      "startMin": 110.5,
+      "endMin": 110.6,
+      "blockedMin": 61.1,
+      "hiddenMin": 0,
+      "queueMin": 49.4,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msys2-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 61.1,
+      "createdMin": 61.1,
+      "startMin": 112.4,
+      "endMin": 112.4,
+      "blockedMin": 61.1,
+      "hiddenMin": 0,
+      "queueMin": 51.2,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 131.6,
+      "endMin": 161.3,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 21.6,
+      "workMin": 29.6,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-imx)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 132.2,
+      "endMin": 191.1,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 22.2,
+      "workMin": 58.9,
+      "setupMin": 2.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm64-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 135.8,
+      "endMin": 203.3,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 25.8,
+      "workMin": 67.5,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (sim-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 134.9,
+      "endMin": 168.9,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 24.9,
+      "workMin": 34,
+      "setupMin": 3.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (tricore-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 136.5,
+      "endMin": 144.4,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 26.5,
+      "workMin": 8,
+      "setupMin": 3.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (xtensa-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 135.1,
+      "endMin": 269.4,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 25.1,
+      "workMin": 134.3,
+      "setupMin": 2.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-02)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 135.1,
+      "endMin": 253.9,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 25.1,
+      "workMin": 118.8,
+      "setupMin": 2.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (rh850-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 137.9,
+      "endMin": 145.7,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 27.9,
+      "workMin": 7.8,
+      "setupMin": 2.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-03)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 193,
+      "endMin": 352.2,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 83,
+      "workMin": 159.2,
+      "setupMin": 3.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-nrf)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 134.9,
+      "endMin": 199,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 24.9,
+      "workMin": 64.1,
+      "setupMin": 3.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-04)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 209.8,
+      "endMin": 266.6,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 99.8,
+      "workMin": 56.8,
+      "setupMin": 3.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (other)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 137.7,
+      "endMin": 174.9,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 27.7,
+      "workMin": 37.3,
+      "setupMin": 2.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-sam)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 210.8,
+      "endMin": 307.3,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 100.8,
+      "workMin": 96.5,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (sim-03)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 195.8,
+      "endMin": 246.9,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 85.8,
+      "workMin": 51.1,
+      "setupMin": 3.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-rp2xxx)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 198.5,
+      "endMin": 309.8,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 88.5,
+      "workMin": 111.4,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (xtensa-03)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 196.9,
+      "endMin": 340.2,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 86.9,
+      "workMin": 143.3,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (x86_64-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 136,
+      "endMin": 214.9,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 26,
+      "workMin": 78.9,
+      "setupMin": 2.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (sim-02)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 137.6,
+      "endMin": 176.9,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 27.6,
+      "workMin": 39.3,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (xtensa-02)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 175.2,
+      "endMin": 220.5,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 65.2,
+      "workMin": 45.4,
+      "setupMin": 3.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-nxp)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 178.8,
+      "endMin": 267.6,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 68.8,
+      "workMin": 88.8,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-05)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 211.7,
+      "endMin": 238.8,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 101.7,
+      "workMin": 27.1,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-ti)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 219.4,
+      "endMin": 274.5,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 109.4,
+      "workMin": 55.1,
+      "setupMin": 3.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-06)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 224.2,
+      "endMin": 279.2,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 114.2,
+      "workMin": 55.1,
+      "setupMin": 3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32f4-1)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 240.9,
+      "endMin": 301.6,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 130.9,
+      "workMin": 60.8,
+      "setupMin": 2.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32f0-f3)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 254.4,
+      "endMin": 318.6,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 144.4,
+      "workMin": 64.1,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32f4-2)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 251,
+      "endMin": 324.6,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 141,
+      "workMin": 73.6,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32l-u-g)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 270.1,
+      "endMin": 372,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 160.1,
+      "workMin": 101.9,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32h7)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 270.1,
+      "endMin": 354.4,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 160.1,
+      "workMin": 84.3,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-other)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 279.9,
+      "endMin": 472.8,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 169.9,
+      "workMin": 192.9,
+      "setupMin": 3.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32-other)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 110,
+      "createdMin": 110,
+      "startMin": 274.6,
+      "endMin": 318.5,
+      "blockedMin": 110,
+      "hiddenMin": 0,
+      "queueMin": 164.6,
+      "workMin": 43.9,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msvc",
+      "needs": [
+       "msvc-Arch"
+      ],
+      "readyMin": 110.6,
+      "createdMin": 110.6,
+      "startMin": 110.8,
+      "endMin": 121,
+      "blockedMin": 110.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 10.2,
+      "setupMin": 1.5,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "msys2 (msys2)",
+      "needs": [
+       "msys2-Arch"
+      ],
+      "readyMin": 112.4,
+      "createdMin": 112.4,
+      "startMin": 112.8,
+      "endMin": 132.2,
+      "blockedMin": 112.4,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 19.4,
+      "setupMin": 1.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "OOT-Build",
+      "needs": [
+       "Linux"
+      ],
+      "readyMin": 472.8,
+      "createdMin": 472.8,
+      "startMin": 472.8,
+      "endMin": 476.3,
+      "blockedMin": 472.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46712981351,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 538.3,
+    "path": [
+     "Fetch-Source",
+     "Linux-Arch / Select-Builds",
+     "Linux (arm-other)",
+     "OOT-Build"
+    ],
+    "topBlocker": "Fetch-Source",
+    "jobs": [
+     {
+      "name": "Fetch-Source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 65.6,
+      "endMin": 67.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 65.6,
+      "workMin": 1.5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msvc-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 67.2,
+      "createdMin": 67.2,
+      "startMin": 115,
+      "endMin": 115,
+      "blockedMin": 67.2,
+      "hiddenMin": 0,
+      "queueMin": 47.8,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msys2-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 67.2,
+      "createdMin": 67.2,
+      "startMin": 115.9,
+      "endMin": 116,
+      "blockedMin": 67.2,
+      "hiddenMin": 0,
+      "queueMin": 48.8,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 67.2,
+      "createdMin": 67.2,
+      "startMin": 115,
+      "endMin": 115.1,
+      "blockedMin": 67.2,
+      "hiddenMin": 0,
+      "queueMin": 47.8,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux-Arch / Select-Builds",
+      "needs": [
+       "Fetch-Source"
+      ],
+      "readyMin": 67.2,
+      "createdMin": 67.2,
+      "startMin": 116,
+      "endMin": 116.1,
+      "blockedMin": 67.2,
+      "hiddenMin": 0,
+      "queueMin": 48.9,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "msvc",
+      "needs": [
+       "msvc-Arch"
+      ],
+      "readyMin": 115,
+      "createdMin": 115,
+      "startMin": 116.6,
+      "endMin": 126.7,
+      "blockedMin": 115,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 10.2,
+      "setupMin": 1.5,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "msys2 (msys2)",
+      "needs": [
+       "msys2-Arch"
+      ],
+      "readyMin": 116,
+      "createdMin": 116,
+      "startMin": 117.2,
+      "endMin": 135.2,
+      "blockedMin": 116,
+      "hiddenMin": 0,
+      "queueMin": 1.2,
+      "workMin": 18,
+      "setupMin": 1.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (sim-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 143.6,
+      "endMin": 179,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 27.4,
+      "workMin": 35.4,
+      "setupMin": 3.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-imx)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 142.6,
+      "endMin": 241.8,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 26.5,
+      "workMin": 99.2,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (sim-03)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 204.3,
+      "endMin": 245,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 88.2,
+      "workMin": 40.7,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-02)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 141.6,
+      "endMin": 238.2,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 25.5,
+      "workMin": 96.6,
+      "setupMin": 3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-sam)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 225.1,
+      "endMin": 305.8,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 109,
+      "workMin": 80.7,
+      "setupMin": 3.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (xtensa-02)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 174.3,
+      "endMin": 211.8,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 58.1,
+      "workMin": 37.5,
+      "setupMin": 3.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (x86_64-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 141,
+      "endMin": 218.4,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 24.9,
+      "workMin": 77.4,
+      "setupMin": 3.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-03)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 203.9,
+      "endMin": 327.3,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 87.8,
+      "workMin": 123.4,
+      "setupMin": 3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (other)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 140.8,
+      "endMin": 173,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 24.7,
+      "workMin": 32.2,
+      "setupMin": 3.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm64-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 143.7,
+      "endMin": 247.3,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 27.6,
+      "workMin": 103.6,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 142.8,
+      "endMin": 172,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 26.7,
+      "workMin": 29.2,
+      "setupMin": 3.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (xtensa-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 143.9,
+      "endMin": 255.2,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 27.8,
+      "workMin": 111.3,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (rh850-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 143.1,
+      "endMin": 151,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 26.9,
+      "workMin": 7.9,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-ti)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 238.9,
+      "endMin": 308.7,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 122.8,
+      "workMin": 69.8,
+      "setupMin": 3.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-nrf)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 143.7,
+      "endMin": 229.3,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 27.6,
+      "workMin": 85.6,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-04)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 220.2,
+      "endMin": 283.5,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 104.1,
+      "workMin": 63.3,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-05)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 232,
+      "endMin": 258.6,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 115.9,
+      "workMin": 26.6,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (sim-02)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 143.8,
+      "endMin": 188.4,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 27.7,
+      "workMin": 44.6,
+      "setupMin": 3.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (xtensa-03)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 204.8,
+      "endMin": 392.1,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 88.6,
+      "workMin": 187.4,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (tricore-01)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 142.9,
+      "endMin": 149.3,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 26.7,
+      "workMin": 6.4,
+      "setupMin": 3.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-rp2xxx)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 208.1,
+      "endMin": 320.5,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 92,
+      "workMin": 112.4,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-nxp)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 176.7,
+      "endMin": 272,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 60.6,
+      "workMin": 95.3,
+      "setupMin": 3.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (risc-v-06)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 241.9,
+      "endMin": 291,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 125.7,
+      "workMin": 49.1,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32f0-f3)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 257.9,
+      "endMin": 324.2,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 141.8,
+      "workMin": 66.3,
+      "setupMin": 3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32f4-2)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 247.3,
+      "endMin": 306.2,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 131.2,
+      "workMin": 58.9,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32f4-1)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.1,
+      "startMin": 245.6,
+      "endMin": 305.2,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 129.4,
+      "workMin": 59.6,
+      "setupMin": 2.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32-other)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.2,
+      "startMin": 289.6,
+      "endMin": 342.2,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 173.5,
+      "workMin": 52.6,
+      "setupMin": 3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32h7)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.2,
+      "startMin": 260.1,
+      "endMin": 382.6,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 144,
+      "workMin": 122.5,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-stm32l-u-g)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.2,
+      "startMin": 276.1,
+      "endMin": 358.9,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 160,
+      "workMin": 82.8,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (arm-other)",
+      "needs": [
+       "Linux-Arch"
+      ],
+      "readyMin": 116.1,
+      "createdMin": 116.2,
+      "startMin": 291.1,
+      "endMin": 526.7,
+      "blockedMin": 116.1,
+      "hiddenMin": 0,
+      "queueMin": 174.9,
+      "workMin": 235.7,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "OOT-Build",
+      "needs": [
+       "Linux"
+      ],
+      "readyMin": 526.7,
+      "createdMin": 526.7,
+      "startMin": 535,
+      "endMin": 538.3,
+      "blockedMin": 526.7,
+      "hiddenMin": 0,
+      "queueMin": 8.3,
+      "workMin": 3.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 15,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
+  "frozenInstall": false,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": false,
+  "preCommit": true,
+  "hints": [
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/depends-on-comment.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/bluetooth.yml",
+   "pathFilters": ".github/workflows/bluetooth.yml",
+   "affected": ".github/workflows/membrowse-report.yml",
+   "draftSkip": ".github/workflows/build.yml",
+   "scheduled": ".github/workflows/carbon.yml",
+   "depCache": ".github/workflows/bluetooth.yml",
+   "compilerCache": ".github/workflows/build.yml",
+   "stableCacheKeys": ".github/workflows/bluetooth.yml",
+   "timeouts": ".github/workflows/bluetooth.yml",
+   "testResults": ".github/workflows/bluetooth.yml",
+   "preCommit": ".pre-commit-config.yaml"
+  },
+  "unknown": [
+   "The window's merged pull requests run past one page of search, so a bot's grouped update may be on a page not read",
+   "shardsConfigured: .github/workflows/depends-on-comment.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C",
+    95
+   ],
+   [
+    "Linker Script",
+    1
+   ],
+   [
+    "Assembly",
+    1
+   ],
+   [
+    "CMake",
+    1
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Pipenv",
+    "pip"
+   ],
+   "tools": [
+    "Make"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 1
+  },
+  "testRunners": [
+   "pytest"
+  ],
+  "lintFormat": [],
+  "libraries": [
+   {
+    "name": "matplotlib",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "numpy",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "pyelftools",
+    "ecosystem": "python",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    139
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "nxgdb",
+     "path": "tools/pynuttx/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    }
+   ],
+   "count": 1,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 1,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "nxgdb",
+     "dir": "tools/pynuttx",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "nxgdb"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 29428
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 10,
+    "edges": 13,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Fetch-Source",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 2.6,
+     "workMin": 1.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux-Arch / Select-Builds",
+     "needs": [
+      "Fetch-Source"
+     ],
+     "onPath": true,
+     "blockedMin": 4.2,
+     "queueMin": 7.5,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "msys2-Arch / Select-Builds",
+     "needs": [
+      "Fetch-Source"
+     ],
+     "onPath": false,
+     "blockedMin": 4.2,
+     "queueMin": 7.2,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "macOS-Arch / Select-Builds",
+     "needs": [
+      "Fetch-Source"
+     ],
+     "onPath": false,
+     "blockedMin": 4.2,
+     "queueMin": 8,
+     "workMin": 0,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "msvc-Arch / Select-Builds",
+     "needs": [
+      "Fetch-Source"
+     ],
+     "onPath": false,
+     "blockedMin": 4.2,
+     "queueMin": 9.1,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (sim-03)",
+     "needs": [
+      "Linux-Arch"
+     ],
+     "onPath": true,
+     "blockedMin": 11.7,
+     "queueMin": 8.4,
+     "workMin": 47.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (sim-02)",
+     "needs": [
+      "Linux-Arch"
+     ],
+     "onPath": false,
+     "blockedMin": 11.7,
+     "queueMin": 8.4,
+     "workMin": 37.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (sim-01)",
+     "needs": [
+      "Linux-Arch"
+     ],
+     "onPath": false,
+     "blockedMin": 11.7,
+     "queueMin": 9.5,
+     "workMin": 37.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "OOT-Build",
+     "needs": [
+      "Linux"
+     ],
+     "onPath": true,
+     "blockedMin": 67.8,
+     "queueMin": 4.4,
+     "workMin": 3.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Linux-Arch / Select-Builds",
+     "to": "Fetch-Source"
+    },
+    {
+     "from": "msys2-Arch / Select-Builds",
+     "to": "Fetch-Source"
+    },
+    {
+     "from": "macOS-Arch / Select-Builds",
+     "to": "Fetch-Source"
+    },
+    {
+     "from": "msvc-Arch / Select-Builds",
+     "to": "Fetch-Source"
+    },
+    {
+     "from": "Linux (sim-03)",
+     "to": "Linux-Arch"
+    },
+    {
+     "from": "Linux (sim-02)",
+     "to": "Linux-Arch"
+    },
+    {
+     "from": "Linux (sim-01)",
+     "to": "Linux-Arch"
+    },
+    {
+     "from": "OOT-Build",
+     "to": "Linux"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "top-blocker",
+     "subject": "Fetch-Source",
+     "numbers": {
+      "heldJobs": 37,
+      "jobs": 38,
+      "heldJobMin": 1901.8,
+      "runs": 4,
+      "runsOf": 6
+     },
+     "threshold": null
+    }
+   ],
+   "chain": [
+    "Fetch-Source",
+    "Linux-Arch / Select-Builds",
+    "Linux (sim-03)",
+    "OOT-Build"
+   ],
+   "pathMinP50": 192.7,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "A blocker most jobs wait on: \"Fetch-Source\" holds up 37 of 38 jobs, 1901.8 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 8666 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C it applies the principles, without a C-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 105,
+ "read": {
+  "calls": 105,
+  "fromCache": 0
+ }
+}

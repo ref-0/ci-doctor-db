@@ -1,0 +1,2727 @@
+{
+ "repo": "AMD-AGI/Hyperloom",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.7,
+  "stars": 295,
+  "forks": 96,
+  "languages": [
+   [
+    "Python",
+    99
+   ],
+   [
+    "Shell",
+    1
+   ],
+   [
+    "Dockerfile",
+    0
+   ]
+  ],
+  "linesOfCode": 1434362,
+  "files": 4030,
+  "sourceFiles": 3533,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 644980,
+   "tests": 788280,
+   "integration": 1098,
+   "support": 4
+  },
+  "testShare": 0.5503363598207082,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 2
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 114.8,
+  "commitsPerWeekYear": 119.8,
+  "pace": 1,
+  "activeAuthors28d": 27,
+  "prsOpenedPerWeek": 95.2,
+  "prsMergedPerWeek": 96.2,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 41.3,
+   "p90": 89.6,
+   "n": 98
+  },
+  "prRunsPerDay": 620.1,
+  "runsPerMergedPr": 45.1
+ },
+ "window": {
+  "days": 1.6,
+  "runs": 1000,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 3.8
+ },
+ "size": "large",
+ "headsPerWeek": 369,
+ "score": 66,
+ "grade": "C",
+ "band": "ok",
+ "parts": {
+  "speed": 59,
+  "reliability": 87,
+  "efficiency": 64
+ },
+ "detail": {
+  "speed": {
+   "wait": 53,
+   "forSize": 64,
+   "tail": 69
+  },
+  "reliability": {
+   "flakes": 80,
+   "mainRed": 97
+  },
+  "efficiency": {
+   "minutesPerPr": 48,
+   "runsPerPr": 11,
+   "setup": 79,
+   "queue": 92,
+   "shardIdle": 86,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 7637,
+  "prBilledMinutesPerDay": 8628.1,
+  "jobMinutesPerMergedPr": 555.7,
+  "prVcpuMinutesPerDay": 30548.2,
+  "vcpuMinutesPerMergedPr": 2222.6,
+  "expectedVcpuMinutesPerMergedPr": 1493.1,
+  "sizedShare": 1,
+  "usdPerMergedPr": 3.77,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.11,
+  "cancelledShare": 0.06,
+  "failedShare": 0.12,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Tests with Coverage",
+    "job": "test",
+    "step": "Run tests with coverage (shard 6)",
+    "runs": 6,
+    "p50Sec": 664,
+    "p90Sec": 777
+   },
+   {
+    "workflow": "Tests with Coverage",
+    "job": "test",
+    "step": "Run tests with coverage (shard 3)",
+    "runs": 6,
+    "p50Sec": 617,
+    "p90Sec": 667
+   },
+   {
+    "workflow": "Tests with Coverage",
+    "job": "test",
+    "step": "Run tests with coverage (shard 4)",
+    "runs": 6,
+    "p50Sec": 613,
+    "p90Sec": 738
+   },
+   {
+    "workflow": "Tests with Coverage",
+    "job": "test",
+    "step": "Run tests with coverage (shard 5)",
+    "runs": 6,
+    "p50Sec": 575,
+    "p90Sec": 719
+   },
+   {
+    "workflow": "Tests with Coverage",
+    "job": "test",
+    "step": "Run tests with coverage (shard 2)",
+    "runs": 6,
+    "p50Sec": 574,
+    "p90Sec": 633
+   },
+   {
+    "workflow": "CodeQL",
+    "job": "analyze",
+    "step": "Run github/codeql-action/analyze@v4",
+    "runs": 3,
+    "p50Sec": 500,
+    "p90Sec": 598
+   },
+   {
+    "workflow": "Tests with Coverage",
+    "job": "test",
+    "step": "Run tests with coverage (shard 1)",
+    "runs": 6,
+    "p50Sec": 483,
+    "p90Sec": 726
+   },
+   {
+    "workflow": "Lint",
+    "job": "pylint",
+    "step": "Pylint (errors only)",
+    "runs": 3,
+    "p50Sec": 201,
+    "p90Sec": 202
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 93,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 7,
+    "queueP90Sec": 9,
+    "setupMinPerJob": 0.51
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 373.3,
+  "expectedWait": 18.3,
+  "workflowsOnPrs": 9
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "5 reruns' first attempts weren't read"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 85,
+  "ranHeads": 82,
+  "timed": 45,
+  "p50": 16.216666666666665,
+  "p75": 16.65,
+  "p90": 17.316666666666666,
+  "redRate": 0.21951219512195122,
+  "rerunRate": 0.0975609756097561,
+  "passedOnRerunRate": 0.032520325203252036,
+  "rerunsUnread": 5,
+  "cancelledRate": 0.35365853658536583,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 2,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Tests with Coverage",
+    45
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/tests-coverage.yml",
+  "redBy": [
+   [
+    "Tests with Coverage",
+    11
+   ],
+   [
+    "Code metrics",
+    7
+   ],
+   [
+    "PR Hygiene",
+    3
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Tests with Coverage"
+  ],
+  "allPushesP50": 16.216666666666665
+ },
+ "main": {
+  "heads": 34,
+  "p50": 16.366666666666667,
+  "p90": 17.583333333333332,
+  "redRate": 0.058823529411764705,
+  "redBy": [
+   [
+    "Tests with Coverage",
+    2
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 16,
+  "spanMin": 15.933333333333334,
+  "jobMinutes": 142.88333333333333,
+  "billedMinutes": 150,
+  "subMinuteJobs": 3,
+  "queueP50Sec": 12,
+  "queueP90Sec": 13,
+  "setupShare": 0.08840325060399737,
+  "setupMinPerJob": 0.7760416666666666,
+  "critical": {
+   "name": "coverage (Python 3.10)",
+   "minutes": 0.9833333333333333,
+   "shareOfSpan": 0.06283280085197018
+  },
+  "longest": {
+   "name": "test (py3.10 shard 5/6)",
+   "minutes": 13.733333333333333
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    96
+   ]
+  ],
+  "shard": {
+   "name": "test (py3.11 #/6)",
+   "shards": 6,
+   "medianMin": 10.783333333333333,
+   "maxMin": 13.05,
+   "maxOverMedian": 1.1657754010695187,
+   "idleTail": 0.14220183486238533
+  }
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/tests-coverage.yml"
+  ],
+  "jobs": 5,
+  "edges": 7,
+  "matrixJobs": 2,
+  "reusableCalls": 1,
+  "gateEnd": [
+   {
+    "name": "coverage (Python 3.10)",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "changes / classify",
+    "minutes": 0.3,
+    "share": 0.02,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.2,
+    "workMin": 0.2,
+    "setupMin": 0.1
+   },
+   {
+    "name": "select test duration seed",
+    "minutes": 0.2,
+    "share": 0.01,
+    "blockedMin": 0.3,
+    "hiddenMin": 0,
+    "queueMin": 0.2,
+    "workMin": 0.1,
+    "setupMin": 0
+   },
+   {
+    "name": "test (py3.11 shard 2/6)",
+    "minutes": 14,
+    "share": 0.89,
+    "blockedMin": 0.6,
+    "hiddenMin": 0,
+    "queueMin": 0.2,
+    "workMin": 13.8,
+    "setupMin": 1.2
+   },
+   {
+    "name": "coverage (Python 3.10)",
+    "minutes": 1.2,
+    "share": 0.07,
+    "blockedMin": 14.5,
+    "hiddenMin": 0,
+    "queueMin": 0.2,
+    "workMin": 1,
+    "setupMin": 0.2
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 4,
+  "pathMinP50": 15.9,
+  "blockedMinP50": 14.5,
+  "queueMinP50": 0.7,
+  "hiddenMinP50": 0,
+  "workMinP50": 15.2,
+  "setupInPathMinP50": 1.4,
+  "topBlockers": [
+   {
+    "name": "test (py… shard …/6)",
+    "runs": 6,
+    "heldJobs": 2,
+    "jobs": 16,
+    "tookMin": 14,
+    "heldJobMin": 28.1
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46793857605,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 14.9,
+    "path": [
+     "changes / classify",
+     "select test duration seed",
+     "test (py3.11 shard 2/6)",
+     "coverage (Python 3.10)"
+    ],
+    "topBlocker": "test (py… shard …/6)",
+    "jobs": [
+     {
+      "name": "changes / classify",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "select test duration seed",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.5,
+      "endMin": 0.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 3/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 9.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 2/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 12.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11.9,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 5/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 11.8,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11.1,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 1/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 11.3,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 10.6,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 3/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 11.4,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10.8,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 4/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 12.6,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11.9,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 1/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 10.6,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 5/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 12.7,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 2/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 13.8,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.1,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 6/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 13.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.9,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 6/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 9.6,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 4/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.8,
+      "endMin": 13.2,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.4,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage (Python 3.10)",
+      "needs": [
+       "changes",
+       "test"
+      ],
+      "readyMin": 13.8,
+      "createdMin": 13.8,
+      "startMin": 14,
+      "endMin": 14.9,
+      "blockedMin": 13.8,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage (Python 3.11)",
+      "needs": [
+       "changes",
+       "test"
+      ],
+      "readyMin": 13.8,
+      "createdMin": 13.8,
+      "startMin": 14,
+      "endMin": 14.4,
+      "blockedMin": 13.8,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46788177521,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 15.7,
+    "path": [
+     "changes / classify",
+     "select test duration seed",
+     "test (py3.10 shard 5/6)",
+     "coverage (Python 3.10)"
+    ],
+    "topBlocker": "test (py… shard …/6)",
+    "jobs": [
+     {
+      "name": "changes / classify",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "select test duration seed",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.5,
+      "endMin": 0.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 2/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.9,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.2,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 6/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 14.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.6,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 3/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 12.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 11.6,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 6/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 9.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 8.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 1/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 12.6,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 11.8,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 2/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 9.7,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 8.9,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 4/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.3,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 1/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.4,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 3/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 11.5,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 10.7,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 4/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 11.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 10.4,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 5/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 14.5,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.7,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 5/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 9.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 8.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage (Python 3.11)",
+      "needs": [
+       "changes",
+       "test"
+      ],
+      "readyMin": 14.5,
+      "createdMin": 14.5,
+      "startMin": 14.7,
+      "endMin": 15.1,
+      "blockedMin": 14.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage (Python 3.10)",
+      "needs": [
+       "changes",
+       "test"
+      ],
+      "readyMin": 14.5,
+      "createdMin": 14.5,
+      "startMin": 14.7,
+      "endMin": 15.7,
+      "blockedMin": 14.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46713298955,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 15.9,
+    "path": [
+     "changes / classify",
+     "select test duration seed",
+     "test (py3.10 shard 4/6)",
+     "coverage (Python 3.10)"
+    ],
+    "topBlocker": "test (py… shard …/6)",
+    "jobs": [
+     {
+      "name": "changes / classify",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "select test duration seed",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 0.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 3/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 13.7,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 4/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 14.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.8,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 2/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 10.8,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 10.2,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 6/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 10.9,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 10.2,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 5/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 13.7,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.1,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 5/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 13.9,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.2,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 1/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 12.6,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 11.9,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 1/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 14.1,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.4,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 4/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 13,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.4,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 3/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 12.9,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.2,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 6/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 14.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.8,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 2/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.7,
+      "endMin": 13.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.8,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage (Python 3.10)",
+      "needs": [
+       "changes",
+       "test"
+      ],
+      "readyMin": 14.5,
+      "createdMin": 14.5,
+      "startMin": 14.7,
+      "endMin": 15.9,
+      "blockedMin": 14.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 1.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage (Python 3.11)",
+      "needs": [
+       "changes",
+       "test"
+      ],
+      "readyMin": 14.5,
+      "createdMin": 14.5,
+      "startMin": 14.7,
+      "endMin": 15.1,
+      "blockedMin": 14.5,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46708778320,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 16.7,
+    "path": [
+     "changes / classify",
+     "select test duration seed",
+     "test (py3.11 shard 1/6)",
+     "coverage (Python 3.10)"
+    ],
+    "topBlocker": "test (py… shard …/6)",
+    "jobs": [
+     {
+      "name": "changes / classify",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "select test duration seed",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.5,
+      "endMin": 0.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 4/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 10.9,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 10.1,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 2/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 12.7,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 11.9,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 3/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 11,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 10.2,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 5/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 15.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 14.4,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 3/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.5,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 6/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.6,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.8,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 2/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.5,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 5/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 12.7,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 11.9,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 4/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.7,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.9,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 1/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 14.9,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 14,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 6/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.9,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.1,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 1/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 15.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 14.5,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage (Python 3.11)",
+      "needs": [
+       "changes",
+       "test"
+      ],
+      "readyMin": 15.4,
+      "createdMin": 15.4,
+      "startMin": 15.6,
+      "endMin": 16,
+      "blockedMin": 15.4,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage (Python 3.10)",
+      "needs": [
+       "changes",
+       "test"
+      ],
+      "readyMin": 15.4,
+      "createdMin": 15.4,
+      "startMin": 15.5,
+      "endMin": 16.7,
+      "blockedMin": 15.4,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 1.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46668242293,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 16.2,
+    "path": [
+     "changes / classify",
+     "select test duration seed",
+     "test (py3.10 shard 5/6)",
+     "coverage (Python 3.10)"
+    ],
+    "topBlocker": "test (py… shard …/6)",
+    "jobs": [
+     {
+      "name": "changes / classify",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "select test duration seed",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.5,
+      "endMin": 0.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 5/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 1/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 5/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 15.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 14.3,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 1/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 12.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 11.6,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 4/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 10.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 9.3,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 2/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 14.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.5,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 6/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 12.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 2/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 12.9,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.1,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 6/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.6,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.8,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 4/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 9.6,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 8.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 3/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 12.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 11.5,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 3/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 10.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 9.5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage (Python 3.10)",
+      "needs": [
+       "changes",
+       "test"
+      ],
+      "readyMin": 15.1,
+      "createdMin": 15.1,
+      "startMin": 15.3,
+      "endMin": 16.2,
+      "blockedMin": 15.1,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage (Python 3.11)",
+      "needs": [
+       "changes",
+       "test"
+      ],
+      "readyMin": 15.1,
+      "createdMin": 15.1,
+      "startMin": 15.3,
+      "endMin": 15.8,
+      "blockedMin": 15.1,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46664404979,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 16.8,
+    "path": [
+     "changes / classify",
+     "select test duration seed",
+     "test (py3.11 shard 5/6)",
+     "coverage (Python 3.10)"
+    ],
+    "topBlocker": "test (py… shard …/6)",
+    "jobs": [
+     {
+      "name": "changes / classify",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "select test duration seed",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.5,
+      "endMin": 0.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 5/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.6,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.8,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 1/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 11.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 10.4,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 4/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.7,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.9,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 2/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 14.5,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.7,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 3/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 11.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 10.2,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 5/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 15.5,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 14.7,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 1/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 14.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.6,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 6/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 12.6,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 4/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 11.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 10.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 2/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 12.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 11.4,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.11 shard 6/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 12,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 11.2,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (py3.10 shard 3/6)",
+      "needs": [
+       "prepare-durations"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 13.9,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 13.1,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage (Python 3.11)",
+      "needs": [
+       "changes",
+       "test"
+      ],
+      "readyMin": 15.5,
+      "createdMin": 15.5,
+      "startMin": 15.7,
+      "endMin": 16.2,
+      "blockedMin": 15.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage (Python 3.10)",
+      "needs": [
+       "changes",
+       "test"
+      ],
+      "readyMin": 15.5,
+      "createdMin": 15.5,
+      "startMin": 15.7,
+      "endMin": 16.8,
+      "blockedMin": 15.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 22,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": false,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".github/copilot-instructions.md"
+  ],
+  "agentRules": true,
+  "preCommit": true,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/amd-skills-evals.yml",
+   "pathFilters": ".github/workflows/amd-skills-evals.yml",
+   "affected": ".github/workflows/forge-e2e.yml",
+   "draftSkip": ".github/workflows/project-automation.yml",
+   "scheduled": ".github/workflows/codeql.yml",
+   "depCache": ".github/workflows/tests-coverage.yml",
+   "stableCacheKeys": ".github/workflows/tests-coverage.yml",
+   "shardsConfigured": ".github/workflows/tests-coverage.yml",
+   "timeouts": ".github/workflows/amd-skills-evals.yml",
+   "testResults": ".github/workflows/tests-coverage.yml",
+   "agentRules": ".claude/skills/analyze-upstream-pr/SKILL.md",
+   "preCommit": ".pre-commit-config.yaml"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "Python",
+    99
+   ],
+   [
+    "Shell",
+    1
+   ],
+   [
+    "Dockerfile",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pip"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 2
+  },
+  "testRunners": [
+   "pytest"
+  ],
+  "lintFormat": [
+   "Ruff"
+  ],
+  "libraries": [
+   {
+    "name": "amd-infera",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "anthropic",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "astunparse",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "claude-agent-sdk",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "click",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "colorlover",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "coverage",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "cryptography",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "dash",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "dash-bootstrap-components",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "dash-svg",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "datasets",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "deepseek-harness-sdk",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "e2b",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "httpx",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "hypothesis",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "import-linter",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "jsonschema",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "kaleido",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "langfuse",
+    "ecosystem": "python",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    96
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".github/copilot-instructions.md",
+   ".claude/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "hyperloom-inference-optimizer",
+     "path": "pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    }
+   ],
+   "count": 1,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 1,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "hyperloom-inference-optimizer",
+     "dir": "",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "hyperloom-inference-optimizer"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 4030
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 5,
+    "edges": 7,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "changes / classify",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.2,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "select test duration seed",
+     "needs": [
+      "changes"
+     ],
+     "onPath": true,
+     "blockedMin": 0.3,
+     "queueMin": 0.2,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (py3.10 shard 3/6)",
+     "needs": [
+      "prepare-durations"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 8.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (py3.10 shard 2/6)",
+     "needs": [
+      "prepare-durations"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 11.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (py3.10 shard 5/6)",
+     "needs": [
+      "prepare-durations"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 11.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (py3.10 shard 1/6)",
+     "needs": [
+      "prepare-durations"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.2,
+     "workMin": 10.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (py3.11 shard 3/6)",
+     "needs": [
+      "prepare-durations"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 10.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (py3.11 shard 4/6)",
+     "needs": [
+      "prepare-durations"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 11.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (py3.11 shard 1/6)",
+     "needs": [
+      "prepare-durations"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 10,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (py3.11 shard 5/6)",
+     "needs": [
+      "prepare-durations"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 12,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (py3.11 shard 2/6)",
+     "needs": [
+      "prepare-durations"
+     ],
+     "onPath": true,
+     "blockedMin": 0.5,
+     "queueMin": 0.2,
+     "workMin": 13.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (py3.10 shard 6/6)",
+     "needs": [
+      "prepare-durations"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 12.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (py3.11 shard 6/6)",
+     "needs": [
+      "prepare-durations"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 8.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (py3.10 shard 4/6)",
+     "needs": [
+      "prepare-durations"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.2,
+     "workMin": 12.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "coverage (Python 3.10)",
+     "needs": [
+      "changes",
+      "test"
+     ],
+     "onPath": true,
+     "blockedMin": 13.8,
+     "queueMin": 0.2,
+     "workMin": 0.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "coverage (Python 3.11)",
+     "needs": [
+      "changes",
+      "test"
+     ],
+     "onPath": false,
+     "blockedMin": 13.8,
+     "queueMin": 0.2,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "select test duration seed",
+     "to": "changes"
+    },
+    {
+     "from": "test (py3.10 shard 3/6)",
+     "to": "prepare-durations"
+    },
+    {
+     "from": "test (py3.10 shard 2/6)",
+     "to": "prepare-durations"
+    },
+    {
+     "from": "test (py3.10 shard 5/6)",
+     "to": "prepare-durations"
+    },
+    {
+     "from": "test (py3.10 shard 1/6)",
+     "to": "prepare-durations"
+    },
+    {
+     "from": "test (py3.11 shard 3/6)",
+     "to": "prepare-durations"
+    },
+    {
+     "from": "test (py3.11 shard 4/6)",
+     "to": "prepare-durations"
+    },
+    {
+     "from": "test (py3.11 shard 1/6)",
+     "to": "prepare-durations"
+    },
+    {
+     "from": "test (py3.11 shard 5/6)",
+     "to": "prepare-durations"
+    },
+    {
+     "from": "test (py3.11 shard 2/6)",
+     "to": "prepare-durations"
+    },
+    {
+     "from": "test (py3.10 shard 6/6)",
+     "to": "prepare-durations"
+    },
+    {
+     "from": "test (py3.11 shard 6/6)",
+     "to": "prepare-durations"
+    },
+    {
+     "from": "test (py3.10 shard 4/6)",
+     "to": "prepare-durations"
+    },
+    {
+     "from": "coverage (Python 3.10)",
+     "to": "changes"
+    },
+    {
+     "from": "coverage (Python 3.10)",
+     "to": "test"
+    },
+    {
+     "from": "coverage (Python 3.11)",
+     "to": "changes"
+    },
+    {
+     "from": "coverage (Python 3.11)",
+     "to": "test"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "changes / classify",
+    "select test duration seed",
+    "test (py3.11 shard 2/6)",
+    "coverage (Python 3.10)"
+   ],
+   "pathMinP50": 15.9,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "3% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Python it applies the principles, without a Python-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 96,
+ "read": {
+  "calls": 96,
+  "fromCache": 0
+ }
+}

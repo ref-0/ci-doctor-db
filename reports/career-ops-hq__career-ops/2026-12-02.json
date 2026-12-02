@@ -1,0 +1,3418 @@
+{
+ "repo": "career-ops-hq/career-ops",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.7,
+  "stars": 85966,
+  "forks": 15693,
+  "languages": [
+   [
+    "JavaScript",
+    91
+   ],
+   [
+    "TypeScript",
+    5
+   ],
+   [
+    "Go",
+    3
+   ],
+   [
+    "HTML",
+    0
+   ]
+  ],
+  "linesOfCode": 1112206,
+  "files": 5087,
+  "sourceFiles": 3289,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 459752,
+   "tests": 638138,
+   "integration": 12911,
+   "support": 1404
+  },
+  "testShare": 0.5866302285563834,
+  "packages": {
+   "npm": 3,
+   "cargo": 0,
+   "go": 1,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 98.4,
+  "pace": 3.4,
+  "activeAuthors28d": "≥84",
+  "prsOpenedPerWeek": 288.4,
+  "prsMergedPerWeek": 261.7,
+  "botShareOfMergedPrs": 1,
+  "openToMergeHours": {
+   "p50": 8.2,
+   "p90": 101,
+   "n": 99
+  },
+  "prRunsPerDay": 1975.4,
+  "runsPerMergedPr": 52.8
+ },
+ "window": {
+  "days": 0.7,
+  "runs": 997,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 1.8
+ },
+ "size": "large",
+ "headsPerWeek": 1440,
+ "score": 88,
+ "grade": "B+",
+ "band": "fast",
+ "parts": {
+  "speed": 89,
+  "reliability": 100,
+  "efficiency": 72
+ },
+ "detail": {
+  "speed": {
+   "wait": 83,
+   "forSize": 100,
+   "tail": 76
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 5,
+   "setup": 100,
+   "queue": 0,
+   "shardIdle": 84,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 4285.8,
+  "prBilledMinutesPerDay": 6205.5,
+  "jobMinutesPerMergedPr": 114.6,
+  "prVcpuMinutesPerDay": 17143.2,
+  "vcpuMinutesPerMergedPr": 458.6,
+  "expectedVcpuMinutesPerMergedPr": 1372.9,
+  "sizedShare": 1,
+  "usdPerMergedPr": 1,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.33,
+  "cancelledShare": 0.04,
+  "failedShare": 0.45,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Tests",
+    "job": "suite",
+    "step": "Run node test-all.mjs --quick --shard \"1/2\"",
+    "runs": 3,
+    "p50Sec": 368,
+    "p90Sec": 373
+   },
+   {
+    "workflow": "Web CI",
+    "job": "web typecheck + build",
+    "step": "Browser suites against the built app",
+    "runs": 3,
+    "p50Sec": 223,
+    "p90Sec": 229
+   },
+   {
+    "workflow": "Tests",
+    "job": "suite",
+    "step": "Run node test-all.mjs --quick --shard \"2/2\"",
+    "runs": 3,
+    "p50Sec": 212,
+    "p90Sec": 241
+   },
+   {
+    "workflow": "HOL Plugin Scanner",
+    "job": "HOL Plugin Scanner",
+    "step": "Run hashgraph-online/ai-plugin-scanner-action@c96833de5070fab4e564010b5ab6e3c3d7",
+    "runs": 3,
+    "p50Sec": 85,
+    "p90Sec": 87
+   },
+   {
+    "workflow": "Web CI",
+    "job": "web typecheck + build",
+    "step": "Run npm test",
+    "runs": 3,
+    "p50Sec": 69,
+    "p90Sec": 70
+   },
+   {
+    "workflow": "Tests",
+    "job": "Browser and LaTeX suites",
+    "step": "Run the suites that need Chromium or a TeX engine",
+    "runs": 3,
+    "p50Sec": 64,
+    "p90Sec": 65
+   },
+   {
+    "workflow": "Tests",
+    "job": "cv-visual",
+    "step": "Check every CV template and PDF page",
+    "runs": 3,
+    "p50Sec": 45,
+    "p90Sec": 45
+   },
+   {
+    "workflow": "Tests",
+    "job": "Upgrade regression gate",
+    "step": "User-layer manifest entry is refused, not fatal (#3782)",
+    "runs": 3,
+    "p50Sec": 41,
+    "p90Sec": 46
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 61,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 5,
+    "setupMinPerJob": 0.17
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 343.2,
+  "expectedWait": 15,
+  "workflowsOnPrs": 11
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "6 reruns' first attempts weren't read"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 137,
+  "ranHeads": 136,
+  "timed": 82,
+  "p50": 6.9,
+  "p75": 7.933333333333334,
+  "p90": 14.583333333333334,
+  "redRate": 0.5441176470588235,
+  "rerunRate": 0.0661764705882353,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 6,
+  "cancelledRate": 0.10294117647058823,
+  "botHeads": 11,
+  "lightHeads": 20,
+  "neverRan": 9,
+  "botPushes": 28,
+  "bots": [
+   [
+    "career-ops-release[bot]",
+    21
+   ],
+   [
+    "coderabbitai[bot]",
+    7
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "Tests",
+    73
+   ],
+   [
+    "Web CI",
+    4
+   ],
+   [
+    "CodeQL Analysis",
+    3
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/test.yml",
+  "redBy": [
+   [
+    "Tests",
+    74
+   ],
+   [
+    "CodeQL Analysis",
+    1
+   ],
+   [
+    "Web CI",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "PR triage",
+   "Label PRs",
+   "Welcome"
+  ],
+  "heavyWorkflows": [
+   "Tests",
+   "CodeQL Analysis"
+  ],
+  "allPushesP50": 6.833333333333333
+ },
+ "main": {
+  "heads": 93,
+  "p50": 5.95,
+  "p90": 15.1,
+  "redRate": 0.010752688172043012,
+  "redBy": [
+   [
+    "readme-badges",
+    1
+   ]
+  ]
+ },
+ "botRunShare": 0.36448019801980197,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 10,
+  "spanMin": 7.333333333333333,
+  "jobMinutes": 17.333333333333336,
+  "billedMinutes": 24,
+  "subMinuteJobs": 5,
+  "queueP50Sec": 34,
+  "queueP90Sec": 325,
+  "setupShare": 0.12603305785123967,
+  "setupMinPerJob": 0.2033333333333333,
+  "critical": {
+   "name": "test (ubuntu-latest)",
+   "minutes": 0.05,
+   "shareOfSpan": 0.006818181818181819
+  },
+  "longest": {
+   "name": "suite (ubuntu-latest, 1/2)",
+   "minutes": 5.716666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    56
+   ]
+  ],
+  "shard": {
+   "name": "suite (ubuntu-latest, #)",
+   "shards": 2,
+   "medianMin": 4.016666666666667,
+   "maxMin": 5.233333333333333,
+   "maxOverMedian": 1.4232365145228216,
+   "idleTail": 0.14868804664723034
+  }
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/test.yml"
+  ],
+  "jobs": 11,
+  "edges": 13,
+  "matrixJobs": 4,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "test (ubuntu-latest)",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "Classify the change",
+    "minutes": 0.5,
+    "share": 0.05,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.3,
+    "workMin": 0.2,
+    "setupMin": 0.1
+   },
+   {
+    "name": "suite (ubuntu-latest, 1/2)",
+    "minutes": 6.6,
+    "share": 0.93,
+    "blockedMin": 0.5,
+    "hiddenMin": 0,
+    "queueMin": 0.3,
+    "workMin": 5.2,
+    "setupMin": 0.2
+   },
+   {
+    "name": "test (ubuntu-latest)",
+    "minutes": 0.1,
+    "share": 0.01,
+    "blockedMin": 6.9,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 3,
+  "pathMinP50": 7.3,
+  "blockedMinP50": 6.9,
+  "queueMinP50": 1.9,
+  "hiddenMinP50": 0,
+  "workMinP50": 5.5,
+  "setupInPathMinP50": 0.2,
+  "topBlockers": [
+   {
+    "name": "suite (ubuntu-latest, …/2)",
+    "runs": 6,
+    "heldJobs": 1,
+    "jobs": 10,
+    "tookMin": 6.6,
+    "heldJobMin": 6.6
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 2,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46766953448,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.6,
+    "path": [
+     "Classify the change",
+     "suite (ubuntu-latest, 1/2)",
+     "test (ubuntu-latest)"
+    ],
+    "topBlocker": "suite (ubuntu-latest, …/2)",
+    "jobs": [
+     {
+      "name": "Classify the change",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cv-visual",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 1.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Browser and LaTeX suites",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.4,
+      "endMin": 2.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 1.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Upgrade regression gate",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 3.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "suite (ubuntu-latest, 1/2)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 5.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "suite (ubuntu-latest, 2/2)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 5.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Dependency audit",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (macos-latest)",
+      "needs": [
+       "changes",
+       "suite-macos"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (windows-latest)",
+      "needs": [
+       "changes",
+       "suite-windows"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.5,
+      "endMin": 0.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-latest)",
+      "needs": [
+       "changes",
+       "suite-ubuntu"
+      ],
+      "readyMin": 5.5,
+      "createdMin": 5.5,
+      "startMin": 5.5,
+      "endMin": 5.6,
+      "blockedMin": 5.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46758224343,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7,
+    "path": [
+     "Classify the change",
+     "suite (ubuntu-latest, 1/2)",
+     "test (ubuntu-latest)"
+    ],
+    "topBlocker": "suite (ubuntu-latest, …/2)",
+    "jobs": [
+     {
+      "name": "Classify the change",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Dependency audit",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 0.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Upgrade regression gate",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 3.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.5,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "suite (ubuntu-latest, 1/2)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 6.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cv-visual",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 1.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "suite (ubuntu-latest, 2/2)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 4.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Browser and LaTeX suites",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 2.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (windows-latest)",
+      "needs": [
+       "changes",
+       "suite-windows"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 0.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (macos-latest)",
+      "needs": [
+       "changes",
+       "suite-macos"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 0.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-latest)",
+      "needs": [
+       "changes",
+       "suite-ubuntu"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 7,
+      "endMin": 7,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46659440864,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.3,
+    "path": [
+     "Classify the change",
+     "suite (ubuntu-latest, 1/2)",
+     "test (ubuntu-latest)"
+    ],
+    "topBlocker": "suite (ubuntu-latest, …/2)",
+    "jobs": [
+     {
+      "name": "Classify the change",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "suite (ubuntu-latest, 2/2)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.7,
+      "createdMin": 0.7,
+      "startMin": 1.3,
+      "endMin": 4.8,
+      "blockedMin": 0.7,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 3.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "suite (ubuntu-latest, 1/2)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.7,
+      "createdMin": 0.7,
+      "startMin": 1,
+      "endMin": 6.2,
+      "blockedMin": 0.7,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 5.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (macos-latest)",
+      "needs": [
+       "changes",
+       "suite-macos"
+      ],
+      "readyMin": 0.7,
+      "createdMin": 0.7,
+      "startMin": 2.2,
+      "endMin": 2.3,
+      "blockedMin": 0.7,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (windows-latest)",
+      "needs": [
+       "changes",
+       "suite-windows"
+      ],
+      "readyMin": 0.7,
+      "createdMin": 0.7,
+      "startMin": 1.8,
+      "endMin": 1.9,
+      "blockedMin": 0.7,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-latest)",
+      "needs": [
+       "changes",
+       "suite-ubuntu"
+      ],
+      "readyMin": 6.2,
+      "createdMin": 6.2,
+      "startMin": 7.3,
+      "endMin": 7.3,
+      "blockedMin": 6.2,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46647721347,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 10.9,
+    "path": [
+     "Classify the change",
+     "suite (ubuntu-latest, 1/2)",
+     "test (ubuntu-latest)"
+    ],
+    "topBlocker": "suite (ubuntu-latest, …/2)",
+    "jobs": [
+     {
+      "name": "Classify the change",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Upgrade regression gate",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 2.7,
+      "endMin": 6.1,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 2.2,
+      "workMin": 3.5,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Browser and LaTeX suites",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 5.4,
+      "endMin": 7.9,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 2.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "suite (ubuntu-latest, 2/2)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 4.9,
+      "endMin": 9.8,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 4.4,
+      "workMin": 5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "suite (ubuntu-latest, 1/2)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 6.5,
+      "endMin": 10.9,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 6,
+      "workMin": 4.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Dependency audit",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 6.2,
+      "endMin": 6.3,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 5.7,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cv-visual",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 5.9,
+      "endMin": 7.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 5.4,
+      "workMin": 1.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (windows-latest)",
+      "needs": [
+       "changes",
+       "suite-windows"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 6.2,
+      "endMin": 6.2,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 5.7,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (macos-latest)",
+      "needs": [
+       "changes",
+       "suite-macos"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 6.4,
+      "endMin": 6.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 5.9,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-latest)",
+      "needs": [
+       "changes",
+       "suite-ubuntu"
+      ],
+      "readyMin": 10.9,
+      "createdMin": 10.9,
+      "startMin": 10.9,
+      "endMin": 10.9,
+      "blockedMin": 10.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46647704735,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 13,
+    "path": [
+     "Classify the change",
+     "suite (ubuntu-latest, 1/2)",
+     "test (ubuntu-latest)"
+    ],
+    "topBlocker": "suite (ubuntu-latest, …/2)",
+    "jobs": [
+     {
+      "name": "Classify the change",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.3,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Browser and LaTeX suites",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 1.4,
+      "createdMin": 1.4,
+      "startMin": 4.9,
+      "endMin": 7.3,
+      "blockedMin": 1.4,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 2.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Upgrade regression gate",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 1.4,
+      "createdMin": 1.4,
+      "startMin": 3.6,
+      "endMin": 7.4,
+      "blockedMin": 1.4,
+      "hiddenMin": 0,
+      "queueMin": 2.2,
+      "workMin": 3.8,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cv-visual",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 1.4,
+      "createdMin": 1.4,
+      "startMin": 4.3,
+      "endMin": 6.3,
+      "blockedMin": 1.4,
+      "hiddenMin": 0,
+      "queueMin": 2.9,
+      "workMin": 2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "suite (ubuntu-latest, 2/2)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 1.4,
+      "createdMin": 1.4,
+      "startMin": 6.7,
+      "endMin": 10.7,
+      "blockedMin": 1.4,
+      "hiddenMin": 0,
+      "queueMin": 5.3,
+      "workMin": 4.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Dependency audit",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 1.4,
+      "createdMin": 1.4,
+      "startMin": 2.5,
+      "endMin": 2.9,
+      "blockedMin": 1.4,
+      "hiddenMin": 0,
+      "queueMin": 1.1,
+      "workMin": 0.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "suite (ubuntu-latest, 1/2)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 1.4,
+      "createdMin": 1.4,
+      "startMin": 6.8,
+      "endMin": 12.9,
+      "blockedMin": 1.4,
+      "hiddenMin": 0,
+      "queueMin": 5.4,
+      "workMin": 6.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (windows-latest)",
+      "needs": [
+       "changes",
+       "suite-windows"
+      ],
+      "readyMin": 1.4,
+      "createdMin": 1.4,
+      "startMin": 6.8,
+      "endMin": 6.9,
+      "blockedMin": 1.4,
+      "hiddenMin": 0,
+      "queueMin": 5.4,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (macos-latest)",
+      "needs": [
+       "changes",
+       "suite-macos"
+      ],
+      "readyMin": 1.4,
+      "createdMin": 1.4,
+      "startMin": 6.8,
+      "endMin": 6.8,
+      "blockedMin": 1.4,
+      "hiddenMin": 0,
+      "queueMin": 5.4,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-latest)",
+      "needs": [
+       "changes",
+       "suite-ubuntu"
+      ],
+      "readyMin": 12.9,
+      "createdMin": 12.9,
+      "startMin": 12.9,
+      "endMin": 13,
+      "blockedMin": 12.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46647681837,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 8.4,
+    "path": [
+     "Classify the change",
+     "suite (ubuntu-latest, 1/2)",
+     "test (ubuntu-latest)"
+    ],
+    "topBlocker": "suite (ubuntu-latest, …/2)",
+    "jobs": [
+     {
+      "name": "Classify the change",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Dependency audit",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 1.2,
+      "endMin": 1.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 0.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Upgrade regression gate",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 2.4,
+      "endMin": 6.7,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 4.3,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "suite (ubuntu-latest, 2/2)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 1.5,
+      "endMin": 5.5,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "suite (ubuntu-latest, 1/2)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 2.6,
+      "endMin": 8.3,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 5.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Browser and LaTeX suites",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 2.3,
+      "endMin": 4.1,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 1.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cv-visual",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 2.4,
+      "endMin": 4,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 1.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (windows-latest)",
+      "needs": [
+       "changes",
+       "suite-windows"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 2.8,
+      "endMin": 2.9,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 2.3,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (macos-latest)",
+      "needs": [
+       "changes",
+       "suite-macos"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 3.5,
+      "endMin": 3.6,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-latest)",
+      "needs": [
+       "changes",
+       "suite-ubuntu"
+      ],
+      "readyMin": 8.3,
+      "createdMin": 8.3,
+      "startMin": 8.3,
+      "endMin": 8.4,
+      "blockedMin": 8.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 5,
+  "over10s": 2,
+  "top": [
+   {
+    "file": "github.com/santifer/career-ops/dashboard",
+    "sec": 32.342,
+    "job": "suite (ubuntu-latest, 1/2)"
+   },
+   {
+    "file": "github.com/santifer/career-ops/dashboard/internal/data",
+    "sec": 19.972,
+    "job": "suite (ubuntu-latest, 1/2)"
+   },
+   {
+    "file": "github.com/santifer/career-ops/dashboard/internal/ui/screens",
+    "sec": 2.001,
+    "job": "suite (ubuntu-latest, 1/2)"
+   },
+   {
+    "file": "github.com/santifer/career-ops/dashboard/internal/theme",
+    "sec": 0.117,
+    "job": "suite (ubuntu-latest, 1/2)"
+   },
+   {
+    "file": "github.com/santifer/career-ops/dashboard/internal/i18n",
+    "sec": 0.012,
+    "job": "suite (ubuntu-latest, 1/2)"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 30,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": false,
+  "frozenInstall": true,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".github/copilot-instructions.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/employers-validate.yml",
+   "pathFilters": ".github/workflows/copilot-setup-steps.yml",
+   "affected": ".github/workflows/test.yml",
+   "draftSkip": ".github/workflows/depends-on.yml",
+   "mergeQueue": ".github/workflows/depends-on.yml",
+   "scheduled": ".github/workflows/ci-approve.yml",
+   "depCache": ".github/workflows/codeql.yml",
+   "frozenInstall": ".github/workflows/web-ci.yml",
+   "shardsConfigured": ".github/workflows/test.yml",
+   "timeouts": ".github/workflows/hol-plugin-scanner.yml",
+   "testResults": ".github/workflows/test.yml",
+   "agentRules": ".agents/skills/career-ops/SKILL.md"
+  },
+  "unknown": [
+   "The window's merged pull requests run past one page of search, so a bot's grouped update may be on a page not read"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "JavaScript",
+    91
+   ],
+   [
+    "TypeScript",
+    5
+   ],
+   [
+    "Go",
+    3
+   ],
+   [
+    "HTML",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Go modules"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 3,
+   "cargo": 0,
+   "go": 1,
+   "python": 0
+  },
+  "testRunners": [
+   "Playwright",
+   "node:test",
+   "go test"
+  ],
+  "lintFormat": [],
+  "libraries": [
+   {
+    "name": "js-yaml",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "github.com/charmbracelet/bubbletea",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/charmbracelet/lipgloss",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/charmbracelet/x/ansi",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/muesli/termenv",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "golang.org/x/sys",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "@google/generative-ai",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@paper-design/shaders-react",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@tailwindcss/postcss",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "class-variance-authority",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "clsx",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "dotenv",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "lucide-react",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "next",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "pdfjs-dist",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "playwright-core",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "postcss",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "react",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "react-dom",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "react-markdown",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    56
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   "GEMINI.md",
+   ".github/copilot-instructions.md",
+   ".claude/skills",
+   ".agents/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "github.com/santifer/career-ops/dashboard",
+     "path": "dashboard/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "career-ops",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@santifer/career-ops",
+     "path": "scaffolder/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@career-ops/web",
+     "path": "web/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 4,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 4,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "@career-ops/web",
+     "dir": "web",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@santifer/career-ops",
+     "dir": "scaffolder",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "career-ops",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/santifer/career-ops/dashboard",
+     "dir": "dashboard",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "github.com/santifer/career-ops/dashboard"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 3,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 96,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 5087
+   },
+   "nodes": [
+    {
+     "id": "@career-ops/web#build",
+     "pkg": "@career-ops/web",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@career-ops/web#dev",
+     "pkg": "@career-ops/web",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@career-ops/web#start",
+     "pkg": "@career-ops/web",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@career-ops/web#test",
+     "pkg": "@career-ops/web",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@career-ops/web#test:browser",
+     "pkg": "@career-ops/web",
+     "name": "test:browser",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@career-ops/web#typecheck",
+     "pkg": "@career-ops/web",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#add",
+     "pkg": "career-ops",
+     "name": "add",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#application:init",
+     "pkg": "career-ops",
+     "name": "application:init",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#archive",
+     "pkg": "career-ops",
+     "name": "archive",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#attach-pdf",
+     "pkg": "career-ops",
+     "name": "attach-pdf",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#build:dashboard",
+     "pkg": "career-ops",
+     "name": "build:dashboard",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#calibrate",
+     "pkg": "career-ops",
+     "name": "calibrate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#capture",
+     "pkg": "career-ops",
+     "name": "capture",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#capture:server",
+     "pkg": "career-ops",
+     "name": "capture:server",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#career-profile",
+     "pkg": "career-ops",
+     "name": "career-profile",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#close-stale",
+     "pkg": "career-ops",
+     "name": "close-stale",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#closing-soon",
+     "pkg": "career-ops",
+     "name": "closing-soon",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#company:funded",
+     "pkg": "career-ops",
+     "name": "company:funded",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#cover-letter",
+     "pkg": "career-ops",
+     "name": "cover-letter",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#cv:verify-all",
+     "pkg": "career-ops",
+     "name": "cv:verify-all",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#cv:verify-ats",
+     "pkg": "career-ops",
+     "name": "cv:verify-ats",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#cv:verify-facts",
+     "pkg": "career-ops",
+     "name": "cv:verify-facts",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#dedup",
+     "pkg": "career-ops",
+     "name": "dedup",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#digest",
+     "pkg": "career-ops",
+     "name": "digest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#doctor",
+     "pkg": "career-ops",
+     "name": "doctor",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#eval:golden",
+     "pkg": "career-ops",
+     "name": "eval:golden",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#extract",
+     "pkg": "career-ops",
+     "name": "extract",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#filter-audit",
+     "pkg": "career-ops",
+     "name": "filter-audit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#find",
+     "pkg": "career-ops",
+     "name": "find",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#fix-report-links",
+     "pkg": "career-ops",
+     "name": "fix-report-links",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#freshness",
+     "pkg": "career-ops",
+     "name": "freshness",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#gemini:eval",
+     "pkg": "career-ops",
+     "name": "gemini:eval",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#harvest:buildlist",
+     "pkg": "career-ops",
+     "name": "harvest:buildlist",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#ics-interview",
+     "pkg": "career-ops",
+     "name": "ics-interview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#img-to-pdf",
+     "pkg": "career-ops",
+     "name": "img-to-pdf",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#import-tracker",
+     "pkg": "career-ops",
+     "name": "import-tracker",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#interview-jd-terms",
+     "pkg": "career-ops",
+     "name": "interview-jd-terms",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#invite-match",
+     "pkg": "career-ops",
+     "name": "invite-match",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#jd-archive",
+     "pkg": "career-ops",
+     "name": "jd-archive",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#jd:similarity",
+     "pkg": "career-ops",
+     "name": "jd:similarity",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#keyword-match",
+     "pkg": "career-ops",
+     "name": "keyword-match",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#lint",
+     "pkg": "career-ops",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#liveness",
+     "pkg": "career-ops",
+     "name": "liveness",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#manifesto",
+     "pkg": "career-ops",
+     "name": "manifesto",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#merge",
+     "pkg": "career-ops",
+     "name": "merge",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#normalize",
+     "pkg": "career-ops",
+     "name": "normalize",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#ollama:eval",
+     "pkg": "career-ops",
+     "name": "ollama:eval",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#openai:eval",
+     "pkg": "career-ops",
+     "name": "openai:eval",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#openai:tailor",
+     "pkg": "career-ops",
+     "name": "openai:tailor",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#or",
+     "pkg": "career-ops",
+     "name": "or",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#or:apply",
+     "pkg": "career-ops",
+     "name": "or:apply",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#or:eval",
+     "pkg": "career-ops",
+     "name": "or:eval",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#or:pipeline",
+     "pkg": "career-ops",
+     "name": "or:pipeline",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#or:scan",
+     "pkg": "career-ops",
+     "name": "or:scan",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#panelist-roles",
+     "pkg": "career-ops",
+     "name": "panelist-roles",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#paste-reply",
+     "pkg": "career-ops",
+     "name": "paste-reply",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#patterns",
+     "pkg": "career-ops",
+     "name": "patterns",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#pdf",
+     "pkg": "career-ops",
+     "name": "pdf",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#pii:restore",
+     "pkg": "career-ops",
+     "name": "pii:restore",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#pii:scrub",
+     "pkg": "career-ops",
+     "name": "pii:scrub",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#pii:status",
+     "pkg": "career-ops",
+     "name": "pii:status",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#plan-ics",
+     "pkg": "career-ops",
+     "name": "plan-ics",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#posting-guard",
+     "pkg": "career-ops",
+     "name": "posting-guard",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#postinstall",
+     "pkg": "career-ops",
+     "name": "postinstall",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#prepare:application",
+     "pkg": "career-ops",
+     "name": "prepare:application",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#privacy:status",
+     "pkg": "career-ops",
+     "name": "privacy:status",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#reconcile",
+     "pkg": "career-ops",
+     "name": "reconcile",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#reeval-candidates",
+     "pkg": "career-ops",
+     "name": "reeval-candidates",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#rejection-latency",
+     "pkg": "career-ops",
+     "name": "rejection-latency",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#reposts",
+     "pkg": "career-ops",
+     "name": "reposts",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#role-clarity",
+     "pkg": "career-ops",
+     "name": "role-clarity",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#rollback",
+     "pkg": "career-ops",
+     "name": "rollback",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#scan",
+     "pkg": "career-ops",
+     "name": "scan",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#scan:dayforce",
+     "pkg": "career-ops",
+     "name": "scan:dayforce",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#scan:full",
+     "pkg": "career-ops",
+     "name": "scan:full",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#scan:hn",
+     "pkg": "career-ops",
+     "name": "scan:hn",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#scan:interamt",
+     "pkg": "career-ops",
+     "name": "scan:interamt",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#scan:seeds",
+     "pkg": "career-ops",
+     "name": "scan:seeds",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#scan:seek",
+     "pkg": "career-ops",
+     "name": "scan:seek",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#scan:topdev",
+     "pkg": "career-ops",
+     "name": "scan:topdev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#scan:yc",
+     "pkg": "career-ops",
+     "name": "scan:yc",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#serve:dashboard",
+     "pkg": "career-ops",
+     "name": "serve:dashboard",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#skill-proof",
+     "pkg": "career-ops",
+     "name": "skill-proof",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#star",
+     "pkg": "career-ops",
+     "name": "star",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#sync-check",
+     "pkg": "career-ops",
+     "name": "sync-check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#test:cv-visual",
+     "pkg": "career-ops",
+     "name": "test:cv-visual",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#test:cv-visual:update",
+     "pkg": "career-ops",
+     "name": "test:cv-visual:update",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#tracker",
+     "pkg": "career-ops",
+     "name": "tracker",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#ui",
+     "pkg": "career-ops",
+     "name": "ui",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#update",
+     "pkg": "career-ops",
+     "name": "update",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#update:check",
+     "pkg": "career-ops",
+     "name": "update:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#update:test",
+     "pkg": "career-ops",
+     "name": "update:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#upskill",
+     "pkg": "career-ops",
+     "name": "upskill",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#validate:portals",
+     "pkg": "career-ops",
+     "name": "validate:portals",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#verify",
+     "pkg": "career-ops",
+     "name": "verify",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "career-ops#verify:portals",
+     "pkg": "career-ops",
+     "name": "verify:portals",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "@career-ops/web#dev"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 11,
+    "edges": 13,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Classify the change",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "cv-visual",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 1.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Browser and LaTeX suites",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.2,
+     "workMin": 1.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Upgrade regression gate",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "suite (ubuntu-latest, 1/2)",
+     "needs": [
+      "changes"
+     ],
+     "onPath": true,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 5.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "suite (ubuntu-latest, 2/2)",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 4.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Dependency audit",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (macos-latest)",
+     "needs": [
+      "changes",
+      "suite-macos"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (windows-latest)",
+     "needs": [
+      "changes",
+      "suite-windows"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.3,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (ubuntu-latest)",
+     "needs": [
+      "changes",
+      "suite-ubuntu"
+     ],
+     "onPath": true,
+     "blockedMin": 5.5,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "cv-visual",
+     "to": "changes"
+    },
+    {
+     "from": "Browser and LaTeX suites",
+     "to": "changes"
+    },
+    {
+     "from": "Upgrade regression gate",
+     "to": "changes"
+    },
+    {
+     "from": "suite (ubuntu-latest, 1/2)",
+     "to": "changes"
+    },
+    {
+     "from": "suite (ubuntu-latest, 2/2)",
+     "to": "changes"
+    },
+    {
+     "from": "Dependency audit",
+     "to": "changes"
+    },
+    {
+     "from": "test (macos-latest)",
+     "to": "changes"
+    },
+    {
+     "from": "test (macos-latest)",
+     "to": "suite-macos"
+    },
+    {
+     "from": "test (windows-latest)",
+     "to": "changes"
+    },
+    {
+     "from": "test (windows-latest)",
+     "to": "suite-windows"
+    },
+    {
+     "from": "test (ubuntu-latest)",
+     "to": "changes"
+    },
+    {
+     "from": "test (ubuntu-latest)",
+     "to": "suite-ubuntu"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "Classify the change",
+    "suite (ubuntu-latest, 1/2)",
+    "test (ubuntu-latest)"
+   ],
+   "pathMinP50": 7.3,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"suite (ubuntu-latest, #)\": the slowest shard takes 1.42× the median, 15% idle; balance shards by measured time",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "2 test files take over 10 s; the slowest, github.com/santifer/career-ops/dashboard, takes 32 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "p90 is 2.1× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 325 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 111,
+ "read": {
+  "calls": 111,
+  "fromCache": 0
+ }
+}

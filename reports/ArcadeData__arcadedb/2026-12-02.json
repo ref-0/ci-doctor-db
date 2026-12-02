@@ -1,0 +1,2666 @@
+{
+ "repo": "ArcadeData/arcadedb",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 5.3,
+  "stars": 1273,
+  "forks": 174,
+  "languages": [
+   [
+    "Java",
+    96
+   ],
+   [
+    "JavaScript",
+    1
+   ],
+   [
+    "Gherkin",
+    1
+   ],
+   [
+    "TypeScript",
+    0
+   ]
+  ],
+  "linesOfCode": 3897388,
+  "files": 9542,
+  "sourceFiles": 8718,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 1461067,
+   "tests": 2288438,
+   "integration": 147883,
+   "support": 0
+  },
+  "testShare": 0.6251163760220018,
+  "packages": {
+   "npm": 3,
+   "cargo": 0,
+   "go": 1,
+   "python": 1
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 227.4,
+  "pace": 1.5,
+  "activeAuthors28d": "≥5",
+  "prsOpenedPerWeek": 619.2,
+  "prsMergedPerWeek": 401.3,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 14.3,
+   "p90": 136,
+   "n": 100
+  },
+  "prRunsPerDay": 2477.4,
+  "runsPerMergedPr": 43.2
+ },
+ "window": {
+  "days": 0.6,
+  "runs": 964,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 1.6
+ },
+ "size": "large",
+ "headsPerWeek": 2816,
+ "score": 23,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 7,
+  "reliability": 58,
+  "efficiency": 35
+ },
+ "detail": {
+  "speed": {
+   "wait": 11,
+   "forSize": 3,
+   "tail": 8
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 0
+  },
+  "efficiency": {
+   "minutesPerPr": 35,
+   "runsPerPr": 13,
+   "setup": 86,
+   "queue": 0,
+   "shardIdle": null,
+   "path": null,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 58071.3,
+  "prBilledMinutesPerDay": 63277.5,
+  "jobMinutesPerMergedPr": 1012.9,
+  "prVcpuMinutesPerDay": 232285.4,
+  "vcpuMinutesPerMergedPr": 4051.6,
+  "expectedVcpuMinutesPerMergedPr": 2076.6,
+  "sizedShare": 1,
+  "usdPerMergedPr": 6.62,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.08,
+  "cancelledShare": 0.09,
+  "failedShare": 0.89,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Java CI - test",
+    "job": "integration-tests (rest, !e#e,!load-tests,!bench,!e#e-ha,!ha-raft,!integration,!postgresw,!bolt, ...",
+    "step": "Run Integration Tests with Coverage",
+    "runs": 3,
+    "p50Sec": 1503,
+    "p90Sec": 1514
+   },
+   {
+    "workflow": "Java CI - test",
+    "job": "unit-tests",
+    "step": "Run Unit Tests with Coverage",
+    "runs": 9,
+    "p50Sec": 1050,
+    "p90Sec": 1719
+   },
+   {
+    "workflow": "Java CI - test",
+    "job": "slow-unit-tests",
+    "step": "Run Slow Unit Tests with Coverage",
+    "runs": 3,
+    "p50Sec": 1007,
+    "p90Sec": 1204
+   },
+   {
+    "workflow": "Java CI - test",
+    "job": "integration-tests",
+    "step": "Run Integration Tests with Coverage",
+    "runs": 3,
+    "p50Sec": 993,
+    "p90Sec": 996
+   },
+   {
+    "workflow": "Java CI - test",
+    "job": "vector-unit-tests",
+    "step": "Run Vector Unit Tests with Coverage",
+    "runs": 3,
+    "p50Sec": 555,
+    "p90Sec": 637
+   },
+   {
+    "workflow": "Java CI - test",
+    "job": "studio-e#e-tests",
+    "step": "E2E Studio Tests",
+    "runs": 3,
+    "p50Sec": 466,
+    "p90Sec": 491
+   },
+   {
+    "workflow": "Java CI - test",
+    "job": "slow-unit-tests",
+    "step": "Run Slow Unit Tests of the other modules with Coverage",
+    "runs": 3,
+    "p50Sec": 385,
+    "p90Sec": 440
+   },
+   {
+    "workflow": "Java CI - test",
+    "job": "build-and-package",
+    "step": "Build and package with Maven Docker profile",
+    "runs": 3,
+    "p50Sec": 246,
+    "p90Sec": 256
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 80,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 483,
+    "queueP90Sec": 992,
+    "setupMinPerJob": 0.46
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 519.1,
+  "expectedWait": 24.8,
+  "workflowsOnPrs": 6
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "how the jobs are wired couldn't be measured"
+  ],
+  "measured": 0.97,
+  "missing": [
+   "efficiency.path"
+  ],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [
+    {
+     "ci": "Jenkins",
+     "path": "Jenkinsfile"
+    }
+   ],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 247,
+  "ranHeads": 247,
+  "timed": 186,
+  "p50": 59.38333333333333,
+  "p75": 84.26666666666667,
+  "p90": 106.86666666666666,
+  "redRate": 0.9919028340080972,
+  "rerunRate": 0.004048582995951417,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.145748987854251,
+  "botHeads": 0,
+  "lightHeads": 24,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Java CI - test",
+    179
+   ],
+   [
+    "Classify Pull Requests",
+    7
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/mvn-test.yml",
+  "redBy": [
+   [
+    "Meterian Scanner workflow",
+    244
+   ],
+   [
+    "Java CI - test",
+    184
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Label referenced issue as in progress"
+  ],
+  "heavyWorkflows": [
+   "Java CI - test"
+  ],
+  "allPushesP50": 54.2
+ },
+ "main": {
+  "heads": 60,
+  "p50": 85.1,
+  "p90": 178.36666666666667,
+  "redRate": 1,
+  "redBy": [
+   [
+    "Meterian Scanner workflow",
+    60
+   ],
+   [
+    "Java CI - test",
+    36
+   ]
+  ]
+ },
+ "botRunShare": 0.04588170259812051,
+ "jobs": {
+  "runsSampled": 3,
+  "jobs": 20,
+  "spanMin": 96.93333333333334,
+  "jobMinutes": 177.6,
+  "billedMinutes": 187,
+  "subMinuteJobs": 3,
+  "queueP50Sec": 854,
+  "queueP90Sec": 2012,
+  "setupShare": 0.07128327584682055,
+  "setupMinPerJob": 0.6716666666666666,
+  "critical": {
+   "name": "CI Status",
+   "minutes": 0.05,
+   "shareOfSpan": 0.000515818431911967
+  },
+  "longest": {
+   "name": "slow-unit-tests",
+   "minutes": 28.333333333333332
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    60
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 3,
+  "runsUsed": 0,
+  "runsLeftOut": 3,
+  "leftOutBecause": [
+   {
+    "why": "a job the YAML doesn't name, or could name two ways",
+    "runs": 3
+   }
+  ],
+  "workflows": [
+   ".github/workflows/mvn-test.yml"
+  ],
+  "jobs": 17,
+  "edges": 34,
+  "matrixJobs": 2,
+  "reusableCalls": 0,
+  "gateEnd": [],
+  "chain": [],
+  "chainRuns": 0,
+  "pathJobsP50": null,
+  "pathMinP50": null,
+  "blockedMinP50": null,
+  "queueMinP50": null,
+  "hiddenMinP50": null,
+  "workMinP50": null,
+  "setupInPathMinP50": null,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [
+   "integration-tests (rest, !e2e,!load-tests,!bench,!e2e-ha,!ha-raft,!integration,!postgresw,!bolt, ..."
+  ],
+  "ambiguous": [],
+  "skippedP50": null,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46751416468,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 96.9,
+    "path": [
+     "build-and-package",
+     "unit-tests (engine, engine, 2)",
+     "coverage-report",
+     "CI Status"
+    ],
+    "topBlocker": "build-and-package",
+    "jobs": [
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 16,
+      "endMin": 18.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 16,
+      "workMin": 2.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "build-and-package",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 18.3,
+      "endMin": 24.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 18.3,
+      "workMin": 5.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration-tests (rest, !e2e,!load-tests,!bench,!e2e-ha,!ha-raft,!integration,!postgresw,!bolt, ...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 24.1,
+      "startMin": 35.8,
+      "endMin": 62,
+      "blockedMin": 0,
+      "hiddenMin": 24.1,
+      "queueMin": 11.7,
+      "workMin": 26.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "builder-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 44.2,
+      "endMin": 48.6,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 20.1,
+      "workMin": 4.4,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration-tests (protocols, integration,postgresw,bolt)",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 38.4,
+      "endMin": 56.4,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 14.2,
+      "workMin": 18,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "slow-unit-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 39.4,
+      "endMin": 67.8,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 15.3,
+      "workMin": 28.3,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit-tests (engine, engine, 2)",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 52.7,
+      "endMin": 76.8,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 28.6,
+      "workMin": 24.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "csharp-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 58.2,
+      "endMin": 59.3,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 34.1,
+      "workMin": 1.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit-tests (ha-raft, ha-raft, 1)",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 50.4,
+      "endMin": 68,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 26.2,
+      "workMin": 17.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "go-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 36.2,
+      "endMin": 36.7,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 12.1,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "js-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 57.8,
+      "endMin": 59,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 33.7,
+      "workMin": 1.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vector-unit-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 52.5,
+      "endMin": 61.1,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 28.4,
+      "workMin": 8.5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "opencypher-tck-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 40,
+      "endMin": 43.9,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 15.9,
+      "workMin": 3.9,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 51.3,
+      "endMin": 52.7,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 27.2,
+      "workMin": 1.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "client-smoke-test",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 43.9,
+      "endMin": 44.7,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 19.8,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "java-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 36.5,
+      "endMin": 37.7,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 12.4,
+      "workMin": 1.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit-tests (modules, !engine,!ha-raft,!e2e,!load-tests, 2, -Pfork-isolation)",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 54.1,
+      "endMin": 67.5,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 29.9,
+      "workMin": 13.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "studio-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 24.1,
+      "createdMin": 24.1,
+      "startMin": 48.5,
+      "endMin": 55.8,
+      "blockedMin": 24.1,
+      "hiddenMin": 0,
+      "queueMin": 24.4,
+      "workMin": 7.3,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage-report",
+      "needs": [
+       "unit-tests",
+       "integration-tests",
+       "slow-unit-tests",
+       "vector-unit-tests",
+       "opencypher-tck-tests"
+      ],
+      "readyMin": 76.8,
+      "createdMin": 76.8,
+      "startMin": 88.5,
+      "endMin": 90.5,
+      "blockedMin": 76.8,
+      "hiddenMin": 0,
+      "queueMin": 11.7,
+      "workMin": 2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI Status",
+      "needs": [
+       "lint",
+       "build-and-package",
+       "unit-tests",
+       "slow-unit-tests",
+       "vector-unit-tests",
+       "opencypher-tck-tests",
+       "integration-tests",
+       "builder-tests",
+       "java-e2e-tests",
+       "js-e2e-tests",
+       "client-smoke-test",
+       "studio-e2e-tests",
+       "python-e2e-tests",
+       "csharp-e2e-tests",
+       "go-e2e-tests",
+       "coverage-report"
+      ],
+      "readyMin": 90.5,
+      "createdMin": 90.5,
+      "startMin": 96.9,
+      "endMin": 96.9,
+      "blockedMin": 90.5,
+      "hiddenMin": 0,
+      "queueMin": 6.4,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46745037579,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 109.3,
+    "path": [
+     "build-and-package",
+     "unit-tests (engine, engine, 2)",
+     "coverage-report",
+     "CI Status"
+    ],
+    "topBlocker": "build-and-package",
+    "jobs": [
+     {
+      "name": "build-and-package",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 16.6,
+      "endMin": 22.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 16.6,
+      "workMin": 5.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 24.8,
+      "endMin": 27,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 24.8,
+      "workMin": 2.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "slow-unit-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 32.7,
+      "endMin": 63.8,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 10.2,
+      "workMin": 31.2,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vector-unit-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 34.3,
+      "endMin": 47.5,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 11.8,
+      "workMin": 13.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "opencypher-tck-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 59.3,
+      "endMin": 63.4,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 36.8,
+      "workMin": 4.1,
+      "setupMin": 2.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "builder-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 50.1,
+      "endMin": 54.5,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 27.7,
+      "workMin": 4.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "java-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 42.3,
+      "endMin": 43.6,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 19.9,
+      "workMin": 1.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 40,
+      "endMin": 41.4,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 17.6,
+      "workMin": 1.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration-tests (rest, !e2e,!load-tests,!bench,!e2e-ha,!ha-raft,!integration,!postgresw,!bolt, ...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 22.5,
+      "startMin": 40.1,
+      "endMin": 67.3,
+      "blockedMin": 0,
+      "hiddenMin": 22.5,
+      "queueMin": 17.7,
+      "workMin": 27.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration-tests (protocols, integration,postgresw,bolt)",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 33,
+      "endMin": 50.9,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 10.6,
+      "workMin": 17.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "js-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 38.6,
+      "endMin": 40.2,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 16.1,
+      "workMin": 1.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "studio-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 54.8,
+      "endMin": 62.3,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 32.3,
+      "workMin": 7.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "csharp-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 41.7,
+      "endMin": 42.9,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 19.2,
+      "workMin": 1.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit-tests (engine, engine, 2)",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 56,
+      "endMin": 85.9,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 33.5,
+      "workMin": 29.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "client-smoke-test",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 60.1,
+      "endMin": 63.6,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 37.6,
+      "workMin": 3.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "go-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 57.7,
+      "endMin": 58.4,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 35.3,
+      "workMin": 0.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit-tests (modules, !engine,!ha-raft,!e2e,!load-tests, 2, -Pfork-isolation)",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 58.4,
+      "endMin": 74,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 35.9,
+      "workMin": 15.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit-tests (ha-raft, ha-raft, 1)",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 22.5,
+      "createdMin": 22.5,
+      "startMin": 52.2,
+      "endMin": 71.1,
+      "blockedMin": 22.5,
+      "hiddenMin": 0,
+      "queueMin": 29.7,
+      "workMin": 19,
+      "setupMin": 2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage-report",
+      "needs": [
+       "unit-tests",
+       "integration-tests",
+       "slow-unit-tests",
+       "vector-unit-tests",
+       "opencypher-tck-tests"
+      ],
+      "readyMin": 85.9,
+      "createdMin": 85.9,
+      "startMin": 101.4,
+      "endMin": 103.3,
+      "blockedMin": 85.9,
+      "hiddenMin": 0,
+      "queueMin": 15.6,
+      "workMin": 1.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI Status",
+      "needs": [
+       "lint",
+       "build-and-package",
+       "unit-tests",
+       "slow-unit-tests",
+       "vector-unit-tests",
+       "opencypher-tck-tests",
+       "integration-tests",
+       "builder-tests",
+       "java-e2e-tests",
+       "js-e2e-tests",
+       "client-smoke-test",
+       "studio-e2e-tests",
+       "python-e2e-tests",
+       "csharp-e2e-tests",
+       "go-e2e-tests",
+       "coverage-report"
+      ],
+      "readyMin": 103.3,
+      "createdMin": 103.3,
+      "startMin": 109.3,
+      "endMin": 109.3,
+      "blockedMin": 103.3,
+      "hiddenMin": 0,
+      "queueMin": 5.9,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46685458991,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 32.4,
+    "path": [
+     "build-and-package",
+     "slow-unit-tests",
+     "coverage-report",
+     "CI Status"
+    ],
+    "topBlocker": "build-and-package",
+    "jobs": [
+     {
+      "name": "build-and-package",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.5,
+      "endMin": 6.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 4.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 2.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "slow-unit-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 30.5,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 24.3,
+      "setupMin": 2.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "opencypher-tck-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 12.2,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6,
+      "setupMin": 3.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "client-smoke-test",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 7.1,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "js-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 8,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "builder-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.6,
+      "endMin": 11.4,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 4.8,
+      "setupMin": 2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "studio-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 13,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "java-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 9.9,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.7,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit-tests (engine, engine, 2)",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 30,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 23.8,
+      "setupMin": 3.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vector-unit-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 20.7,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration-tests (rest, !e2e,!load-tests,!bench,!e2e-ha,!ha-raft,!integration,!postgresw,!bolt, ...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 30.1,
+      "blockedMin": 0,
+      "hiddenMin": 6.1,
+      "queueMin": 0.1,
+      "workMin": 23.9,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit-tests (ha-raft, ha-raft, 1)",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 25.7,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.5,
+      "setupMin": 2.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "unit-tests (modules, !engine,!ha-raft,!e2e,!load-tests, 2, -Pfork-isolation)",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 22.3,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 16.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "integration-tests (protocols, integration,postgresw,bolt)",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.3,
+      "endMin": 25.7,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.4,
+      "setupMin": 2.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "go-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 6.7,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "python-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.3,
+      "endMin": 7.9,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "csharp-e2e-tests",
+      "needs": [
+       "build-and-package"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.2,
+      "endMin": 7.6,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "coverage-report",
+      "needs": [
+       "unit-tests",
+       "integration-tests",
+       "slow-unit-tests",
+       "vector-unit-tests",
+       "opencypher-tck-tests"
+      ],
+      "readyMin": 30.5,
+      "createdMin": 30.5,
+      "startMin": 30.5,
+      "endMin": 32.3,
+      "blockedMin": 30.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI Status",
+      "needs": [
+       "lint",
+       "build-and-package",
+       "unit-tests",
+       "slow-unit-tests",
+       "vector-unit-tests",
+       "opencypher-tck-tests",
+       "integration-tests",
+       "builder-tests",
+       "java-e2e-tests",
+       "js-e2e-tests",
+       "client-smoke-test",
+       "studio-e2e-tests",
+       "python-e2e-tests",
+       "csharp-e2e-tests",
+       "go-e2e-tests",
+       "coverage-report"
+      ],
+      "readyMin": 32.3,
+      "createdMin": 32.3,
+      "startMin": 32.3,
+      "endMin": 32.4,
+      "blockedMin": 32.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 30,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": null,
+  "draftSkip": true,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
+  "frozenInstall": true,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": true,
+  "hints": [
+   {
+    "practice": "affected",
+    "path": ".github/workflows/e2e-dependency-audit.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/bolt-conformance-spec.yml",
+   "pathFilters": ".github/workflows/bolt-conformance-spec.yml",
+   "draftSkip": ".github/workflows/classify-pr.yml",
+   "mergeQueue": ".github/workflows/mvn-test.yml",
+   "scheduled": ".github/workflows/benchmark-tests.yml",
+   "depCache": ".github/workflows/benchmark-tests.yml",
+   "stableCacheKeys": ".github/workflows/benchmark-tests.yml",
+   "frozenInstall": ".github/workflows/bolt-nightly.yml",
+   "shardsConfigured": ".github/workflows/mvn-test.yml",
+   "timeouts": ".github/workflows/benchmark-tests.yml",
+   "testResults": ".github/workflows/benchmark-tests.yml",
+   "depBotsBatched": ".github/dependabot.yml",
+   "agentRules": ".claude/skills/census-tests/SKILL.md",
+   "preCommit": ".pre-commit-config.yaml"
+  },
+  "unknown": [
+   "affected: .github/workflows/e2e-dependency-audit.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Java",
+    96
+   ],
+   [
+    "JavaScript",
+    1
+   ],
+   [
+    "Gherkin",
+    1
+   ],
+   [
+    "TypeScript",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pip",
+    "Go modules"
+   ],
+   "tools": [
+    "Maven"
+   ]
+  },
+  "packages": {
+   "npm": 3,
+   "cargo": 0,
+   "go": 1,
+   "python": 1
+  },
+  "testRunners": [
+   "Jest",
+   "Playwright",
+   "node:test",
+   "go test",
+   "pytest"
+  ],
+  "lintFormat": [
+   "Prettier"
+  ],
+  "libraries": [
+   {
+    "name": "testcontainers",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "github.com/jackc/pgx/v5",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/neo4j/neo4j-go-driver/v5",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/stretchr/testify",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/testcontainers/testcontainers-go",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "@fortawesome/fontawesome-free",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@popperjs/core",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "bootstrap",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "codemirror",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "copy-webpack-plugin",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "css-loader",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "cytoscape",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "cytoscape-cxtmenu",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "cytoscape-fcose",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "cytoscape-node-html-label",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "d3-force",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "datatables.net",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "datatables.net-bs5",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "datatables.net-buttons",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "datatables.net-buttons-bs5",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    60
+   ]
+  ],
+  "agentFiles": [
+   "CLAUDE.md",
+   ".claude/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "arcadedb.com/e2e-go",
+     "path": "e2e-go/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "js",
+     "path": "e2e-js/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "arcadedb-e2e-python",
+     "path": "e2e-python/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "arcadedb-e2e-tests",
+     "path": "e2e-studio/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "arcadedb-studio",
+     "path": "studio/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 5,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 5,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "arcadedb-e2e-python",
+     "dir": "e2e-python",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-e2e-tests",
+     "dir": "e2e-studio",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-studio",
+     "dir": "studio",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "arcadedb.com/e2e-go",
+     "dir": "e2e-go",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "js",
+     "dir": "e2e-js",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "arcadedb.com/e2e-go"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 2,
+    "edges": 0,
+    "packages": 3,
+    "packagesWithEntries": 2,
+    "filesRead": 0,
+    "undecided": 1
+   },
+   "nodes": [
+    {
+     "id": "arcadedb-studio#.",
+     "pkg": "arcadedb-studio",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "studio/src/main/resources/static/index.html",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "js#.",
+     "pkg": "js",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "1 entry of 2 unknown, such as js#.: every target is build output that isn't in the tree, with no source beside it"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 21,
+    "edges": 7,
+    "cached": 0,
+    "trackedFiles": 9542
+   },
+   "nodes": [
+    {
+     "id": "arcadedb-e2e-tests#install-browsers",
+     "pkg": "arcadedb-e2e-tests",
+     "name": "install-browsers",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-e2e-tests#test",
+     "pkg": "arcadedb-e2e-tests",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-e2e-tests#test:debug",
+     "pkg": "arcadedb-e2e-tests",
+     "name": "test:debug",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-e2e-tests#test:headed",
+     "pkg": "arcadedb-e2e-tests",
+     "name": "test:headed",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-e2e-tests#test:report",
+     "pkg": "arcadedb-e2e-tests",
+     "name": "test:report",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-studio#audit",
+     "pkg": "arcadedb-studio",
+     "name": "audit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-studio#audit-fix",
+     "pkg": "arcadedb-studio",
+     "name": "audit-fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-studio#build",
+     "pkg": "arcadedb-studio",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "arcadedb-studio#clean",
+     "pkg": "arcadedb-studio",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-studio#copy-swagger-ui",
+     "pkg": "arcadedb-studio",
+     "name": "copy-swagger-ui",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-studio#dev",
+     "pkg": "arcadedb-studio",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-studio#outdated",
+     "pkg": "arcadedb-studio",
+     "name": "outdated",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-studio#prebuild",
+     "pkg": "arcadedb-studio",
+     "name": "prebuild",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "arcadedb-studio#precommit",
+     "pkg": "arcadedb-studio",
+     "name": "precommit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "arcadedb-studio#prepare",
+     "pkg": "arcadedb-studio",
+     "name": "prepare",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "arcadedb-studio#security-audit",
+     "pkg": "arcadedb-studio",
+     "name": "security-audit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-studio#security-check",
+     "pkg": "arcadedb-studio",
+     "name": "security-check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-studio#test",
+     "pkg": "arcadedb-studio",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-studio#update",
+     "pkg": "arcadedb-studio",
+     "name": "update",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "arcadedb-studio#version",
+     "pkg": "arcadedb-studio",
+     "name": "version",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "js#test",
+     "pkg": "js",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "arcadedb-studio#prebuild",
+     "to": "arcadedb-studio#copy-swagger-ui",
+     "how": "calls"
+    },
+    {
+     "from": "arcadedb-studio#build",
+     "to": "arcadedb-studio#prebuild",
+     "how": "lifecycle"
+    },
+    {
+     "from": "arcadedb-studio#precommit",
+     "to": "arcadedb-studio#security-check",
+     "how": "calls"
+    },
+    {
+     "from": "arcadedb-studio#precommit",
+     "to": "arcadedb-studio#build",
+     "how": "calls"
+    },
+    {
+     "from": "arcadedb-studio#prepare",
+     "to": "arcadedb-studio#security-check",
+     "how": "calls"
+    },
+    {
+     "from": "arcadedb-studio#version",
+     "to": "arcadedb-studio#security-check",
+     "how": "calls"
+    },
+    {
+     "from": "arcadedb-studio#version",
+     "to": "arcadedb-studio#build",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 4,
+   "chain": [
+    "arcadedb-studio#precommit",
+    "arcadedb-studio#build",
+    "arcadedb-studio#prebuild",
+    "arcadedb-studio#copy-swagger-ui"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 17,
+    "edges": 34,
+    "runs": 0,
+    "runsOf": 3
+   },
+   "nodes": [
+    {
+     "id": "lint",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 16,
+     "workMin": 2.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "build-and-package",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 18.3,
+     "workMin": 5.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration-tests (rest, !e2e,!load-tests,!bench,!e2e-ha,!ha-raft,!integration,!postgresw,!bolt, ...",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 11.7,
+     "workMin": 26.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "builder-tests",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 20.1,
+     "workMin": 4.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "integration-tests (protocols, integration,postgresw,bolt)",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 14.2,
+     "workMin": 18,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "slow-unit-tests",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 15.3,
+     "workMin": 28.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "unit-tests (engine, engine, 2)",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": true,
+     "blockedMin": 24.1,
+     "queueMin": 28.6,
+     "workMin": 24.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "csharp-e2e-tests",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 34.1,
+     "workMin": 1.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "unit-tests (ha-raft, ha-raft, 1)",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 26.2,
+     "workMin": 17.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "go-e2e-tests",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 12.1,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "js-e2e-tests",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 33.7,
+     "workMin": 1.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "vector-unit-tests",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 28.4,
+     "workMin": 8.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "opencypher-tck-tests",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 15.9,
+     "workMin": 3.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "python-e2e-tests",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 27.2,
+     "workMin": 1.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "client-smoke-test",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 19.8,
+     "workMin": 0.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "java-e2e-tests",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 12.4,
+     "workMin": 1.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "unit-tests (modules, !engine,!ha-raft,!e2e,!load-tests, 2, -Pfork-isolation)",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 29.9,
+     "workMin": 13.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "studio-e2e-tests",
+     "needs": [
+      "build-and-package"
+     ],
+     "onPath": false,
+     "blockedMin": 24.1,
+     "queueMin": 24.4,
+     "workMin": 7.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "coverage-report",
+     "needs": [
+      "unit-tests",
+      "integration-tests",
+      "slow-unit-tests",
+      "vector-unit-tests",
+      "opencypher-tck-tests"
+     ],
+     "onPath": true,
+     "blockedMin": 76.8,
+     "queueMin": 11.7,
+     "workMin": 2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "CI Status",
+     "needs": [
+      "lint",
+      "build-and-package",
+      "unit-tests",
+      "slow-unit-tests",
+      "vector-unit-tests",
+      "opencypher-tck-tests",
+      "integration-tests",
+      "builder-tests",
+      "java-e2e-tests",
+      "js-e2e-tests",
+      "client-smoke-test",
+      "studio-e2e-tests",
+      "python-e2e-tests",
+      "csharp-e2e-tests",
+      "go-e2e-tests",
+      "coverage-report"
+     ],
+     "onPath": true,
+     "blockedMin": 90.5,
+     "queueMin": 6.4,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "builder-tests",
+     "to": "build-and-package"
+    },
+    {
+     "from": "integration-tests (protocols, integration,postgresw,bolt)",
+     "to": "build-and-package"
+    },
+    {
+     "from": "slow-unit-tests",
+     "to": "build-and-package"
+    },
+    {
+     "from": "unit-tests (engine, engine, 2)",
+     "to": "build-and-package"
+    },
+    {
+     "from": "csharp-e2e-tests",
+     "to": "build-and-package"
+    },
+    {
+     "from": "unit-tests (ha-raft, ha-raft, 1)",
+     "to": "build-and-package"
+    },
+    {
+     "from": "go-e2e-tests",
+     "to": "build-and-package"
+    },
+    {
+     "from": "js-e2e-tests",
+     "to": "build-and-package"
+    },
+    {
+     "from": "vector-unit-tests",
+     "to": "build-and-package"
+    },
+    {
+     "from": "opencypher-tck-tests",
+     "to": "build-and-package"
+    },
+    {
+     "from": "python-e2e-tests",
+     "to": "build-and-package"
+    },
+    {
+     "from": "client-smoke-test",
+     "to": "build-and-package"
+    },
+    {
+     "from": "java-e2e-tests",
+     "to": "build-and-package"
+    },
+    {
+     "from": "unit-tests (modules, !engine,!ha-raft,!e2e,!load-tests, 2, -Pfork-isolation)",
+     "to": "build-and-package"
+    },
+    {
+     "from": "studio-e2e-tests",
+     "to": "build-and-package"
+    },
+    {
+     "from": "coverage-report",
+     "to": "unit-tests"
+    },
+    {
+     "from": "coverage-report",
+     "to": "integration-tests"
+    },
+    {
+     "from": "coverage-report",
+     "to": "slow-unit-tests"
+    },
+    {
+     "from": "coverage-report",
+     "to": "vector-unit-tests"
+    },
+    {
+     "from": "coverage-report",
+     "to": "opencypher-tck-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "lint"
+    },
+    {
+     "from": "CI Status",
+     "to": "build-and-package"
+    },
+    {
+     "from": "CI Status",
+     "to": "unit-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "slow-unit-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "vector-unit-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "opencypher-tck-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "integration-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "builder-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "java-e2e-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "js-e2e-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "client-smoke-test"
+    },
+    {
+     "from": "CI Status",
+     "to": "studio-e2e-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "python-e2e-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "csharp-e2e-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "go-e2e-tests"
+    },
+    {
+     "from": "CI Status",
+     "to": "coverage-report"
+    }
+   ],
+   "flags": [],
+   "chain": [],
+   "pathMinP50": null,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Jobs wait 2012 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Java it applies the principles, without a Java-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 120,
+ "read": {
+  "calls": 120,
+  "fromCache": 0
+ }
+}

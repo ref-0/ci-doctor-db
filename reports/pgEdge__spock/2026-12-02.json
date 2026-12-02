@@ -1,0 +1,766 @@
+{
+ "repo": "pgEdge/spock",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 3.9,
+  "stars": 770,
+  "forks": 61,
+  "languages": [
+   [
+    "C",
+    42
+   ],
+   [
+    "Perl",
+    28
+   ],
+   [
+    "Shell",
+    15
+   ],
+   [
+    "PLpgSQL",
+    13
+   ]
+  ],
+  "linesOfCode": 45738,
+  "files": 502,
+  "sourceFiles": 81,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 44632,
+   "tests": 1106,
+   "integration": 0,
+   "support": 0
+  },
+  "testShare": 0.02417117911568146,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 13.3,
+  "commitsPerWeekYear": 12.2,
+  "pace": 1,
+  "activeAuthors28d": 8,
+  "prsOpenedPerWeek": 5.8,
+  "prsMergedPerWeek": 7.7,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 200.2,
+   "p90": 984.7,
+   "n": 8
+  },
+  "prRunsPerDay": 21.4,
+  "runsPerMergedPr": 19.5
+ },
+ "window": {
+  "days": 7.3,
+  "runs": 156,
+  "runsInPeriod": 165,
+  "truncated": false,
+  "mainDays": 7.3
+ },
+ "size": "small",
+ "headsPerWeek": 28,
+ "score": 35,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 25,
+  "reliability": 50,
+  "efficiency": 52
+ },
+ "detail": {
+  "speed": {
+   "wait": 30,
+   "forSize": 13,
+   "tail": 40
+  },
+  "reliability": {
+   "flakes": 15,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 0,
+   "runsPerPr": 45,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": null,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 915.4,
+  "prBilledMinutesPerDay": 987.9,
+  "jobMinutesPerMergedPr": 832.8,
+  "prVcpuMinutesPerDay": 3661.8,
+  "vcpuMinutesPerMergedPr": 3331.4,
+  "expectedVcpuMinutesPerMergedPr": 478.9,
+  "sizedShare": 1,
+  "usdPerMergedPr": 5.39,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.07,
+  "cancelledShare": 0,
+  "failedShare": 0.17,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "policy-ci-gate",
+    "job": "ci-gate",
+    "step": "Wait for all other checks to pass",
+    "runs": 3,
+    "p50Sec": 1766,
+    "p90Sec": 1781
+   },
+   {
+    "workflow": "Running Regression Tests and Spockbench",
+    "job": "pull-and-test",
+    "step": "Run TAP tests",
+    "runs": 15,
+    "p50Sec": 861,
+    "p90Sec": 988
+   },
+   {
+    "workflow": "Regression tests compiled with SPOCK_RANDOM_DELAYS",
+    "job": "regress-random-delays",
+    "step": "Run regression tests",
+    "runs": 15,
+    "p50Sec": 425,
+    "p90Sec": 449
+   },
+   {
+    "workflow": "Running Regression Tests and Spockbench",
+    "job": "pull-and-test",
+    "step": "Run regression tests",
+    "runs": 15,
+    "p50Sec": 289,
+    "p90Sec": 313
+   },
+   {
+    "workflow": "Running installcheck tests on three-node Spock cluster",
+    "job": "installcheck",
+    "step": "Start docker cluster",
+    "runs": 15,
+    "p50Sec": 278,
+    "p90Sec": 334
+   },
+   {
+    "workflow": "Check pgindent formatting",
+    "job": "pgindent-check",
+    "step": "Build docker image (PG 18)",
+    "runs": 3,
+    "p50Sec": 226,
+    "p90Sec": 231
+   },
+   {
+    "workflow": "Regression tests compiled with SPOCK_RANDOM_DELAYS",
+    "job": "regress-random-delays",
+    "step": "Build docker image with SPOCK_RANDOM_DELAYS",
+    "runs": 15,
+    "p50Sec": 215,
+    "p90Sec": 235
+   },
+   {
+    "workflow": "Running Regression Tests and Spockbench",
+    "job": "pull-and-test",
+    "step": "Build docker container",
+    "runs": 15,
+    "p50Sec": 197,
+    "p90Sec": 222
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 111,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 3,
+    "setupMinPerJob": 0.32
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 119.7,
+  "expectedWait": 14.9,
+  "workflowsOnPrs": 6
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "how the jobs are wired couldn't be measured"
+  ],
+  "measured": 0.97,
+  "missing": [
+   "efficiency.path"
+  ],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 29,
+  "ranHeads": 29,
+  "timed": 21,
+  "p50": 30.366666666666667,
+  "p75": 31.133333333333333,
+  "p90": 39.833333333333336,
+  "redRate": 0.41379310344827586,
+  "rerunRate": 0.20689655172413793,
+  "passedOnRerunRate": 0.10344827586206896,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.034482758620689655,
+  "botHeads": 0,
+  "lightHeads": 1,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "policy-ci-gate",
+    16
+   ],
+   [
+    "Running Regression Tests and Spockbench",
+    4
+   ],
+   [
+    "Regression tests compiled with SPOCK_RANDOM_DELAYS",
+    1
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/policy-ci-gate.yml",
+  "redBy": [
+   [
+    "policy-ci-gate",
+    12
+   ],
+   [
+    "Running Regression Tests and Spockbench",
+    6
+   ],
+   [
+    "Check pgindent formatting",
+    3
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Running Regression Tests and Spockbench",
+   "Regression tests compiled with SPOCK_RANDOM_DELAYS",
+   "policy-ci-gate"
+  ],
+  "allPushesP50": 30.233333333333334
+ },
+ "main": {
+  "heads": 6,
+  "p50": 2.7666666666666666,
+  "p90": 4.616666666666666,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 1,
+  "spanMin": 30.216666666666665,
+  "jobMinutes": 30.183333333333334,
+  "billedMinutes": 31,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 2,
+  "queueP90Sec": 2,
+  "setupShare": 0,
+  "setupMinPerJob": 0,
+  "critical": {
+   "name": "ci-gate",
+   "minutes": 30.183333333333334,
+   "shareOfSpan": 0.9988968560397132
+  },
+  "longest": {
+   "name": "ci-gate",
+   "minutes": 30.183333333333334
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/policy-ci-gate.yml"
+  ],
+  "gateEnd": [
+   {
+    "name": "ci-gate",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "ci-gate",
+    "minutes": 30.2,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 30.2,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 30.2,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 0,
+  "workMinP50": 30.2,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": [
+    {
+     "step": "ci-gate: Wait for all other checks to pass",
+     "runs": 6
+    }
+   ]
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [
+   ".github/workflows/policy-ci-gate.yml couldn't be found, so its jobs are taken as waiting on nothing"
+  ],
+  "perRun": [
+   {
+    "id": 46823708402,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 2.1,
+    "path": [
+     "ci-gate"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "ci-gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46666624408,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 31.1,
+    "path": [
+     "ci-gate"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "ci-gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 31.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 31.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46611788050,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 30.8,
+    "path": [
+     "ci-gate"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "ci-gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 30.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 30.7,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46610358196,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 30.2,
+    "path": [
+     "ci-gate"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "ci-gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 30.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 30.2,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46606049579,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 30.4,
+    "path": [
+     "ci-gate"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "ci-gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 30.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 30.4,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46605908738,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 29.9,
+    "path": [
+     "ci-gate"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "ci-gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 29.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 29.9,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 13,
+  "cancelInProgress": true,
+  "pathFilters": null,
+  "affected": null,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": null,
+  "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": true,
+  "frozenInstall": null,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": null,
+  "testResults": null,
+  "artifactRetention": true,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "affected",
+    "path": ".github/workflows/release.yml",
+    "kind": "job"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/build-werror.yml",
+   "scheduled": ".github/workflows/build-werror.yml",
+   "depCache": ".github/workflows/build-werror.yml",
+   "stableCacheKeys": ".github/workflows/build-werror.yml",
+   "dockerLayerCache": ".github/workflows/cache-base-image.yml",
+   "timeouts": ".github/workflows/build-werror.yml",
+   "artifactRetention": ".github/workflows/installcheck-single-pg18.yml",
+   "agentRules": ".claude/skills/spock-commit-review/SKILL.md"
+  },
+  "unknown": [
+   ".github/workflows/release.yml calls a local action that isn't in the tree",
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "affected: .github/workflows/release.yml hints at it, in a form the scorer doesn't check (job)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C",
+    42
+   ],
+   [
+    "Perl",
+    28
+   ],
+   [
+    "Shell",
+    15
+   ],
+   [
+    "PLpgSQL",
+    13
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [],
+   "tools": [
+    "Make"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [],
+  "libraries": [],
+  "runners": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ],
+  "agentFiles": [
+   ".claude/skills"
+  ],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 502
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "ci-gate",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 2.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "ci-gate"
+   ],
+   "pathMinP50": 30.2,
+   "unknown": [
+    ".github/workflows/policy-ci-gate.yml couldn't be found, so its jobs are taken as waiting on nothing"
+   ]
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "10% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C it applies the principles, without a C-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 58,
+ "read": {
+  "calls": 58,
+  "fromCache": 0
+ }
+}

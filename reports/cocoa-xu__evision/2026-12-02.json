@@ -1,0 +1,769 @@
+{
+ "repo": "cocoa-xu/evision",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 5,
+  "stars": 394,
+  "forks": 30,
+  "languages": [
+   [
+    "Elixir",
+    41
+   ],
+   [
+    "Python",
+    26
+   ],
+   [
+    "C++",
+    24
+   ],
+   [
+    "Erlang",
+    2
+   ]
+  ],
+  "linesOfCode": 61877,
+  "files": 399,
+  "sourceFiles": 278,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 48234,
+   "tests": 13643,
+   "integration": 0,
+   "support": 0
+  },
+  "testShare": 0.22048275263923703,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 20,
+  "commitsPerWeekYear": 4.5,
+  "pace": 4.4,
+  "activeAuthors28d": 1,
+  "prsOpenedPerWeek": 9.7,
+  "prsMergedPerWeek": 9.7,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 0.9,
+   "p90": 2.3,
+   "n": 10
+  },
+  "prRunsPerDay": 13.6,
+  "runsPerMergedPr": 9.8
+ },
+ "window": {
+  "days": 7.2,
+  "runs": 98,
+  "runsInPeriod": 98,
+  "truncated": false,
+  "mainDays": 7.2
+ },
+ "size": "small",
+ "headsPerWeek": 15,
+ "score": 72,
+ "grade": "C+",
+ "band": "ok",
+ "parts": {
+  "speed": 65,
+  "reliability": 100,
+  "efficiency": 66
+ },
+ "detail": {
+  "speed": {
+   "wait": 76,
+   "forSize": 51,
+   "tail": 59
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 62,
+   "runsPerPr": 73,
+   "setup": 15,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 203,
+  "prBilledMinutesPerDay": 212.2,
+  "jobMinutesPerMergedPr": 146.8,
+  "prVcpuMinutesPerDay": 812,
+  "vcpuMinutesPerMergedPr": 587.1,
+  "expectedVcpuMinutesPerMergedPr": 529.2,
+  "sizedShare": 1,
+  "usdPerMergedPr": 1.79,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.04,
+  "cancelledShare": 0.34,
+  "failedShare": 0.01,
+  "osMatrix": {
+   "minutesShare": 0,
+   "jobs": [
+    "native"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "nerves-build",
+    "job": "mix_compile",
+    "step": "Make a nerves project",
+    "runs": 39,
+    "p50Sec": 452,
+    "p90Sec": 1651
+   },
+   {
+    "workflow": "macos-x86_64",
+    "job": "mix_test",
+    "step": "Mix Compile",
+    "runs": 3,
+    "p50Sec": 198,
+    "p90Sec": 254
+   },
+   {
+    "workflow": "windows-x86_64",
+    "job": "mix_test",
+    "step": "Mix Compile",
+    "runs": 3,
+    "p50Sec": 153,
+    "p90Sec": 174
+   },
+   {
+    "workflow": "macos-x86_64",
+    "job": "mix_test",
+    "step": "Mix Test",
+    "runs": 3,
+    "p50Sec": 130,
+    "p90Sec": 137
+   },
+   {
+    "workflow": "macos-x86_64",
+    "job": "mix_test",
+    "step": "Install FFmpeg, Erlang and Elixir",
+    "runs": 3,
+    "p50Sec": 83,
+    "p90Sec": 118
+   },
+   {
+    "workflow": "macos-x86_64",
+    "job": "mix_test",
+    "step": "Compile once again but without optional deps",
+    "runs": 3,
+    "p50Sec": 69,
+    "p90Sec": 107
+   },
+   {
+    "workflow": "linux-x86_64",
+    "job": "gnu",
+    "step": "Install system dependencies",
+    "runs": 3,
+    "p50Sec": 48,
+    "p90Sec": 55
+   },
+   {
+    "workflow": "native-numeric-casts",
+    "job": "s#x",
+    "step": "Install the cross compiler and emulator",
+    "runs": 3,
+    "p50Sec": 39,
+    "p90Sec": 41
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-22.04",
+    "jobs": 69,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 7,
+    "setupMinPerJob": 0.71
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 132.3,
+  "expectedWait": 8,
+  "workflowsOnPrs": 5
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "10 pushes were timed, under 20"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [
+    {
+     "ci": "GitLab CI",
+     "path": ".gitlab-ci.yml"
+    }
+   ],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 15,
+  "ranHeads": 15,
+  "timed": 10,
+  "p50": 8.8,
+  "p75": 14.016666666666667,
+  "p90": 22.783333333333335,
+  "redRate": 0.06666666666666667,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.3333333333333333,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "macos-x86_64",
+    9
+   ],
+   [
+    "linux-x86_64",
+    1
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/macos-x86_64.yml",
+  "redBy": [
+   [
+    "macos-x86_64",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "nerves-build",
+   "macos-x86_64"
+  ],
+  "allPushesP50": 8.8
+ },
+ "main": {
+  "heads": 10,
+  "p50": 11.1,
+  "p90": 46.28333333333333,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 1,
+  "spanMin": 10.116666666666667,
+  "jobMinutes": 10.016666666666667,
+  "billedMinutes": 11,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 4,
+  "queueP90Sec": 6,
+  "setupShare": 0.21390374331550802,
+  "setupMinPerJob": 2.95,
+  "critical": {
+   "name": "mix_test",
+   "minutes": 10.016666666666667,
+   "shareOfSpan": 0.9939975990396159
+  },
+  "longest": {
+   "name": "mix_test",
+   "minutes": 10.016666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/macos-x86_64.yml"
+  ],
+  "jobs": 1,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "mix_test",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "mix_test",
+    "minutes": 10.1,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 10,
+    "setupMin": 2.9
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 10.1,
+  "blockedMinP50": 0,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 10,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 45758274148,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 10.1,
+    "path": [
+     "mix_test"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "mix_test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 10.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10,
+      "setupMin": 3.1,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 45665106190,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.6,
+    "path": [
+     "mix_test"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "mix_test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.5,
+      "setupMin": 1.8,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 45660409739,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 12.7,
+    "path": [
+     "mix_test"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "mix_test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 12.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.6,
+      "setupMin": 2.7,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 45658801282,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 13.9,
+    "path": [
+     "mix_test"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "mix_test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 13.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13.8,
+      "setupMin": 3.6,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 45657752732,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 53.1,
+    "path": [
+     "mix_test"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "mix_test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 53.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 53.1,
+      "setupMin": 3.1,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 45655377007,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9,
+    "path": [
+     "mix_test"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "mix_test",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 8.9,
+      "setupMin": 2.9,
+      "runner": "macos-15-intel",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 16,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": false,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": null,
+  "hints": [
+   {
+    "practice": "preCommit",
+    "path": ".githooks/pre-commit",
+    "kind": "config"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/linux-cuda-gnu.yml",
+   "pathFilters": ".github/workflows/linux-cuda-gnu.yml",
+   "depCache": ".github/workflows/freebsd-precompile-x86_64.yml",
+   "compilerCache": ".github/workflows/freebsd-precompile-x86_64.yml",
+   "stableCacheKeys": ".github/workflows/freebsd-precompile-x86_64.yml",
+   "timeouts": ".github/workflows/native-numeric-casts.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "preCommit: .githooks/pre-commit hints at it, in a form the scorer doesn't check (config)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Elixir",
+    41
+   ],
+   [
+    "Python",
+    26
+   ],
+   [
+    "C++",
+    24
+   ],
+   [
+    "Erlang",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [],
+   "tools": [
+    "Make"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [],
+  "libraries": [],
+  "runners": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 399
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "mix_test",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 10,
+     "runner": "macos-15-intel",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "mix_test"
+   ],
+   "pathMinP50": 10.1,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Each job spends 3.0 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "\"mix_test\" runs 10 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "p90 is 2.6× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Move broad checks to a scheduled sweep",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Elixir it applies the principles, without a Elixir-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 39,
+ "read": {
+  "calls": 39,
+  "fromCache": 0
+ }
+}

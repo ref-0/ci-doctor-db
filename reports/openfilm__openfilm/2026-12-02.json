@@ -1,0 +1,6222 @@
+{
+ "repo": "openfilm/openfilm",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.2,
+  "stars": 10118,
+  "forks": 1005,
+  "languages": [
+   [
+    "TypeScript",
+    50
+   ],
+   [
+    "JavaScript",
+    47
+   ],
+   [
+    "CSS",
+    2
+   ],
+   [
+    "HTML",
+    0
+   ]
+  ],
+  "linesOfCode": 697097,
+  "files": 2482,
+  "sourceFiles": 1698,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 531360,
+   "tests": 132462,
+   "integration": 33275,
+   "support": 0
+  },
+  "testShare": 0.2377526609161518,
+  "packages": {
+   "npm": 27,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 22,
+  "commitsPerWeekYear": 5.9,
+  "pace": 3.7,
+  "activeAuthors28d": 17,
+  "prsOpenedPerWeek": 12.4,
+  "prsMergedPerWeek": 10.5,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 46.1,
+   "p90": 143.3,
+   "n": 11
+  },
+  "prRunsPerDay": 7.3,
+  "runsPerMergedPr": 4.9
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 54,
+  "runsInPeriod": 54,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "medium",
+ "headsPerWeek": 51,
+ "score": 37,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 26,
+  "reliability": 33,
+  "efficiency": 73
+ },
+ "detail": {
+  "speed": {
+   "wait": 29,
+   "forSize": 17,
+   "tail": 42
+  },
+  "reliability": {
+   "flakes": 48,
+   "mainRed": 10
+  },
+  "efficiency": {
+   "minutesPerPr": 31,
+   "runsPerPr": 100,
+   "setup": 49,
+   "queue": 100,
+   "shardIdle": 100,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 1003.4,
+  "prBilledMinutesPerDay": 1058.9,
+  "jobMinutesPerMergedPr": 671.9,
+  "prVcpuMinutesPerDay": 3651,
+  "vcpuMinutesPerMergedPr": 2445.1,
+  "expectedVcpuMinutesPerMergedPr": 1176.7,
+  "sizedShare": 1,
+  "usdPerMergedPr": 19.69,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.03,
+  "cancelledShare": 0.25,
+  "failedShare": 0.43,
+  "osMatrix": {
+   "minutesShare": 0.75,
+   "jobs": [
+    "* / shard 3/3",
+    "* / shard 1/3",
+    "* / shard 2/3"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "ci",
+    "job": "* / shard #/#",
+    "step": "Run node scripts/ci-test.mjs 3/3",
+    "runs": 9,
+    "p50Sec": 1525,
+    "p90Sec": 1800
+   },
+   {
+    "workflow": "ci",
+    "job": "* / shard #/#",
+    "step": "Run node scripts/ci-test.mjs 1/3",
+    "runs": 9,
+    "p50Sec": 1037,
+    "p90Sec": 1493
+   },
+   {
+    "workflow": "ci",
+    "job": "* / shard #/#",
+    "step": "Run node scripts/ci-test.mjs 2/3",
+    "runs": 8,
+    "p50Sec": 952,
+    "p90Sec": 1472
+   },
+   {
+    "workflow": "ci",
+    "job": "typecheck",
+    "step": "Run pnpm typecheck",
+    "runs": 3,
+    "p50Sec": 57,
+    "p90Sec": 60
+   },
+   {
+    "workflow": "ci",
+    "job": "* / shard #/#",
+    "step": "Run pnpm install --frozen-lockfile",
+    "runs": 26,
+    "p50Sec": 31,
+    "p90Sec": 43
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "macos-15",
+    "jobs": 48,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 4,
+    "setupMinPerJob": 1.46
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 294.2,
+  "expectedWait": 16.4,
+  "workflowsOnPrs": 1
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "18 pushes were timed, under 20"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 54,
+  "ranHeads": 45,
+  "timed": 18,
+  "p50": 30.933333333333334,
+  "p75": 33.25,
+  "p90": 38.03333333333333,
+  "redRate": 0.37777777777777777,
+  "rerunRate": 0.2222222222222222,
+  "passedOnRerunRate": 0.06666666666666667,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.37777777777777777,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 2,
+  "botPushes": 8,
+  "bots": [
+   [
+    "github-actions[bot]",
+    8
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "ci",
+    18
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "ci",
+    17
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "ci"
+  ],
+  "allPushesP50": 30.933333333333334
+ },
+ "main": {
+  "heads": 11,
+  "p50": 27.433333333333334,
+  "p90": 45.68333333333333,
+  "redRate": 0.36363636363636365,
+  "redBy": [
+   [
+    "ci",
+    4
+   ]
+  ]
+ },
+ "botRunShare": 0.10526315789473684,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 16,
+  "spanMin": 30.783333333333335,
+  "jobMinutes": 192.61666666666665,
+  "billedMinutes": 204,
+  "subMinuteJobs": 5,
+  "queueP50Sec": 3,
+  "queueP90Sec": 4,
+  "setupShare": 0.11727912431587177,
+  "setupMinPerJob": 1.4354166666666666,
+  "critical": {
+   "name": "test (ubuntu-latest)",
+   "minutes": 0.05,
+   "shareOfSpan": 0.0017688679245283021
+  },
+  "longest": {
+   "name": "macos / shard 3/3",
+   "minutes": 30.433333333333334
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    96
+   ]
+  ],
+  "shard": {
+   "name": "macos / #/3",
+   "shards": 3,
+   "medianMin": 26.583333333333332,
+   "maxMin": 30.05,
+   "maxOverMedian": 1.1304075235109718,
+   "idleTail": 0.0955814383435016
+  }
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 8,
+  "edges": 12,
+  "matrixJobs": 4,
+  "reusableCalls": 3,
+  "gateEnd": [
+   {
+    "name": "test (macos-latest)",
+    "runs": 3
+   },
+   {
+    "name": "test (ubuntu-latest)",
+    "runs": 2
+   },
+   {
+    "name": "test (windows-latest)",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "changes",
+    "minutes": 0.2,
+    "share": 0.01,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.2,
+    "setupMin": 0.1
+   },
+   {
+    "name": "macos / shard 3/3",
+    "minutes": 31.2,
+    "share": 0.99,
+    "blockedMin": 0.2,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 30.4,
+    "setupMin": 1.9
+   },
+   {
+    "name": "test (ubuntu-latest)",
+    "minutes": 0.1,
+    "share": 0,
+    "blockedMin": 31.4,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 5,
+  "pathJobsP50": 3,
+  "pathMinP50": 30.8,
+  "blockedMinP50": 30.7,
+  "queueMinP50": 0.2,
+  "hiddenMinP50": 0,
+  "workMinP50": 30.3,
+  "setupInPathMinP50": 1.9,
+  "topBlockers": [
+   {
+    "name": "macos / shard …/3",
+    "runs": 4,
+    "heldJobs": 3,
+    "jobs": 16,
+    "tookMin": 30.5,
+    "heldJobMin": 12.5
+   },
+   {
+    "name": "changes",
+    "runs": 2,
+    "heldJobs": 13,
+    "jobs": 16,
+    "tookMin": 0.2,
+    "heldJobMin": 2.6
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46826217885,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 33.2,
+    "path": [
+     "changes",
+     "macos / shard 3/3",
+     "test (ubuntu-latest)"
+    ],
+    "topBlocker": "macos / shard …/3",
+    "jobs": [
+     {
+      "name": "audit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pack",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "typecheck",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 1.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 25.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 25.6,
+      "setupMin": 3.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 20,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.8,
+      "setupMin": 3.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 16.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 15.9,
+      "setupMin": 3.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 33.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 32.8,
+      "setupMin": 2.7,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "macos / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 27.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 27.2,
+      "setupMin": 1.8,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "macos / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 22.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 22.1,
+      "setupMin": 2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "ubuntu / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 14.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13.9,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 12.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.4,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 18.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 18.4,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (windows-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 33.1,
+      "createdMin": 33.1,
+      "startMin": 33.1,
+      "endMin": 33.2,
+      "blockedMin": 33.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 33.1,
+      "createdMin": 33.1,
+      "startMin": 33.2,
+      "endMin": 33.2,
+      "blockedMin": 33.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (macos-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 33.1,
+      "createdMin": 33.1,
+      "startMin": 33.1,
+      "endMin": 33.2,
+      "blockedMin": 33.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46794760299,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 30.5,
+    "path": [
+     "changes",
+     "macos / shard 3/3",
+     "test (macos-latest)"
+    ],
+    "topBlocker": "macos / shard …/3",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pack",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "audit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "typecheck",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 2.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 21.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 20.8,
+      "setupMin": 4.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 23.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 23.3,
+      "setupMin": 4.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 18.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 18.1,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 25.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 24.9,
+      "setupMin": 1.7,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "ubuntu / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 12.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.1,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 30.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 30.1,
+      "setupMin": 1.9,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "ubuntu / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 15.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 15.5,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 26.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 26.6,
+      "setupMin": 1.9,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "windows / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 23.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 22.9,
+      "setupMin": 3.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (macos-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 30.3,
+      "createdMin": 30.3,
+      "startMin": 30.4,
+      "endMin": 30.5,
+      "blockedMin": 30.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (windows-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 30.3,
+      "createdMin": 30.3,
+      "startMin": 30.4,
+      "endMin": 30.4,
+      "blockedMin": 30.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 30.3,
+      "createdMin": 30.3,
+      "startMin": 30.4,
+      "endMin": 30.4,
+      "blockedMin": 30.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46534478063,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 31.5,
+    "path": [
+     "changes",
+     "macos / shard 1/3",
+     "test (ubuntu-latest)"
+    ],
+    "topBlocker": "changes",
+    "jobs": [
+     {
+      "name": "audit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pack",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "typecheck",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 1.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 6.2,
+      "endMin": 31.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 6,
+      "workMin": 25.2,
+      "setupMin": 1.6,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "macos / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 5.3,
+      "endMin": 30.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 25.1,
+      "setupMin": 1.1,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "windows / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 20.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.9,
+      "setupMin": 3.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 14.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13.9,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 22.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 22.5,
+      "setupMin": 4.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 5.3,
+      "endMin": 29.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 23.8,
+      "setupMin": 2.5,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "windows / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 30.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 30.6,
+      "setupMin": 4.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 15.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.8,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 15.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 15.3,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 31.4,
+      "createdMin": 31.4,
+      "startMin": 31.4,
+      "endMin": 31.5,
+      "blockedMin": 31.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (macos-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 31.4,
+      "createdMin": 31.4,
+      "startMin": 31.4,
+      "endMin": 31.5,
+      "blockedMin": 31.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (windows-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 31.4,
+      "createdMin": 31.4,
+      "startMin": 31.4,
+      "endMin": 31.5,
+      "blockedMin": 31.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46529220966,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 30.8,
+    "path": [
+     "changes",
+     "macos / shard 3/3",
+     "test (macos-latest)"
+    ],
+    "topBlocker": "macos / shard …/3",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "audit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pack",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "typecheck",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 1.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 12.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 29.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 29.3,
+      "setupMin": 4.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 12.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 12.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 18.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 18.5,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 30.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 30.4,
+      "setupMin": 1.9,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "macos / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 25.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 25.4,
+      "setupMin": 1.7,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "windows / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 21,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 20.8,
+      "setupMin": 4.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 25.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 25.2,
+      "setupMin": 4.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 27.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 27.3,
+      "setupMin": 1.8,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "test (macos-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 30.7,
+      "createdMin": 30.7,
+      "startMin": 30.7,
+      "endMin": 30.8,
+      "blockedMin": 30.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 30.7,
+      "createdMin": 30.7,
+      "startMin": 30.7,
+      "endMin": 30.8,
+      "blockedMin": 30.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (windows-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 30.7,
+      "createdMin": 30.7,
+      "startMin": 30.7,
+      "endMin": 30.8,
+      "blockedMin": 30.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46328886848,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 32.7,
+    "path": [
+     "changes",
+     "macos / shard 1/3",
+     "test (windows-latest)"
+    ],
+    "topBlocker": "macos / shard …/3",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pack",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "audit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "typecheck",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 2.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 14.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.4,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 26.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 26.4,
+      "setupMin": 4.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 15.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 15.2,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 32.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 32.4,
+      "setupMin": 1.7,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "windows / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 28.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 28.2,
+      "setupMin": 4.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 16.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 16.4,
+      "setupMin": 1.7,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "ubuntu / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 11.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.1,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 17.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 17.1,
+      "setupMin": 3.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 28.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 27.8,
+      "setupMin": 1.9,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "test (windows-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 32.6,
+      "createdMin": 32.6,
+      "startMin": 32.7,
+      "endMin": 32.7,
+      "blockedMin": 32.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (macos-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 32.6,
+      "createdMin": 32.6,
+      "startMin": 32.7,
+      "endMin": 32.7,
+      "blockedMin": 32.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 32.6,
+      "createdMin": 32.6,
+      "startMin": 32.7,
+      "endMin": 32.7,
+      "blockedMin": 32.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 45680022218,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 28.3,
+    "path": [
+     "changes",
+     "windows / shard 1/3",
+     "test (macos-latest)"
+    ],
+    "topBlocker": "changes",
+    "jobs": [
+     {
+      "name": "pack",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "audit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "typecheck",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 1.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 13.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.8,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 16.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 15.7,
+      "setupMin": 4.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 28.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 27.8,
+      "setupMin": 5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 22.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 22.2,
+      "setupMin": 4.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 9.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.6,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macos / shard 2/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 13.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13.5,
+      "setupMin": 1.4,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "macos / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 27.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 26.8,
+      "setupMin": 1.6,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "macos / shard 3/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 17.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 16.7,
+      "setupMin": 1.5,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "ubuntu / shard 1/3",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 15.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (macos-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 28.2,
+      "createdMin": 28.2,
+      "startMin": 28.2,
+      "endMin": 28.3,
+      "blockedMin": 28.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (windows-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 28.2,
+      "createdMin": 28.2,
+      "startMin": 28.2,
+      "endMin": 28.2,
+      "blockedMin": 28.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test (ubuntu-latest)",
+      "needs": [
+       "changes",
+       "typecheck",
+       "ubuntu",
+       "macos",
+       "windows"
+      ],
+      "readyMin": 28.2,
+      "createdMin": 28.2,
+      "startMin": 28.2,
+      "endMin": 28.3,
+      "blockedMin": 28.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 5,
+  "cancelInProgress": true,
+  "pathFilters": null,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "pnpm",
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": true,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "pathFilters",
+    "path": ".github/workflows/ci.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/ci.yml",
+   "affected": ".github/workflows/ci.yml",
+   "scheduled": ".github/workflows/agents.yml",
+   "depCache": ".github/workflows/agents.yml",
+   "stableCacheKeys": ".github/workflows/release.yml",
+   "frozenInstall": ".github/workflows/agents.yml",
+   "shardsConfigured": ".github/workflows/test-os.yml",
+   "timeouts": ".github/workflows/agents.yml",
+   "artifactRetention": ".github/workflows/desktop.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "pathFilters: .github/workflows/ci.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "TypeScript",
+    50
+   ],
+   [
+    "JavaScript",
+    47
+   ],
+   [
+    "CSS",
+    2
+   ],
+   [
+    "HTML",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pnpm"
+   ],
+   "tools": [
+    "pnpm workspaces"
+   ]
+  },
+  "packages": {
+   "npm": 27,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "node:test"
+  ],
+  "lintFormat": [],
+  "libraries": [
+   {
+    "name": "lucide-react",
+    "ecosystem": "npm",
+    "packages": 5
+   },
+   {
+    "name": "playwright-core",
+    "ecosystem": "npm",
+    "packages": 5
+   },
+   {
+    "name": "react",
+    "ecosystem": "npm",
+    "packages": 5
+   },
+   {
+    "name": "react-dom",
+    "ecosystem": "npm",
+    "packages": 5
+   },
+   {
+    "name": "gsap",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "@fontsource-variable/inter",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tailwindcss/vite",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tiptap/core",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tiptap/extension-heading",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tiptap/extension-list",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tiptap/extension-paragraph",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tiptap/extension-table",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tiptap/extension-text-align",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tiptap/extension-underline",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tiptap/extensions",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tiptap/markdown",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tiptap/pm",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tiptap/react",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@tiptap/starter-kit",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@vitejs/plugin-react",
+    "ecosystem": "npm",
+    "packages": 2
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    96
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [
+    {
+     "name": "@openfilm/desktop",
+     "path": "apps/desktop/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@openfilm/shared",
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "openfilm-monorepo",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "openfilm",
+     "path": "packages/openfilm/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 65,
+      "root": false
+     }
+    },
+    {
+     "name": "@openfilm/shared",
+     "path": "packages/shared/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 3,
+      "root": true
+     }
+    },
+    {
+     "name": "@openfilm/azure",
+     "path": "plugins/azure/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/brave",
+     "path": "plugins/brave/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/browser",
+     "path": "plugins/browser/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/canvas",
+     "path": "plugins/canvas/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@openfilm/film",
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/cartesia",
+     "path": "plugins/cartesia/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/cut",
+     "path": "plugins/cut/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@openfilm/film",
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/dashscope",
+     "path": "plugins/dashscope/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/doubao",
+     "path": "plugins/doubao/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/elevenlabs",
+     "path": "plugins/elevenlabs/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/fal",
+     "path": "plugins/fal/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/film",
+     "path": "plugins/film/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": {
+      "entries": 4,
+      "root": true
+     }
+    },
+    {
+     "name": "@openfilm/google",
+     "path": "plugins/google/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/groq",
+     "path": "plugins/groq/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/inworld",
+     "path": "plugins/inworld/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/keenable",
+     "path": "plugins/keenable/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/media",
+     "path": "plugins/media/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/mimo",
+     "path": "plugins/mimo/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/openai",
+     "path": "plugins/openai/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/openrouter",
+     "path": "plugins/openrouter/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/pexels",
+     "path": "plugins/pexels/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/pixabay",
+     "path": "plugins/pixabay/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/tavily",
+     "path": "plugins/tavily/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    },
+    {
+     "name": "@openfilm/volcengine",
+     "path": "plugins/volcengine/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "openfilm"
+     ],
+     "exports": false
+    }
+   ],
+   "count": 27,
+   "edges": 26,
+   "cycles": [],
+   "maxDepth": 2,
+   "topFanIn": [
+    {
+     "name": "openfilm",
+     "ecosystem": "npm",
+     "dependents": 23
+    },
+    {
+     "name": "@openfilm/film",
+     "ecosystem": "npm",
+     "dependents": 2
+    },
+    {
+     "name": "@openfilm/shared",
+     "ecosystem": "npm",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 27,
+    "edges": 26
+   },
+   "nodes": [
+    {
+     "id": "openfilm",
+     "dir": "packages/openfilm",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 23,
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/film",
+     "dir": "plugins/film",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/shared",
+     "dir": "packages/shared",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/azure",
+     "dir": "plugins/azure",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/brave",
+     "dir": "plugins/brave",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/browser",
+     "dir": "plugins/browser",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/canvas",
+     "dir": "plugins/canvas",
+     "ecosystem": "npm",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "@openfilm/cartesia",
+     "dir": "plugins/cartesia",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/cut",
+     "dir": "plugins/cut",
+     "ecosystem": "npm",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "@openfilm/dashscope",
+     "dir": "plugins/dashscope",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/desktop",
+     "dir": "apps/desktop",
+     "ecosystem": "npm",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/doubao",
+     "dir": "plugins/doubao",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/elevenlabs",
+     "dir": "plugins/elevenlabs",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/fal",
+     "dir": "plugins/fal",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/google",
+     "dir": "plugins/google",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/groq",
+     "dir": "plugins/groq",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/inworld",
+     "dir": "plugins/inworld",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/keenable",
+     "dir": "plugins/keenable",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/media",
+     "dir": "plugins/media",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/mimo",
+     "dir": "plugins/mimo",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/openai",
+     "dir": "plugins/openai",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/openrouter",
+     "dir": "plugins/openrouter",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/pexels",
+     "dir": "plugins/pexels",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/pixabay",
+     "dir": "plugins/pixabay",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/tavily",
+     "dir": "plugins/tavily",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@openfilm/volcengine",
+     "dir": "plugins/volcengine",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "openfilm-monorepo",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "@openfilm/desktop",
+     "to": "@openfilm/shared",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/desktop",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/azure",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/brave",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/canvas",
+     "to": "@openfilm/film",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/canvas",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/cartesia",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/cut",
+     "to": "@openfilm/film",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/cut",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/dashscope",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/doubao",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/elevenlabs",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/fal",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/film",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/google",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/groq",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/inworld",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/keenable",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/media",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/mimo",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/openai",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/openrouter",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/pexels",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/pixabay",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/tavily",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@openfilm/volcengine",
+     "to": "openfilm",
+     "ecosystem": "npm"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "@openfilm/canvas",
+    "@openfilm/film",
+    "openfilm"
+   ],
+   "topFanIn": [
+    {
+     "name": "openfilm",
+     "ecosystem": "npm",
+     "dependents": 23
+    },
+    {
+     "name": "@openfilm/film",
+     "ecosystem": "npm",
+     "dependents": 2
+    },
+    {
+     "name": "@openfilm/shared",
+     "ecosystem": "npm",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 73,
+    "edges": 26,
+    "packages": 27,
+    "packagesWithEntries": 4,
+    "filesRead": 165,
+    "undecided": 1
+   },
+   "nodes": [
+    {
+     "id": "openfilm#./plugin-server",
+     "pkg": "openfilm",
+     "key": "./plugin-server",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/plugin-server.mjs",
+     "reexports": 17,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 17,
+     "overloadAtMost": 391
+    },
+    {
+     "id": "openfilm#./studio",
+     "pkg": "openfilm",
+     "key": "./studio",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/ui/src/studio/model.ts",
+     "reexports": 10,
+     "stars": 1,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 10,
+     "overloadAtMost": 230
+    },
+    {
+     "id": "openfilm#./color",
+     "pkg": "openfilm",
+     "key": "./color",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/color/index.mjs",
+     "reexports": 7,
+     "stars": 7,
+     "barrel": true,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 161
+    },
+    {
+     "id": "openfilm#./plugin-command",
+     "pkg": "openfilm",
+     "key": "./plugin-command",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/plugin-command.mjs",
+     "reexports": 6,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 138
+    },
+    {
+     "id": "@openfilm/film#./page",
+     "pkg": "@openfilm/film",
+     "key": "./page",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 2,
+      "files": null
+     },
+     "dependents": 2,
+     "loads": null,
+     "file": "plugins/film/src/index.ts",
+     "reexports": 67,
+     "stars": 7,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 134
+    },
+    {
+     "id": "openfilm#./service",
+     "pkg": "openfilm",
+     "key": "./service",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/providers/service.mjs",
+     "reexports": 3,
+     "stars": 2,
+     "barrel": true,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 69
+    },
+    {
+     "id": "@openfilm/film#.",
+     "pkg": "@openfilm/film",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 2,
+      "files": null
+     },
+     "dependents": 2,
+     "loads": null,
+     "file": "plugins/film/index.mjs",
+     "reexports": 16,
+     "stars": 1,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 32
+    },
+    {
+     "id": "openfilm#./server",
+     "pkg": "openfilm",
+     "key": "./server",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/server.mjs",
+     "reexports": 1,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 23
+    },
+    {
+     "id": "@openfilm/shared#.",
+     "pkg": "@openfilm/shared",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "packages/shared/src/index.ts",
+     "reexports": 7,
+     "stars": 7,
+     "barrel": true,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 7
+    },
+    {
+     "id": "@openfilm/film#./testing",
+     "pkg": "@openfilm/film",
+     "key": "./testing",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 2,
+      "files": null
+     },
+     "dependents": 2,
+     "loads": null,
+     "file": "plugins/film/test/stage-of.mjs",
+     "reexports": 3,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 6
+    },
+    {
+     "id": "@openfilm/film#./pages",
+     "pkg": "@openfilm/film",
+     "key": "./pages",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 2,
+      "files": null
+     },
+     "dependents": 2,
+     "loads": null,
+     "file": "plugins/film/server/film-pages.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@openfilm/shared#./markdown",
+     "pkg": "@openfilm/shared",
+     "key": "./markdown",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "packages/shared/src/markdown-blocks.ts",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@openfilm/shared#./package.json",
+     "pkg": "@openfilm/shared",
+     "key": "./package.json",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "packages/shared/package.json",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./browser",
+     "pkg": "openfilm",
+     "key": "./browser",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/browser.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./desktop-account",
+     "pkg": "openfilm",
+     "key": "./desktop-account",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/account.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./engine",
+     "pkg": "openfilm",
+     "key": "./engine",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/engine.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/browser-memory",
+     "pkg": "openfilm",
+     "key": "./kernel/browser-memory",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/browser-memory.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/color/page-grade",
+     "pkg": "openfilm",
+     "key": "./kernel/color/page-grade",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/color/page-grade.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/encoders",
+     "pkg": "openfilm",
+     "key": "./kernel/encoders",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/encoders.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/folder-server",
+     "pkg": "openfilm",
+     "key": "./kernel/folder-server",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/folder-server.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/listen-local",
+     "pkg": "openfilm",
+     "key": "./kernel/listen-local",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/listen-local.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/locations",
+     "pkg": "openfilm",
+     "key": "./kernel/locations",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/locations.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/media-kind",
+     "pkg": "openfilm",
+     "key": "./kernel/media-kind",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/media-kind.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/media-links",
+     "pkg": "openfilm",
+     "key": "./kernel/media-links",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/media-links.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/media-tools",
+     "pkg": "openfilm",
+     "key": "./kernel/media-tools",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/media-tools.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/project-folder",
+     "pkg": "openfilm",
+     "key": "./kernel/project-folder",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/project-folder.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/seekable",
+     "pkg": "openfilm",
+     "key": "./kernel/seekable",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/seekable.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/atomic",
+     "pkg": "openfilm",
+     "key": "./kernel/server/atomic",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/atomic.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/clone",
+     "pkg": "openfilm",
+     "key": "./kernel/server/clone",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/clone.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/community-library",
+     "pkg": "openfilm",
+     "key": "./kernel/server/community-library",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/community-library.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/community-share",
+     "pkg": "openfilm",
+     "key": "./kernel/server/community-share",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/community-share.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/derived",
+     "pkg": "openfilm",
+     "key": "./kernel/server/derived",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/derived.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/examples",
+     "pkg": "openfilm",
+     "key": "./kernel/server/examples",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/examples.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/fetch-hosted",
+     "pkg": "openfilm",
+     "key": "./kernel/server/fetch-hosted",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/fetch-hosted.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/files",
+     "pkg": "openfilm",
+     "key": "./kernel/server/files",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/files.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/folder-files",
+     "pkg": "openfilm",
+     "key": "./kernel/server/folder-files",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/folder-files.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/fonts",
+     "pkg": "openfilm",
+     "key": "./kernel/server/fonts",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/fonts.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/get",
+     "pkg": "openfilm",
+     "key": "./kernel/server/get",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/get.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/history-view",
+     "pkg": "openfilm",
+     "key": "./kernel/server/history-view",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/history-view.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/http",
+     "pkg": "openfilm",
+     "key": "./kernel/server/http",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/http.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/library",
+     "pkg": "openfilm",
+     "key": "./kernel/server/library",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/library.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/pages",
+     "pkg": "openfilm",
+     "key": "./kernel/server/pages",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/pages.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/prefs",
+     "pkg": "openfilm",
+     "key": "./kernel/server/prefs",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/prefs.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/project-facts",
+     "pkg": "openfilm",
+     "key": "./kernel/server/project-facts",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/project-facts.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/projects",
+     "pkg": "openfilm",
+     "key": "./kernel/server/projects",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/projects.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/providers/openfilm",
+     "pkg": "openfilm",
+     "key": "./kernel/server/providers/openfilm",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/providers/openfilm.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/proxies",
+     "pkg": "openfilm",
+     "key": "./kernel/server/proxies",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/proxies.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/recycle-bin",
+     "pkg": "openfilm",
+     "key": "./kernel/server/recycle-bin",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/recycle-bin.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/saved",
+     "pkg": "openfilm",
+     "key": "./kernel/server/saved",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/saved.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/subtitle-segments",
+     "pkg": "openfilm",
+     "key": "./kernel/server/subtitle-segments",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/subtitle-segments.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/text-merge",
+     "pkg": "openfilm",
+     "key": "./kernel/server/text-merge",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/text-merge.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/transcripts",
+     "pkg": "openfilm",
+     "key": "./kernel/server/transcripts",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/transcripts.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/server/zip",
+     "pkg": "openfilm",
+     "key": "./kernel/server/zip",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/server/zip.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/sound-engine",
+     "pkg": "openfilm",
+     "key": "./kernel/sound-engine",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/sound-engine.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/sound-render",
+     "pkg": "openfilm",
+     "key": "./kernel/sound-render",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/sound-render.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/usage-error",
+     "pkg": "openfilm",
+     "key": "./kernel/usage-error",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/usage-error.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/vision-assets",
+     "pkg": "openfilm",
+     "key": "./kernel/vision-assets",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/vision-assets.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/vision-config",
+     "pkg": "openfilm",
+     "key": "./kernel/vision-config",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/vision-config.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/vision-models",
+     "pkg": "openfilm",
+     "key": "./kernel/vision-models",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/vision-models.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./kernel/webvtt",
+     "pkg": "openfilm",
+     "key": "./kernel/webvtt",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/webvtt.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./make",
+     "pkg": "openfilm",
+     "key": "./make",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/ui/src/lib/make.ts",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./node-program",
+     "pkg": "openfilm",
+     "key": "./node-program",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/node-program.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./package.json",
+     "pkg": "openfilm",
+     "key": "./package.json",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/package.json",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./plugins",
+     "pkg": "openfilm",
+     "key": "./plugins",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/plugins.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./problems",
+     "pkg": "openfilm",
+     "key": "./problems",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/problems.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./skills",
+     "pkg": "openfilm",
+     "key": "./skills",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 1,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/skills.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./skills-cli",
+     "pkg": "openfilm",
+     "key": "./skills-cli",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/skills-cli.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./system-prompt",
+     "pkg": "openfilm",
+     "key": "./system-prompt",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/src/system-prompt.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./testing/fake-community",
+     "pkg": "openfilm",
+     "key": "./testing/fake-community",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/fake-community.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "openfilm#./testing/show-workbench",
+     "pkg": "openfilm",
+     "key": "./testing/show-workbench",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "file": "packages/openfilm/studio/show-workbench.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@openfilm/desktop#.",
+     "pkg": "@openfilm/desktop",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "apps/desktop/src/main.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "openfilm#./color/transforms/*",
+     "pkg": "openfilm",
+     "key": "./color/transforms/*",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "pattern": "./color/transforms/*",
+     "subpaths": 26,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null
+    },
+    {
+     "id": "openfilm#./studio-ui/*",
+     "pkg": "openfilm",
+     "key": "./studio-ui/*",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 23,
+      "files": null
+     },
+     "dependents": 23,
+     "loads": null,
+     "pattern": "./studio-ui/*",
+     "subpaths": 517,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null
+    }
+   ],
+   "edges": [
+    {
+     "from": "@openfilm/desktop",
+     "to": "@openfilm/shared",
+     "files": null
+    },
+    {
+     "from": "@openfilm/desktop",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/azure",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/brave",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/canvas",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/cartesia",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/cut",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/dashscope",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/doubao",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/elevenlabs",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/fal",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/film",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/google",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/groq",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/inworld",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/keenable",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/media",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/mimo",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/openai",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/openrouter",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/pexels",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/pixabay",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/tavily",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/volcengine",
+     "to": "openfilm",
+     "files": null
+    },
+    {
+     "from": "@openfilm/canvas",
+     "to": "@openfilm/film",
+     "files": null
+    },
+    {
+     "from": "@openfilm/cut",
+     "to": "@openfilm/film",
+     "files": null
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 6,
+   "worst": {
+    "id": "openfilm#./plugin-server",
+    "reexports": 17,
+    "importerPackages": 1,
+    "importerPackagesAtMost": 23,
+    "exact": false,
+    "overload": 17,
+    "dependents": 23,
+    "packagesOf": 27,
+    "share": 0.8519
+   },
+   "unknown": [
+    "70 entries of 73 belong to packages with more than one entry, so which entry each importer imports shows only in the files read: their importers are at least those seen, at most the package's, and only those seen raise a flag"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 63,
+    "edges": 51,
+    "cached": 0,
+    "trackedFiles": 2482
+   },
+   "nodes": [
+    {
+     "id": "@openfilm/azure#test",
+     "pkg": "@openfilm/azure",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/azure#typecheck",
+     "pkg": "@openfilm/azure",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/brave#test",
+     "pkg": "@openfilm/brave",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/brave#typecheck",
+     "pkg": "@openfilm/brave",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/canvas#test",
+     "pkg": "@openfilm/canvas",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/cartesia#test",
+     "pkg": "@openfilm/cartesia",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/cartesia#typecheck",
+     "pkg": "@openfilm/cartesia",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/cut#test",
+     "pkg": "@openfilm/cut",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/dashscope#test",
+     "pkg": "@openfilm/dashscope",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/dashscope#typecheck",
+     "pkg": "@openfilm/dashscope",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/desktop#bench",
+     "pkg": "@openfilm/desktop",
+     "name": "bench",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/desktop#build:shell",
+     "pkg": "@openfilm/desktop",
+     "name": "build:shell",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/desktop#release",
+     "pkg": "@openfilm/desktop",
+     "name": "release",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/desktop#start",
+     "pkg": "@openfilm/desktop",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/desktop#test",
+     "pkg": "@openfilm/desktop",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/desktop#typecheck",
+     "pkg": "@openfilm/desktop",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/doubao#test",
+     "pkg": "@openfilm/doubao",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/doubao#typecheck",
+     "pkg": "@openfilm/doubao",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/elevenlabs#test",
+     "pkg": "@openfilm/elevenlabs",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/elevenlabs#typecheck",
+     "pkg": "@openfilm/elevenlabs",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/fal#test",
+     "pkg": "@openfilm/fal",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/fal#typecheck",
+     "pkg": "@openfilm/fal",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/film#test",
+     "pkg": "@openfilm/film",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/film#typecheck",
+     "pkg": "@openfilm/film",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/google#test",
+     "pkg": "@openfilm/google",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/google#typecheck",
+     "pkg": "@openfilm/google",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/groq#test",
+     "pkg": "@openfilm/groq",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/groq#typecheck",
+     "pkg": "@openfilm/groq",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/inworld#test",
+     "pkg": "@openfilm/inworld",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/inworld#typecheck",
+     "pkg": "@openfilm/inworld",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/keenable#test",
+     "pkg": "@openfilm/keenable",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/keenable#typecheck",
+     "pkg": "@openfilm/keenable",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/mimo#test",
+     "pkg": "@openfilm/mimo",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/mimo#typecheck",
+     "pkg": "@openfilm/mimo",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/openai#test",
+     "pkg": "@openfilm/openai",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/openai#typecheck",
+     "pkg": "@openfilm/openai",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/openrouter#test",
+     "pkg": "@openfilm/openrouter",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/openrouter#typecheck",
+     "pkg": "@openfilm/openrouter",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/pexels#test",
+     "pkg": "@openfilm/pexels",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/pexels#typecheck",
+     "pkg": "@openfilm/pexels",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/pixabay#test",
+     "pkg": "@openfilm/pixabay",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/pixabay#typecheck",
+     "pkg": "@openfilm/pixabay",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/shared#test",
+     "pkg": "@openfilm/shared",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/shared#typecheck",
+     "pkg": "@openfilm/shared",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/tavily#test",
+     "pkg": "@openfilm/tavily",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/tavily#typecheck",
+     "pkg": "@openfilm/tavily",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/volcengine#test",
+     "pkg": "@openfilm/volcengine",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openfilm/volcengine#typecheck",
+     "pkg": "@openfilm/volcengine",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openfilm-monorepo#audit:public",
+     "pkg": "openfilm-monorepo",
+     "name": "audit:public",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openfilm-monorepo#build",
+     "pkg": "openfilm-monorepo",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openfilm-monorepo#changeset",
+     "pkg": "openfilm-monorepo",
+     "name": "changeset",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openfilm-monorepo#check:pack",
+     "pkg": "openfilm-monorepo",
+     "name": "check:pack",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openfilm-monorepo#dev",
+     "pkg": "openfilm-monorepo",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openfilm-monorepo#dev:desktop",
+     "pkg": "openfilm-monorepo",
+     "name": "dev:desktop",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openfilm-monorepo#test",
+     "pkg": "openfilm-monorepo",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openfilm-monorepo#typecheck",
+     "pkg": "openfilm-monorepo",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openfilm#build:ui",
+     "pkg": "openfilm",
+     "name": "build:ui",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openfilm#dev",
+     "pkg": "openfilm",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openfilm#postpack",
+     "pkg": "openfilm",
+     "name": "postpack",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openfilm#prepack",
+     "pkg": "openfilm",
+     "name": "prepack",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openfilm#prepare",
+     "pkg": "openfilm",
+     "name": "prepare",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openfilm#test",
+     "pkg": "openfilm",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openfilm#typecheck",
+     "pkg": "openfilm",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "openfilm#prepare",
+     "to": "openfilm#build:ui",
+     "how": "calls"
+    },
+    {
+     "from": "openfilm-monorepo#dev",
+     "to": "openfilm#dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#dev:desktop",
+     "to": "@openfilm/desktop#start",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#build",
+     "to": "openfilm#build:ui",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#build",
+     "to": "@openfilm/desktop#build:shell",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/elevenlabs#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/openrouter#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/volcengine#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/dashscope#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "openfilm#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/cartesia#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/keenable#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/inworld#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/pixabay#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/shared#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/canvas#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/doubao#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/google#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/openai#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/pexels#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/tavily#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/azure#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/brave#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/desktop#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/film#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/groq#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/mimo#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/cut#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#test",
+     "to": "@openfilm/fal#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/elevenlabs#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/openrouter#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/volcengine#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/dashscope#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "openfilm#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/cartesia#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/keenable#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/inworld#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/pixabay#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/shared#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/doubao#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/google#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/openai#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/pexels#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/tavily#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/azure#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/brave#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/desktop#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/film#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/groq#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/mimo#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "openfilm-monorepo#typecheck",
+     "to": "@openfilm/fal#typecheck",
+     "how": "fan-out"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "openfilm#prepare",
+    "openfilm#build:ui"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 8,
+    "edges": 12,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "audit",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "changes",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "pack",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 1.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "typecheck",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 1.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "windows / shard 3/3",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 25.6,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "windows / shard 2/3",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 19.8,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "windows / shard 1/3",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 15.9,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "macos / shard 3/3",
+     "needs": [
+      "changes"
+     ],
+     "onPath": true,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 32.8,
+     "runner": "macos-15",
+     "vcpus": 3
+    },
+    {
+     "id": "macos / shard 1/3",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 27.2,
+     "runner": "macos-15",
+     "vcpus": 3
+    },
+    {
+     "id": "macos / shard 2/3",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 22.1,
+     "runner": "macos-15",
+     "vcpus": 3
+    },
+    {
+     "id": "ubuntu / shard 2/3",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 13.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "ubuntu / shard 1/3",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 12.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "ubuntu / shard 3/3",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 18.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (windows-latest)",
+     "needs": [
+      "changes",
+      "typecheck",
+      "ubuntu",
+      "macos",
+      "windows"
+     ],
+     "onPath": false,
+     "blockedMin": 33.1,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (ubuntu-latest)",
+     "needs": [
+      "changes",
+      "typecheck",
+      "ubuntu",
+      "macos",
+      "windows"
+     ],
+     "onPath": true,
+     "blockedMin": 33.1,
+     "queueMin": 0.1,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "test (macos-latest)",
+     "needs": [
+      "changes",
+      "typecheck",
+      "ubuntu",
+      "macos",
+      "windows"
+     ],
+     "onPath": false,
+     "blockedMin": 33.1,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "typecheck",
+     "to": "changes"
+    },
+    {
+     "from": "windows / shard 3/3",
+     "to": "changes"
+    },
+    {
+     "from": "windows / shard 2/3",
+     "to": "changes"
+    },
+    {
+     "from": "windows / shard 1/3",
+     "to": "changes"
+    },
+    {
+     "from": "macos / shard 3/3",
+     "to": "changes"
+    },
+    {
+     "from": "macos / shard 1/3",
+     "to": "changes"
+    },
+    {
+     "from": "macos / shard 2/3",
+     "to": "changes"
+    },
+    {
+     "from": "ubuntu / shard 2/3",
+     "to": "changes"
+    },
+    {
+     "from": "ubuntu / shard 1/3",
+     "to": "changes"
+    },
+    {
+     "from": "ubuntu / shard 3/3",
+     "to": "changes"
+    },
+    {
+     "from": "test (windows-latest)",
+     "to": "changes"
+    },
+    {
+     "from": "test (windows-latest)",
+     "to": "typecheck"
+    },
+    {
+     "from": "test (windows-latest)",
+     "to": "ubuntu"
+    },
+    {
+     "from": "test (windows-latest)",
+     "to": "macos"
+    },
+    {
+     "from": "test (windows-latest)",
+     "to": "windows"
+    },
+    {
+     "from": "test (ubuntu-latest)",
+     "to": "changes"
+    },
+    {
+     "from": "test (ubuntu-latest)",
+     "to": "typecheck"
+    },
+    {
+     "from": "test (ubuntu-latest)",
+     "to": "ubuntu"
+    },
+    {
+     "from": "test (ubuntu-latest)",
+     "to": "macos"
+    },
+    {
+     "from": "test (ubuntu-latest)",
+     "to": "windows"
+    },
+    {
+     "from": "test (macos-latest)",
+     "to": "changes"
+    },
+    {
+     "from": "test (macos-latest)",
+     "to": "typecheck"
+    },
+    {
+     "from": "test (macos-latest)",
+     "to": "ubuntu"
+    },
+    {
+     "from": "test (macos-latest)",
+     "to": "macos"
+    },
+    {
+     "from": "test (macos-latest)",
+     "to": "windows"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "changes",
+    "macos / shard 3/3",
+    "test (ubuntu-latest)"
+   ],
+   "pathMinP50": 30.8,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 165,
+   "calls": 4
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Each job spends 1.4 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "7% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  }
+ ],
+ "apiCalls": 41,
+ "read": {
+  "calls": 41,
+  "fromCache": 0
+ }
+}

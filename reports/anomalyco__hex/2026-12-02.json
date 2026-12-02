@@ -1,0 +1,1476 @@
+{
+ "repo": "anomalyco/hex",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "dev",
+ "profile": {
+  "ageYears": 0.4,
+  "stars": 9376,
+  "forks": 664,
+  "languages": [
+   [
+    "Rust",
+    69
+   ],
+   [
+    "Swift",
+    18
+   ],
+   [
+    "Kotlin",
+    5
+   ],
+   [
+    "JavaScript",
+    3
+   ]
+  ],
+  "linesOfCode": 985306,
+  "files": 2814,
+  "sourceFiles": 1547,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 954322,
+   "tests": 24978,
+   "integration": 5464,
+   "support": 542
+  },
+  "testShare": 0.03144599874245505,
+  "packages": {
+   "npm": 4,
+   "cargo": 5,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 51.4,
+  "pace": 6,
+  "activeAuthors28d": "≥7",
+  "prsOpenedPerWeek": 228.1,
+  "prsMergedPerWeek": 223.2,
+  "botShareOfMergedPrs": 35,
+  "openToMergeHours": {
+   "p50": 0.2,
+   "p90": 12.1,
+   "n": 65
+  },
+  "prRunsPerDay": 80.2,
+  "runsPerMergedPr": 2.5
+ },
+ "window": {
+  "days": 7.2,
+  "runs": 576,
+  "runsInPeriod": 576,
+  "truncated": false,
+  "mainDays": 4.9
+ },
+ "size": "large",
+ "headsPerWeek": 369,
+ "score": 90,
+ "grade": "A",
+ "band": "excellent",
+ "parts": {
+  "speed": 88,
+  "reliability": 100,
+  "efficiency": 89
+ },
+ "detail": {
+  "speed": {
+   "wait": 79,
+   "forSize": 100,
+   "tail": 82
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 100,
+   "setup": 59,
+   "queue": 70,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 442.1,
+  "prBilledMinutesPerDay": 523.7,
+  "jobMinutesPerMergedPr": 13.9,
+  "prVcpuMinutesPerDay": 1829.8,
+  "vcpuMinutesPerMergedPr": 57.4,
+  "expectedVcpuMinutesPerMergedPr": 1319.1,
+  "sizedShare": 1,
+  "usdPerMergedPr": 0.21,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.17,
+  "cancelledShare": 0.03,
+  "failedShare": 0.2,
+  "osMatrix": {
+   "minutesShare": 0.07,
+   "jobs": [
+    "*"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Compile",
+    "job": "* x#",
+    "step": "Run cargo clippy --locked --bin hex -- -D warnings",
+    "runs": 3,
+    "p50Sec": 390,
+    "p90Sec": 395
+   },
+   {
+    "workflow": "Compile",
+    "job": "*",
+    "step": "Install native libraries",
+    "runs": 3,
+    "p50Sec": 47,
+    "p90Sec": 48
+   },
+   {
+    "workflow": "Compile",
+    "job": "* x#",
+    "step": "Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0",
+    "runs": 3,
+    "p50Sec": 39,
+    "p90Sec": 45
+   },
+   {
+    "workflow": "Compile",
+    "job": "*",
+    "step": "Run cargo clippy --locked --bin hex -- -D warnings",
+    "runs": 6,
+    "p50Sec": 30,
+    "p90Sec": 245
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "windows-latest",
+    "jobs": 9,
+    "minutesShare": 0.93,
+    "usdShare": 0.54,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 3,
+    "setupMinPerJob": 1.01
+   },
+   {
+    "name": "Blacksmith",
+    "label": "blacksmith-6vcpu-macos-26",
+    "jobs": 3,
+    "minutesShare": 0.07,
+    "usdShare": 0.46,
+    "pricedShare": 1,
+    "queueP50Sec": 25,
+    "queueP90Sec": 27,
+    "setupMinPerJob": 0.36
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 329.8,
+  "expectedWait": 19.9,
+  "workflowsOnPrs": 2
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 379,
+  "ranHeads": 379,
+  "timed": 154,
+  "p50": 8.116666666666667,
+  "p75": 10.116666666666667,
+  "p90": 10.966666666666667,
+  "redRate": 0.13720316622691292,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.0316622691292876,
+  "botHeads": 68,
+  "lightHeads": 145,
+  "neverRan": 0,
+  "botPushes": 107,
+  "bots": [
+   [
+    "opencodejr[bot]",
+    98
+   ],
+   [
+    "opencode-agent[bot]",
+    9
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "Compile",
+    154
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/compile.yml",
+  "redBy": [
+   [
+    "Compile",
+    46
+   ],
+   [
+    "hex-agent-policy",
+    8
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Compile"
+  ],
+  "allPushesP50": 3
+ },
+ "main": {
+  "heads": 144,
+  "p50": 13.15,
+  "p90": 22.683333333333334,
+  "redRate": 0.013888888888888888,
+  "redBy": [
+   [
+    "Test builds",
+    2
+   ]
+  ]
+ },
+ "botRunShare": 0.3184931506849315,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 3,
+  "spanMin": 4.333333333333333,
+  "jobMinutes": 6.9833333333333325,
+  "billedMinutes": 8,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 2,
+  "queueP90Sec": 28,
+  "setupShare": 0.40145985401459855,
+  "setupMinPerJob": 1.1666666666666667,
+  "critical": {
+   "name": "Windows x64",
+   "minutes": 4.316666666666666,
+   "shareOfSpan": 0.9938398357289527
+  },
+  "longest": {
+   "name": "Windows x64",
+   "minutes": 4.316666666666666
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    12
+   ],
+   [
+    "Blacksmith",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/compile.yml"
+  ],
+  "jobs": 3,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Windows x64",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "Windows x64",
+    "minutes": 4.3,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 4.3,
+    "setupMin": 1.8
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 4.3,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 0,
+  "workMinP50": 4.3,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46793375257,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 4.7,
+    "path": [
+     "Windows x64"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 1,
+      "setupMin": 0.4,
+      "runner": "blacksmith-6vcpu-macos-26",
+      "vcpus": 6
+     },
+     {
+      "name": "Windows x64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46791160597,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 3.3,
+    "path": [
+     "Windows x64"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Windows x64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.2,
+      "setupMin": 2.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.4,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 0.9,
+      "setupMin": 0.4,
+      "runner": "blacksmith-6vcpu-macos-26",
+      "vcpus": 6
+     }
+    ]
+   },
+   {
+    "id": 46789415251,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 11.3,
+    "path": [
+     "Windows x64"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 1,
+      "setupMin": 0.4,
+      "runner": "blacksmith-6vcpu-macos-26",
+      "vcpus": 6
+     },
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.9,
+      "setupMin": 1.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows x64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 11.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.3,
+      "setupMin": 2.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46787372199,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 4.3,
+    "path": [
+     "Windows x64"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows x64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.3,
+      "setupMin": 1.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 0.9,
+      "setupMin": 0.4,
+      "runner": "blacksmith-6vcpu-macos-26",
+      "vcpus": 6
+     }
+    ]
+   },
+   {
+    "id": 46777752608,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 4.3,
+    "path": [
+     "Windows x64"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Windows x64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.3,
+      "setupMin": 1.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 1,
+      "setupMin": 0.4,
+      "runner": "blacksmith-6vcpu-macos-26",
+      "vcpus": 6
+     },
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 1.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46776435889,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 8.1,
+    "path": [
+     "Windows x64"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.8,
+      "setupMin": 3.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows x64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.1,
+      "setupMin": 2.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 1.2,
+      "setupMin": 0.7,
+      "runner": "blacksmith-6vcpu-macos-26",
+      "vcpus": 6
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 15,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": true,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": "nextest",
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/compile.yml",
+   "pathFilters": ".github/workflows/compile.yml",
+   "draftSkip": ".github/workflows/compile.yml",
+   "scheduled": ".github/workflows/release-ios.yml",
+   "depCache": ".github/workflows/build-desktop.yml",
+   "compilerCache": ".github/workflows/build-desktop.yml",
+   "stableCacheKeys": ".github/workflows/check-linux.yml",
+   "frozenInstall": ".github/workflows/check-linux.yml",
+   "timeouts": ".github/workflows/build-desktop.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    69
+   ],
+   [
+    "Swift",
+    18
+   ],
+   [
+    "Kotlin",
+    5
+   ],
+   [
+    "JavaScript",
+    3
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Cargo"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 4,
+   "cargo": 5,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "Vitest",
+   "Playwright",
+   "Bun test",
+   "cargo nextest",
+   "cargo test"
+  ],
+  "lintFormat": [
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "anyhow",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "block2",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "dirs",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "hound",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "libc",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "objc2",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "objc2-core-foundation",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "objc2-foundation",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "screencapturekit",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "cpal",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "futures-util",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "objc2-app-kit",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "objc2-core-audio-types",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "png",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "tokio",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "tracing",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "windows",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "windows-sys",
+    "ecosystem": "cargo",
+    "packages": 2
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    12
+   ],
+   [
+    "Blacksmith",
+    6
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "hex",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "hex-console",
+     "path": "crates/console/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "scrawl-router",
+     "path": "crates/router/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "hex-sdk-workspace",
+     "path": "sdk/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@hex-ai/service-darwin-arm64",
+     "path": "sdk/service-darwin-arm64/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 1,
+      "root": false
+     }
+    },
+    {
+     "name": "@kitlangton/hex",
+     "path": "sdk/typescript/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 3,
+      "root": true
+     }
+    },
+    {
+     "name": "hex-site",
+     "path": "site/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 7,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 7,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "@hex-ai/service-darwin-arm64",
+     "dir": "sdk/service-darwin-arm64",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@kitlangton/hex",
+     "dir": "sdk/typescript",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "hex",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "hex-console",
+     "dir": "crates/console",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "hex-sdk-workspace",
+     "dir": "sdk",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "hex-site",
+     "dir": "site",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "scrawl-router",
+     "dir": "crates/router",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "hex"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 4,
+    "edges": 0,
+    "packages": 4,
+    "packagesWithEntries": 2,
+    "filesRead": 6,
+    "undecided": 0
+   },
+   "nodes": [
+    {
+     "id": "@kitlangton/hex#.",
+     "pkg": "@kitlangton/hex",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "sdk/typescript/src/index.ts",
+     "guessed": true,
+     "reexports": 3,
+     "stars": 0,
+     "barrel": true,
+     "overload": 0
+    },
+    {
+     "id": "@hex-ai/service-darwin-arm64#./package.json",
+     "pkg": "@hex-ai/service-darwin-arm64",
+     "key": "./package.json",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "sdk/service-darwin-arm64/package.json",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@kitlangton/hex#./effect",
+     "pkg": "@kitlangton/hex",
+     "key": "./effect",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "sdk/typescript/src/effect.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@kitlangton/hex#./package.json",
+     "pkg": "@kitlangton/hex",
+     "key": "./package.json",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "sdk/typescript/package.json",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 16,
+    "edges": 3,
+    "cached": 0,
+    "trackedFiles": 2814
+   },
+   "nodes": [
+    {
+     "id": "@kitlangton/hex#build",
+     "pkg": "@kitlangton/hex",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@kitlangton/hex#check",
+     "pkg": "@kitlangton/hex",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@kitlangton/hex#prepublishOnly",
+     "pkg": "@kitlangton/hex",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@kitlangton/hex#test",
+     "pkg": "@kitlangton/hex",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "hex-sdk-workspace#changeset",
+     "pkg": "hex-sdk-workspace",
+     "name": "changeset",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "hex-sdk-workspace#release",
+     "pkg": "hex-sdk-workspace",
+     "name": "release",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "hex-site#build",
+     "pkg": "hex-site",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "hex-site#check:downloads",
+     "pkg": "hex-site",
+     "name": "check:downloads",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "hex-site#dev",
+     "pkg": "hex-site",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "hex-site#generate:og",
+     "pkg": "hex-site",
+     "name": "generate:og",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "hex-site#generate:og-meetings",
+     "pkg": "hex-site",
+     "name": "generate:og-meetings",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "hex-site#generate:og-video",
+     "pkg": "hex-site",
+     "name": "generate:og-video",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "hex-site#generate:poster",
+     "pkg": "hex-site",
+     "name": "generate:poster",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "hex-site#import:meetings",
+     "pkg": "hex-site",
+     "name": "import:meetings",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "hex-site#preview",
+     "pkg": "hex-site",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "hex-site#test",
+     "pkg": "hex-site",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "@kitlangton/hex#prepublishOnly",
+     "to": "@kitlangton/hex#check",
+     "how": "calls"
+    },
+    {
+     "from": "@kitlangton/hex#prepublishOnly",
+     "to": "@kitlangton/hex#test",
+     "how": "calls"
+    },
+    {
+     "from": "@kitlangton/hex#prepublishOnly",
+     "to": "@kitlangton/hex#build",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "@kitlangton/hex#prepublishOnly",
+    "@kitlangton/hex#check"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 3,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Linux",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.3,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "macOS",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.4,
+     "workMin": 1,
+     "runner": "blacksmith-6vcpu-macos-26",
+     "vcpus": 6
+    },
+    {
+     "id": "Windows x64",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 4.6,
+     "runner": "windows-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "Windows x64"
+   ],
+   "pathMinP50": 4.3,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 6,
+   "calls": 2
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Each job spends 1.2 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 45,
+ "read": {
+  "calls": 45,
+  "fromCache": 0
+ }
+}

@@ -1,0 +1,6769 @@
+{
+ "repo": "devantler-tech/ksail",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 2.9,
+  "stars": 165,
+  "forks": 13,
+  "languages": [
+   [
+    "Go",
+    96
+   ],
+   [
+    "TypeScript",
+    4
+   ],
+   [
+    "Shell",
+    0
+   ],
+   [
+    "Dockerfile",
+    0
+   ]
+  ],
+  "linesOfCode": 641063,
+  "files": 5656,
+  "sourceFiles": 2663,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 285092,
+   "tests": 355801,
+   "integration": 123,
+   "support": 46
+  },
+  "testShare": 0.5552819935360443,
+  "packages": {
+   "npm": 3,
+   "cargo": 0,
+   "go": 1,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 82.8,
+  "commitsPerWeekYear": 92.9,
+  "pace": 0.9,
+  "activeAuthors28d": 3,
+  "prsOpenedPerWeek": 108.2,
+  "prsMergedPerWeek": 83.1,
+  "botShareOfMergedPrs": 64,
+  "openToMergeHours": {
+   "p50": 2.6,
+   "p90": 10,
+   "n": 31
+  },
+  "prRunsPerDay": 200.2,
+  "runsPerMergedPr": 16.9
+ },
+ "window": {
+  "days": 5,
+  "runs": 1000,
+  "runsInPeriod": 1519,
+  "truncated": true,
+  "mainDays": 6.2
+ },
+ "size": "medium",
+ "headsPerWeek": 196,
+ "score": 25,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 10,
+  "reliability": 49,
+  "efficiency": 48
+ },
+ "detail": {
+  "speed": {
+   "wait": 15,
+   "forSize": 0,
+   "tail": 20
+  },
+  "reliability": {
+   "flakes": 31,
+   "mainRed": 73
+  },
+  "efficiency": {
+   "minutesPerPr": 1,
+   "runsPerPr": 51,
+   "setup": 100,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 67,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 13331.5,
+  "prBilledMinutesPerDay": 14217.4,
+  "jobMinutesPerMergedPr": 1123.3,
+  "prVcpuMinutesPerDay": 53178,
+  "vcpuMinutesPerMergedPr": 4480.7,
+  "expectedVcpuMinutesPerMergedPr": 1144.6,
+  "sizedShare": 1,
+  "usdPerMergedPr": 8.01,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.06,
+  "cancelledShare": 0.12,
+  "failedShare": 0.18,
+  "osMatrix": {
+   "minutesShare": 0.01,
+   "jobs": [
+    "🏗️ Build + test"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "✅ Validate Go Project",
+    "job": "📊 Code Coverage",
+    "step": "📄 Generate coverage",
+    "runs": 3,
+    "p50Sec": 1379,
+    "p90Sec": 1502
+   },
+   {
+    "workflow": "CI - KSail",
+    "job": "🏠 Home Isolation Guard",
+    "step": "🏠 Verify tests never touch the real home directory",
+    "runs": 3,
+    "p50Sec": 1376,
+    "p90Sec": 1412
+   },
+   {
+    "workflow": "CodeQL Go resource profile",
+    "job": "Measure Go extraction on *",
+    "step": "Measure every Go project and verify function bodies",
+    "runs": 2,
+    "p50Sec": 1369,
+    "p90Sec": 1516
+   },
+   {
+    "workflow": "✅ Validate Go Project",
+    "job": "🧪 Test",
+    "step": "🧪 Test",
+    "runs": 3,
+    "p50Sec": 1143,
+    "p90Sec": 1414
+   },
+   {
+    "workflow": "✅ Validate Go Project",
+    "job": "🛡️ Vulnerability Scan",
+    "step": "🛡️ Scan for known vulnerabilities",
+    "runs": 3,
+    "p50Sec": 995,
+    "p90Sec": 1083
+   },
+   {
+    "workflow": "✅ Validate Go Project",
+    "job": "🧹 Lint - golangci-lint",
+    "step": "🧹 Run golangci-lint",
+    "runs": 3,
+    "p50Sec": 868,
+    "p90Sec": 873
+   },
+   {
+    "workflow": "🧩 Desktop App",
+    "job": "🏗️ Build + archive",
+    "step": "🧪 Test desktop app (Darwin helpers included)",
+    "runs": 3,
+    "p50Sec": 693,
+    "p90Sec": 759
+   },
+   {
+    "workflow": "✅ Validate Go Project",
+    "job": "🔍 Dead Code Analysis",
+    "step": "🔍 Check for dead code",
+    "runs": 3,
+    "p50Sec": 487,
+    "p90Sec": 651
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 203,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 802,
+    "setupMinPerJob": 1.78
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 286.2,
+  "expectedWait": 15.7,
+  "workflowsOnPrs": 9
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 140,
+  "ranHeads": 140,
+  "timed": 47,
+  "p50": 46.21666666666667,
+  "p75": 52.03333333333333,
+  "p90": 68.58333333333333,
+  "redRate": 0.2571428571428571,
+  "rerunRate": 0.10714285714285714,
+  "passedOnRerunRate": 0.08571428571428572,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.2357142857142857,
+  "botHeads": 45,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 55,
+  "bots": [
+   [
+    "dependabot[bot]",
+    47
+   ],
+   [
+    "botantler-1[bot]",
+    4
+   ],
+   [
+    "botantler-2[bot]",
+    4
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CI - KSail",
+    42
+   ],
+   [
+    "✅ Validate Go Project",
+    3
+   ],
+   [
+    "🔍 CodeQL",
+    2
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yaml",
+  "redBy": [
+   [
+    "CI - KSail",
+    34
+   ],
+   [
+    "✅ Validate Go Project",
+    19
+   ],
+   [
+    "🧩 Desktop App",
+    15
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "🔀 Enable Auto-Merge",
+   "Verify comment scanner adoption",
+   "🗂️ Stale Issue Triage"
+  ],
+  "heavyWorkflows": [
+   "CI - KSail",
+   "✅ Validate Go Project"
+  ],
+  "allPushesP50": 46.21666666666667
+ },
+ "main": {
+  "heads": 70,
+  "p50": 31.5,
+  "p90": 43.86666666666667,
+  "redRate": 0.14285714285714285,
+  "redBy": [
+   [
+    "CI - KSail",
+    10
+   ]
+  ]
+ },
+ "botRunShare": 0.43538461538461537,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 10,
+  "spanMin": 12.866666666666667,
+  "jobMinutes": 11.883333333333333,
+  "billedMinutes": 18,
+  "subMinuteJobs": 7,
+  "queueP50Sec": 3,
+  "queueP90Sec": 827,
+  "setupShare": 0.28125149729289445,
+  "setupMinPerJob": 0.36666666666666664,
+  "critical": {
+   "name": "CI - Required Checks",
+   "minutes": 0.31666666666666665,
+   "shareOfSpan": 0.007137490608564988
+  },
+  "longest": {
+   "name": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster)",
+   "minutes": 21.15
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    164
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yaml"
+  ],
+  "jobs": 40,
+  "edges": 87,
+  "matrixJobs": 2,
+  "reusableCalls": 1,
+  "gateEnd": [
+   {
+    "name": "CI - Required Checks",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "⏳ Rate Limit Gate",
+    "minutes": 0.2,
+    "share": 0,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.2,
+    "setupMin": 0.1
+   },
+   {
+    "name": "🔍 Detect Changes",
+    "minutes": 0.2,
+    "share": 0,
+    "blockedMin": 0.2,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.2,
+    "setupMin": 0.1
+   },
+   {
+    "name": "🏗️ Build KSail Binary",
+    "minutes": 9.9,
+    "share": 0.22,
+    "blockedMin": 0.5,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 9.9,
+    "setupMin": 8.2
+   },
+   {
+    "name": "🔥 Warm Mirror Cache",
+    "minutes": 5.9,
+    "share": 0.13,
+    "blockedMin": 10.3,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 5.9,
+    "setupMin": 3.7
+   },
+   {
+    "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+    "minutes": 28.3,
+    "share": 0.6,
+    "blockedMin": 17.4,
+    "hiddenMin": 0,
+    "queueMin": 16.1,
+    "workMin": 12.1,
+    "setupMin": 3.5
+   },
+   {
+    "name": "CI - Required Checks",
+    "minutes": 0.4,
+    "share": 0.01,
+    "blockedMin": 45,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.3,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 3,
+  "pathJobsP50": 4,
+  "pathMinP50": 12.9,
+  "blockedMinP50": 12.5,
+  "queueMinP50": 4.5,
+  "hiddenMinP50": 0,
+  "workMinP50": 8.4,
+  "setupInPathMinP50": 0.8,
+  "topBlockers": [
+   {
+    "name": "🏗️ Build KSail Binary",
+    "runs": 3,
+    "heldJobs": 34,
+    "jobs": 43,
+    "tookMin": 9.9,
+    "heldJobMin": 97.6
+   },
+   {
+    "name": "⏳ Rate Limit Gate",
+    "runs": 2,
+    "heldJobs": 3,
+    "jobs": 8,
+    "tookMin": 1.6,
+    "heldJobMin": 4.7
+   },
+   {
+    "name": "🔐 Verify Local Source Vulnerability Identities",
+    "runs": 1,
+    "heldJobs": 1,
+    "jobs": 8,
+    "tookMin": 1.5,
+    "heldJobMin": 0.7
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 28,
+  "unknown": [
+   "\"✅ Validate Main Go and Allowlist Changes\" calls devantler-tech/.github/.github/workflows/validate-go-project.yaml, in another repo, so the jobs inside it are taken as one"
+  ],
+  "perRun": [
+   {
+    "id": 46812174000,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 44.4,
+    "path": [
+     "⏳ Rate Limit Gate",
+     "🔍 Detect Changes",
+     "🏗️ Build KSail Binary",
+     "🔥 Warm Mirror Cache",
+     "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "CI - Required Checks"
+    ],
+    "topBlocker": "🏗️ Build KSail Binary",
+    "jobs": [
+     {
+      "name": "⏳ Rate Limit Gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔐 Verify go-archive Provenance",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Retired repository links",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔐 Verify Local Source Vulnerability Identities",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.6,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔍 Detect Changes",
+      "needs": [
+       "rate-limit-gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔐 Validate Release Publication Scripts",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 1.2,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🪟 Stage Go Notices on Windows",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 1.4,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Diagnostics artifact (baseline)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 0.8,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔐 Audit Shipped Dependency Graphs",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 11.4,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧾 Verify Workflow Contracts",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 8.7,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Diagnostics artifact (candidate)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 0.9,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🏗️ Build Calico Migration Baseline",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 1.1,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 Verify Bash 3.2 Workflow Contract",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 1.2,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "🧪 Test Release Configuration",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 23.4,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 22.9,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🏗️ Build KSail Binary",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 9.7,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.2,
+      "setupMin": 6.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🏠 Home Isolation Guard",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 17.3,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 16.8,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "⏳ Wait for Go Validation",
+      "needs": [
+       "changes",
+       "ci-go"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 0.6,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔥 Warm Helm Cache",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 9.7,
+      "createdMin": 9.8,
+      "startMin": 9.8,
+      "endMin": 12.7,
+      "blockedMin": 9.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.9,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔥 Warm Mirror Cache",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 9.7,
+      "createdMin": 9.8,
+      "startMin": 9.8,
+      "endMin": 17.4,
+      "blockedMin": 9.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.6,
+      "setupMin": 4.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "📝 Generate Schema, CRD & Docs",
+      "needs": [
+       "changes",
+       "build-artifact"
+      ],
+      "readyMin": 9.7,
+      "createdMin": 9.8,
+      "startMin": 9.8,
+      "endMin": 22,
+      "blockedMin": 9.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 24,
+      "endMin": 34,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 6.6,
+      "workMin": 10,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, )",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 34.4,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 16.9,
+      "setupMin": 4.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, )",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 33.5,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 16,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 26.2,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.8,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 28.4,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 26.3,
+      "endMin": 34.5,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 8.9,
+      "workMin": 8.2,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, )",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 28.6,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11.1,
+      "setupMin": 7.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 27,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.6,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 31.3,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13.9,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 37.3,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.8,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 25.8,
+      "endMin": 33.6,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 8.4,
+      "workMin": 7.7,
+      "setupMin": 2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 29.7,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.2,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 27.1,
+      "endMin": 35.2,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 9.6,
+      "workMin": 8.2,
+      "setupMin": 4.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 26.3,
+      "endMin": 33.4,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 8.8,
+      "workMin": 7.1,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 26.3,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.8,
+      "setupMin": 2.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 27,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.5,
+      "setupMin": 2.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 25.8,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.3,
+      "setupMin": 4.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 30.6,
+      "endMin": 35.9,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 13.1,
+      "workMin": 5.4,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 30.5,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13.1,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 29.7,
+      "endMin": 36.6,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 12.3,
+      "workMin": 6.8,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, )",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 32.4,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.9,
+      "setupMin": 2.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 28.5,
+      "endMin": 37.7,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 11.1,
+      "workMin": 9.3,
+      "setupMin": 2.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 28.6,
+      "endMin": 35.2,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 11.2,
+      "workMin": 6.6,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 27.1,
+      "endMin": 36.3,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 9.6,
+      "workMin": 9.2,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 17.5,
+      "endMin": 23.9,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.5,
+      "setupMin": 2.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster-with-image-verification --image-verification Enabled)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 31.4,
+      "endMin": 42.1,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 14,
+      "workMin": 10.7,
+      "setupMin": 2.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name k3k-calico-host)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 32.4,
+      "endMin": 40.3,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 15,
+      "workMin": 7.9,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 33.6,
+      "endMin": 44,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 16.1,
+      "workMin": 10.5,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name nested-kind-routing --workers 1)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 33.4,
+      "endMin": 41.4,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 16,
+      "workMin": 7.9,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Enabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 33.6,
+      "endMin": 42.7,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 16.2,
+      "workMin": 9.1,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 17.4,
+      "createdMin": 17.4,
+      "startMin": 34.1,
+      "endMin": 41.5,
+      "blockedMin": 17.4,
+      "hiddenMin": 0,
+      "queueMin": 16.6,
+      "workMin": 7.5,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "📤 Auto-Commit Generated Changes",
+      "needs": [
+       "changes",
+       "generate",
+       "audit-docs",
+       "audit-vsce"
+      ],
+      "readyMin": 22,
+      "createdMin": 22,
+      "startMin": 22.1,
+      "endMin": 22.3,
+      "blockedMin": 22,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI - Required Checks",
+      "needs": [
+       "retired-repo-links",
+       "rate-limit-gate",
+       "changes",
+       "ci-go",
+       "wait-for-validate-go",
+       "verify-go-archive",
+       "verify-vulnerability-identities",
+       "build-artifact",
+       "build-calico-baseline",
+       "generate",
+       "auto-commit",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "system-test-docker",
+       "home-isolation",
+       "audit-docs",
+       "audit-vsce",
+       "build-docs",
+       "vscode-extension",
+       "copilot-plugin",
+       "operator-chart-lint",
+       "operator-chart-e2e",
+       "validate-calico-chart",
+       "verify-dependency-test-graph",
+       "verify-dependency-contracts",
+       "verify-todos-workflow-contract",
+       "system-test-diagnostics-artifact",
+       "verify-bash-32-workflow-contract",
+       "test-release-config",
+       "release-graph-audit",
+       "release-publication-scripts",
+       "native-home-paths",
+       "windows-notice-staging",
+       "eks-smoke-scripts",
+       "k3k-sentinel-scripts",
+       "rate-limit-gate-script",
+       "hetzner-cleanup-script",
+       "gitops-assert-scripts",
+       "local-recovery-trial"
+      ],
+      "readyMin": 44,
+      "createdMin": 44,
+      "startMin": 44.1,
+      "endMin": 44.4,
+      "blockedMin": 44,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46805901639,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 45.4,
+    "path": [
+     "⏳ Rate Limit Gate",
+     "🔍 Detect Changes",
+     "🏗️ Build KSail Binary",
+     "🔥 Warm Mirror Cache",
+     "🧪 System Test (Docker) (K3s, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Enabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "CI - Required Checks"
+    ],
+    "topBlocker": "🏗️ Build KSail Binary",
+    "jobs": [
+     {
+      "name": "Retired repository links",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔐 Verify go-archive Provenance",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "⏳ Rate Limit Gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔐 Verify Local Source Vulnerability Identities",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.4,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔍 Detect Changes",
+      "needs": [
+       "rate-limit-gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 0.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🏗️ Build Calico Migration Baseline",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 0.4,
+      "endMin": 0.8,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🏗️ Build KSail Binary",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 0.4,
+      "endMin": 10.3,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.9,
+      "setupMin": 8.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "⏳ Wait for Go Validation",
+      "needs": [
+       "changes",
+       "ci-go"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 0.4,
+      "endMin": 0.5,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔥 Warm Helm Cache",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 10.3,
+      "createdMin": 10.3,
+      "startMin": 10.3,
+      "endMin": 13.6,
+      "blockedMin": 10.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔥 Warm Mirror Cache",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 10.3,
+      "createdMin": 10.3,
+      "startMin": 10.3,
+      "endMin": 15,
+      "blockedMin": 10.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.7,
+      "setupMin": 3.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 36.2,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 21.2,
+      "setupMin": 2.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 20.9,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.9,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, )",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 21.5,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.4,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 27.2,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.1,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 23.6,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.6,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 28.2,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13.1,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, )",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 30.6,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 15.5,
+      "setupMin": 2.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 30.9,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 15.8,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 23.1,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.1,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, )",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 28.6,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13.6,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 21,
+      "endMin": 30.6,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 6,
+      "workMin": 9.6,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 23.2,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.2,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 24.3,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.2,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 27.2,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.1,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 21.9,
+      "endMin": 30.9,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 6.8,
+      "workMin": 9,
+      "setupMin": 4.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 23.7,
+      "endMin": 35.9,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 8.7,
+      "workMin": 12.2,
+      "setupMin": 3.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, )",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 31,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 15.9,
+      "setupMin": 2.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 28.2,
+      "endMin": 35,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 13.2,
+      "workMin": 6.8,
+      "setupMin": 3.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 27.2,
+      "endMin": 38.8,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 12.2,
+      "workMin": 11.5,
+      "setupMin": 4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 15.1,
+      "endMin": 21.8,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.7,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 21.5,
+      "endMin": 29.7,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 6.5,
+      "workMin": 8.2,
+      "setupMin": 3.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 24.3,
+      "endMin": 31.9,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 9.3,
+      "workMin": 7.6,
+      "setupMin": 2.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 23.2,
+      "endMin": 31.7,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 8.2,
+      "workMin": 8.5,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 27.2,
+      "endMin": 38.2,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 12.2,
+      "workMin": 11,
+      "setupMin": 4.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 23.3,
+      "endMin": 28.2,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 8.3,
+      "workMin": 4.9,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster-with-image-verification --image-verification Enabled)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 28.2,
+      "endMin": 38.5,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 13.2,
+      "workMin": 10.3,
+      "setupMin": 3.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name k3k-calico-host)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 28.7,
+      "endMin": 38.9,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 13.7,
+      "workMin": 10.2,
+      "setupMin": 3.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 30.6,
+      "endMin": 43,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 15.6,
+      "workMin": 12.4,
+      "setupMin": 4.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name nested-kind-routing --workers 1)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 29.7,
+      "endMin": 39.2,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 14.7,
+      "workMin": 9.4,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Enabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 30.6,
+      "endMin": 45,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 15.6,
+      "workMin": 14.4,
+      "setupMin": 3.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 15,
+      "createdMin": 15,
+      "startMin": 30.9,
+      "endMin": 41.6,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 15.9,
+      "workMin": 10.7,
+      "setupMin": 3.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI - Required Checks",
+      "needs": [
+       "retired-repo-links",
+       "rate-limit-gate",
+       "changes",
+       "ci-go",
+       "wait-for-validate-go",
+       "verify-go-archive",
+       "verify-vulnerability-identities",
+       "build-artifact",
+       "build-calico-baseline",
+       "generate",
+       "auto-commit",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "system-test-docker",
+       "home-isolation",
+       "audit-docs",
+       "audit-vsce",
+       "build-docs",
+       "vscode-extension",
+       "copilot-plugin",
+       "operator-chart-lint",
+       "operator-chart-e2e",
+       "validate-calico-chart",
+       "verify-dependency-test-graph",
+       "verify-dependency-contracts",
+       "verify-todos-workflow-contract",
+       "system-test-diagnostics-artifact",
+       "verify-bash-32-workflow-contract",
+       "test-release-config",
+       "release-graph-audit",
+       "release-publication-scripts",
+       "native-home-paths",
+       "windows-notice-staging",
+       "eks-smoke-scripts",
+       "k3k-sentinel-scripts",
+       "rate-limit-gate-script",
+       "hetzner-cleanup-script",
+       "gitops-assert-scripts",
+       "local-recovery-trial"
+      ],
+      "readyMin": 45,
+      "createdMin": 45,
+      "startMin": 45.1,
+      "endMin": 45.4,
+      "blockedMin": 45,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46796002298,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 47.2,
+    "path": [
+     "⏳ Rate Limit Gate",
+     "🔍 Detect Changes",
+     "🏗️ Build KSail Binary",
+     "🔥 Warm Mirror Cache",
+     "🧪 System Test (Docker) (K3s, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Enabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "CI - Required Checks"
+    ],
+    "topBlocker": "🏗️ Build KSail Binary",
+    "jobs": [
+     {
+      "name": "🔐 Verify Local Source Vulnerability Identities",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔐 Verify go-archive Provenance",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "⏳ Rate Limit Gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Retired repository links",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔍 Detect Changes",
+      "needs": [
+       "rate-limit-gate"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 0.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🪟 Validate Native Home Paths",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 1.8,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🏗️ Build KSail Binary",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 12.6,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 12.1,
+      "setupMin": 10.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🏗️ Build Calico Migration Baseline",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 1.2,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "⏳ Wait for Go Validation",
+      "needs": [
+       "changes",
+       "ci-go"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 0.7,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔥 Warm Mirror Cache",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 12.6,
+      "createdMin": 12.6,
+      "startMin": 12.7,
+      "endMin": 18.6,
+      "blockedMin": 12.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.9,
+      "setupMin": 3.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔥 Warm Helm Cache",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 12.6,
+      "createdMin": 12.6,
+      "startMin": 12.7,
+      "endMin": 16.3,
+      "blockedMin": 12.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.6,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, )",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 32.3,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13.7,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, )",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 24.7,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.1,
+      "setupMin": 3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 29.3,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10.7,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 35.7,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 17.1,
+      "setupMin": 2.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 28.3,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.7,
+      "setupMin": 4.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 29.4,
+      "endMin": 39.8,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 10.8,
+      "workMin": 10.5,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 29.1,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10.5,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 31.2,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.5,
+      "setupMin": 3.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 31.2,
+      "endMin": 37.6,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 12.7,
+      "workMin": 6.4,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 24.5,
+      "endMin": 34.3,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 5.9,
+      "workMin": 9.8,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 32.4,
+      "endMin": 39.2,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 13.8,
+      "workMin": 6.9,
+      "setupMin": 2.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 28.3,
+      "endMin": 35.9,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 9.8,
+      "workMin": 7.6,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 31.5,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.9,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 41.8,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 23.2,
+      "setupMin": 3.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 33.1,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.5,
+      "setupMin": 7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, )",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 33.5,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.8,
+      "setupMin": 4.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 27.7,
+      "endMin": 34.8,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 9.2,
+      "workMin": 7.1,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, )",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 34.8,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 16.1,
+      "setupMin": 4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 24.8,
+      "endMin": 33.2,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 6.2,
+      "workMin": 8.4,
+      "setupMin": 3.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 31.2,
+      "endMin": 38.9,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 12.6,
+      "workMin": 7.7,
+      "setupMin": 2.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 27.7,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.1,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 29.1,
+      "endMin": 35.2,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 10.5,
+      "workMin": 6.1,
+      "setupMin": 3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (KWOK, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 24.4,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.8,
+      "setupMin": 2.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 31.6,
+      "endMin": 42.3,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 13,
+      "workMin": 10.8,
+      "setupMin": 3.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 18.6,
+      "endMin": 31.2,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.6,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name k3k-calico-host)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 33.2,
+      "endMin": 42.2,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 14.6,
+      "workMin": 9,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name nested-kind-routing --workers 1)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 33.5,
+      "endMin": 42.4,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 14.9,
+      "workMin": 8.9,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (VCluster, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 34.9,
+      "endMin": 43.4,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 16.3,
+      "workMin": 8.6,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster-with-image-verification --image-verification Enabled)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 33.1,
+      "endMin": 42.6,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 14.6,
+      "workMin": 9.5,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (K3s, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Enabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 34.8,
+      "endMin": 46.9,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 16.2,
+      "workMin": 12.1,
+      "setupMin": 5.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+      "needs": [
+       "changes",
+       "build-artifact",
+       "build-calico-baseline",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "wait-for-validate-go"
+      ],
+      "readyMin": 18.6,
+      "createdMin": 18.6,
+      "startMin": 34.3,
+      "endMin": 42.8,
+      "blockedMin": 18.6,
+      "hiddenMin": 0,
+      "queueMin": 15.7,
+      "workMin": 8.5,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI - Required Checks",
+      "needs": [
+       "retired-repo-links",
+       "rate-limit-gate",
+       "changes",
+       "ci-go",
+       "wait-for-validate-go",
+       "verify-go-archive",
+       "verify-vulnerability-identities",
+       "build-artifact",
+       "build-calico-baseline",
+       "generate",
+       "auto-commit",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "system-test-docker",
+       "home-isolation",
+       "audit-docs",
+       "audit-vsce",
+       "build-docs",
+       "vscode-extension",
+       "copilot-plugin",
+       "operator-chart-lint",
+       "operator-chart-e2e",
+       "validate-calico-chart",
+       "verify-dependency-test-graph",
+       "verify-dependency-contracts",
+       "verify-todos-workflow-contract",
+       "system-test-diagnostics-artifact",
+       "verify-bash-32-workflow-contract",
+       "test-release-config",
+       "release-graph-audit",
+       "release-publication-scripts",
+       "native-home-paths",
+       "windows-notice-staging",
+       "eks-smoke-scripts",
+       "k3k-sentinel-scripts",
+       "rate-limit-gate-script",
+       "hetzner-cleanup-script",
+       "gitops-assert-scripts",
+       "local-recovery-trial"
+      ],
+      "readyMin": 46.9,
+      "createdMin": 46.9,
+      "startMin": 47,
+      "endMin": 47.2,
+      "blockedMin": 46.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46789415904,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 1.9,
+    "path": [
+     "🔐 Verify Local Source Vulnerability Identities",
+     "CI - Required Checks"
+    ],
+    "topBlocker": "🔐 Verify Local Source Vulnerability Identities",
+    "jobs": [
+     {
+      "name": "🔐 Verify Local Source Vulnerability Identities",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.5,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔐 Verify go-archive Provenance",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "⏳ Rate Limit Gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Retired repository links",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔍 Detect Changes",
+      "needs": [
+       "rate-limit-gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 0.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧩 VSCode Extension",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 0.4,
+      "endMin": 0.8,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔍 Audit VSCode Extension Dependencies",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 0.5,
+      "endMin": 0.8,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI - Required Checks",
+      "needs": [
+       "retired-repo-links",
+       "rate-limit-gate",
+       "changes",
+       "ci-go",
+       "wait-for-validate-go",
+       "verify-go-archive",
+       "verify-vulnerability-identities",
+       "build-artifact",
+       "build-calico-baseline",
+       "generate",
+       "auto-commit",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "system-test-docker",
+       "home-isolation",
+       "audit-docs",
+       "audit-vsce",
+       "build-docs",
+       "vscode-extension",
+       "copilot-plugin",
+       "operator-chart-lint",
+       "operator-chart-e2e",
+       "validate-calico-chart",
+       "verify-dependency-test-graph",
+       "verify-dependency-contracts",
+       "verify-todos-workflow-contract",
+       "system-test-diagnostics-artifact",
+       "verify-bash-32-workflow-contract",
+       "test-release-config",
+       "release-graph-audit",
+       "release-publication-scripts",
+       "native-home-paths",
+       "windows-notice-staging",
+       "eks-smoke-scripts",
+       "k3k-sentinel-scripts",
+       "rate-limit-gate-script",
+       "hetzner-cleanup-script",
+       "gitops-assert-scripts",
+       "local-recovery-trial"
+      ],
+      "readyMin": 1.5,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 1.9,
+      "blockedMin": 1.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46786891991,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 3,
+    "path": [
+     "🔐 Verify Local Source Vulnerability Identities",
+     "CI - Required Checks"
+    ],
+    "topBlocker": "⏳ Rate Limit Gate",
+    "jobs": [
+     {
+      "name": "🔐 Verify Local Source Vulnerability Identities",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 2.1,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Retired repository links",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.9,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "⏳ Rate Limit Gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.3,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔐 Verify go-archive Provenance",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.5,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔍 Detect Changes",
+      "needs": [
+       "rate-limit-gate"
+      ],
+      "readyMin": 1.6,
+      "createdMin": 1.6,
+      "startMin": 1.7,
+      "endMin": 1.8,
+      "blockedMin": 1.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧩 VSCode Extension",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 2.2,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔍 Audit VSCode Extension Dependencies",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 1.8,
+      "createdMin": 1.8,
+      "startMin": 1.9,
+      "endMin": 2.3,
+      "blockedMin": 1.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI - Required Checks",
+      "needs": [
+       "retired-repo-links",
+       "rate-limit-gate",
+       "changes",
+       "ci-go",
+       "wait-for-validate-go",
+       "verify-go-archive",
+       "verify-vulnerability-identities",
+       "build-artifact",
+       "build-calico-baseline",
+       "generate",
+       "auto-commit",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "system-test-docker",
+       "home-isolation",
+       "audit-docs",
+       "audit-vsce",
+       "build-docs",
+       "vscode-extension",
+       "copilot-plugin",
+       "operator-chart-lint",
+       "operator-chart-e2e",
+       "validate-calico-chart",
+       "verify-dependency-test-graph",
+       "verify-dependency-contracts",
+       "verify-todos-workflow-contract",
+       "system-test-diagnostics-artifact",
+       "verify-bash-32-workflow-contract",
+       "test-release-config",
+       "release-graph-audit",
+       "release-publication-scripts",
+       "native-home-paths",
+       "windows-notice-staging",
+       "eks-smoke-scripts",
+       "k3k-sentinel-scripts",
+       "rate-limit-gate-script",
+       "hetzner-cleanup-script",
+       "gitops-assert-scripts",
+       "local-recovery-trial"
+      ],
+      "readyMin": 2.6,
+      "createdMin": 2.6,
+      "startMin": 2.6,
+      "endMin": 3,
+      "blockedMin": 2.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46783301473,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 12.9,
+    "path": [
+     "⏳ Rate Limit Gate",
+     "🔍 Detect Changes",
+     "🧾 Verify Workflow Contracts",
+     "CI - Required Checks"
+    ],
+    "topBlocker": "⏳ Rate Limit Gate",
+    "jobs": [
+     {
+      "name": "Retired repository links",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.5,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔐 Verify go-archive Provenance",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.6,
+      "endMin": 3.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 0.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔐 Verify Local Source Vulnerability Identities",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.2,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.2,
+      "workMin": 1.4,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "⏳ Rate Limit Gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.5,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🔍 Detect Changes",
+      "needs": [
+       "rate-limit-gate"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 4.2,
+      "endMin": 4.4,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Diagnostics artifact (baseline)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 4.6,
+      "endMin": 4.9,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧾 Verify Workflow Contracts",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 4.7,
+      "endMin": 12.5,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 7.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Diagnostics artifact (candidate)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 4.6,
+      "endMin": 5,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "🧪 Verify Bash 3.2 Workflow Contract",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 4.5,
+      "endMin": 4.8,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "CI - Required Checks",
+      "needs": [
+       "retired-repo-links",
+       "rate-limit-gate",
+       "changes",
+       "ci-go",
+       "wait-for-validate-go",
+       "verify-go-archive",
+       "verify-vulnerability-identities",
+       "build-artifact",
+       "build-calico-baseline",
+       "generate",
+       "auto-commit",
+       "warm-helm-cache",
+       "warm-mirror-cache",
+       "system-test-docker",
+       "home-isolation",
+       "audit-docs",
+       "audit-vsce",
+       "build-docs",
+       "vscode-extension",
+       "copilot-plugin",
+       "operator-chart-lint",
+       "operator-chart-e2e",
+       "validate-calico-chart",
+       "verify-dependency-test-graph",
+       "verify-dependency-contracts",
+       "verify-todos-workflow-contract",
+       "system-test-diagnostics-artifact",
+       "verify-bash-32-workflow-contract",
+       "test-release-config",
+       "release-graph-audit",
+       "release-publication-scripts",
+       "native-home-paths",
+       "windows-notice-staging",
+       "eks-smoke-scripts",
+       "k3k-sentinel-scripts",
+       "rate-limit-gate-script",
+       "hetzner-cleanup-script",
+       "gitops-assert-scripts",
+       "local-recovery-trial"
+      ],
+      "readyMin": 12.5,
+      "createdMin": 12.6,
+      "startMin": 12.6,
+      "endMin": 12.9,
+      "blockedMin": 12.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 203,
+  "over10s": 11,
+  "top": [
+   {
+    "file": "github.com/devantler-tech/ksail/v7/pkg/cli/cmd/cluster",
+    "sec": 269.154,
+    "job": "🧪 Test Release Configuration"
+   },
+   {
+    "file": "github.com/devantler-tech/ksail/v7/pkg/client/kubescape",
+    "sec": 195.783,
+    "job": "🧪 Test Release Configuration"
+   },
+   {
+    "file": "github.com/devantler-tech/ksail/v7/pkg/svc/provisioner/cluster/talos",
+    "sec": 178.537,
+    "job": "🧪 Test Release Configuration"
+   },
+   {
+    "file": "github.com/devantler-tech/ksail/v7/pkg/cli/cmd/workload",
+    "sec": 76.828,
+    "job": "🧪 Test Release Configuration"
+   },
+   {
+    "file": "github.com/devantler-tech/ksail/v7/internal/ciharness",
+    "sec": 74.517,
+    "job": "🧪 Test Release Configuration"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 24,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": null,
+  "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
+  "frozenInstall": true,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": null,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "remoteCache",
+    "path": ".github/workflows/release-build-experiment.yaml",
+    "kind": "word"
+   },
+   {
+    "practice": "compilerCache",
+    "path": ".github/workflows/cd.yaml",
+    "kind": "word"
+   },
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/system-test-eks.yaml",
+    "kind": "word"
+   },
+   {
+    "practice": "testResults",
+    "path": ".github/actions/ksail-cluster/action.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/ci.yaml",
+   "pathFilters": ".github/workflows/codeql-go-profile.yaml",
+   "affected": ".github/workflows/ci.yaml",
+   "mergeQueue": ".github/workflows/ci.yaml",
+   "scheduled": ".github/workflows/codeql.yaml",
+   "depCache": ".github/workflows/cd.yaml",
+   "stableCacheKeys": ".github/workflows/ci.yaml",
+   "frozenInstall": ".github/workflows/cd.yaml",
+   "timeouts": ".github/workflows/cd.yaml",
+   "depBotsBatched": ".github/dependabot.yaml",
+   "agentRules": ".agents/skills/astro/SKILL.md"
+  },
+  "unknown": [
+   "remoteCache: .github/workflows/release-build-experiment.yaml hints at it, in a form the scorer doesn't check (word)",
+   "compilerCache: .github/workflows/cd.yaml hints at it, in a form the scorer doesn't check (word)",
+   "shardsConfigured: .github/workflows/system-test-eks.yaml hints at it, in a form the scorer doesn't check (word)",
+   "testResults: .github/actions/ksail-cluster/action.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Go",
+    96
+   ],
+   [
+    "TypeScript",
+    4
+   ],
+   [
+    "Shell",
+    0
+   ],
+   [
+    "Dockerfile",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Go modules"
+   ],
+   "tools": [
+    "Make"
+   ]
+  },
+  "packages": {
+   "npm": 3,
+   "cargo": 0,
+   "go": 1,
+   "python": 0
+  },
+  "testRunners": [
+   "Playwright",
+   "node:test",
+   "go test"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "golangci-lint"
+  ],
+  "libraries": [
+   {
+    "name": "cel.dev/cel-go",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "cloud.google.com/go/container",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "filippo.io/age",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/apricote/hcloud-upload-image/hcloudimages",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/atotto/clipboard",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aws/aws-sdk-go-v2",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aws/aws-sdk-go-v2/config",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aws/aws-sdk-go-v2/credentials",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aws/aws-sdk-go-v2/service/cloudformation",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aws/aws-sdk-go-v2/service/eks",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aws/aws-sdk-go-v2/service/sts",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/aws/smithy-go",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/Azure/azure-sdk-for-go/sdk/azcore",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/Azure/azure-sdk-for-go/sdk/azidentity",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/containerservice/armcontainerservice/v7",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/BurntSushi/toml",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/charmbracelet/bubbles",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/charmbracelet/bubbletea",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/charmbracelet/glamour",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/charmbracelet/lipgloss",
+    "ecosystem": "go",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    164
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".github/instructions",
+   ".claude/skills",
+   ".agents/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "ksail-docs",
+     "path": "docs/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "github.com/devantler-tech/ksail/v7",
+     "path": "go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "ksail",
+     "path": "vsce/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "ksail-ui",
+     "path": "web/ui/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 4,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 4,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "github.com/devantler-tech/ksail/v7",
+     "dir": "",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "ksail",
+     "dir": "vsce",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "ksail-docs",
+     "dir": "docs",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "ksail-ui",
+     "dir": "web/ui",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "ksail-docs"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "packages": 3,
+    "packagesWithEntries": 1,
+    "filesRead": 2,
+    "undecided": 0
+   },
+   "nodes": [
+    {
+     "id": "ksail#.",
+     "pkg": "ksail",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "vsce/src/extension.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 25,
+    "edges": 12,
+    "cached": 0,
+    "trackedFiles": 5656
+   },
+   "nodes": [
+    {
+     "id": "ksail-docs#astro",
+     "pkg": "ksail-docs",
+     "name": "astro",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail-docs#build",
+     "pkg": "ksail-docs",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "ksail-docs#dev",
+     "pkg": "ksail-docs",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail-docs#preview",
+     "pkg": "ksail-docs",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail-docs#test:dependencies",
+     "pkg": "ksail-docs",
+     "name": "test:dependencies",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail-docs#test:redirects",
+     "pkg": "ksail-docs",
+     "name": "test:redirects",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail-ui#build",
+     "pkg": "ksail-ui",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "ksail-ui#dev",
+     "pkg": "ksail-ui",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail-ui#gen:icons",
+     "pkg": "ksail-ui",
+     "name": "gen:icons",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail-ui#gen:types",
+     "pkg": "ksail-ui",
+     "name": "gen:types",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail-ui#lint",
+     "pkg": "ksail-ui",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "ksail-ui#preview",
+     "pkg": "ksail-ui",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail-ui#test:e2e",
+     "pkg": "ksail-ui",
+     "name": "test:e2e",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail#check-types",
+     "pkg": "ksail",
+     "name": "check-types",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail#clean",
+     "pkg": "ksail",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail#compile",
+     "pkg": "ksail",
+     "name": "compile",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "ksail#compile-tests",
+     "pkg": "ksail",
+     "name": "compile-tests",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail#lint",
+     "pkg": "ksail",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail#lint:fix",
+     "pkg": "ksail",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail#package",
+     "pkg": "ksail",
+     "name": "package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "ksail#test",
+     "pkg": "ksail",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "ksail#vscode:prepublish",
+     "pkg": "ksail",
+     "name": "vscode:prepublish",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "ksail#watch",
+     "pkg": "ksail",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "ksail#watch:esbuild",
+     "pkg": "ksail",
+     "name": "watch:esbuild",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "ksail#watch:tsc",
+     "pkg": "ksail",
+     "name": "watch:tsc",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "ksail-ui#build",
+     "to": "ksail-ui#gen:types",
+     "how": "calls"
+    },
+    {
+     "from": "ksail-ui#lint",
+     "to": "ksail-ui#gen:types",
+     "how": "calls"
+    },
+    {
+     "from": "ksail#vscode:prepublish",
+     "to": "ksail#package",
+     "how": "calls"
+    },
+    {
+     "from": "ksail#compile",
+     "to": "ksail#check-types",
+     "how": "calls"
+    },
+    {
+     "from": "ksail#compile",
+     "to": "ksail#lint",
+     "how": "calls"
+    },
+    {
+     "from": "ksail#watch",
+     "to": "ksail#watch:esbuild",
+     "how": "calls"
+    },
+    {
+     "from": "ksail#watch",
+     "to": "ksail#watch:tsc",
+     "how": "calls"
+    },
+    {
+     "from": "ksail#package",
+     "to": "ksail#check-types",
+     "how": "calls"
+    },
+    {
+     "from": "ksail#package",
+     "to": "ksail#lint",
+     "how": "calls"
+    },
+    {
+     "from": "ksail#test",
+     "to": "ksail#compile-tests",
+     "how": "calls"
+    },
+    {
+     "from": "ksail-docs#build",
+     "to": "ksail-docs#test:dependencies",
+     "how": "calls"
+    },
+    {
+     "from": "ksail-docs#build",
+     "to": "ksail-docs#test:redirects",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 3,
+   "chain": [
+    "ksail#vscode:prepublish",
+    "ksail#package",
+    "ksail#check-types"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 40,
+    "edges": 87,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "⏳ Rate Limit Gate",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🔐 Verify go-archive Provenance",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Retired repository links",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🔐 Verify Local Source Vulnerability Identities",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 1.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🔍 Detect Changes",
+     "needs": [
+      "rate-limit-gate"
+     ],
+     "onPath": true,
+     "blockedMin": 0.2,
+     "queueMin": 0.1,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🔐 Validate Release Publication Scripts",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 0.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🪟 Stage Go Notices on Windows",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 0.9,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Diagnostics artifact (baseline)",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🔐 Audit Shipped Dependency Graphs",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 10.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧾 Verify Workflow Contracts",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 8.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Diagnostics artifact (candidate)",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 0.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🏗️ Build Calico Migration Baseline",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 Verify Bash 3.2 Workflow Contract",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 0.6,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "🧪 Test Release Configuration",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 22.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🏗️ Build KSail Binary",
+     "needs": [
+      "changes"
+     ],
+     "onPath": true,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 9.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🏠 Home Isolation Guard",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 16.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "⏳ Wait for Go Validation",
+     "needs": [
+      "changes",
+      "ci-go"
+     ],
+     "onPath": false,
+     "blockedMin": 0.5,
+     "queueMin": 0.1,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🔥 Warm Helm Cache",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 9.7,
+     "queueMin": 0,
+     "workMin": 2.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🔥 Warm Mirror Cache",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "wait-for-validate-go"
+     ],
+     "onPath": true,
+     "blockedMin": 9.7,
+     "queueMin": 0.1,
+     "workMin": 7.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "📝 Generate Schema, CRD & Docs",
+     "needs": [
+      "changes",
+      "build-artifact"
+     ],
+     "onPath": false,
+     "blockedMin": 9.7,
+     "queueMin": 0.1,
+     "workMin": 12.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 6.6,
+     "workMin": 10,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (K3s, Docker, true, )",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 16.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (VCluster, Docker, true, )",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 16,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (K3s, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 8.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Vanilla, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 11,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 8.9,
+     "workMin": 8.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (KWOK, Docker, true, )",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 11.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (VCluster, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 9.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Vanilla, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 13.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 19.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 8.4,
+     "workMin": 7.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 12.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 9.6,
+     "workMin": 8.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 8.8,
+     "workMin": 7.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (VCluster, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 8.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (K3s, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 9.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (KWOK, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 8.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 13.1,
+     "workMin": 5.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Talos, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 13.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 12.3,
+     "workMin": 6.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Vanilla, Docker, true, )",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 14.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 11.1,
+     "workMin": 9.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 11.2,
+     "workMin": 6.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 9.6,
+     "workMin": 9.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (KWOK, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 0.1,
+     "workMin": 6.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster-with-image-verification --image-verification Enabled)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 14,
+     "workMin": 10.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Vanilla, Docker, true, --name k3k-calico-host)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 15,
+     "workMin": 7.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": true,
+     "blockedMin": 17.4,
+     "queueMin": 16.1,
+     "workMin": 10.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (Vanilla, Docker, true, --name nested-kind-routing --workers 1)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 16,
+     "workMin": 7.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (K3s, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Enabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 16.2,
+     "workMin": 9.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "🧪 System Test (Docker) (VCluster, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "needs": [
+      "changes",
+      "build-artifact",
+      "build-calico-baseline",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "wait-for-validate-go"
+     ],
+     "onPath": false,
+     "blockedMin": 17.4,
+     "queueMin": 16.6,
+     "workMin": 7.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "📤 Auto-Commit Generated Changes",
+     "needs": [
+      "changes",
+      "generate",
+      "audit-docs",
+      "audit-vsce"
+     ],
+     "onPath": false,
+     "blockedMin": 22,
+     "queueMin": 0.1,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "CI - Required Checks",
+     "needs": [
+      "retired-repo-links",
+      "rate-limit-gate",
+      "changes",
+      "ci-go",
+      "wait-for-validate-go",
+      "verify-go-archive",
+      "verify-vulnerability-identities",
+      "build-artifact",
+      "build-calico-baseline",
+      "generate",
+      "auto-commit",
+      "warm-helm-cache",
+      "warm-mirror-cache",
+      "system-test-docker",
+      "home-isolation",
+      "audit-docs",
+      "audit-vsce",
+      "build-docs",
+      "vscode-extension",
+      "copilot-plugin",
+      "operator-chart-lint",
+      "operator-chart-e2e",
+      "validate-calico-chart",
+      "verify-dependency-test-graph",
+      "verify-dependency-contracts",
+      "verify-todos-workflow-contract",
+      "system-test-diagnostics-artifact",
+      "verify-bash-32-workflow-contract",
+      "test-release-config",
+      "release-graph-audit",
+      "release-publication-scripts",
+      "native-home-paths",
+      "windows-notice-staging",
+      "eks-smoke-scripts",
+      "k3k-sentinel-scripts",
+      "rate-limit-gate-script",
+      "hetzner-cleanup-script",
+      "gitops-assert-scripts",
+      "local-recovery-trial"
+     ],
+     "onPath": true,
+     "blockedMin": 44,
+     "queueMin": 0,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "🔍 Detect Changes",
+     "to": "rate-limit-gate"
+    },
+    {
+     "from": "🔐 Validate Release Publication Scripts",
+     "to": "changes"
+    },
+    {
+     "from": "🪟 Stage Go Notices on Windows",
+     "to": "changes"
+    },
+    {
+     "from": "Diagnostics artifact (baseline)",
+     "to": "changes"
+    },
+    {
+     "from": "🔐 Audit Shipped Dependency Graphs",
+     "to": "changes"
+    },
+    {
+     "from": "🧾 Verify Workflow Contracts",
+     "to": "changes"
+    },
+    {
+     "from": "Diagnostics artifact (candidate)",
+     "to": "changes"
+    },
+    {
+     "from": "🏗️ Build Calico Migration Baseline",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 Verify Bash 3.2 Workflow Contract",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 Test Release Configuration",
+     "to": "changes"
+    },
+    {
+     "from": "🏗️ Build KSail Binary",
+     "to": "changes"
+    },
+    {
+     "from": "🏠 Home Isolation Guard",
+     "to": "changes"
+    },
+    {
+     "from": "⏳ Wait for Go Validation",
+     "to": "changes"
+    },
+    {
+     "from": "⏳ Wait for Go Validation",
+     "to": "ci-go"
+    },
+    {
+     "from": "🔥 Warm Helm Cache",
+     "to": "changes"
+    },
+    {
+     "from": "🔥 Warm Helm Cache",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🔥 Warm Helm Cache",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🔥 Warm Mirror Cache",
+     "to": "changes"
+    },
+    {
+     "from": "🔥 Warm Mirror Cache",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🔥 Warm Mirror Cache",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "📝 Generate Schema, CRD & Docs",
+     "to": "changes"
+    },
+    {
+     "from": "📝 Generate Schema, CRD & Docs",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, )",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, )",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, )",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, )",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, )",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, )",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, )",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, )",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, )",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, )",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, )",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, )",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, )",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, )",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, )",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, )",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, )",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, )",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine Flux --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine Gatekeeper --gitops-engine ArgoCD)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, )",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, )",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, )",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, )",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, )",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, )",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --gitops-engine ArgoCD --local-registry ghcr.io/devantler-tech/ksail/system-test-manifests)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (KWOK, Docker, true, --name system-test-cluster --cni Cilium --csi Enabled --load-balancer Enabled --metrics-server Enabled --policy-engine Kyverno --cert-manager Enabled --gitops-engine Flux)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster-with-image-verification --image-verification Enabled)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster-with-image-verification --image-verification Enabled)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster-with-image-verification --image-verification Enabled)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster-with-image-verification --image-verification Enabled)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster-with-image-verification --image-verification Enabled)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Talos, Docker, true, --name system-test-cluster-with-image-verification --image-verification Enabled)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name k3k-calico-host)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name k3k-calico-host)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name k3k-calico-host)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name k3k-calico-host)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name k3k-calico-host)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name k3k-calico-host)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name nested-kind-routing --workers 1)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name nested-kind-routing --workers 1)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name nested-kind-routing --workers 1)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name nested-kind-routing --workers 1)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name nested-kind-routing --workers 1)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (Vanilla, Docker, true, --name nested-kind-routing --workers 1)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Enabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Enabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Enabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Enabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Enabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (K3s, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Enabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "changes"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "build-artifact"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "🧪 System Test (Docker) (VCluster, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "📤 Auto-Commit Generated Changes",
+     "to": "changes"
+    },
+    {
+     "from": "📤 Auto-Commit Generated Changes",
+     "to": "generate"
+    },
+    {
+     "from": "📤 Auto-Commit Generated Changes",
+     "to": "audit-docs"
+    },
+    {
+     "from": "📤 Auto-Commit Generated Changes",
+     "to": "audit-vsce"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "retired-repo-links"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "rate-limit-gate"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "changes"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "ci-go"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "wait-for-validate-go"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "verify-go-archive"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "verify-vulnerability-identities"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "build-artifact"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "build-calico-baseline"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "generate"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "auto-commit"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "warm-helm-cache"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "warm-mirror-cache"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "system-test-docker"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "home-isolation"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "audit-docs"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "audit-vsce"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "build-docs"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "vscode-extension"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "copilot-plugin"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "operator-chart-lint"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "operator-chart-e2e"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "validate-calico-chart"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "verify-dependency-test-graph"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "verify-dependency-contracts"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "verify-todos-workflow-contract"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "system-test-diagnostics-artifact"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "verify-bash-32-workflow-contract"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "test-release-config"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "release-graph-audit"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "release-publication-scripts"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "native-home-paths"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "windows-notice-staging"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "eks-smoke-scripts"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "k3k-sentinel-scripts"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "rate-limit-gate-script"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "hetzner-cleanup-script"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "gitops-assert-scripts"
+    },
+    {
+     "from": "CI - Required Checks",
+     "to": "local-recovery-trial"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "top-blocker",
+     "subject": "🏗️ Build KSail Binary",
+     "numbers": {
+      "heldJobs": 34,
+      "jobs": 43,
+      "heldJobMin": 97.6,
+      "runs": 3,
+      "runsOf": 6
+     },
+     "threshold": null
+    }
+   ],
+   "chain": [
+    "⏳ Rate Limit Gate",
+    "🔍 Detect Changes",
+    "🏗️ Build KSail Binary",
+    "🔥 Warm Mirror Cache",
+    "🧪 System Test (Docker) (Vanilla, Docker, true, --name calico-migration --cni Calico --csi Disabled --load-balancer Disabled --metrics-server Disabled --policy-engine None --gitops-engine None)",
+    "CI - Required Checks"
+   ],
+   "pathMinP50": 12.9,
+   "unknown": [
+    "\"✅ Validate Main Go and Allowlist Changes\" calls devantler-tech/.github/.github/workflows/validate-go-project.yaml, in another repo, so the jobs inside it are taken as one"
+   ]
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 2,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "11 test files take over 10 s; the slowest, github.com/devantler-tech/ksail/v7/pkg/cli/cmd/cluster, takes 269 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "9% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "A blocker most jobs wait on: \"🏗️ Build KSail Binary\" holds up 34 of 43 jobs, 97.6 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 827 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Go it applies the principles, without a Go-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 98,
+ "read": {
+  "calls": 98,
+  "fromCache": 0
+ }
+}

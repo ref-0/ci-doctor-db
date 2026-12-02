@@ -1,0 +1,3629 @@
+{
+ "repo": "coredevices/PebbleOS",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 1.5,
+  "stars": 1543,
+  "forks": 350,
+  "languages": [
+   [
+    "C",
+    85
+   ],
+   [
+    "Python",
+    13
+   ],
+   [
+    "CMake",
+    1
+   ],
+   [
+    "Rust",
+    0
+   ]
+  ],
+  "linesOfCode": 1478201,
+  "files": 10002,
+  "sourceFiles": 4271,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 734597,
+   "tests": 212051,
+   "integration": 12953,
+   "support": 518601
+  },
+  "testShare": 0.5030469124874941,
+  "packages": {
+   "npm": 3,
+   "cargo": 21,
+   "go": 0,
+   "python": 5
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 113.3,
+  "pace": 3.9,
+  "activeAuthors28d": "≥7",
+  "prsOpenedPerWeek": 106.4,
+  "prsMergedPerWeek": 96.7,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 5.9,
+   "p90": 39.5,
+   "n": 100
+  },
+  "prRunsPerDay": 875.5,
+  "runsPerMergedPr": 63.4
+ },
+ "window": {
+  "days": 1.3,
+  "runs": 1000,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 4.5
+ },
+ "size": "large",
+ "headsPerWeek": 592,
+ "score": 71,
+ "grade": "C+",
+ "band": "ok",
+ "parts": {
+  "speed": 76,
+  "reliability": 77,
+  "efficiency": 52
+ },
+ "detail": {
+  "speed": {
+   "wait": 59,
+   "forSize": 100,
+   "tail": 72
+  },
+  "reliability": {
+   "flakes": 77,
+   "mainRed": 77
+  },
+  "efficiency": {
+   "minutesPerPr": 1,
+   "runsPerPr": 0,
+   "setup": 95,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 67,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 20568.9,
+  "prBilledMinutesPerDay": 25756.8,
+  "jobMinutesPerMergedPr": 1488.9,
+  "prVcpuMinutesPerDay": 81221.9,
+  "vcpuMinutesPerMergedPr": 5879.4,
+  "expectedVcpuMinutesPerMergedPr": 1508,
+  "sizedShare": 1,
+  "usdPerMergedPr": 16.42,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.17,
+  "cancelledShare": 0,
+  "failedShare": 0.14,
+  "osMatrix": {
+   "minutesShare": 0.06,
+   "jobs": [
+    "build-native"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Test",
+    "job": "build-test",
+    "step": "Run tests",
+    "runs": 3,
+    "p50Sec": 389,
+    "p90Sec": 391
+   },
+   {
+    "workflow": "Network tests",
+    "job": "net-tests",
+    "step": "Fuzz the receive path",
+    "runs": 3,
+    "p50Sec": 304,
+    "p90Sec": 304
+   },
+   {
+    "workflow": "Network tests",
+    "job": "net-tests",
+    "step": "Run the network tests",
+    "runs": 3,
+    "p50Sec": 224,
+    "p90Sec": 243
+   },
+   {
+    "workflow": "drivers: bring the remaining drivers onto the device model and the tree",
+    "job": "build",
+    "step": "Checkout",
+    "runs": 6,
+    "p50Sec": 125,
+    "p90Sec": 137
+   },
+   {
+    "workflow": "Compliance checks",
+    "job": "devicetree",
+    "step": "Check the changed bindings and every tree",
+    "runs": 3,
+    "p50Sec": 99,
+    "p90Sec": 101
+   },
+   {
+    "workflow": "Build Firmware (QEMU)",
+    "job": "build-qemu",
+    "step": "Build",
+    "runs": 9,
+    "p50Sec": 92,
+    "p90Sec": 158
+   },
+   {
+    "workflow": "Build Firmware",
+    "job": "build-itest",
+    "step": "Build",
+    "runs": 6,
+    "p50Sec": 80,
+    "p90Sec": 110
+   },
+   {
+    "workflow": "Build Firmware",
+    "job": "build-firmware",
+    "step": "Build",
+    "runs": 27,
+    "p50Sec": 78,
+    "p90Sec": 89
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04",
+    "jobs": 296,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 4,
+    "setupMinPerJob": 0.57
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 377,
+  "expectedWait": 33.2,
+  "workflowsOnPrs": 11
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "1 rerun's first attempt wasn't read"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 110,
+  "ranHeads": 106,
+  "timed": 100,
+  "p50": 14.133333333333333,
+  "p75": 15.75,
+  "p90": 16.066666666666666,
+  "redRate": 0.41509433962264153,
+  "rerunRate": 0.04716981132075472,
+  "passedOnRerunRate": 0.03537735849056604,
+  "rerunsUnread": 1,
+  "cancelledRate": 0.009433962264150943,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Build Samples",
+    83
+   ],
+   [
+    "Build Firmware (QEMU)",
+    9
+   ],
+   [
+    "Test",
+    5
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/build-samples.yml",
+  "redBy": [
+   [
+    "Build Samples",
+    26
+   ],
+   [
+    "Build PRF",
+    16
+   ],
+   [
+    "Build Firmware",
+    16
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "PR labels",
+   "Backport"
+  ],
+  "heavyWorkflows": [
+   "Build Samples",
+   "Build Firmware (QEMU)",
+   "Build Firmware",
+   "Build Firmware (native)"
+  ],
+  "allPushesP50": 14.133333333333333
+ },
+ "main": {
+  "heads": 38,
+  "p50": 14.5,
+  "p90": 16.266666666666666,
+  "redRate": 0.13157894736842105,
+  "redBy": [
+   [
+    "Build Firmware",
+    5
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 30,
+  "spanMin": 13.916666666666666,
+  "jobMinutes": 82.83333333333334,
+  "billedMinutes": 99,
+  "subMinuteJobs": 2,
+  "queueP50Sec": 3,
+  "queueP90Sec": 4,
+  "setupShare": 0.20129742480833498,
+  "setupMinPerJob": 0.5561111111111111,
+  "critical": {
+   "name": "build-samples-status",
+   "minutes": 0.05,
+   "shareOfSpan": 0.004608294930875576
+  },
+  "longest": {
+   "name": "build-samples (qemu_emery)",
+   "minutes": 12.1
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    124
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/build-samples.yml"
+  ],
+  "jobs": 5,
+  "edges": 7,
+  "matrixJobs": 2,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "build-samples-status",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "changes-samples",
+    "minutes": 0.1,
+    "share": 0.01,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.1,
+    "setupMin": 0
+   },
+   {
+    "name": "samples-boards",
+    "minutes": 1.9,
+    "share": 0.12,
+    "blockedMin": 0.1,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 1.8,
+    "setupMin": 0.6
+   },
+   {
+    "name": "build-samples (qemu_emery)",
+    "minutes": 12.2,
+    "share": 0.85,
+    "blockedMin": 2,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 12.1,
+    "setupMin": 0.6
+   },
+   {
+    "name": "build-samples-status",
+    "minutes": 0.1,
+    "share": 0.01,
+    "blockedMin": 14.1,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 4,
+  "pathMinP50": 13.9,
+  "blockedMinP50": 13.8,
+  "queueMinP50": 0.2,
+  "hiddenMinP50": 0,
+  "workMinP50": 13.7,
+  "setupInPathMinP50": 1.2,
+  "topBlockers": [
+   {
+    "name": "samples-boards",
+    "runs": 4,
+    "heldJobs": 26,
+    "jobs": 30,
+    "tookMin": 1.9,
+    "heldJobMin": 48.1
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46783536674,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 16.3,
+    "path": [
+     "changes-samples",
+     "samples-boards",
+     "build-samples (qemu_emery)",
+     "build-samples-status"
+    ],
+    "topBlocker": "samples-boards",
+    "jobs": [
+     {
+      "name": "changes-samples",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-only (nrf54l15dk/cpuflpr)",
+      "needs": [
+       "changes-samples"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "samples-boards",
+      "needs": [
+       "changes-samples"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-only (nrf54lm20dk/cpuflpr)",
+      "needs": [
+       "changes-samples"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_gabbro)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.7,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_emery/wasm)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.7,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (getafix@dvt)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_gabbro/wasm)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.5,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54l15dk/cpuapp)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 5,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (qemu_gabbro)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_flint/wasm)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.5,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (asterix)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 5.9,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (getafix@dvt2)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 5,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (obelix@pvt)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 7.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_flint)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.1,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf52dk)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.7,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_emery)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (sf32lb57_dpi_hdk)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 6.7,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (stm32h747i_disco/m7/eth)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.7,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54lm20dk/cpuapp)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 5.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54l15dk/cpuflpr)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.3,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (stm32h747i_disco/m4)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (obelix@dvt)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf52840dk)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.7,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (stm32h747i_disco/m7)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.9,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (qemu_flint)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 6.8,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (obelix@bb2)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 4.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (qemu_emery)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.1,
+      "endMin": 16.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54lm20dk/cpuflpr)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-status",
+      "needs": [
+       "changes-samples",
+       "samples-boards",
+       "build-samples",
+       "build-samples-only"
+      ],
+      "readyMin": 16.2,
+      "createdMin": 16.2,
+      "startMin": 16.3,
+      "endMin": 16.3,
+      "blockedMin": 16.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46758030815,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 14.2,
+    "path": [
+     "changes-samples",
+     "samples-boards",
+     "build-samples (qemu_emery)",
+     "build-samples-status"
+    ],
+    "topBlocker": "samples-boards",
+    "jobs": [
+     {
+      "name": "changes-samples",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-only (nrf54l15dk/cpuflpr)",
+      "needs": [
+       "changes-samples"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 3.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-only (nrf54lm20dk/cpuflpr)",
+      "needs": [
+       "changes-samples"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 3.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "samples-boards",
+      "needs": [
+       "changes-samples"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (getafix@dvt)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 3.9,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_gabbro)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_emery)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.2,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_gabbro/wasm)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.3,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_emery/wasm)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.4,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54lm20dk/cpuapp)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.6,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54l15dk/cpuflpr)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (getafix@dvt2)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.3,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54lm20dk/cpuflpr)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (obelix@pvt)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 6,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf52dk)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.3,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (stm32h747i_disco/m4)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.4,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_flint/wasm)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.6,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (qemu_flint)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 6.3,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (qemu_gabbro)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 3.9,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf52840dk)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.4,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (stm32h747i_disco/m7)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 5.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (qemu_emery)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 14.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (sf32lb57_dpi_hdk)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 7,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (obelix@dvt)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (obelix@bb2)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.2,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54l15dk/cpuapp)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.6,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (stm32h747i_disco/m7/eth)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.7,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_flint)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 3.9,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (asterix)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 5.6,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-status",
+      "needs": [
+       "changes-samples",
+       "samples-boards",
+       "build-samples",
+       "build-samples-only"
+      ],
+      "readyMin": 14.1,
+      "createdMin": 14.1,
+      "startMin": 14.2,
+      "endMin": 14.2,
+      "blockedMin": 14.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46755904854,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 13.9,
+    "path": [
+     "changes-samples",
+     "samples-boards",
+     "build-samples (qemu_emery)",
+     "build-samples-status"
+    ],
+    "topBlocker": "samples-boards",
+    "jobs": [
+     {
+      "name": "changes-samples",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-only (nrf54l15dk/cpuflpr)",
+      "needs": [
+       "changes-samples"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-only (nrf54lm20dk/cpuflpr)",
+      "needs": [
+       "changes-samples"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "samples-boards",
+      "needs": [
+       "changes-samples"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54lm20dk/cpuflpr)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.3,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_gabbro)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (asterix)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 6.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_emery/wasm)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_flint/wasm)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 7.3,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_flint)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (obelix@bb2)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.3,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (obelix@dvt)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (obelix@pvt)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 7.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54l15dk/cpuapp)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.9,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (getafix@dvt)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.5,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (qemu_flint)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 6.6,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (getafix@dvt2)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.3,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (stm32h747i_disco/m7)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 5.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54l15dk/cpuflpr)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_gabbro/wasm)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.3,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_emery)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.3,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (stm32h747i_disco/m7/eth)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 5,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (qemu_emery)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 13.8,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54lm20dk/cpuapp)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 5,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf52dk)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.6,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf52840dk)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.6,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (sf32lb57_dpi_hdk)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 6.3,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (stm32h747i_disco/m4)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.2,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (qemu_gabbro)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2.1,
+      "createdMin": 2.1,
+      "startMin": 2.2,
+      "endMin": 4.4,
+      "blockedMin": 2.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-status",
+      "needs": [
+       "changes-samples",
+       "samples-boards",
+       "build-samples",
+       "build-samples-only"
+      ],
+      "readyMin": 13.8,
+      "createdMin": 13.8,
+      "startMin": 13.9,
+      "endMin": 13.9,
+      "blockedMin": 13.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46755904609,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.2,
+    "path": [
+     "changes-samples",
+     "build-samples-status"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "changes-samples",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-status",
+      "needs": [
+       "changes-samples",
+       "samples-boards",
+       "build-samples",
+       "build-samples-only"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 0.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46755903826,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.2,
+    "path": [
+     "changes-samples",
+     "build-samples-status"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "changes-samples",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-status",
+      "needs": [
+       "changes-samples",
+       "samples-boards",
+       "build-samples",
+       "build-samples-only"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 0.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46750187040,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 14.5,
+    "path": [
+     "changes-samples",
+     "samples-boards",
+     "build-samples (qemu_emery)",
+     "build-samples-status"
+    ],
+    "topBlocker": "samples-boards",
+    "jobs": [
+     {
+      "name": "changes-samples",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "samples-boards",
+      "needs": [
+       "changes-samples"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-only (nrf54lm20dk/cpuflpr)",
+      "needs": [
+       "changes-samples"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-only (nrf54l15dk/cpuflpr)",
+      "needs": [
+       "changes-samples"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (getafix@dvt)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 7.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf52840dk)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.9,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_emery/wasm)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.7,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf52dk)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.2,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_flint/wasm)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.2,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_gabbro/wasm)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (asterix)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 8.9,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54lm20dk/cpuflpr)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (obelix@dvt)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.2,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_gabbro)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_emery)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.3,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (sf32lb57_dpi_hdk)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 6.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (stm32h747i_disco/m7)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.9,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (obelix@pvt)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 7.4,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (stm32h747i_disco/m4)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54l15dk/cpuapp)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.7,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54lm20dk/cpuapp)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.9,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (nrf54l15dk/cpuflpr)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.3,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (obelix@bb2)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.3,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (qemu_emery)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 14.3,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (getafix@dvt2)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.3,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (qemu_gabbro)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (qemu_flint)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 6.4,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (stm32h747i_disco/m7/eth)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.9,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples (native_flint)",
+      "needs": [
+       "samples-boards"
+      ],
+      "readyMin": 2,
+      "createdMin": 2,
+      "startMin": 2,
+      "endMin": 4.1,
+      "blockedMin": 2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "build-samples-status",
+      "needs": [
+       "changes-samples",
+       "samples-boards",
+       "build-samples",
+       "build-samples-only"
+      ],
+      "readyMin": 14.3,
+      "createdMin": 14.4,
+      "startMin": 14.4,
+      "endMin": 14.5,
+      "blockedMin": 14.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 18,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": false,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/build-firmware.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/release-qa.yml",
+   "pathFilters": ".github/workflows/docs-linkcheck.yml",
+   "affected": ".github/workflows/build-firmware.yml",
+   "scheduled": ".github/workflows/docs-linkcheck.yml",
+   "depCache": ".github/workflows/docs-linkcheck.yml",
+   "compilerCache": ".github/workflows/build-firmware.yml",
+   "stableCacheKeys": ".github/workflows/test.yml",
+   "timeouts": ".github/workflows/hw-itest.yml",
+   "testResults": ".github/workflows/build-qemu.yml",
+   "agentRules": ".agents/skills/pr-review/SKILL.md"
+  },
+  "unknown": [
+   "shardsConfigured: .github/workflows/build-firmware.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C",
+    85
+   ],
+   [
+    "Python",
+    13
+   ],
+   [
+    "CMake",
+    1
+   ],
+   [
+    "Rust",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pip",
+    "Cargo"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 3,
+   "cargo": 21,
+   "go": 0,
+   "python": 5
+  },
+  "testRunners": [
+   "pytest"
+  ],
+  "lintFormat": [
+   "Ruff"
+  ],
+  "libraries": [
+   {
+    "name": "libpebble2",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "cairosvg",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "lxml",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "mock",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "pebble-tool",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "pillow",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "pyserial",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "pyyaml",
+    "ecosystem": "python",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    124
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".agents/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "pebbleos-macros",
+     "path": "rust/pebbleos-macros/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "pebbleos-sys",
+     "path": "rust/pebbleos-sys/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "pebbleos",
+     "path": "rust/pebbleos/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "pebbleos-macros",
+      "pebbleos-sys"
+     ]
+    },
+    {
+     "name": "${project_name}",
+     "path": "sdk/defaults/app/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "${project_name}",
+     "path": "sdk/defaults/lib/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "sdk/tools/schemas/package.json",
+     "path": "sdk/tools/schemas/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "pbl",
+     "path": "tools/libs/pbl-cli/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "pbl-console",
+     "path": "tools/libs/pbl-console/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "pbl-watch",
+     "path": "tools/libs/pbl-watch/pyproject.toml",
+     "ecosystem": "python",
+     "internal": [
+      "pbl-console"
+     ]
+    },
+    {
+     "name": "pblconvert",
+     "path": "tools/libs/pblconvert/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "pebble-loghash",
+     "path": "tools/libs/pebble-loghash/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    }
+   ],
+   "count": 12,
+   "edges": 3,
+   "cycles": [],
+   "maxDepth": 1,
+   "topFanIn": [
+    {
+     "name": "pbl-console",
+     "ecosystem": "python",
+     "dependents": 1
+    },
+    {
+     "name": "pebbleos-macros",
+     "ecosystem": "cargo",
+     "dependents": 1
+    },
+    {
+     "name": "pebbleos-sys",
+     "ecosystem": "cargo",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 12,
+    "edges": 3
+   },
+   "nodes": [
+    {
+     "id": "pbl-console",
+     "dir": "tools/libs/pbl-console",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "pebbleos-macros",
+     "dir": "rust/pebbleos-macros",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "pebbleos-sys",
+     "dir": "rust/pebbleos-sys",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "${project_name}",
+     "dir": "sdk/defaults/app",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "${project_name}",
+     "dir": "sdk/defaults/lib",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "pbl",
+     "dir": "tools/libs/pbl-cli",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "pbl-watch",
+     "dir": "tools/libs/pbl-watch",
+     "ecosystem": "python",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "pblconvert",
+     "dir": "tools/libs/pblconvert",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "pebble-loghash",
+     "dir": "tools/libs/pebble-loghash",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "pebbleos",
+     "dir": "rust/pebbleos",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "sdk/tools/schemas/package.json",
+     "dir": "sdk/tools/schemas",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "pebbleos",
+     "to": "pebbleos-macros",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "pebbleos",
+     "to": "pebbleos-sys",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "pbl-watch",
+     "to": "pbl-console",
+     "ecosystem": "python"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "pebbleos",
+    "pebbleos-macros"
+   ],
+   "topFanIn": [
+    {
+     "name": "pbl-console",
+     "ecosystem": "python",
+     "dependents": 1
+    },
+    {
+     "name": "pebbleos-macros",
+     "ecosystem": "cargo",
+     "dependents": 1
+    },
+    {
+     "name": "pebbleos-sys",
+     "ecosystem": "cargo",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 3,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 10002
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 5,
+    "edges": 7,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "changes-samples",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples-only (nrf54l15dk/cpuflpr)",
+     "needs": [
+      "changes-samples"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 3.2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "samples-boards",
+     "needs": [
+      "changes-samples"
+     ],
+     "onPath": true,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 1.9,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples-only (nrf54lm20dk/cpuflpr)",
+     "needs": [
+      "changes-samples"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 3.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (native_gabbro)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.5,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (native_emery/wasm)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.6,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (getafix@dvt)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0,
+     "workMin": 2.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (native_gabbro/wasm)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0,
+     "workMin": 2.3,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (nrf54l15dk/cpuapp)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.8,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (qemu_gabbro)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.3,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (native_flint/wasm)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.3,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (asterix)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0,
+     "workMin": 3.8,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (getafix@dvt2)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.9,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (obelix@pvt)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 5.3,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (native_flint)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (nrf52dk)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.6,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (native_emery)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0,
+     "workMin": 2.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (sf32lb57_dpi_hdk)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 4.6,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (stm32h747i_disco/m7/eth)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.5,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (nrf54lm20dk/cpuapp)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 3.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (nrf54l15dk/cpuflpr)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (stm32h747i_disco/m4)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.3,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (obelix@dvt)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (nrf52840dk)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.6,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (stm32h747i_disco/m7)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.8,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (qemu_flint)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 4.7,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (obelix@bb2)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (qemu_emery)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": true,
+     "blockedMin": 2.1,
+     "queueMin": 0,
+     "workMin": 14.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples (nrf54lm20dk/cpuflpr)",
+     "needs": [
+      "samples-boards"
+     ],
+     "onPath": false,
+     "blockedMin": 2.1,
+     "queueMin": 0.1,
+     "workMin": 2.2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "build-samples-status",
+     "needs": [
+      "changes-samples",
+      "samples-boards",
+      "build-samples",
+      "build-samples-only"
+     ],
+     "onPath": true,
+     "blockedMin": 16.2,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "build-samples-only (nrf54l15dk/cpuflpr)",
+     "to": "changes-samples"
+    },
+    {
+     "from": "samples-boards",
+     "to": "changes-samples"
+    },
+    {
+     "from": "build-samples-only (nrf54lm20dk/cpuflpr)",
+     "to": "changes-samples"
+    },
+    {
+     "from": "build-samples (native_gabbro)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (native_emery/wasm)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (getafix@dvt)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (native_gabbro/wasm)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (nrf54l15dk/cpuapp)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (qemu_gabbro)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (native_flint/wasm)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (asterix)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (getafix@dvt2)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (obelix@pvt)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (native_flint)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (nrf52dk)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (native_emery)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (sf32lb57_dpi_hdk)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (stm32h747i_disco/m7/eth)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (nrf54lm20dk/cpuapp)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (nrf54l15dk/cpuflpr)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (stm32h747i_disco/m4)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (obelix@dvt)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (nrf52840dk)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (stm32h747i_disco/m7)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (qemu_flint)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (obelix@bb2)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (qemu_emery)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples (nrf54lm20dk/cpuflpr)",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples-status",
+     "to": "changes-samples"
+    },
+    {
+     "from": "build-samples-status",
+     "to": "samples-boards"
+    },
+    {
+     "from": "build-samples-status",
+     "to": "build-samples"
+    },
+    {
+     "from": "build-samples-status",
+     "to": "build-samples-only"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "top-blocker",
+     "subject": "samples-boards",
+     "numbers": {
+      "heldJobs": 26,
+      "jobs": 30,
+      "heldJobMin": 48.1,
+      "runs": 4,
+      "runsOf": 6
+     },
+     "threshold": null
+    }
+   ],
+   "chain": [
+    "changes-samples",
+    "samples-boards",
+    "build-samples (qemu_emery)",
+    "build-samples-status"
+   ],
+   "pathMinP50": 13.9,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "4% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "A blocker most jobs wait on: \"samples-boards\" holds up 26 of 30 jobs, 48.1 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C it applies the principles, without a C-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 101,
+ "read": {
+  "calls": 101,
+  "fromCache": 0
+ }
+}

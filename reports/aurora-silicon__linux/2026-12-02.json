@@ -1,0 +1,1444 @@
+{
+ "repo": "aurora-silicon/linux",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.2,
+  "stars": 114,
+  "forks": 99,
+  "languages": [
+   [
+    "C",
+    96
+   ],
+   [
+    "Rust",
+    1
+   ],
+   [
+    "Python",
+    1
+   ],
+   [
+    "Assembly",
+    1
+   ]
+  ],
+  "linesOfCode": 50948707,
+  "files": 67390,
+  "sourceFiles": 42347,
+  "treeTruncated": true,
+  "sourceLines": {
+   "implementation": 23847210,
+   "tests": 130524,
+   "integration": 4827,
+   "support": 521
+  },
+  "testShare": 0.005665347748980309,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "languages",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 1960.3,
+  "pace": 1,
+  "activeAuthors28d": "≥18",
+  "prsOpenedPerWeek": 678.1,
+  "prsMergedPerWeek": 669.4,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 33,
+   "p90": 201.6,
+   "n": 100
+  },
+  "prRunsPerDay": 2234.6,
+  "runsPerMergedPr": 23.4
+ },
+ "window": {
+  "days": 0.9,
+  "runs": 989,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 0.8
+ },
+ "size": "large",
+ "headsPerWeek": 2329,
+ "score": 56,
+ "grade": "D",
+ "band": "ok",
+ "parts": {
+  "speed": 51,
+  "reliability": 65,
+  "efficiency": 65
+ },
+ "detail": {
+  "speed": {
+   "wait": 26,
+   "forSize": 100,
+   "tail": 2
+  },
+  "reliability": {
+   "flakes": 52,
+   "mainRed": 83
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 38,
+   "setup": 60,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 7436.1,
+  "prBilledMinutesPerDay": 8416.7,
+  "jobMinutesPerMergedPr": 77.8,
+  "prVcpuMinutesPerDay": 29744.4,
+  "vcpuMinutesPerMergedPr": 311,
+  "expectedVcpuMinutesPerMergedPr": 4850,
+  "sizedShare": 0.07,
+  "usdPerMergedPr": 0.05,
+  "pricedShare": 0.07,
+  "standardRunnersFree": true,
+  "roundingShare": 0.86,
+  "cancelledShare": 0.12,
+  "failedShare": 0.15,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Apple build and KUnit",
+    "job": "KUnit dcp-fabric dcp-topology dcp-display asahi",
+    "step": "Run dcp-fabric dcp-topology dcp-display asahi on arm64 QEMU",
+    "runs": 1,
+    "p50Sec": 1141,
+    "p90Sec": 1141
+   },
+   {
+    "workflow": "Device tree checks",
+    "job": "dt-checks",
+    "step": "CHECK_DTBS and dt_binding_check, base vs head",
+    "runs": 3,
+    "p50Sec": 1065,
+    "p90Sec": 1232
+   },
+   {
+    "workflow": "Apple build and KUnit",
+    "job": "KUnit dcp-topology asahi",
+    "step": "Run dcp-topology asahi on arm64 QEMU",
+    "runs": 1,
+    "p50Sec": 934,
+    "p90Sec": 934
+   },
+   {
+    "workflow": "Apple build and KUnit",
+    "job": "KUnit dcp-fabric dcp-topology dcp-display",
+    "step": "Run dcp-fabric dcp-topology dcp-display on arm64 QEMU",
+    "runs": 1,
+    "p50Sec": 780,
+    "p90Sec": 780
+   },
+   {
+    "workflow": "Host tests",
+    "job": "host-tests",
+    "step": "Run the host tests",
+    "runs": 3,
+    "p50Sec": 422,
+    "p90Sec": 578
+   },
+   {
+    "workflow": "Apple build and KUnit",
+    "job": "apple-build",
+    "step": "Compile the Apple drivers",
+    "runs": 3,
+    "p50Sec": 222,
+    "p90Sec": 350
+   },
+   {
+    "workflow": "Apple build and KUnit",
+    "job": "KUnit dcp-fabric dcp-topology dcp-display asahi",
+    "step": "Pin the Rust toolchain and prepare bindgen",
+    "runs": 1,
+    "p50Sec": 111,
+    "p90Sec": 111
+   },
+   {
+    "workflow": "Apple build and KUnit",
+    "job": "KUnit dcp-topology asahi",
+    "step": "Pin the Rust toolchain and prepare bindgen",
+    "runs": 1,
+    "p50Sec": 96,
+    "p90Sec": 96
+   }
+  ],
+  "runners": [
+   {
+    "name": "self-hosted",
+    "label": "aurora-buildbox",
+    "jobs": 20,
+    "minutesShare": 0.93,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 806,
+    "queueP90Sec": 1396,
+    "setupMinPerJob": 1.31
+   },
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04",
+    "jobs": 7,
+    "minutesShare": 0.07,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 754,
+    "queueP90Sec": 828,
+    "setupMinPerJob": 0.28
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 1212.5,
+  "expectedWait": 75,
+  "workflowsOnPrs": 8
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "the runners' sizes are known for 7% of job minutes, and the rest count as standard runners",
+   "19 reruns' first attempts weren't read"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 283,
+  "ranHeads": 277,
+  "timed": 83,
+  "p50": 33.21666666666667,
+  "p75": 69.93333333333334,
+  "p90": 157.58333333333334,
+  "redRate": 0.26353790613718414,
+  "rerunRate": 0.1444043321299639,
+  "passedOnRerunRate": 0.0631768953068592,
+  "rerunsUnread": 19,
+  "cancelledRate": 0.3176895306859206,
+  "botHeads": 0,
+  "lightHeads": 66,
+  "neverRan": 21,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Apple build and KUnit",
+    35
+   ],
+   [
+    "Host tests",
+    33
+   ],
+   [
+    "Device tree checks",
+    8
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/apple-build-kunit.yml",
+  "redBy": [
+   [
+    "Host tests",
+    63
+   ],
+   [
+    "pr-text",
+    17
+   ],
+   [
+    "Apple build and KUnit",
+    10
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "kernel-release",
+   "Apple speaker interlock KUnit"
+  ],
+  "heavyWorkflows": [
+   "Apple build and KUnit",
+   "Host tests",
+   "Device tree checks"
+  ],
+  "allPushesP50": 28.916666666666668
+ },
+ "main": {
+  "heads": 102,
+  "p50": 13.083333333333334,
+  "p90": 67.73333333333333,
+  "redRate": 0.10784313725490197,
+  "redBy": [
+   [
+    "Host tests",
+    11
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 3,
+  "spanMin": 25.95,
+  "jobMinutes": 13.266666666666666,
+  "billedMinutes": 15,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 653,
+  "queueP90Sec": 1514,
+  "setupShare": 0.20727401129943504,
+  "setupMinPerJob": 1.1555555555555557,
+  "critical": {
+   "name": "KUnit asahi",
+   "minutes": 6.733333333333333,
+   "shareOfSpan": 0.13267651888341545
+  },
+  "longest": {
+   "name": "KUnit asahi",
+   "minutes": 6.733333333333333
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    41
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/apple-build-kunit.yml"
+  ],
+  "jobs": 3,
+  "edges": 1,
+  "matrixJobs": 1,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "KUnit asahi",
+    "runs": 2
+   },
+   {
+    "name": "KUnit mt7932 asahi",
+    "runs": 1
+   },
+   {
+    "name": "KUnit aop",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "KUnit plan",
+    "minutes": 0.9,
+    "share": 0.07,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.3,
+    "workMin": 0.5,
+    "setupMin": 0.5
+   },
+   {
+    "name": "KUnit asahi",
+    "minutes": 25.1,
+    "share": 0.93,
+    "blockedMin": 0.9,
+    "hiddenMin": 0,
+    "queueMin": 11.8,
+    "workMin": 7.1,
+    "setupMin": 2.2
+   }
+  ],
+  "chainRuns": 5,
+  "pathJobsP50": 2,
+  "pathMinP50": 26,
+  "blockedMinP50": 0.6,
+  "queueMinP50": 12.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 7.4,
+  "setupInPathMinP50": 2.2,
+  "topBlockers": [
+   {
+    "name": "KUnit plan",
+    "runs": 5,
+    "heldJobs": 1,
+    "jobs": 3,
+    "tookMin": 0.9,
+    "heldJobMin": 11.4
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46805118231,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 50.8,
+    "path": [
+     "KUnit plan",
+     "KUnit asahi"
+    ],
+    "topBlocker": "KUnit plan",
+    "jobs": [
+     {
+      "name": "KUnit plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 25.2,
+      "endMin": 25.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 25.2,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "apple-build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 33.4,
+      "endMin": 39.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 33.4,
+      "workMin": 6.1,
+      "setupMin": 1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit asahi",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 25.7,
+      "createdMin": 25.7,
+      "startMin": 44,
+      "endMin": 50.8,
+      "blockedMin": 25.7,
+      "hiddenMin": 0,
+      "queueMin": 18.3,
+      "workMin": 6.7,
+      "setupMin": 2.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46794190879,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 26,
+    "path": [
+     "KUnit plan",
+     "KUnit mt7932 asahi"
+    ],
+    "topBlocker": "KUnit plan",
+    "jobs": [
+     {
+      "name": "KUnit plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 0.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "apple-build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.8,
+      "endMin": 12.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 7.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit dcp-fabric dcp-topology dcp-display pmgr-pwrstate",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 12.6,
+      "endMin": 22.2,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 11.7,
+      "workMin": 9.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit mt7932 asahi",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.9,
+      "createdMin": 0.9,
+      "startMin": 12.6,
+      "endMin": 26,
+      "blockedMin": 0.9,
+      "hiddenMin": 0,
+      "queueMin": 11.8,
+      "workMin": 13.3,
+      "setupMin": 2.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46764353899,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 37.8,
+    "path": [
+     "KUnit plan",
+     "KUnit aop"
+    ],
+    "topBlocker": "KUnit plan",
+    "jobs": [
+     {
+      "name": "apple-build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.2,
+      "setupMin": 1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit pmgr-pwrstate",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 13.5,
+      "endMin": 20.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 12.9,
+      "workMin": 6.7,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit panel-notch",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 0.7,
+      "endMin": 5.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 1.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit dcp-fabric",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 5.3,
+      "endMin": 12.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 7,
+      "setupMin": 1.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit trusted-keys",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 11.5,
+      "endMin": 15.6,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 10.8,
+      "workMin": 4.2,
+      "setupMin": 1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit apple-spmi-nvmem",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 11.2,
+      "endMin": 14.7,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 10.6,
+      "workMin": 3.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit clpc",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 0.7,
+      "endMin": 5.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 1.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit dcp-topology",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 5.4,
+      "endMin": 11.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 5.8,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit spi-hid-apple",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 12.9,
+      "endMin": 16.7,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 12.2,
+      "workMin": 3.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit dcp-display",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 5.4,
+      "endMin": 11.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 5.8,
+      "setupMin": 0.9,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit ane-pm",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 0.7,
+      "endMin": 5.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.7,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit avd",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 15.7,
+      "endMin": 20.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 15,
+      "workMin": 4.5,
+      "setupMin": 1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit macaudio",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 14.7,
+      "endMin": 20.4,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 14.1,
+      "workMin": 5.7,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit macsmc",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 8,
+      "endMin": 12.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 7.4,
+      "workMin": 4.3,
+      "setupMin": 1.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit ane-boot",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 0.7,
+      "endMin": 8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.3,
+      "setupMin": 0.9,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit ave",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 16.7,
+      "endMin": 23.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 16,
+      "workMin": 7.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit prores",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 20.3,
+      "endMin": 27.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 19.7,
+      "workMin": 7.5,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit jpeg",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 20.2,
+      "endMin": 25.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 19.5,
+      "workMin": 5,
+      "setupMin": 1.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit scaler",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 20.4,
+      "endMin": 25.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 19.8,
+      "workMin": 4.9,
+      "setupMin": 1.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit isp",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 23.8,
+      "endMin": 28.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 23.2,
+      "workMin": 5,
+      "setupMin": 1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit mt7932",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 25.4,
+      "endMin": 34.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 24.7,
+      "workMin": 9.5,
+      "setupMin": 0.9,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit apple-sio",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 25.3,
+      "endMin": 31,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 24.6,
+      "workMin": 5.7,
+      "setupMin": 0.9,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit sep",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 28.9,
+      "endMin": 36.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 28.2,
+      "workMin": 7.5,
+      "setupMin": 2.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit asahi",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 28.2,
+      "endMin": 34.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 27.5,
+      "workMin": 5.9,
+      "setupMin": 1.9,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit aop",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.7,
+      "startMin": 31,
+      "endMin": 37.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 30.4,
+      "workMin": 6.8,
+      "setupMin": 2.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46741180111,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 6.5,
+    "path": [
+     "apple-build"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "KUnit plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "apple-build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.2,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.2,
+      "workMin": 5.3,
+      "setupMin": 1.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46737909425,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.7,
+    "path": [
+     "KUnit plan",
+     "KUnit asahi"
+    ],
+    "topBlocker": "KUnit plan",
+    "jobs": [
+     {
+      "name": "KUnit plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "apple-build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.6,
+      "setupMin": 1.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit asahi",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.6,
+      "endMin": 7.7,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.1,
+      "setupMin": 2.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46717628026,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 33.2,
+    "path": [
+     "KUnit plan",
+     "KUnit dcp-topology asahi"
+    ],
+    "topBlocker": "KUnit plan",
+    "jobs": [
+     {
+      "name": "KUnit plan",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 10.9,
+      "endMin": 11.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 10.9,
+      "workMin": 0.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "apple-build",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 19.7,
+      "endMin": 27.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 19.7,
+      "workMin": 7.9,
+      "setupMin": 0.9,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "KUnit dcp-topology asahi",
+      "needs": [
+       "plan"
+      ],
+      "readyMin": 11.4,
+      "createdMin": 11.4,
+      "startMin": 19.8,
+      "endMin": 33.2,
+      "blockedMin": 11.4,
+      "hiddenMin": 0,
+      "queueMin": 8.4,
+      "workMin": 13.4,
+      "setupMin": 2.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 7,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": null,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": null,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": null,
+  "packageManager": null,
+  "fastLint": null,
+  "eslint": null,
+  "testRunner": null,
+  "testResults": null,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": null,
+  "preCommit": null,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/apple-build-kunit.yml",
+   "pathFilters": ".github/workflows/apple-build-kunit.yml",
+   "affected": ".github/workflows/kernel-release.yml",
+   "draftSkip": ".github/workflows/pr-readiness.yml",
+   "scheduled": ".github/workflows/kernel-release.yml",
+   "depCache": ".github/workflows/host-tests.yml",
+   "compilerCache": ".github/workflows/kernel-release.yml",
+   "stableCacheKeys": ".github/workflows/host-tests.yml",
+   "frozenInstall": ".github/workflows/kernel-release.yml",
+   "timeouts": ".github/workflows/apple-build-kunit.yml"
+  },
+  "unknown": [
+   "GitHub cut the file tree short, so a file past the cut can't be checked"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C",
+    96
+   ],
+   [
+    "Rust",
+    1
+   ],
+   [
+    "Python",
+    1
+   ],
+   [
+    "Assembly",
+    1
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pip"
+   ],
+   "tools": [
+    "Make"
+   ]
+  },
+  "packages": null,
+  "testRunners": null,
+  "lintFormat": [
+   "Pylint",
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": null,
+  "runners": [
+   [
+    "GitHub-hosted",
+    41
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "graph": {
+   "packages": [],
+   "count": null,
+   "edges": null,
+   "cycles": null,
+   "maxDepth": null,
+   "topFanIn": null
+  },
+  "unknown": [
+   "GitHub cut the file tree short, so a file past the cut can't be checked",
+   "Not every workflow file was read"
+  ]
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": null,
+    "edges": null
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": null,
+   "chain": [],
+   "topFanIn": null,
+   "unknown": [
+    "Not every manifest, or a file that declares a workspace, was read, so packages or edges may be missing"
+   ]
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": null,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 1
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "The package graph is unknown, so each entry's importers and overload count only what the files read show"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": null
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": [
+    "GitHub cut the file tree short, so how many files each task's inputs cover is unknown, and none is flagged wide"
+   ]
+  },
+  "jobs": {
+   "count": {
+    "nodes": 3,
+    "edges": 1,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "KUnit plan",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 25.2,
+     "workMin": 0.5,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "apple-build",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 33.4,
+     "workMin": 6.1,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "KUnit asahi",
+     "needs": [
+      "plan"
+     ],
+     "onPath": true,
+     "blockedMin": 25.7,
+     "queueMin": 18.3,
+     "workMin": 6.7,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "KUnit asahi",
+     "to": "plan"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "KUnit plan",
+    "KUnit asahi"
+   ],
+   "pathMinP50": 26,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Each job spends 1.2 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "6% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "p90 is 4.7× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 1514 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C it applies the principles, without a C-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 144,
+ "read": {
+  "calls": 144,
+  "fromCache": 0
+ }
+}

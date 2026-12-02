@@ -1,0 +1,3105 @@
+{
+ "repo": "agent-labs-dev/fastbrowse",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.2,
+  "stars": 235,
+  "forks": 31,
+  "languages": [
+   [
+    "Rust",
+    66
+   ],
+   [
+    "Python",
+    18
+   ],
+   [
+    "JavaScript",
+    10
+   ],
+   [
+    "Java",
+    2
+   ]
+  ],
+  "linesOfCode": 319305,
+  "files": 920,
+  "sourceFiles": 584,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 216012,
+   "tests": 101680,
+   "integration": 1192,
+   "support": 422
+  },
+  "testShare": 0.32349464571882475,
+  "packages": {
+   "npm": 2,
+   "cargo": 11,
+   "go": 1,
+   "python": 2
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 81.8,
+  "commitsPerWeekYear": 15.7,
+  "pace": 5.2,
+  "activeAuthors28d": 3,
+  "prsOpenedPerWeek": 61.5,
+  "prsMergedPerWeek": 61.5,
+  "botShareOfMergedPrs": 3.2,
+  "openToMergeHours": {
+   "p50": 8.5,
+   "p90": 89.6,
+   "n": 61
+  },
+  "prRunsPerDay": 161.2,
+  "runsPerMergedPr": 18.3
+ },
+ "window": {
+  "days": 7.2,
+  "runs": 954,
+  "runsInPeriod": 954,
+  "truncated": false,
+  "mainDays": 7.2
+ },
+ "size": "large",
+ "headsPerWeek": 589,
+ "score": 77,
+ "grade": "B",
+ "band": "fast",
+ "parts": {
+  "speed": 78,
+  "reliability": 98,
+  "efficiency": 53
+ },
+ "detail": {
+  "speed": {
+   "wait": 73,
+   "forSize": 85,
+   "tail": 75
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 96
+  },
+  "efficiency": {
+   "minutesPerPr": 0,
+   "runsPerPr": 48,
+   "setup": 51,
+   "queue": 77,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 5528.3,
+  "prBilledMinutesPerDay": 6388,
+  "jobMinutesPerMergedPr": 629.2,
+  "prVcpuMinutesPerDay": 34628.5,
+  "vcpuMinutesPerMergedPr": 3941,
+  "expectedVcpuMinutesPerMergedPr": 909.5,
+  "sizedShare": 1,
+  "usdPerMergedPr": 9.95,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.09,
+  "cancelledShare": 0.22,
+  "failedShare": 0.27,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "binaries / wheel win#-x#",
+    "step": "Build the wheel",
+    "runs": 3,
+    "p50Sec": 350,
+    "p90Sec": 351
+   },
+   {
+    "workflow": "CI",
+    "job": "binaries / rust win#-x#",
+    "step": "Build",
+    "runs": 3,
+    "p50Sec": 338,
+    "p90Sec": 354
+   },
+   {
+    "workflow": "CI",
+    "job": "binaries / rust *",
+    "step": "Build",
+    "runs": 6,
+    "p50Sec": 269,
+    "p90Sec": 384
+   },
+   {
+    "workflow": "CI",
+    "job": "binaries / wheel *",
+    "step": "Build the wheel",
+    "runs": 6,
+    "p50Sec": 227,
+    "p90Sec": 343
+   },
+   {
+    "workflow": "CI",
+    "job": "rust",
+    "step": "Run cargo nextest run --workspace --locked --no-fail-fast",
+    "runs": 3,
+    "p50Sec": 189,
+    "p90Sec": 242
+   },
+   {
+    "workflow": "CI",
+    "job": "binaries / rust win#-x#",
+    "step": "Test Windows Chrome version probe",
+    "runs": 1,
+    "p50Sec": 173,
+    "p90Sec": 173
+   },
+   {
+    "workflow": "CI",
+    "job": "replay",
+    "step": "Run uv run pytest -q -m cassette_replay tests/browser/test_native_replay.py",
+    "runs": 3,
+    "p50Sec": 161,
+    "p90Sec": 184
+   },
+   {
+    "workflow": "CI",
+    "job": "hosted-simulator",
+    "step": "Run uv sync --locked",
+    "runs": 3,
+    "p50Sec": 154,
+    "p90Sec": 287
+   }
+  ],
+  "runners": [
+   {
+    "name": "Blacksmith",
+    "label": "blacksmith-8vcpu-ubuntu-2404",
+    "jobs": 57,
+    "minutesShare": 1,
+    "usdShare": 0.99,
+    "pricedShare": 1,
+    "queueP50Sec": 8,
+    "queueP90Sec": 14,
+    "setupMinPerJob": 1.08
+   },
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 3,
+    "minutesShare": 0,
+    "usdShare": 0.01,
+    "pricedShare": 1,
+    "queueP50Sec": 1,
+    "queueP90Sec": 2,
+    "setupMinPerJob": 0.18
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 227.4,
+  "expectedWait": 15.4,
+  "workflowsOnPrs": 2
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 603,
+  "ranHeads": 603,
+  "timed": 263,
+  "p50": 9.783333333333333,
+  "p75": 11.616666666666667,
+  "p90": 15.05,
+  "redRate": 0.2537313432835821,
+  "rerunRate": 0.009950248756218905,
+  "passedOnRerunRate": 0.003316749585406302,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.4046434494195688,
+  "botHeads": 61,
+  "lightHeads": 29,
+  "neverRan": 0,
+  "botPushes": 64,
+  "bots": [
+   [
+    "merge-loop[bot]",
+    55
+   ],
+   [
+    "dependabot[bot]",
+    9
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CI",
+    263
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "CI",
+    154
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "CodSpeed"
+  ],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 9.25
+ },
+ "main": {
+  "heads": 62,
+  "p50": 12.55,
+  "p90": 18.633333333333333,
+  "redRate": 0.06451612903225806,
+  "redBy": [
+   [
+    "CI",
+    4
+   ]
+  ]
+ },
+ "botRunShare": 0.2088854247856586,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 12,
+  "spanMin": 10.516666666666667,
+  "jobMinutes": 37.833333333333336,
+  "billedMinutes": 44,
+  "subMinuteJobs": 4,
+  "queueP50Sec": 8,
+  "queueP90Sec": 22,
+  "setupShare": 0.5019940179461615,
+  "setupMinPerJob": 1.3986111111111112,
+  "critical": {
+   "name": "check",
+   "minutes": 0.1,
+   "shareOfSpan": 0.009508716323296355
+  },
+  "longest": {
+   "name": "rust",
+   "minutes": 8.95
+  },
+  "providers": [
+   [
+    "Blacksmith",
+    80
+   ],
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 16,
+  "edges": 19,
+  "matrixJobs": 3,
+  "reusableCalls": 2,
+  "gateEnd": [
+   {
+    "name": "check",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "rust",
+    "minutes": 9.1,
+    "share": 0.98,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 9,
+    "setupMin": 1.9
+   },
+   {
+    "name": "check",
+    "minutes": 0.1,
+    "share": 0.01,
+    "blockedMin": 9.1,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 2,
+  "pathMinP50": 10.5,
+  "blockedMinP50": 10.4,
+  "queueMinP50": 0.2,
+  "hiddenMinP50": 0,
+  "workMinP50": 10.4,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "rust",
+    "runs": 4,
+    "heldJobs": 1,
+    "jobs": 12,
+    "tookMin": 9.1,
+    "heldJobMin": 4.2
+   },
+   {
+    "name": "binaries / rust …",
+    "runs": 2,
+    "heldJobs": 1,
+    "jobs": 19,
+    "tookMin": 13.7,
+    "heldJobMin": 4.7
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 5,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46525788622,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 15.2,
+    "path": [
+     "changes",
+     "binaries / targets",
+     "binaries / rust win32-x64",
+     "check"
+    ],
+    "topBlocker": "binaries / rust …",
+    "jobs": [
+     {
+      "name": "sdk",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.8,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "secrets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.4,
+      "setupMin": 0.8,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "evals",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.7,
+      "setupMin": 4.4,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "hosted-simulator",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.4,
+      "setupMin": 4.1,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "replay",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.6,
+      "setupMin": 1.3,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "rust",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.2,
+      "setupMin": 2.5,
+      "runner": "blacksmith-8vcpu-ubuntu-2404",
+      "vcpus": 8
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "project-rules",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.1,
+      "setupMin": 1,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "blog",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gate (3.13)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 4.6,
+      "setupMin": 1.9,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "gate (3.14)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.6,
+      "setupMin": 1.9,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "binaries / targets",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 0.6,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "binaries / wheel linux-x64",
+      "needs": [
+       "binaries/targets@binaries"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.7,
+      "endMin": 4.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.4,
+      "setupMin": 0.2,
+      "runner": "blacksmith-8vcpu-ubuntu-2404",
+      "vcpus": 8
+     },
+     {
+      "name": "binaries / rust win32-x64",
+      "needs": [
+       "binaries/targets@binaries"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 1,
+      "endMin": 15,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 14.1,
+      "setupMin": 0.9,
+      "runner": "blacksmith-8vcpu-windows-2025",
+      "vcpus": 8
+     },
+     {
+      "name": "binaries / rust linux-x64",
+      "needs": [
+       "binaries/targets@binaries"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.7,
+      "endMin": 5.9,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.2,
+      "setupMin": 0.2,
+      "runner": "blacksmith-8vcpu-ubuntu-2404",
+      "vcpus": 8
+     },
+     {
+      "name": "binaries / wheel win32-x64",
+      "needs": [
+       "binaries/targets@binaries"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 1,
+      "endMin": 8.1,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 7.2,
+      "setupMin": 0.3,
+      "runner": "blacksmith-8vcpu-windows-2025",
+      "vcpus": 8
+     },
+     {
+      "name": "binaries / wheel linux-arm64",
+      "needs": [
+       "binaries/targets@binaries"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 7.6,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 6.9,
+      "setupMin": 0.7,
+      "runner": "blacksmith-8vcpu-ubuntu-2404-arm",
+      "vcpus": 8
+     },
+     {
+      "name": "binaries / rust linux-arm64",
+      "needs": [
+       "binaries/targets@binaries"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.7,
+      "endMin": 10.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.6,
+      "setupMin": 1.2,
+      "runner": "blacksmith-8vcpu-ubuntu-2404-arm",
+      "vcpus": 8
+     },
+     {
+      "name": "check",
+      "needs": [
+       "gate",
+       "evals",
+       "project-rules",
+       "sdk",
+       "rust",
+       "secrets",
+       "changes",
+       "replay",
+       "binaries",
+       "aur",
+       "blog"
+      ],
+      "readyMin": 15,
+      "createdMin": 15.1,
+      "startMin": 15.1,
+      "endMin": 15.2,
+      "blockedMin": 15,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     }
+    ]
+   },
+   {
+    "id": 46524985760,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 11.4,
+    "path": [
+     "rust",
+     "check"
+    ],
+    "topBlocker": "rust",
+    "jobs": [
+     {
+      "name": "gate (3.13)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 1.7,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "secrets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 1.6,
+      "setupMin": 0.8,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "evals",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.7,
+      "setupMin": 5.4,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "gate (3.14)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.3,
+      "setupMin": 1.7,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "hosted-simulator",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.5,
+      "setupMin": 4.2,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.4,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "rust",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 11.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11.1,
+      "setupMin": 3.1,
+      "runner": "blacksmith-8vcpu-ubuntu-2404",
+      "vcpus": 8
+     },
+     {
+      "name": "project-rules",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 1,
+      "setupMin": 0.8,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "blog",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "replay",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 4.4,
+      "setupMin": 1.2,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "sdk",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 1.9,
+      "setupMin": 1.3,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "check",
+      "needs": [
+       "gate",
+       "evals",
+       "project-rules",
+       "sdk",
+       "rust",
+       "secrets",
+       "changes",
+       "replay",
+       "binaries",
+       "aur",
+       "blog"
+      ],
+      "readyMin": 11.2,
+      "createdMin": 11.2,
+      "startMin": 11.3,
+      "endMin": 11.4,
+      "blockedMin": 11.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     }
+    ]
+   },
+   {
+    "id": 46523125464,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.2,
+    "path": [
+     "rust",
+     "check"
+    ],
+    "topBlocker": "rust",
+    "jobs": [
+     {
+      "name": "hosted-simulator",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.5,
+      "setupMin": 4.3,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "gate (3.13)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 1.3,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "sdk",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.6,
+      "setupMin": 0.9,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "gate (3.14)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4,
+      "setupMin": 1.4,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "project-rules",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 1,
+      "setupMin": 0.9,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "blog",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "evals",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5,
+      "setupMin": 4.7,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "secrets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 1.4,
+      "setupMin": 0.7,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "rust",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9,
+      "setupMin": 1.9,
+      "runner": "blacksmith-8vcpu-ubuntu-2404",
+      "vcpus": 8
+     },
+     {
+      "name": "replay",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 4.1,
+      "setupMin": 1,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "check",
+      "needs": [
+       "gate",
+       "evals",
+       "project-rules",
+       "sdk",
+       "rust",
+       "secrets",
+       "changes",
+       "replay",
+       "binaries",
+       "aur",
+       "blog"
+      ],
+      "readyMin": 9.1,
+      "createdMin": 9.1,
+      "startMin": 9.1,
+      "endMin": 9.2,
+      "blockedMin": 9.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     }
+    ]
+   },
+   {
+    "id": 46517237867,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 14.4,
+    "path": [
+     "changes",
+     "binaries / targets",
+     "binaries / rust win32-x64",
+     "check"
+    ],
+    "topBlocker": "binaries / rust …",
+    "jobs": [
+     {
+      "name": "sdk",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.5,
+      "setupMin": 0.9,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "blog",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "project-rules",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1,
+      "setupMin": 0.9,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "hosted-simulator",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.4,
+      "setupMin": 5.1,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "gate (3.13)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.5,
+      "setupMin": 1.8,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "evals",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5,
+      "setupMin": 4.7,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "gate (3.14)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.6,
+      "setupMin": 2,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "secrets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.4,
+      "setupMin": 0.7,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "rust",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.4,
+      "setupMin": 2.7,
+      "runner": "blacksmith-8vcpu-ubuntu-2404",
+      "vcpus": 8
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.3,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "replay",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.4,
+      "setupMin": 1.3,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "binaries / targets",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.5,
+      "createdMin": 0.5,
+      "startMin": 0.5,
+      "endMin": 0.6,
+      "blockedMin": 0.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "binaries / wheel win32-x64",
+      "needs": [
+       "binaries/targets@binaries"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 1,
+      "endMin": 8.5,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 7.5,
+      "setupMin": 0.5,
+      "runner": "blacksmith-8vcpu-windows-2025",
+      "vcpus": 8
+     },
+     {
+      "name": "binaries / wheel linux-x64",
+      "needs": [
+       "binaries/targets@binaries"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.7,
+      "endMin": 4.5,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.8,
+      "setupMin": 0.3,
+      "runner": "blacksmith-8vcpu-ubuntu-2404",
+      "vcpus": 8
+     },
+     {
+      "name": "binaries / wheel linux-arm64",
+      "needs": [
+       "binaries/targets@binaries"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 7.2,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 6.5,
+      "setupMin": 0.7,
+      "runner": "blacksmith-8vcpu-ubuntu-2404-arm",
+      "vcpus": 8
+     },
+     {
+      "name": "binaries / rust linux-x64",
+      "needs": [
+       "binaries/targets@binaries"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 5.7,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 4.9,
+      "setupMin": 0.2,
+      "runner": "blacksmith-8vcpu-ubuntu-2404",
+      "vcpus": 8
+     },
+     {
+      "name": "binaries / rust linux-arm64",
+      "needs": [
+       "binaries/targets@binaries"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 0.8,
+      "endMin": 9.8,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 9.1,
+      "setupMin": 1.1,
+      "runner": "blacksmith-8vcpu-ubuntu-2404-arm",
+      "vcpus": 8
+     },
+     {
+      "name": "binaries / rust win32-x64",
+      "needs": [
+       "binaries/targets@binaries"
+      ],
+      "readyMin": 0.6,
+      "createdMin": 0.6,
+      "startMin": 1,
+      "endMin": 14.3,
+      "blockedMin": 0.6,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 13.2,
+      "setupMin": 0.9,
+      "runner": "blacksmith-8vcpu-windows-2025",
+      "vcpus": 8
+     },
+     {
+      "name": "check",
+      "needs": [
+       "gate",
+       "evals",
+       "project-rules",
+       "sdk",
+       "rust",
+       "secrets",
+       "changes",
+       "replay",
+       "binaries",
+       "aur",
+       "blog"
+      ],
+      "readyMin": 14.3,
+      "createdMin": 14.3,
+      "startMin": 14.3,
+      "endMin": 14.4,
+      "blockedMin": 14.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     }
+    ]
+   },
+   {
+    "id": 46510065485,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 10.5,
+    "path": [
+     "rust",
+     "check"
+    ],
+    "topBlocker": "rust",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "secrets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 1.5,
+      "setupMin": 0.8,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "gate (3.14)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 4.5,
+      "setupMin": 1.4,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "rust",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 10.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10.3,
+      "setupMin": 2.3,
+      "runner": "blacksmith-8vcpu-ubuntu-2404",
+      "vcpus": 8
+     },
+     {
+      "name": "gate (3.13)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 4.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 4,
+      "setupMin": 1.3,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "project-rules",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 0.9,
+      "setupMin": 0.7,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "hosted-simulator",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 4.9,
+      "setupMin": 4.7,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "evals",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.9,
+      "setupMin": 4.5,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "blog",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "replay",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 4.2,
+      "setupMin": 1,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "sdk",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 2.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 2.1,
+      "setupMin": 1.3,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "check",
+      "needs": [
+       "gate",
+       "evals",
+       "project-rules",
+       "sdk",
+       "rust",
+       "secrets",
+       "changes",
+       "replay",
+       "binaries",
+       "aur",
+       "blog"
+      ],
+      "readyMin": 10.4,
+      "createdMin": 10.4,
+      "startMin": 10.4,
+      "endMin": 10.5,
+      "blockedMin": 10.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     }
+    ]
+   },
+   {
+    "id": 46508437553,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 8.8,
+    "path": [
+     "rust",
+     "check"
+    ],
+    "topBlocker": "rust",
+    "jobs": [
+     {
+      "name": "hosted-simulator",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.9,
+      "setupMin": 4.6,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "evals",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.3,
+      "setupMin": 4,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "sdk",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.6,
+      "setupMin": 1,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "blog",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gate (3.14)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 3.9,
+      "setupMin": 1.4,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "project-rules",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.8,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "replay",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 4.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 4.3,
+      "setupMin": 1,
+      "runner": "blacksmith-4vcpu-ubuntu-2404",
+      "vcpus": 4
+     },
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.3,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "gate (3.13)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 1.4,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "rust",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 8.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 8.5,
+      "setupMin": 1.5,
+      "runner": "blacksmith-8vcpu-ubuntu-2404",
+      "vcpus": 8
+     },
+     {
+      "name": "secrets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.4,
+      "setupMin": 0.6,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     },
+     {
+      "name": "check",
+      "needs": [
+       "gate",
+       "evals",
+       "project-rules",
+       "sdk",
+       "rust",
+       "secrets",
+       "changes",
+       "replay",
+       "binaries",
+       "aur",
+       "blog"
+      ],
+      "readyMin": 8.7,
+      "createdMin": 8.7,
+      "startMin": 8.7,
+      "endMin": 8.8,
+      "blockedMin": 8.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "blacksmith-2vcpu-ubuntu-2404",
+      "vcpus": 2
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 1078,
+  "over10s": 4,
+  "top": [
+   {
+    "file": "fastbrowse-browser::review_layout_hang layout_timeout_recovery_opens_a_fresh_tab",
+    "sec": 16.241,
+    "job": "rust"
+   },
+   {
+    "file": "fastbrowse-browser::lifecycle test_a_page_that_never_loads_is_tried_again",
+    "sec": 13.648,
+    "job": "rust"
+   },
+   {
+    "file": "fastbrowse-browser::lifecycle test_a_failed_navigation_is_tried_again",
+    "sec": 12.239,
+    "job": "rust"
+   },
+   {
+    "file": "fastbrowse-browser::lifecycle test_back_from_a_page_opened_in_place_of_the_start_page_opens_the_start_page",
+    "sec": 10.135,
+    "job": "rust"
+   },
+   {
+    "file": "fastbrowse-run::run test_no_frame_goes_out_of_a_run_whose_start_has_credentials",
+    "sec": 8.486,
+    "job": "rust"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 15,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "npm",
+  "fastLint": true,
+  "eslint": false,
+  "testRunner": "nextest",
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": true,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/ci.yml",
+   "pathFilters": ".github/workflows/codspeed.yml",
+   "affected": ".github/workflows/release.yml",
+   "scheduled": ".github/workflows/aur.yml",
+   "depCache": ".github/workflows/cassette-refill.yml",
+   "compilerCache": ".github/workflows/cassette-refill.yml",
+   "frozenInstall": ".github/workflows/benchmark-campaign.yml",
+   "shardsConfigured": ".github/workflows/paper-campaign.yml",
+   "timeouts": ".github/workflows/benchmark-campaign.yml",
+   "fastLint": "biome.json",
+   "depBotsBatched": ".github/dependabot.yml",
+   "agentRules": ".agents/skills/mergeloop/SKILL.md",
+   "preCommit": ".pre-commit-config.yaml"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    66
+   ],
+   [
+    "Python",
+    18
+   ],
+   [
+    "JavaScript",
+    10
+   ],
+   [
+    "Java",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "npm",
+    "uv",
+    "Cargo",
+    "Go modules"
+   ],
+   "tools": [
+    "Cargo workspace",
+    "just"
+   ]
+  },
+  "packages": {
+   "npm": 2,
+   "cargo": 11,
+   "go": 1,
+   "python": 2
+  },
+  "testRunners": [
+   "node:test",
+   "cargo nextest",
+   "cargo test",
+   "go test",
+   "pytest"
+  ],
+  "lintFormat": [
+   "Biome",
+   "Ruff",
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 9
+   },
+   {
+    "name": "tokio",
+    "ecosystem": "cargo",
+    "packages": 9
+   },
+   {
+    "name": "indexmap",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "url",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "bytes",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "http-body-util",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "hyper",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "hyper-util",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "libc",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "log",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "percent-encoding",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "serde_path_to_error",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "sha2",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "tempfile",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "thiserror",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "httpx",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "parallax-evals",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "pydantic",
+    "ecosystem": "python",
+    "packages": 2
+   },
+   {
+    "name": "pytest-asyncio",
+    "ecosystem": "python",
+    "packages": 2
+   }
+  ],
+  "runners": [
+   [
+    "Blacksmith",
+    80
+   ],
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".claude/skills",
+   ".agents/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "fastbrowse-agent",
+     "path": "crates/fastbrowse-agent/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "fastbrowse-clients",
+      "fastbrowse-core"
+     ]
+    },
+    {
+     "name": "fastbrowse-browser",
+     "path": "crates/fastbrowse-browser/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "fastbrowse-core"
+     ]
+    },
+    {
+     "name": "fastbrowse-cli",
+     "path": "crates/fastbrowse-cli/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "fastbrowse-agent",
+      "fastbrowse-browser",
+      "fastbrowse-clients",
+      "fastbrowse-core",
+      "fastbrowse-run"
+     ]
+    },
+    {
+     "name": "fastbrowse-clients",
+     "path": "crates/fastbrowse-clients/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "fastbrowse-core"
+     ]
+    },
+    {
+     "name": "fastbrowse-core",
+     "path": "crates/fastbrowse-core/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "fastbrowse-node",
+     "path": "crates/fastbrowse-node/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "fastbrowse-cli",
+      "fastbrowse-core"
+     ]
+    },
+    {
+     "name": "fastbrowse-probe",
+     "path": "crates/fastbrowse-probe/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "fastbrowse-browser",
+      "fastbrowse-core"
+     ]
+    },
+    {
+     "name": "fastbrowse-py",
+     "path": "crates/fastbrowse-py/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "fastbrowse-agent",
+      "fastbrowse-browser",
+      "fastbrowse-cli",
+      "fastbrowse-clients",
+      "fastbrowse-core",
+      "fastbrowse-run"
+     ]
+    },
+    {
+     "name": "fastbrowse-run",
+     "path": "crates/fastbrowse-run/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "fastbrowse-agent",
+      "fastbrowse-browser",
+      "fastbrowse-clients",
+      "fastbrowse-core"
+     ]
+    },
+    {
+     "name": "fastbrowse",
+     "path": "crates/fastbrowse/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "fastbrowse-core",
+      "fastbrowse-run"
+     ]
+    },
+    {
+     "name": "fastbrowse-evals",
+     "path": "evals/pyproject.toml",
+     "ecosystem": "python",
+     "internal": [
+      "fastbrowse"
+     ]
+    },
+    {
+     "name": "github.com/agent-labs-dev/fastbrowse/go",
+     "path": "go/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "fastbrowse-dev",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "fastbrowse",
+     "path": "packages/sdk/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "fastbrowse",
+     "path": "pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    }
+   ],
+   "count": 16,
+   "edges": 26,
+   "cycles": [],
+   "maxDepth": 5,
+   "topFanIn": [
+    {
+     "name": "fastbrowse-core",
+     "ecosystem": "cargo",
+     "dependents": 9
+    },
+    {
+     "name": "fastbrowse-browser",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "fastbrowse-clients",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "fastbrowse-agent",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "fastbrowse-run",
+     "ecosystem": "cargo",
+     "dependents": 3
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 16,
+    "edges": 26
+   },
+   "nodes": [
+    {
+     "id": "fastbrowse-core",
+     "dir": "crates/fastbrowse-core",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 9,
+     "depth": 0
+    },
+    {
+     "id": "fastbrowse-browser",
+     "dir": "crates/fastbrowse-browser",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 4,
+     "depth": 1
+    },
+    {
+     "id": "fastbrowse-clients",
+     "dir": "crates/fastbrowse-clients",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 4,
+     "depth": 1
+    },
+    {
+     "id": "fastbrowse-agent",
+     "dir": "crates/fastbrowse-agent",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 3,
+     "depth": 2
+    },
+    {
+     "id": "fastbrowse-run",
+     "dir": "crates/fastbrowse-run",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 3,
+     "depth": 3
+    },
+    {
+     "id": "fastbrowse-cli",
+     "dir": "crates/fastbrowse-cli",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 2,
+     "depth": 4
+    },
+    {
+     "id": "fastbrowse",
+     "dir": "",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "fastbrowse",
+     "dir": "crates/fastbrowse",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 4
+    },
+    {
+     "id": "fastbrowse",
+     "dir": "packages/sdk",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "fastbrowse-dev",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "fastbrowse-evals",
+     "dir": "evals",
+     "ecosystem": "python",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "fastbrowse-node",
+     "dir": "crates/fastbrowse-node",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 5
+    },
+    {
+     "id": "fastbrowse-probe",
+     "dir": "crates/fastbrowse-probe",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "fastbrowse-py",
+     "dir": "crates/fastbrowse-py",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 0,
+     "depth": 5
+    },
+    {
+     "id": "github.com/agent-labs-dev/fastbrowse/go",
+     "dir": "go",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "fastbrowse-agent",
+     "to": "fastbrowse-clients",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-agent",
+     "to": "fastbrowse-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-browser",
+     "to": "fastbrowse-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-cli",
+     "to": "fastbrowse-agent",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-cli",
+     "to": "fastbrowse-browser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-cli",
+     "to": "fastbrowse-clients",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-cli",
+     "to": "fastbrowse-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-cli",
+     "to": "fastbrowse-run",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-clients",
+     "to": "fastbrowse-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-node",
+     "to": "fastbrowse-cli",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-node",
+     "to": "fastbrowse-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-probe",
+     "to": "fastbrowse-browser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-probe",
+     "to": "fastbrowse-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-py",
+     "to": "fastbrowse-agent",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-py",
+     "to": "fastbrowse-browser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-py",
+     "to": "fastbrowse-cli",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-py",
+     "to": "fastbrowse-clients",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-py",
+     "to": "fastbrowse-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-py",
+     "to": "fastbrowse-run",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-run",
+     "to": "fastbrowse-agent",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-run",
+     "to": "fastbrowse-browser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-run",
+     "to": "fastbrowse-clients",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-run",
+     "to": "fastbrowse-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse",
+     "to": "fastbrowse-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse",
+     "to": "fastbrowse-run",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fastbrowse-evals",
+     "to": "fastbrowse",
+     "ecosystem": "python"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 5,
+   "chain": [
+    "fastbrowse-node",
+    "fastbrowse-cli",
+    "fastbrowse-run",
+    "fastbrowse-agent",
+    "fastbrowse-clients",
+    "fastbrowse-core"
+   ],
+   "topFanIn": [
+    {
+     "name": "fastbrowse-core",
+     "ecosystem": "cargo",
+     "dependents": 9
+    },
+    {
+     "name": "fastbrowse-browser",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "fastbrowse-clients",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "fastbrowse-agent",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "fastbrowse-run",
+     "ecosystem": "cargo",
+     "dependents": 3
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "packages": 2,
+    "packagesWithEntries": 1,
+    "filesRead": 4,
+    "undecided": 0
+   },
+   "nodes": [
+    {
+     "id": "fastbrowse#.",
+     "pkg": "fastbrowse",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "packages/sdk/src/index.ts",
+     "guessed": true,
+     "reexports": 3,
+     "stars": 0,
+     "barrel": true,
+     "overload": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 6,
+    "edges": 1,
+    "cached": 0,
+    "trackedFiles": 920
+   },
+   "nodes": [
+    {
+     "id": "fastbrowse-dev#check:browser",
+     "pkg": "fastbrowse-dev",
+     "name": "check:browser",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "fastbrowse-dev#check:sdk",
+     "pkg": "fastbrowse-dev",
+     "name": "check:sdk",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "fastbrowse-dev#generate:sdk",
+     "pkg": "fastbrowse-dev",
+     "name": "generate:sdk",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "fastbrowse#build",
+     "pkg": "fastbrowse",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "fastbrowse#test",
+     "pkg": "fastbrowse",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "fastbrowse#typecheck",
+     "pkg": "fastbrowse",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "fastbrowse#test",
+     "to": "fastbrowse#build",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "fastbrowse#test",
+    "fastbrowse#build"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 16,
+    "edges": 19,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "sdk",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 1.3,
+     "runner": "blacksmith-2vcpu-ubuntu-2404",
+     "vcpus": 2
+    },
+    {
+     "id": "secrets",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 1.4,
+     "runner": "blacksmith-2vcpu-ubuntu-2404",
+     "vcpus": 2
+    },
+    {
+     "id": "evals",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 4.7,
+     "runner": "blacksmith-4vcpu-ubuntu-2404",
+     "vcpus": 4
+    },
+    {
+     "id": "hosted-simulator",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 4.4,
+     "runner": "blacksmith-4vcpu-ubuntu-2404",
+     "vcpus": 4
+    },
+    {
+     "id": "replay",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 4.6,
+     "runner": "blacksmith-4vcpu-ubuntu-2404",
+     "vcpus": 4
+    },
+    {
+     "id": "rust",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 9.2,
+     "runner": "blacksmith-8vcpu-ubuntu-2404",
+     "vcpus": 8
+    },
+    {
+     "id": "changes",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.3,
+     "runner": "blacksmith-2vcpu-ubuntu-2404",
+     "vcpus": 2
+    },
+    {
+     "id": "project-rules",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 1.1,
+     "runner": "blacksmith-2vcpu-ubuntu-2404",
+     "vcpus": 2
+    },
+    {
+     "id": "blog",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "gate (3.13)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.2,
+     "workMin": 4.6,
+     "runner": "blacksmith-2vcpu-ubuntu-2404",
+     "vcpus": 2
+    },
+    {
+     "id": "gate (3.14)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 4.6,
+     "runner": "blacksmith-2vcpu-ubuntu-2404",
+     "vcpus": 2
+    },
+    {
+     "id": "binaries / targets",
+     "needs": [
+      "changes"
+     ],
+     "onPath": true,
+     "blockedMin": 0.5,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "blacksmith-2vcpu-ubuntu-2404",
+     "vcpus": 2
+    },
+    {
+     "id": "binaries / wheel linux-x64",
+     "needs": [
+      "binaries/targets@binaries"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0.1,
+     "workMin": 3.4,
+     "runner": "blacksmith-8vcpu-ubuntu-2404",
+     "vcpus": 8
+    },
+    {
+     "id": "binaries / rust win32-x64",
+     "needs": [
+      "binaries/targets@binaries"
+     ],
+     "onPath": true,
+     "blockedMin": 0.6,
+     "queueMin": 0.4,
+     "workMin": 14.1,
+     "runner": "blacksmith-8vcpu-windows-2025",
+     "vcpus": 8
+    },
+    {
+     "id": "binaries / rust linux-x64",
+     "needs": [
+      "binaries/targets@binaries"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0.1,
+     "workMin": 5.2,
+     "runner": "blacksmith-8vcpu-ubuntu-2404",
+     "vcpus": 8
+    },
+    {
+     "id": "binaries / wheel win32-x64",
+     "needs": [
+      "binaries/targets@binaries"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0.4,
+     "workMin": 7.2,
+     "runner": "blacksmith-8vcpu-windows-2025",
+     "vcpus": 8
+    },
+    {
+     "id": "binaries / wheel linux-arm64",
+     "needs": [
+      "binaries/targets@binaries"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0.2,
+     "workMin": 6.9,
+     "runner": "blacksmith-8vcpu-ubuntu-2404-arm",
+     "vcpus": 8
+    },
+    {
+     "id": "binaries / rust linux-arm64",
+     "needs": [
+      "binaries/targets@binaries"
+     ],
+     "onPath": false,
+     "blockedMin": 0.6,
+     "queueMin": 0.1,
+     "workMin": 9.6,
+     "runner": "blacksmith-8vcpu-ubuntu-2404-arm",
+     "vcpus": 8
+    },
+    {
+     "id": "check",
+     "needs": [
+      "gate",
+      "evals",
+      "project-rules",
+      "sdk",
+      "rust",
+      "secrets",
+      "changes",
+      "replay",
+      "binaries",
+      "aur",
+      "blog"
+     ],
+     "onPath": true,
+     "blockedMin": 15,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "blacksmith-2vcpu-ubuntu-2404",
+     "vcpus": 2
+    }
+   ],
+   "edges": [
+    {
+     "from": "binaries / targets",
+     "to": "changes"
+    },
+    {
+     "from": "binaries / wheel linux-x64",
+     "to": "binaries/targets@binaries"
+    },
+    {
+     "from": "binaries / rust win32-x64",
+     "to": "binaries/targets@binaries"
+    },
+    {
+     "from": "binaries / rust linux-x64",
+     "to": "binaries/targets@binaries"
+    },
+    {
+     "from": "binaries / wheel win32-x64",
+     "to": "binaries/targets@binaries"
+    },
+    {
+     "from": "binaries / wheel linux-arm64",
+     "to": "binaries/targets@binaries"
+    },
+    {
+     "from": "binaries / rust linux-arm64",
+     "to": "binaries/targets@binaries"
+    },
+    {
+     "from": "check",
+     "to": "gate"
+    },
+    {
+     "from": "check",
+     "to": "evals"
+    },
+    {
+     "from": "check",
+     "to": "project-rules"
+    },
+    {
+     "from": "check",
+     "to": "sdk"
+    },
+    {
+     "from": "check",
+     "to": "rust"
+    },
+    {
+     "from": "check",
+     "to": "secrets"
+    },
+    {
+     "from": "check",
+     "to": "changes"
+    },
+    {
+     "from": "check",
+     "to": "replay"
+    },
+    {
+     "from": "check",
+     "to": "binaries"
+    },
+    {
+     "from": "check",
+     "to": "aur"
+    },
+    {
+     "from": "check",
+     "to": "blog"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "rust",
+    "check"
+   ],
+   "pathMinP50": 10.5,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 4,
+   "calls": 2
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Each job spends 1.4 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "4 test files take over 10 s; the slowest, fastbrowse-browser::review_layout_hang layout_timeout_recovery_opens_a_fresh_tab, takes 16 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 53,
+ "read": {
+  "calls": 53,
+  "fromCache": 0
+ }
+}

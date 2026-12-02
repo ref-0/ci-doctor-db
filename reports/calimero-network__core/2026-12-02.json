@@ -1,0 +1,4195 @@
+{
+ "repo": "calimero-network/core",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 2.9,
+  "stars": 174,
+  "forks": 38,
+  "languages": [
+   [
+    "Rust",
+    45
+   ],
+   [
+    "Swift",
+    15
+   ],
+   [
+    "Python",
+    15
+   ],
+   [
+    "TypeScript",
+    13
+   ]
+  ],
+  "linesOfCode": 839573,
+  "files": 3783,
+  "sourceFiles": 2493,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 602226,
+   "tests": 221747,
+   "integration": 1610,
+   "support": 13989
+  },
+  "testShare": 0.28269891926757335,
+  "packages": {
+   "npm": 8,
+   "cargo": 53,
+   "go": 0,
+   "python": 2
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 85.4,
+  "pace": 3.2,
+  "activeAuthors28d": "≥6",
+  "prsOpenedPerWeek": 211.3,
+  "prsMergedPerWeek": 180.3,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 4.9,
+   "p90": 23.2,
+   "n": 100
+  },
+  "prRunsPerDay": 1237.2,
+  "runsPerMergedPr": 48
+ },
+ "window": {
+  "days": 0.8,
+  "runs": 1000,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 0.9
+ },
+ "size": "large",
+ "headsPerWeek": 737,
+ "score": 24,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 9,
+  "reliability": 30,
+  "efficiency": 63
+ },
+ "detail": {
+  "speed": {
+   "wait": 12,
+   "forSize": 0,
+   "tail": 25
+  },
+  "reliability": {
+   "flakes": 35,
+   "mainRed": 22
+  },
+  "efficiency": {
+   "minutesPerPr": 44,
+   "runsPerPr": 9,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 50
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 13020.5,
+  "prBilledMinutesPerDay": 15224.9,
+  "jobMinutesPerMergedPr": 505.5,
+  "prVcpuMinutesPerDay": 52082,
+  "vcpuMinutesPerMergedPr": 2021.9,
+  "expectedVcpuMinutesPerMergedPr": 1251.2,
+  "sizedShare": 1,
+  "usdPerMergedPr": 3.55,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.14,
+  "cancelledShare": 0.15,
+  "failedShare": 0.14,
+  "osMatrix": {
+   "minutesShare": 0,
+   "jobs": [
+    "SDK codegen drift"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Fuzz",
+    "job": "Smoke",
+    "step": "Fuzz for a minute",
+    "runs": 4,
+    "p50Sec": 3414,
+    "p90Sec": 3425
+   },
+   {
+    "workflow": "CI",
+    "job": "Rust tests",
+    "step": "Cargo test",
+    "runs": 12,
+    "p50Sec": 1027,
+    "p90Sec": 1096
+   },
+   {
+    "workflow": "SDKs",
+    "job": "SDK codegen drift",
+    "step": "Regenerate mero-swift in the swift container",
+    "runs": 1,
+    "p50Sec": 406,
+    "p90Sec": 406
+   },
+   {
+    "workflow": "SDKs",
+    "job": "SDK codegen drift",
+    "step": "Regenerate every SDK from docs/public/openapi.json",
+    "runs": 1,
+    "p50Sec": 290,
+    "p90Sec": 290
+   },
+   {
+    "workflow": "App ABI clients",
+    "job": "Python clients against this tree's mero-py",
+    "step": "Build and install this tree's mero-py",
+    "runs": 3,
+    "p50Sec": 238,
+    "p90Sec": 252
+   },
+   {
+    "workflow": "CI",
+    "job": "Compute end to end",
+    "step": "Build meroctl",
+    "runs": 3,
+    "p50Sec": 201,
+    "p90Sec": 221
+   },
+   {
+    "workflow": "SDKs",
+    "job": "mero-py / mero-py tests",
+    "step": "Install the package and its dev tools",
+    "runs": 1,
+    "p50Sec": 198,
+    "p90Sec": 198
+   },
+   {
+    "workflow": "SDKs",
+    "job": "mero-swift / mero-swift examples",
+    "step": "Build the sample app and its UI tests",
+    "runs": 1,
+    "p50Sec": 186,
+    "p90Sec": 186
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04",
+    "jobs": 114,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 4,
+    "setupMinPerJob": 0.64
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 312.8,
+  "expectedWait": 19.2,
+  "workflowsOnPrs": 13
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 86,
+  "ranHeads": 86,
+  "timed": 41,
+  "p50": 54.65,
+  "p75": 60.11666666666667,
+  "p90": 60.55,
+  "redRate": 0.3488372093023256,
+  "rerunRate": 0.12790697674418605,
+  "passedOnRerunRate": 0.08139534883720931,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.3023255813953488,
+  "botHeads": 4,
+  "lightHeads": 4,
+  "neverRan": 0,
+  "botPushes": 5,
+  "bots": [
+   [
+    "dependabot[bot]",
+    5
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "Fuzz",
+    29
+   ],
+   [
+    "CI",
+    10
+   ],
+   [
+    "E2E",
+    2
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/fuzz.yml",
+  "redBy": [
+   [
+    "CI",
+    20
+   ],
+   [
+    "SDKs",
+    8
+   ],
+   [
+    "PR Description",
+    6
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Benchmarks",
+   "Label Issues and PRs on Open/Reopen"
+  ],
+  "heavyWorkflows": [
+   "CI",
+   "Fuzz"
+  ],
+  "allPushesP50": 53.65
+ },
+ "main": {
+  "heads": 31,
+  "p50": null,
+  "p90": null,
+  "redRate": 0.3225806451612903,
+  "redBy": [
+   [
+    "E2E",
+    10
+   ]
+  ]
+ },
+ "botRunShare": 0.26849733028222733,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 2,
+  "spanMin": 58.96666666666667,
+  "jobMinutes": 58.85,
+  "billedMinutes": 60,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 3,
+  "queueP90Sec": 3,
+  "setupShare": 0.003889969435954432,
+  "setupMinPerJob": 0.125,
+  "critical": {
+   "name": "Smoke (system_apply)",
+   "minutes": 58.733333333333334,
+   "shareOfSpan": 0.9972023624494871
+  },
+  "longest": {
+   "name": "Smoke (system_apply)",
+   "minutes": 58.733333333333334
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    18
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/fuzz.yml"
+  ],
+  "jobs": 3,
+  "edges": 1,
+  "matrixJobs": 2,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Smoke (system_apply)",
+    "runs": 5
+   },
+   {
+    "name": "Smoke (bundle_open)",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "Changed targets",
+    "minutes": 0.1,
+    "share": 0,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.1,
+    "setupMin": 0
+   },
+   {
+    "name": "Smoke (bundle_open)",
+    "minutes": 58.8,
+    "share": 1,
+    "blockedMin": 0.1,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 58.7,
+    "setupMin": 0.2
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 2,
+  "pathMinP50": 59,
+  "blockedMinP50": 0.1,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 58.9,
+  "setupInPathMinP50": 0.2,
+  "topBlockers": [
+   {
+    "name": "Changed targets",
+    "runs": 6,
+    "heldJobs": 1,
+    "jobs": 2,
+    "tookMin": 0.1,
+    "heldJobMin": 0.1
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46784339880,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 65.2,
+    "path": [
+     "Changed targets",
+     "Smoke (bundle_open)"
+    ],
+    "topBlocker": "Changed targets",
+    "jobs": [
+     {
+      "name": "Changed targets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke (passkey_verify)",
+      "needs": [
+       "changed"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 54.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 54.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke (sealed_request)",
+      "needs": [
+       "changed"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 53.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 53,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke (system_apply)",
+      "needs": [
+       "changed"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 47.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 47.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke (session_token)",
+      "needs": [
+       "changed"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 53,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 52.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke (quote_parse)",
+      "needs": [
+       "changed"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 64.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 64.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke (bundle_open)",
+      "needs": [
+       "changed"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 65.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 65.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46780397461,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 52,
+    "path": [
+     "Changed targets",
+     "Smoke (system_apply)"
+    ],
+    "topBlocker": "Changed targets",
+    "jobs": [
+     {
+      "name": "Changed targets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke (system_apply)",
+      "needs": [
+       "changed"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 52,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 51.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46771474350,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 59,
+    "path": [
+     "Changed targets",
+     "Smoke (system_apply)"
+    ],
+    "topBlocker": "Changed targets",
+    "jobs": [
+     {
+      "name": "Changed targets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke (system_apply)",
+      "needs": [
+       "changed"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 59,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 58.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46770099879,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 53.6,
+    "path": [
+     "Changed targets",
+     "Smoke (system_apply)"
+    ],
+    "topBlocker": "Changed targets",
+    "jobs": [
+     {
+      "name": "Changed targets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke (system_apply)",
+      "needs": [
+       "changed"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 53.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 53.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46764530107,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 60.2,
+    "path": [
+     "Changed targets",
+     "Smoke (system_apply)"
+    ],
+    "topBlocker": "Changed targets",
+    "jobs": [
+     {
+      "name": "Changed targets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke (system_apply)",
+      "needs": [
+       "changed"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 60.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 60,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46756014447,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 60.3,
+    "path": [
+     "Changed targets",
+     "Smoke (system_apply)"
+    ],
+    "topBlocker": "Changed targets",
+    "jobs": [
+     {
+      "name": "Changed targets",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke (bundle_open)",
+      "needs": [
+       "changed"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 60.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 60,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke (system_apply)",
+      "needs": [
+       "changed"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 60.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 60.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 37,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": null,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": "nextest",
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": null,
+  "hints": [
+   {
+    "practice": "preCommit",
+    "path": ".githooks/pre-commit",
+    "kind": "config"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/app-abi-clients.yml",
+   "pathFilters": ".github/workflows/app-abi-clients.yml",
+   "affected": ".github/workflows/ci-checks.yml",
+   "mergeQueue": ".github/workflows/ci-checks.yml",
+   "scheduled": ".github/workflows/advisories.yml",
+   "depCache": ".github/workflows/ci-checks.yml",
+   "compilerCache": ".github/workflows/ci-checks.yml",
+   "stableCacheKeys": ".github/workflows/ci-checks.yml",
+   "frozenInstall": ".github/workflows/app-abi-clients.yml",
+   "shardsConfigured": ".github/workflows/ci-checks.yml",
+   "timeouts": ".github/workflows/advisories.yml",
+   "testResults": ".github/workflows/e2e.yml",
+   "depBotsBatched": ".github/dependabot.yml",
+   "agentRules": ".cursor/rules/no-dead-code.mdc"
+  },
+  "unknown": [
+   ".github/workflows/e2e.yml calls a local action that isn't in the tree",
+   "preCommit: .githooks/pre-commit hints at it, in a form the scorer doesn't check (config)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    45
+   ],
+   [
+    "Swift",
+    15
+   ],
+   [
+    "Python",
+    15
+   ],
+   [
+    "TypeScript",
+    13
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pip",
+    "Cargo"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 8,
+   "cargo": 53,
+   "go": 0,
+   "python": 2
+  },
+  "testRunners": [
+   "Vitest",
+   "Playwright",
+   "node:test",
+   "cargo nextest",
+   "cargo test",
+   "pytest"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Prettier",
+   "Black",
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 42
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 31
+   },
+   {
+    "name": "eyre",
+    "ecosystem": "cargo",
+    "packages": 22
+   },
+   {
+    "name": "sha2",
+    "ecosystem": "cargo",
+    "packages": 21
+   },
+   {
+    "name": "hex",
+    "ecosystem": "cargo",
+    "packages": 18
+   },
+   {
+    "name": "base64",
+    "ecosystem": "cargo",
+    "packages": 14
+   },
+   {
+    "name": "tempfile",
+    "ecosystem": "cargo",
+    "packages": 14
+   },
+   {
+    "name": "tokio",
+    "ecosystem": "cargo",
+    "packages": 14
+   },
+   {
+    "name": "thiserror",
+    "ecosystem": "cargo",
+    "packages": 13
+   },
+   {
+    "name": "tracing",
+    "ecosystem": "cargo",
+    "packages": 11
+   },
+   {
+    "name": "reqwest",
+    "ecosystem": "cargo",
+    "packages": 10
+   },
+   {
+    "name": "url",
+    "ecosystem": "cargo",
+    "packages": 9
+   },
+   {
+    "name": "axum",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "ring",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "toml",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "ed25519-dalek",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "futures-util",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "rand",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "semver",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "zeroize",
+    "ecosystem": "cargo",
+    "packages": 6
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    18
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".cursor/rules"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "booking",
+     "path": "apps/booking/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "calendar",
+     "path": "apps/calendar/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "compute-redact",
+     "path": "apps/compute-redact/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-app-engine-wasmtime",
+      "calimero-app-host",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "fixture-captcha",
+     "path": "apps/fixture-captcha/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "fixture-compute",
+     "path": "apps/fixture-compute/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "fixture-files",
+     "path": "apps/fixture-files/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "fixture-kv",
+     "path": "apps/fixture-kv/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "fixture-notes-v1",
+     "path": "apps/fixture-notes-v1/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "fixture-notes-v2",
+     "path": "apps/fixture-notes-v2/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "forum",
+     "path": "apps/forum/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "issue-tracker",
+     "path": "apps/issue-tracker/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "kv-store",
+     "path": "apps/kv-store/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "name-registry",
+     "path": "apps/name-registry/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "planner",
+     "path": "apps/planner/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "rooms",
+     "path": "apps/rooms/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "team-space",
+     "path": "apps/team-space/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "wiki",
+     "path": "apps/wiki/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-sdk"
+     ]
+    },
+    {
+     "name": "calimero-app-abi",
+     "path": "crates/app-abi/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-bundle"
+     ]
+    },
+    {
+     "name": "calimero-app-build",
+     "path": "crates/app-build/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-abi",
+      "calimero-app-wit",
+      "calimero-build-utils"
+     ]
+    },
+    {
+     "name": "calimero-app-downloader",
+     "path": "crates/app-downloader/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-primitives"
+     ]
+    },
+    {
+     "name": "calimero-app-engine-wasmtime",
+     "path": "crates/app-engine-wasmtime/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-app-host",
+      "calimero-app-wit"
+     ]
+    },
+    {
+     "name": "calimero-app-host",
+     "path": "crates/app-host/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-wit",
+      "calimero-cbor"
+     ]
+    },
+    {
+     "name": "calimero-app-wit",
+     "path": "crates/app-wit/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "calimero-build-utils",
+     "path": "crates/build-utils/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "calimero-bundle",
+     "path": "crates/bundle/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-primitives"
+     ]
+    },
+    {
+     "name": "calimero-cbor",
+     "path": "crates/cbor/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "calimero-client",
+     "path": "crates/client/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-identity",
+      "calimero-node",
+      "calimero-sealed",
+      "calimero-tee-attestation",
+      "calimero-tee-release"
+     ]
+    },
+    {
+     "name": "calimero-git-hooks",
+     "path": "crates/git-hooks/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "calimero-identity",
+     "path": "crates/identity/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "calimero-kms-client",
+     "path": "crates/kms-client/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-primitives",
+      "calimero-tee-attestation",
+      "calimero-tee-release"
+     ]
+    },
+    {
+     "name": "calimero-log",
+     "path": "crates/log/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-cbor"
+     ]
+    },
+    {
+     "name": "meroctl-sign",
+     "path": "crates/meroctl/sign/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-abi",
+      "calimero-bundle",
+      "calimero-utils-fs"
+     ]
+    },
+    {
+     "name": "calimero-node",
+     "path": "crates/node/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-abi",
+      "calimero-app-build",
+      "calimero-app-downloader",
+      "calimero-app-engine-wasmtime",
+      "calimero-app-host",
+      "calimero-bundle",
+      "calimero-cbor",
+      "calimero-client",
+      "calimero-identity",
+      "calimero-kms-client",
+      "calimero-log",
+      "calimero-outbound",
+      "calimero-pipeline",
+      "calimero-primitives",
+      "calimero-sealed",
+      "calimero-search",
+      "calimero-tee-attestation",
+      "calimero-tee-release"
+     ]
+    },
+    {
+     "name": "calimero-outbound",
+     "path": "crates/outbound/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-bundle",
+      "calimero-primitives"
+     ]
+    },
+    {
+     "name": "calimero-pipeline",
+     "path": "crates/pipeline/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "calimero-primitives",
+     "path": "crates/primitives/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-git-hooks"
+     ]
+    },
+    {
+     "name": "calimero-sdk-macros",
+     "path": "crates/sdk-macros/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "calimero-sdk",
+     "path": "crates/sdk/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-app-build",
+      "calimero-app-engine-wasmtime",
+      "calimero-app-host",
+      "calimero-app-wit",
+      "calimero-bundle",
+      "calimero-cbor",
+      "calimero-primitives",
+      "calimero-sdk-macros",
+      "calimero-search"
+     ]
+    },
+    {
+     "name": "calimero-sealed",
+     "path": "crates/sealed/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-identity"
+     ]
+    },
+    {
+     "name": "calimero-search",
+     "path": "crates/search/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-cbor",
+      "calimero-primitives"
+     ]
+    },
+    {
+     "name": "calimero-tee-attestation",
+     "path": "crates/tee-attestation/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "calimero-tee-release",
+     "path": "crates/tee-release/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "calimero-utils-fs",
+     "path": "crates/utils/fs/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "calimero-docs",
+     "path": "docs/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "calimero-fuzz",
+     "path": "fuzz/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-bundle",
+      "calimero-identity",
+      "calimero-log",
+      "calimero-node",
+      "calimero-sealed",
+      "calimero-tee-attestation",
+      "meroctl-sign"
+     ]
+    },
+    {
+     "name": "@calimero-network/mero-js",
+     "path": "sdks/clients/mero-js/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 2,
+      "root": true
+     }
+    },
+    {
+     "name": "mero-py",
+     "path": "sdks/clients/mero-py/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "calimero-client",
+      "calimero-identity",
+      "calimero-sealed"
+     ]
+    },
+    {
+     "name": "calimero-abi-codegen",
+     "path": "sdks/clients/mero-py/abi-codegen/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "mero-py",
+     "path": "sdks/clients/mero-py/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "@calimero-network/mero-charts",
+     "path": "sdks/components/mero-charts/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@calimero-network/mero-design"
+     ],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "@calimero-network/mero-design",
+     "path": "sdks/components/mero-design/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@calimero-network/mero-icons",
+      "@calimero-network/mero-tokens"
+     ],
+     "exports": {
+      "entries": 2,
+      "root": true
+     }
+    },
+    {
+     "name": "@calimero-network/mero-icons",
+     "path": "sdks/components/mero-icons/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "@calimero-network/mero-react",
+     "path": "sdks/components/mero-react/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@calimero-network/mero-js"
+     ],
+     "exports": {
+      "entries": 2,
+      "root": true
+     }
+    },
+    {
+     "name": "@calimero-network/mero-tokens",
+     "path": "sdks/components/mero-tokens/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "calimero-sdks",
+     "path": "sdks/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 56,
+   "edges": 102,
+   "cycles": [
+    {
+     "ecosystem": "cargo",
+     "packages": [
+      "calimero-client",
+      "calimero-node"
+     ]
+    }
+   ],
+   "maxDepth": 7,
+   "topFanIn": [
+    {
+     "name": "calimero-sdk",
+     "ecosystem": "cargo",
+     "dependents": 17
+    },
+    {
+     "name": "calimero-app-build",
+     "ecosystem": "cargo",
+     "dependents": 16
+    },
+    {
+     "name": "calimero-primitives",
+     "ecosystem": "cargo",
+     "dependents": 7
+    },
+    {
+     "name": "calimero-bundle",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "calimero-cbor",
+     "ecosystem": "cargo",
+     "dependents": 5
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 56,
+    "edges": 102
+   },
+   "nodes": [
+    {
+     "id": "calimero-sdk",
+     "dir": "crates/sdk",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 17,
+     "depth": 6
+    },
+    {
+     "id": "calimero-app-build",
+     "dir": "crates/app-build",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 16,
+     "depth": 4
+    },
+    {
+     "id": "calimero-primitives",
+     "dir": "crates/primitives",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 7,
+     "depth": 1
+    },
+    {
+     "id": "calimero-bundle",
+     "dir": "crates/bundle",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 6,
+     "depth": 2
+    },
+    {
+     "id": "calimero-cbor",
+     "dir": "crates/cbor",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 5,
+     "depth": 0
+    },
+    {
+     "id": "calimero-identity",
+     "dir": "crates/identity",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 5,
+     "depth": 0
+    },
+    {
+     "id": "calimero-app-host",
+     "dir": "crates/app-host",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 4,
+     "depth": 1
+    },
+    {
+     "id": "calimero-app-wit",
+     "dir": "crates/app-wit",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "calimero-sealed",
+     "dir": "crates/sealed",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 4,
+     "depth": 1
+    },
+    {
+     "id": "calimero-tee-attestation",
+     "dir": "crates/tee-attestation",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "calimero-app-abi",
+     "dir": "crates/app-abi",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 3,
+     "depth": 3
+    },
+    {
+     "id": "calimero-app-engine-wasmtime",
+     "dir": "crates/app-engine-wasmtime",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 3,
+     "depth": 5
+    },
+    {
+     "id": "calimero-tee-release",
+     "dir": "crates/tee-release",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "calimero-client",
+     "dir": "crates/client",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 2,
+     "depth": 6
+    },
+    {
+     "id": "calimero-log",
+     "dir": "crates/log",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "calimero-node",
+     "dir": "crates/node",
+     "ecosystem": "cargo",
+     "dependencies": 18,
+     "dependents": 2,
+     "depth": 6
+    },
+    {
+     "id": "calimero-search",
+     "dir": "crates/search",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "@calimero-network/mero-design",
+     "dir": "sdks/components/mero-design",
+     "ecosystem": "npm",
+     "dependencies": 2,
+     "dependents": 1,
+     "depth": 1
+    },
+    {
+     "id": "@calimero-network/mero-icons",
+     "dir": "sdks/components/mero-icons",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js",
+     "dir": "sdks/clients/mero-js",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-tokens",
+     "dir": "sdks/components/mero-tokens",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "calimero-app-downloader",
+     "dir": "crates/app-downloader",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 2
+    },
+    {
+     "id": "calimero-build-utils",
+     "dir": "crates/build-utils",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "calimero-git-hooks",
+     "dir": "crates/git-hooks",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "calimero-kms-client",
+     "dir": "crates/kms-client",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 1,
+     "depth": 2
+    },
+    {
+     "id": "calimero-outbound",
+     "dir": "crates/outbound",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 1,
+     "depth": 3
+    },
+    {
+     "id": "calimero-pipeline",
+     "dir": "crates/pipeline",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "calimero-sdk-macros",
+     "dir": "crates/sdk-macros",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "calimero-utils-fs",
+     "dir": "crates/utils/fs",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "meroctl-sign",
+     "dir": "crates/meroctl/sign",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 1,
+     "depth": 4
+    },
+    {
+     "id": "@calimero-network/mero-charts",
+     "dir": "sdks/components/mero-charts",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "@calimero-network/mero-react",
+     "dir": "sdks/components/mero-react",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "booking",
+     "dir": "apps/booking",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "calendar",
+     "dir": "apps/calendar",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "calimero-abi-codegen",
+     "dir": "sdks/clients/mero-py/abi-codegen",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "calimero-docs",
+     "dir": "docs",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "calimero-fuzz",
+     "dir": "fuzz",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "calimero-sdks",
+     "dir": "sdks",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "compute-redact",
+     "dir": "apps/compute-redact",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "fixture-captcha",
+     "dir": "apps/fixture-captcha",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "fixture-compute",
+     "dir": "apps/fixture-compute",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "fixture-files",
+     "dir": "apps/fixture-files",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "fixture-kv",
+     "dir": "apps/fixture-kv",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "fixture-notes-v1",
+     "dir": "apps/fixture-notes-v1",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "fixture-notes-v2",
+     "dir": "apps/fixture-notes-v2",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "forum",
+     "dir": "apps/forum",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "issue-tracker",
+     "dir": "apps/issue-tracker",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "kv-store",
+     "dir": "apps/kv-store",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "mero-py",
+     "dir": "sdks/clients/mero-py",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "mero-py",
+     "dir": "sdks/clients/mero-py",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "name-registry",
+     "dir": "apps/name-registry",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "planner",
+     "dir": "apps/planner",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "rooms",
+     "dir": "apps/rooms",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "team-space",
+     "dir": "apps/team-space",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 7
+    },
+    {
+     "id": "wiki",
+     "dir": "apps/wiki",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 7
+    }
+   ],
+   "edges": [
+    {
+     "from": "booking",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "booking",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calendar",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calendar",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "compute-redact",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "compute-redact",
+     "to": "calimero-app-engine-wasmtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "compute-redact",
+     "to": "calimero-app-host",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "compute-redact",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fixture-captcha",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fixture-captcha",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fixture-compute",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fixture-files",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fixture-kv",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fixture-kv",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fixture-notes-v1",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fixture-notes-v2",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "forum",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "forum",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "issue-tracker",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "issue-tracker",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "kv-store",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "kv-store",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "name-registry",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "name-registry",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "planner",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "planner",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rooms",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "rooms",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "team-space",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "team-space",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wiki",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wiki",
+     "to": "calimero-sdk",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-app-abi",
+     "to": "calimero-bundle",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-app-build",
+     "to": "calimero-app-abi",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-app-build",
+     "to": "calimero-app-wit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-app-build",
+     "to": "calimero-build-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-app-downloader",
+     "to": "calimero-primitives",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-app-engine-wasmtime",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-app-engine-wasmtime",
+     "to": "calimero-app-host",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-app-engine-wasmtime",
+     "to": "calimero-app-wit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-app-host",
+     "to": "calimero-app-wit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-app-host",
+     "to": "calimero-cbor",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-bundle",
+     "to": "calimero-primitives",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-client",
+     "to": "calimero-identity",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-client",
+     "to": "calimero-node",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-client",
+     "to": "calimero-sealed",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-client",
+     "to": "calimero-tee-attestation",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-client",
+     "to": "calimero-tee-release",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-kms-client",
+     "to": "calimero-primitives",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-kms-client",
+     "to": "calimero-tee-attestation",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-kms-client",
+     "to": "calimero-tee-release",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-log",
+     "to": "calimero-cbor",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "meroctl-sign",
+     "to": "calimero-app-abi",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "meroctl-sign",
+     "to": "calimero-bundle",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "meroctl-sign",
+     "to": "calimero-utils-fs",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-app-abi",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-app-downloader",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-app-engine-wasmtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-app-host",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-bundle",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-cbor",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-identity",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-kms-client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-log",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-outbound",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-pipeline",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-primitives",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-sealed",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-search",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-tee-attestation",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-node",
+     "to": "calimero-tee-release",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-outbound",
+     "to": "calimero-bundle",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-outbound",
+     "to": "calimero-primitives",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-primitives",
+     "to": "calimero-git-hooks",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-sdk",
+     "to": "calimero-app-build",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-sdk",
+     "to": "calimero-app-engine-wasmtime",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-sdk",
+     "to": "calimero-app-host",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-sdk",
+     "to": "calimero-app-wit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-sdk",
+     "to": "calimero-bundle",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-sdk",
+     "to": "calimero-cbor",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-sdk",
+     "to": "calimero-primitives",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-sdk",
+     "to": "calimero-sdk-macros",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-sdk",
+     "to": "calimero-search",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-sealed",
+     "to": "calimero-identity",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-search",
+     "to": "calimero-cbor",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-search",
+     "to": "calimero-primitives",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-fuzz",
+     "to": "calimero-bundle",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-fuzz",
+     "to": "calimero-identity",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-fuzz",
+     "to": "calimero-log",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-fuzz",
+     "to": "calimero-node",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-fuzz",
+     "to": "calimero-sealed",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-fuzz",
+     "to": "calimero-tee-attestation",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "calimero-fuzz",
+     "to": "meroctl-sign",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mero-py",
+     "to": "calimero-client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mero-py",
+     "to": "calimero-identity",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mero-py",
+     "to": "calimero-sealed",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "@calimero-network/mero-charts",
+     "to": "@calimero-network/mero-design",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@calimero-network/mero-design",
+     "to": "@calimero-network/mero-icons",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@calimero-network/mero-design",
+     "to": "@calimero-network/mero-tokens",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@calimero-network/mero-react",
+     "to": "@calimero-network/mero-js",
+     "ecosystem": "npm"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "package-cycle",
+     "subject": "calimero-client ↔ calimero-node",
+     "numbers": {
+      "packages": 2,
+      "packagesOf": 56
+     },
+     "threshold": null,
+     "detail": "cargo manifest dependencies"
+    }
+   ],
+   "flagCounts": {
+    "package-cycle": 1
+   },
+   "depth": 7,
+   "chain": [
+    "booking",
+    "calimero-sdk",
+    "calimero-app-engine-wasmtime",
+    "calimero-app-build",
+    "calimero-app-abi",
+    "calimero-bundle",
+    "calimero-primitives",
+    "calimero-git-hooks"
+   ],
+   "topFanIn": [
+    {
+     "name": "calimero-sdk",
+     "ecosystem": "cargo",
+     "dependents": 17
+    },
+    {
+     "name": "calimero-app-build",
+     "ecosystem": "cargo",
+     "dependents": 16
+    },
+    {
+     "name": "calimero-primitives",
+     "ecosystem": "cargo",
+     "dependents": 7
+    },
+    {
+     "name": "calimero-bundle",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "calimero-cbor",
+     "ecosystem": "cargo",
+     "dependents": 5
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 9,
+    "edges": 4,
+    "packages": 8,
+    "packagesWithEntries": 6,
+    "filesRead": 242,
+    "undecided": 2
+   },
+   "nodes": [
+    {
+     "id": "@calimero-network/mero-icons#.",
+     "pkg": "@calimero-network/mero-icons",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 1,
+      "files": null
+     },
+     "dependents": 2,
+     "loads": null,
+     "file": "sdks/components/mero-icons/src/index.ts",
+     "guessed": true,
+     "reexports": 101,
+     "stars": 1,
+     "barrel": true,
+     "overload": 101
+    },
+    {
+     "id": "@calimero-network/mero-js#.",
+     "pkg": "@calimero-network/mero-js",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdks/clients/mero-js/src/index.ts",
+     "guessed": true,
+     "reexports": 31,
+     "stars": 6,
+     "barrel": true,
+     "overload": 31
+    },
+    {
+     "id": "@calimero-network/mero-design#.",
+     "pkg": "@calimero-network/mero-design",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdks/components/mero-design/src/index.ts",
+     "guessed": true,
+     "reexports": 66,
+     "stars": 0,
+     "barrel": true,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 66
+    },
+    {
+     "id": "@calimero-network/mero-js#./runtime",
+     "pkg": "@calimero-network/mero-js",
+     "key": "./runtime",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "sdks/clients/mero-js/src/runtime/index.ts",
+     "guessed": true,
+     "reexports": 10,
+     "stars": 2,
+     "barrel": true,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 10
+    },
+    {
+     "id": "@calimero-network/mero-react#.",
+     "pkg": "@calimero-network/mero-react",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "sdks/components/mero-react/src/index.ts",
+     "guessed": true,
+     "reexports": 66,
+     "stars": 2,
+     "barrel": true,
+     "overload": 0
+    },
+    {
+     "id": "@calimero-network/mero-charts#.",
+     "pkg": "@calimero-network/mero-charts",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "sdks/components/mero-charts/src/index.ts",
+     "guessed": true,
+     "reexports": 4,
+     "stars": 0,
+     "barrel": true,
+     "overload": 0
+    },
+    {
+     "id": "@calimero-network/mero-tokens#.",
+     "pkg": "@calimero-network/mero-tokens",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 1,
+      "files": null
+     },
+     "dependents": 2,
+     "loads": null,
+     "file": "sdks/components/mero-tokens/src/index.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@calimero-network/mero-design#./styles.css",
+     "pkg": "@calimero-network/mero-design",
+     "key": "./styles.css",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@calimero-network/mero-react#./node-shield",
+     "pkg": "@calimero-network/mero-react",
+     "key": "./node-shield",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    }
+   ],
+   "edges": [
+    {
+     "from": "@calimero-network/mero-charts",
+     "to": "@calimero-network/mero-design",
+     "files": null
+    },
+    {
+     "from": "@calimero-network/mero-design",
+     "to": "@calimero-network/mero-icons",
+     "files": null
+    },
+    {
+     "from": "@calimero-network/mero-design",
+     "to": "@calimero-network/mero-tokens",
+     "files": null
+    },
+    {
+     "from": "@calimero-network/mero-react",
+     "to": "@calimero-network/mero-js",
+     "files": null
+    }
+   ],
+   "flags": [
+    {
+     "kind": "root-barrel",
+     "subject": "@calimero-network/mero-icons#.",
+     "numbers": {
+      "stars": 1,
+      "reexports": 101,
+      "importerPackages": 1,
+      "packagesOf": 8
+     },
+     "threshold": null,
+     "detail": "a shared package's root re-exports with `export *`, so each importer reaches every module behind it"
+    },
+    {
+     "kind": "root-barrel",
+     "subject": "@calimero-network/mero-js#.",
+     "numbers": {
+      "stars": 6,
+      "reexports": 31,
+      "importerPackages": 1,
+      "packagesOf": 8
+     },
+     "threshold": null,
+     "detail": "a shared package's root re-exports with `export *`, so each importer reaches every module behind it"
+    }
+   ],
+   "flagCounts": {
+    "root-barrel": 2
+   },
+   "rootBarrels": 2,
+   "withStars": 4,
+   "worst": {
+    "id": "@calimero-network/mero-icons#.",
+    "reexports": 101,
+    "importerPackages": 1,
+    "exact": true,
+    "overload": 101,
+    "dependents": 2,
+    "packagesOf": 8,
+    "share": 0.25
+   },
+   "unknown": [
+    "2 entries of 9 belong to packages with more than one entry, so which entry each importer imports shows only in the files read: their importers are at least those seen, at most the package's, and only those seen raise a flag",
+    "2 entries of 9 unknown, such as @calimero-network/mero-design#./styles.css: every target is build output that isn't in the tree, with no source beside it"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 67,
+    "edges": 47,
+    "cached": 0,
+    "trackedFiles": 3783
+   },
+   "nodes": [
+    {
+     "id": "@calimero-network/mero-charts#build",
+     "pkg": "@calimero-network/mero-charts",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-charts#clean",
+     "pkg": "@calimero-network/mero-charts",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-charts#dev",
+     "pkg": "@calimero-network/mero-charts",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-charts#lint",
+     "pkg": "@calimero-network/mero-charts",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-charts#test",
+     "pkg": "@calimero-network/mero-charts",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-charts#typecheck",
+     "pkg": "@calimero-network/mero-charts",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-design#build",
+     "pkg": "@calimero-network/mero-design",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-design#build-storybook",
+     "pkg": "@calimero-network/mero-design",
+     "name": "build-storybook",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-design#clean",
+     "pkg": "@calimero-network/mero-design",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-design#dev",
+     "pkg": "@calimero-network/mero-design",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-design#lint",
+     "pkg": "@calimero-network/mero-design",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-design#storybook",
+     "pkg": "@calimero-network/mero-design",
+     "name": "storybook",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-design#test",
+     "pkg": "@calimero-network/mero-design",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-design#typecheck",
+     "pkg": "@calimero-network/mero-design",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-icons#build",
+     "pkg": "@calimero-network/mero-icons",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-icons#dev",
+     "pkg": "@calimero-network/mero-icons",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@calimero-network/mero-icons#lint",
+     "pkg": "@calimero-network/mero-icons",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-icons#test",
+     "pkg": "@calimero-network/mero-icons",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-icons#typecheck",
+     "pkg": "@calimero-network/mero-icons",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#build",
+     "pkg": "@calimero-network/mero-js",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#build:examples",
+     "pkg": "@calimero-network/mero-js",
+     "name": "build:examples",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#check:api",
+     "pkg": "@calimero-network/mero-js",
+     "name": "check:api",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@calimero-network/mero-js#clean",
+     "pkg": "@calimero-network/mero-js",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#eslint",
+     "pkg": "@calimero-network/mero-js",
+     "name": "eslint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#gen:api",
+     "pkg": "@calimero-network/mero-js",
+     "name": "gen:api",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#gen:kv",
+     "pkg": "@calimero-network/mero-js",
+     "name": "gen:kv",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#generate",
+     "pkg": "@calimero-network/mero-js",
+     "name": "generate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@calimero-network/mero-js#lint",
+     "pkg": "@calimero-network/mero-js",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#lint:fix",
+     "pkg": "@calimero-network/mero-js",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#prepublishOnly",
+     "pkg": "@calimero-network/mero-js",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@calimero-network/mero-js#refresh:receipt-vectors",
+     "pkg": "@calimero-network/mero-js",
+     "name": "refresh:receipt-vectors",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#test",
+     "pkg": "@calimero-network/mero-js",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#test:cluster",
+     "pkg": "@calimero-network/mero-js",
+     "name": "test:cluster",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#test:unit",
+     "pkg": "@calimero-network/mero-js",
+     "name": "test:unit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#tsc",
+     "pkg": "@calimero-network/mero-js",
+     "name": "tsc",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#typecheck",
+     "pkg": "@calimero-network/mero-js",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#typecheck:consumer",
+     "pkg": "@calimero-network/mero-js",
+     "name": "typecheck:consumer",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-js#typecheck:tests",
+     "pkg": "@calimero-network/mero-js",
+     "name": "typecheck:tests",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-react#build",
+     "pkg": "@calimero-network/mero-react",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-react#build-storybook",
+     "pkg": "@calimero-network/mero-react",
+     "name": "build-storybook",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-react#build:examples",
+     "pkg": "@calimero-network/mero-react",
+     "name": "build:examples",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-react#dev",
+     "pkg": "@calimero-network/mero-react",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-react#dev:example",
+     "pkg": "@calimero-network/mero-react",
+     "name": "dev:example",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-react#lint",
+     "pkg": "@calimero-network/mero-react",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-react#prepublishOnly",
+     "pkg": "@calimero-network/mero-react",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@calimero-network/mero-react#storybook",
+     "pkg": "@calimero-network/mero-react",
+     "name": "storybook",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-react#test",
+     "pkg": "@calimero-network/mero-react",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-react#test:watch",
+     "pkg": "@calimero-network/mero-react",
+     "name": "test:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-react#typecheck",
+     "pkg": "@calimero-network/mero-react",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-tokens#build",
+     "pkg": "@calimero-network/mero-tokens",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-tokens#dev",
+     "pkg": "@calimero-network/mero-tokens",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@calimero-network/mero-tokens#lint",
+     "pkg": "@calimero-network/mero-tokens",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-tokens#test",
+     "pkg": "@calimero-network/mero-tokens",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@calimero-network/mero-tokens#typecheck",
+     "pkg": "@calimero-network/mero-tokens",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "calimero-docs#build",
+     "pkg": "calimero-docs",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "calimero-docs#check",
+     "pkg": "calimero-docs",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "calimero-docs#dev",
+     "pkg": "calimero-docs",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "calimero-docs#generate",
+     "pkg": "calimero-docs",
+     "name": "generate",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "calimero-docs#prebuild",
+     "pkg": "calimero-docs",
+     "name": "prebuild",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "calimero-docs#predev",
+     "pkg": "calimero-docs",
+     "name": "predev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "calimero-docs#prestart",
+     "pkg": "calimero-docs",
+     "name": "prestart",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "calimero-docs#preview",
+     "pkg": "calimero-docs",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "calimero-docs#start",
+     "pkg": "calimero-docs",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "calimero-sdks#build",
+     "pkg": "calimero-sdks",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "calimero-sdks#lint",
+     "pkg": "calimero-sdks",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "calimero-sdks#test",
+     "pkg": "calimero-sdks",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "calimero-sdks#typecheck",
+     "pkg": "calimero-sdks",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "@calimero-network/mero-tokens#dev",
+     "to": "@calimero-network/mero-tokens#build",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-icons#dev",
+     "to": "@calimero-network/mero-icons#build",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-react#prepublishOnly",
+     "to": "@calimero-network/mero-react#build",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-react#prepublishOnly",
+     "to": "@calimero-network/mero-react#typecheck",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-js#prepublishOnly",
+     "to": "@calimero-network/mero-js#clean",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-js#prepublishOnly",
+     "to": "@calimero-network/mero-js#build",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-js#prepublishOnly",
+     "to": "@calimero-network/mero-js#test:unit",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-js#prepublishOnly",
+     "to": "@calimero-network/mero-js#lint",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-js#prepublishOnly",
+     "to": "@calimero-network/mero-js#typecheck",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-js#prepublishOnly",
+     "to": "@calimero-network/mero-js#typecheck:consumer",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-js#prepublishOnly",
+     "to": "@calimero-network/mero-js#typecheck:tests",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-js#generate",
+     "to": "@calimero-network/mero-js#gen:api",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-js#generate",
+     "to": "@calimero-network/mero-js#gen:kv",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-js#generate",
+     "to": "@calimero-network/mero-js#refresh:receipt-vectors",
+     "how": "calls"
+    },
+    {
+     "from": "@calimero-network/mero-js#check:api",
+     "to": "@calimero-network/mero-js#generate",
+     "how": "calls"
+    },
+    {
+     "from": "calimero-docs#predev",
+     "to": "calimero-docs#generate",
+     "how": "calls"
+    },
+    {
+     "from": "calimero-docs#dev",
+     "to": "calimero-docs#predev",
+     "how": "lifecycle"
+    },
+    {
+     "from": "calimero-docs#prestart",
+     "to": "calimero-docs#generate",
+     "how": "calls"
+    },
+    {
+     "from": "calimero-docs#start",
+     "to": "calimero-docs#prestart",
+     "how": "lifecycle"
+    },
+    {
+     "from": "calimero-docs#prebuild",
+     "to": "calimero-docs#generate",
+     "how": "calls"
+    },
+    {
+     "from": "calimero-docs#build",
+     "to": "calimero-docs#prebuild",
+     "how": "lifecycle"
+    },
+    {
+     "from": "calimero-docs#check",
+     "to": "calimero-docs#build",
+     "how": "calls"
+    },
+    {
+     "from": "calimero-sdks#build",
+     "to": "@calimero-network/mero-charts#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#build",
+     "to": "@calimero-network/mero-design#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#build",
+     "to": "@calimero-network/mero-tokens#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#build",
+     "to": "@calimero-network/mero-icons#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#build",
+     "to": "@calimero-network/mero-react#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#build",
+     "to": "@calimero-network/mero-js#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#build",
+     "to": "calimero-docs#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#test",
+     "to": "@calimero-network/mero-charts#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#test",
+     "to": "@calimero-network/mero-design#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#test",
+     "to": "@calimero-network/mero-tokens#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#test",
+     "to": "@calimero-network/mero-icons#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#test",
+     "to": "@calimero-network/mero-react#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#test",
+     "to": "@calimero-network/mero-js#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#lint",
+     "to": "@calimero-network/mero-charts#lint",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#lint",
+     "to": "@calimero-network/mero-design#lint",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#lint",
+     "to": "@calimero-network/mero-tokens#lint",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#lint",
+     "to": "@calimero-network/mero-icons#lint",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#lint",
+     "to": "@calimero-network/mero-react#lint",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#lint",
+     "to": "@calimero-network/mero-js#lint",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#typecheck",
+     "to": "@calimero-network/mero-charts#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#typecheck",
+     "to": "@calimero-network/mero-design#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#typecheck",
+     "to": "@calimero-network/mero-tokens#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#typecheck",
+     "to": "@calimero-network/mero-icons#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#typecheck",
+     "to": "@calimero-network/mero-react#typecheck",
+     "how": "fan-out"
+    },
+    {
+     "from": "calimero-sdks#typecheck",
+     "to": "@calimero-network/mero-js#typecheck",
+     "how": "fan-out"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 4,
+   "chain": [
+    "calimero-docs#check",
+    "calimero-docs#build",
+    "calimero-docs#prebuild",
+    "calimero-docs#generate"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 3,
+    "edges": 1,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Changed targets",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Smoke (passkey_verify)",
+     "needs": [
+      "changed"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 54.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Smoke (sealed_request)",
+     "needs": [
+      "changed"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 53,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Smoke (system_apply)",
+     "needs": [
+      "changed"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 47.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Smoke (session_token)",
+     "needs": [
+      "changed"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 52.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Smoke (quote_parse)",
+     "needs": [
+      "changed"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 64.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Smoke (bundle_open)",
+     "needs": [
+      "changed"
+     ],
+     "onPath": true,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 65.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Smoke (passkey_verify)",
+     "to": "changed"
+    },
+    {
+     "from": "Smoke (sealed_request)",
+     "to": "changed"
+    },
+    {
+     "from": "Smoke (system_apply)",
+     "to": "changed"
+    },
+    {
+     "from": "Smoke (session_token)",
+     "to": "changed"
+    },
+    {
+     "from": "Smoke (quote_parse)",
+     "to": "changed"
+    },
+    {
+     "from": "Smoke (bundle_open)",
+     "to": "changed"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "Changed targets",
+    "Smoke (bundle_open)"
+   ],
+   "pathMinP50": 59,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 242,
+   "calls": 5
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "8% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "@calimero-network/mero-icons#. is a root barrel with `export *` that other packages import: export by name, and split it by area",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#export-paths-what-an-edit-triggers",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Packages depend on each other in a cycle, calimero-client ↔ calimero-node: break it, so an edit to one stops reaching the rest",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 93,
+ "read": {
+  "calls": 93,
+  "fromCache": 0
+ }
+}

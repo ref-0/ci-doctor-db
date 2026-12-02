@@ -1,0 +1,5173 @@
+{
+ "repo": "milind-soni/OpenMausBot",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.3,
+  "stars": 29879,
+  "forks": 4255,
+  "languages": [
+   [
+    "TypeScript",
+    90
+   ],
+   [
+    "JavaScript",
+    8
+   ],
+   [
+    "MDX",
+    0
+   ],
+   [
+    "Shell",
+    0
+   ]
+  ],
+  "linesOfCode": 2736760,
+  "files": 10381,
+  "sourceFiles": 8617,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 1222629,
+   "tests": 1188091,
+   "integration": 271809,
+   "support": 54231
+  },
+  "testShare": 0.5532566380989842,
+  "packages": {
+   "npm": 7,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 293.5,
+  "pace": 6.2,
+  "activeAuthors28d": "≥22",
+  "prsOpenedPerWeek": 674.3,
+  "prsMergedPerWeek": 528.6,
+  "botShareOfMergedPrs": 5,
+  "openToMergeHours": {
+   "p50": 16.9,
+   "p90": 59,
+   "n": 95
+  },
+  "prRunsPerDay": 648.8,
+  "runsPerMergedPr": 8.6
+ },
+ "window": {
+  "days": 2.5,
+  "runs": 991,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 6.4
+ },
+ "size": "large",
+ "headsPerWeek": 1893,
+ "score": 52,
+ "grade": "D",
+ "band": "ok",
+ "parts": {
+  "speed": 47,
+  "reliability": 46,
+  "efficiency": 73
+ },
+ "detail": {
+  "speed": {
+   "wait": 44,
+   "forSize": 62,
+   "tail": 14
+  },
+  "reliability": {
+   "flakes": 72,
+   "mainRed": 11
+  },
+  "efficiency": {
+   "minutesPerPr": 92,
+   "runsPerPr": 78,
+   "setup": 87,
+   "queue": 0,
+   "shardIdle": 66,
+   "path": 67,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 20803.8,
+  "prBilledMinutesPerDay": 22851.1,
+  "jobMinutesPerMergedPr": 275.5,
+  "prVcpuMinutesPerDay": 82724.2,
+  "vcpuMinutesPerMergedPr": 1095.5,
+  "expectedVcpuMinutesPerMergedPr": 1847.9,
+  "sizedShare": 1,
+  "usdPerMergedPr": 2.29,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.12,
+  "cancelledShare": 0.18,
+  "failedShare": 0.49,
+  "osMatrix": {
+   "minutesShare": 0,
+   "jobs": [
+    "vitest",
+    "browser driver S4",
+    "packaged server smoke"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "vitest",
+    "step": "Run tests",
+    "runs": 32,
+    "p50Sec": 670,
+    "p90Sec": 811
+   },
+   {
+    "workflow": "CI",
+    "job": "package + smoke",
+    "step": "Package from the verified offline CUA stage",
+    "runs": 2,
+    "p50Sec": 410,
+    "p90Sec": 441
+   },
+   {
+    "workflow": "CI",
+    "job": "renderer smoke",
+    "step": "Drive the real renderer through control-omb ui",
+    "runs": 3,
+    "p50Sec": 346,
+    "p90Sec": 465
+   },
+   {
+    "workflow": "Connector e2e",
+    "job": "install, start, update and roll back on * #",
+    "step": "Install, start, update, kill and roll back",
+    "runs": 3,
+    "p50Sec": 179,
+    "p90Sec": 182
+   },
+   {
+    "workflow": "CI",
+    "job": "browser driver S#",
+    "step": "S4 inside the server image's runtime, as its own user",
+    "runs": 3,
+    "p50Sec": 173,
+    "p90Sec": 185
+   },
+   {
+    "workflow": "CI",
+    "job": "browser driver S#",
+    "step": "S4 on the runner's Google Chrome",
+    "runs": 3,
+    "p50Sec": 167,
+    "p90Sec": 338
+   },
+   {
+    "workflow": "CI",
+    "job": "behavior evals",
+    "step": "Eval vitest gate (redaction, trace, golden replay)",
+    "runs": 2,
+    "p50Sec": 134,
+    "p90Sec": 140
+   },
+   {
+    "workflow": "Docker image",
+    "job": "build image + boot smoke",
+    "step": "Build image",
+    "runs": 3,
+    "p50Sec": 115,
+    "p90Sec": 118
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04",
+    "jobs": 82,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 132,
+    "queueP90Sec": 486,
+    "setupMinPerJob": 0.8
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 462,
+  "expectedWait": 22.4,
+  "workflowsOnPrs": 7
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "15 reruns' first attempts weren't read"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 666,
+  "ranHeads": 660,
+  "timed": 222,
+  "p50": 20.633333333333333,
+  "p75": 47.18333333333333,
+  "p90": 80.38333333333334,
+  "redRate": 0.2681818181818182,
+  "rerunRate": 0.10757575757575757,
+  "passedOnRerunRate": 0.041212121212121214,
+  "rerunsUnread": 15,
+  "cancelledRate": 0.16515151515151516,
+  "botHeads": 2,
+  "lightHeads": 256,
+  "neverRan": 24,
+  "botPushes": 1,
+  "bots": [
+   [
+    "github-actions[bot]",
+    1
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CI",
+    220
+   ],
+   [
+    "contributors",
+    2
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "CI",
+    177
+   ],
+   [
+    "Docs",
+    3
+   ],
+   [
+    "Docker image",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 16.633333333333333
+ },
+ "main": {
+  "heads": 135,
+  "p50": 31.1,
+  "p90": 83.18333333333334,
+  "redRate": 0.362962962962963,
+  "redBy": [
+   [
+    "CI",
+    49
+   ],
+   [
+    "Docker image",
+    1
+   ]
+  ]
+ },
+ "botRunShare": 0.006329113924050633,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 19,
+  "spanMin": 64.9,
+  "jobMinutes": 138.75,
+  "billedMinutes": 149,
+  "subMinuteJobs": 2,
+  "queueP50Sec": 1247,
+  "queueP90Sec": 2343,
+  "setupShare": 0.09115119234959448,
+  "setupMinPerJob": 0.6605263157894737,
+  "critical": {
+   "name": "CI",
+   "minutes": 0.05,
+   "shareOfSpan": 0.0007704160246533128
+  },
+  "longest": {
+   "name": "vitest (ubuntu-latest, shard 8/8)",
+   "minutes": 16.333333333333332
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    136
+   ]
+  ],
+  "shard": {
+   "name": "vitest (ubuntu-latest, #/8)",
+   "shards": 8,
+   "medianMin": 11.15,
+   "maxMin": 15.683333333333334,
+   "maxOverMedian": 1.3719247467438496,
+   "idleTail": 0.20332278481012658
+  }
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 17,
+  "edges": 22,
+  "matrixJobs": 4,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "CI",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "preflight",
+    "minutes": 4.4,
+    "share": 0.07,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 2.9,
+    "workMin": 1.6,
+    "setupMin": 0.7
+   },
+   {
+    "name": "vitest (ubuntu-latest, shard 1/8)",
+    "minutes": 52.3,
+    "share": 0.73,
+    "blockedMin": 4.4,
+    "hiddenMin": 0,
+    "queueMin": 36.7,
+    "workMin": 13.1,
+    "setupMin": 0.7
+   },
+   {
+    "name": "CI",
+    "minutes": 7.8,
+    "share": 0.12,
+    "blockedMin": 56.8,
+    "hiddenMin": 0,
+    "queueMin": 7.8,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 3,
+  "pathMinP50": 64.9,
+  "blockedMinP50": 56.8,
+  "queueMinP50": 50.2,
+  "hiddenMinP50": 0,
+  "workMinP50": 14.7,
+  "setupInPathMinP50": 0.7,
+  "topBlockers": [
+   {
+    "name": "preflight",
+    "runs": 5,
+    "heldJobs": 21,
+    "jobs": 22,
+    "tookMin": 6.7,
+    "heldJobMin": 120.9
+   },
+   {
+    "name": "vitest (…, …)",
+    "runs": 1,
+    "heldJobs": 1,
+    "jobs": 12,
+    "tookMin": 21.3,
+    "heldJobMin": 18.7
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 5,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46830819390,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 64.5,
+    "path": [
+     "preflight",
+     "vitest (ubuntu-latest, shard 1/8)",
+     "CI"
+    ],
+    "topBlocker": "preflight",
+    "jobs": [
+     {
+      "name": "preflight",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5,
+      "workMin": 1.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "open-source edition builds without enterprise/",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 20.7,
+      "endMin": 21.8,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 14,
+      "workMin": 1.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "package + smoke (Ubuntu 24.04 x64)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 13.6,
+      "endMin": 23.6,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 6.9,
+      "workMin": 10,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "behavior evals (offline tiers 1-3)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 12.2,
+      "endMin": 16.4,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 5.5,
+      "workMin": 4.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "packaged server smoke (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 40.6,
+      "endMin": 41.7,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 33.9,
+      "workMin": 1.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS smokes (packaged server + Electron)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 7.7,
+      "endMin": 10.4,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 2.8,
+      "setupMin": 1.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 3/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 17.3,
+      "endMin": 29.6,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 10.6,
+      "workMin": 12.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "renderer smoke (control-omb ui, Ubuntu 24.04)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 15.3,
+      "endMin": 23.5,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 8.6,
+      "workMin": 8.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 5/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 25.3,
+      "endMin": 36.3,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 18.6,
+      "workMin": 10.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "browser identity (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 18.6,
+      "endMin": 19.5,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 11.9,
+      "workMin": 0.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "browser driver S4 (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 20.7,
+      "endMin": 26.5,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 14,
+      "workMin": 5.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 7/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 15.2,
+      "endMin": 31,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 8.5,
+      "workMin": 15.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 4/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 26.4,
+      "endMin": 41,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 19.6,
+      "workMin": 14.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 2/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 39.2,
+      "endMin": 50.1,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 32.5,
+      "workMin": 10.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "typecheck + build",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 38.4,
+      "endMin": 40.7,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 31.7,
+      "workMin": 2.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 8/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 26.8,
+      "endMin": 42,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 20,
+      "workMin": 15.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 6/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 42,
+      "endMin": 51.5,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 35.3,
+      "workMin": 9.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 1/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 42.4,
+      "endMin": 53.9,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 35.6,
+      "workMin": 11.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "CI",
+      "needs": [
+       "static",
+       "build",
+       "vitest",
+       "behavior-evals",
+       "packaged-server",
+       "windows-cua",
+       "electron-smokes"
+      ],
+      "readyMin": 53.9,
+      "createdMin": 53.9,
+      "startMin": 64.4,
+      "endMin": 64.5,
+      "blockedMin": 53.9,
+      "hiddenMin": 0,
+      "queueMin": 10.6,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46826727156,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 86.1,
+    "path": [
+     "preflight",
+     "vitest (ubuntu-latest, shard 5/8)",
+     "CI"
+    ],
+    "topBlocker": "preflight",
+    "jobs": [
+     {
+      "name": "preflight",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 24.2,
+      "endMin": 25.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 24.2,
+      "workMin": 1.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "packaged server smoke (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 46,
+      "endMin": 47.1,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 20.4,
+      "workMin": 1.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "typecheck + build",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 42.9,
+      "endMin": 45.3,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 17.3,
+      "workMin": 2.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "behavior evals (offline tiers 1-3)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 43.8,
+      "endMin": 48.3,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 18.2,
+      "workMin": 4.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS smokes (packaged server + Electron)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 27,
+      "endMin": 29,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 2.1,
+      "setupMin": 1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 8/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 48.9,
+      "endMin": 66.6,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 23.3,
+      "workMin": 17.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 2/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 53.9,
+      "endMin": 68.9,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 28.3,
+      "workMin": 15.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 6/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 53.9,
+      "endMin": 65.1,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 28.3,
+      "workMin": 11.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 1/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 65.3,
+      "endMin": 77.7,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 39.7,
+      "workMin": 12.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 4/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 51.3,
+      "endMin": 62.8,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 25.6,
+      "workMin": 11.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 3/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 67.8,
+      "endMin": 77,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 42.2,
+      "workMin": 9.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 7/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 64.7,
+      "endMin": 75.8,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 39.1,
+      "workMin": 11.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "renderer smoke (control-omb ui, Ubuntu 24.04)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 54.2,
+      "endMin": 62.5,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 28.6,
+      "workMin": 8.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "browser driver S4 (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 54.7,
+      "endMin": 60.5,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 29.1,
+      "workMin": 5.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 5/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 69,
+      "endMin": 79.6,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 43.3,
+      "workMin": 10.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "browser identity (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 61.1,
+      "endMin": 62.1,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 35.5,
+      "workMin": 1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "package + smoke (Ubuntu 24.04 x64)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 65.4,
+      "endMin": 75.9,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 39.7,
+      "workMin": 10.6,
+      "setupMin": 1.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "open-source edition builds without enterprise/",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 25.6,
+      "createdMin": 25.6,
+      "startMin": 62.6,
+      "endMin": 64,
+      "blockedMin": 25.6,
+      "hiddenMin": 0,
+      "queueMin": 36.9,
+      "workMin": 1.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI",
+      "needs": [
+       "static",
+       "build",
+       "vitest",
+       "behavior-evals",
+       "packaged-server",
+       "windows-cua",
+       "electron-smokes"
+      ],
+      "readyMin": 79.6,
+      "createdMin": 79.6,
+      "startMin": 86,
+      "endMin": 86.1,
+      "blockedMin": 79.6,
+      "hiddenMin": 0,
+      "queueMin": 6.3,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46824708215,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 77.9,
+    "path": [
+     "preflight",
+     "vitest (windows-latest, shard 4/8)",
+     "CI"
+    ],
+    "topBlocker": "preflight",
+    "jobs": [
+     {
+      "name": "preflight",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.5,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.5,
+      "workMin": 1.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "control-plane check + workerd tests + dry run",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 28.2,
+      "endMin": 29.2,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 20,
+      "workMin": 1.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "typecheck + build",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 37.2,
+      "endMin": 39.9,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 29.1,
+      "workMin": 2.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "behavior evals (offline tiers 1-3)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 30.9,
+      "endMin": 35.3,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 22.8,
+      "workMin": 4.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows CUA host smoke",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 18.5,
+      "endMin": 20.3,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 10.3,
+      "workMin": 1.8,
+      "setupMin": 1.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "open-source edition builds without enterprise/",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 27.5,
+      "endMin": 28.8,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 19.3,
+      "workMin": 1.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "browser identity (windows-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 12.8,
+      "endMin": 14.8,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 2,
+      "setupMin": 1.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS smokes (packaged server + Electron)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 14.3,
+      "endMin": 18.3,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 6.2,
+      "workMin": 4,
+      "setupMin": 2.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "packaged server smoke (windows-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 21.9,
+      "endMin": 24.3,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 13.8,
+      "workMin": 2.4,
+      "setupMin": 1.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "package + smoke (Ubuntu 24.04 x64)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 25.7,
+      "endMin": 33.3,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 17.6,
+      "workMin": 7.6,
+      "setupMin": 0.9,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "browser identity (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 35.4,
+      "endMin": 36.8,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 27.3,
+      "workMin": 1.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "relay typecheck + tests + fuzz + audit",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 12.3,
+      "endMin": 13.9,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 4.2,
+      "workMin": 1.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "renderer smoke (control-omb ui, Ubuntu 24.04)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 24.6,
+      "endMin": 32.6,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 16.5,
+      "workMin": 8.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "browser driver S4 (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 42.3,
+      "endMin": 48.5,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 34.2,
+      "workMin": 6.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "packaged server smoke (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 28.9,
+      "endMin": 30.1,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 20.8,
+      "workMin": 1.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "browser driver S4 (windows-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 30.1,
+      "endMin": 37.2,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 22,
+      "workMin": 7.1,
+      "setupMin": 1.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "cloudflared installer (Linux ARM64)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 19.6,
+      "endMin": 19.9,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 11.5,
+      "workMin": 0.3,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 6/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 42.9,
+      "endMin": 52.3,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 34.8,
+      "workMin": 9.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 1/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 41.9,
+      "endMin": 54,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 33.8,
+      "workMin": 12.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 1/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 46.1,
+      "endMin": 60.8,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 38,
+      "workMin": 14.7,
+      "setupMin": 1.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 3/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 48.6,
+      "endMin": 63.2,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 40.5,
+      "workMin": 14.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 7/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 45.1,
+      "endMin": 56.8,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 37,
+      "workMin": 11.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 4/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 43.3,
+      "endMin": 54.5,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 35.2,
+      "workMin": 11.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 2/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 23.5,
+      "endMin": 35.3,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 15.4,
+      "workMin": 11.8,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 2/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 38.8,
+      "endMin": 49.5,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 30.7,
+      "workMin": 10.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 4/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 60.1,
+      "endMin": 75.1,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 52,
+      "workMin": 14.9,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 8/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 47.9,
+      "endMin": 61.8,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 39.8,
+      "workMin": 13.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 3/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 45.2,
+      "endMin": 61.3,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 37.1,
+      "workMin": 16.1,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 8/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 44.1,
+      "endMin": 58.1,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 36,
+      "workMin": 14,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 5/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 45.4,
+      "endMin": 56.2,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 37.3,
+      "workMin": 10.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 5/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 53.5,
+      "endMin": 65.5,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 45.4,
+      "workMin": 12,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 7/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 41,
+      "endMin": 53.7,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 32.9,
+      "workMin": 12.7,
+      "setupMin": 1.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 6/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 8.1,
+      "createdMin": 8.1,
+      "startMin": 57.2,
+      "endMin": 71.3,
+      "blockedMin": 8.1,
+      "hiddenMin": 0,
+      "queueMin": 49.1,
+      "workMin": 14.1,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI",
+      "needs": [
+       "static",
+       "build",
+       "vitest",
+       "behavior-evals",
+       "packaged-server",
+       "windows-cua",
+       "electron-smokes"
+      ],
+      "readyMin": 75.1,
+      "createdMin": 75.1,
+      "startMin": 77.8,
+      "endMin": 77.9,
+      "blockedMin": 75.1,
+      "hiddenMin": 0,
+      "queueMin": 2.8,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46824672003,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 64.9,
+    "path": [
+     "preflight",
+     "vitest (windows-latest, shard 4/8)",
+     "CI"
+    ],
+    "topBlocker": "preflight",
+    "jobs": [
+     {
+      "name": "preflight",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.9,
+      "endMin": 4.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.9,
+      "workMin": 1.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "typecheck + build",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 15.4,
+      "endMin": 17.9,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 11,
+      "workMin": 2.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "renderer smoke (control-omb ui, Ubuntu 24.04)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 17.3,
+      "endMin": 24.6,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 12.9,
+      "workMin": 7.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "browser identity (windows-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 8.2,
+      "endMin": 10.4,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 3.7,
+      "workMin": 2.3,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "browser identity (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 32,
+      "endMin": 33.3,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 27.6,
+      "workMin": 1.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 6/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 27.2,
+      "endMin": 37.2,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 22.8,
+      "workMin": 10,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 6/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 8.1,
+      "endMin": 21.9,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 3.6,
+      "workMin": 13.8,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 8/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 34.2,
+      "endMin": 46.1,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 29.8,
+      "workMin": 11.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 2/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 9.3,
+      "endMin": 25.7,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 16.4,
+      "setupMin": 1.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 4/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 12.3,
+      "endMin": 22.9,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 7.8,
+      "workMin": 10.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 1/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 25.7,
+      "endMin": 41.4,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 21.3,
+      "workMin": 15.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 5/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 37.1,
+      "endMin": 51,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 32.7,
+      "workMin": 13.9,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 7/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 18.6,
+      "endMin": 29.1,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 14.2,
+      "workMin": 10.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 3/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 9.1,
+      "endMin": 21.4,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 12.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 3/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 8.1,
+      "endMin": 21.2,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 3.6,
+      "workMin": 13.2,
+      "setupMin": 1.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 1/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 15.5,
+      "endMin": 28.5,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 11,
+      "workMin": 13.1,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 7/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 17.9,
+      "endMin": 31.6,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 13.4,
+      "workMin": 13.8,
+      "setupMin": 1.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 5/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 34.2,
+      "endMin": 44.7,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 29.8,
+      "workMin": 10.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 4/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 41.2,
+      "endMin": 56.8,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 36.7,
+      "workMin": 15.6,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 2/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 32.7,
+      "endMin": 43.2,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 28.3,
+      "workMin": 10.5,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 8/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 4.4,
+      "createdMin": 4.4,
+      "startMin": 26.3,
+      "endMin": 39.8,
+      "blockedMin": 4.4,
+      "hiddenMin": 0,
+      "queueMin": 21.8,
+      "workMin": 13.6,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI",
+      "needs": [
+       "static",
+       "build",
+       "vitest",
+       "behavior-evals",
+       "packaged-server",
+       "windows-cua",
+       "electron-smokes"
+      ],
+      "readyMin": 56.8,
+      "createdMin": 56.8,
+      "startMin": 64.9,
+      "endMin": 64.9,
+      "blockedMin": 56.8,
+      "hiddenMin": 0,
+      "queueMin": 8.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46824627209,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 64.9,
+    "path": [
+     "preflight",
+     "vitest (windows-latest, shard 8/8)",
+     "CI"
+    ],
+    "topBlocker": "preflight",
+    "jobs": [
+     {
+      "name": "preflight",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 1.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "typecheck + build",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 6.1,
+      "endMin": 8.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 4.2,
+      "workMin": 2.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "packaged server smoke (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 23,
+      "endMin": 24.1,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 21.1,
+      "workMin": 1.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "packaged server smoke (windows-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 10.3,
+      "endMin": 12.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 8.4,
+      "workMin": 2.3,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS smokes (packaged server + Electron)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 6.5,
+      "endMin": 10,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 4.6,
+      "workMin": 3.5,
+      "setupMin": 1.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "open-source edition builds without enterprise/",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 4.3,
+      "endMin": 5.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 1.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "browser identity (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 11.1,
+      "endMin": 12,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 9.2,
+      "workMin": 1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "browser identity (windows-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 2.1,
+      "endMin": 4.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 2.4,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "package + smoke (Ubuntu 24.04 x64)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 12.9,
+      "endMin": 23.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 11,
+      "workMin": 10.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "renderer smoke (control-omb ui, Ubuntu 24.04)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 6.7,
+      "endMin": 14,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 7.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "behavior evals (offline tiers 1-3)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 44.1,
+      "endMin": 48.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 42.2,
+      "workMin": 4.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "browser driver S4 (ubuntu-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 25.8,
+      "endMin": 31.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 23.9,
+      "workMin": 6.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "browser driver S4 (windows-latest)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 19,
+      "endMin": 28,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 17.1,
+      "workMin": 9.1,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 6/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 29.7,
+      "endMin": 44,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 27.8,
+      "workMin": 14.3,
+      "setupMin": 1.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 4/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 41.3,
+      "endMin": 51.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 39.4,
+      "workMin": 10.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 3/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 36.8,
+      "endMin": 51.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 34.9,
+      "workMin": 14.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 8/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 23.6,
+      "endMin": 37.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 21.7,
+      "workMin": 13.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 7/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 39,
+      "endMin": 50.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 37.1,
+      "workMin": 11.4,
+      "setupMin": 0.9,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 5/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 36,
+      "endMin": 46.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 34.1,
+      "workMin": 10.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 3/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 29.9,
+      "endMin": 41.9,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 28,
+      "workMin": 12,
+      "setupMin": 1.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 1/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 33.3,
+      "endMin": 45.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 31.5,
+      "workMin": 12.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 4/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 31.4,
+      "endMin": 44.7,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 29.5,
+      "workMin": 13.3,
+      "setupMin": 1.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 2/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 28.5,
+      "endMin": 41.5,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 26.6,
+      "workMin": 12.9,
+      "setupMin": 1.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 2/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 26.7,
+      "endMin": 37.7,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 24.8,
+      "workMin": 11,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 6/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 33.8,
+      "endMin": 47.2,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 31.9,
+      "workMin": 13.4,
+      "setupMin": 1.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 1/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 41,
+      "endMin": 57.1,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 39.1,
+      "workMin": 16.1,
+      "setupMin": 1.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 7/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 28,
+      "endMin": 37.4,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 26.2,
+      "workMin": 9.4,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 8/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 44,
+      "endMin": 57.1,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 42.1,
+      "workMin": 13.1,
+      "setupMin": 1.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (windows-latest, shard 5/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.9,
+      "createdMin": 1.9,
+      "startMin": 30.5,
+      "endMin": 43.6,
+      "blockedMin": 1.9,
+      "hiddenMin": 0,
+      "queueMin": 28.6,
+      "workMin": 13.1,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "CI",
+      "needs": [
+       "static",
+       "build",
+       "vitest",
+       "behavior-evals",
+       "packaged-server",
+       "windows-cua",
+       "electron-smokes"
+      ],
+      "readyMin": 57.1,
+      "createdMin": 57.1,
+      "startMin": 64.9,
+      "endMin": 64.9,
+      "blockedMin": 57.1,
+      "hiddenMin": 0,
+      "queueMin": 7.8,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46824033786,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 46.6,
+    "path": [
+     "preflight",
+     "vitest (ubuntu-latest, shard 4/8)",
+     "CI"
+    ],
+    "topBlocker": "vitest (…, …)",
+    "jobs": [
+     {
+      "name": "preflight",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "renderer smoke (control-omb ui, Ubuntu 24.04)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 1.8,
+      "endMin": 8.2,
+      "blockedMin": 1.7,
+      "hiddenMin": 0.1,
+      "queueMin": 0.1,
+      "workMin": 6.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "typecheck + build",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 2.2,
+      "endMin": 4.3,
+      "blockedMin": 1.7,
+      "hiddenMin": 0.1,
+      "queueMin": 0.5,
+      "workMin": 2.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 2/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 9.4,
+      "endMin": 20.3,
+      "blockedMin": 1.7,
+      "hiddenMin": 0.1,
+      "queueMin": 7.6,
+      "workMin": 10.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 5/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 2.8,
+      "endMin": 13.5,
+      "blockedMin": 1.7,
+      "hiddenMin": 0.1,
+      "queueMin": 1.1,
+      "workMin": 10.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 3/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 6.7,
+      "endMin": 17.4,
+      "blockedMin": 1.7,
+      "hiddenMin": 0.1,
+      "queueMin": 5,
+      "workMin": 10.7,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 7/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 7.2,
+      "endMin": 21.8,
+      "blockedMin": 1.7,
+      "hiddenMin": 0.1,
+      "queueMin": 5.4,
+      "workMin": 14.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 4/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 8,
+      "endMin": 23,
+      "blockedMin": 1.7,
+      "hiddenMin": 0.1,
+      "queueMin": 6.3,
+      "workMin": 15,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 6/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 2.6,
+      "endMin": 12.3,
+      "blockedMin": 1.7,
+      "hiddenMin": 0.1,
+      "queueMin": 0.9,
+      "workMin": 9.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 8/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 2,
+      "endMin": 18.3,
+      "blockedMin": 1.7,
+      "hiddenMin": 0.1,
+      "queueMin": 0.2,
+      "workMin": 16.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "vitest (ubuntu-latest, shard 1/8)",
+      "needs": [
+       "static"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 4.4,
+      "endMin": 17.5,
+      "blockedMin": 1.7,
+      "hiddenMin": 0.1,
+      "queueMin": 2.7,
+      "workMin": 13.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "CI",
+      "needs": [
+       "static",
+       "build",
+       "vitest",
+       "behavior-evals",
+       "packaged-server",
+       "windows-cua",
+       "electron-smokes"
+      ],
+      "readyMin": 23,
+      "createdMin": 23,
+      "startMin": 46.5,
+      "endMin": 46.6,
+      "blockedMin": 23,
+      "hiddenMin": 0,
+      "queueMin": 23.4,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 1405,
+  "over10s": 158,
+  "top": [
+   {
+    "file": "server/cloud-lending-memory.e2e.test.ts",
+    "sec": 421.881,
+    "job": "vitest (ubuntu-latest, shard 8/8)"
+   },
+   {
+    "file": "server/room-coordination.e2e.test.ts",
+    "sec": 308.757,
+    "job": "vitest (ubuntu-latest, shard 8/8)"
+   },
+   {
+    "file": "server/limit-reset.e2e.test.ts",
+    "sec": 238.448,
+    "job": "vitest (ubuntu-latest, shard 7/8)"
+   },
+   {
+    "file": "server/group-local-vm.e2e.test.ts",
+    "sec": 208.297,
+    "job": "vitest (ubuntu-latest, shard 1/8)"
+   },
+   {
+    "file": "server/runtime-roots.e2e.test.ts",
+    "sec": 177.581,
+    "job": "vitest (ubuntu-latest, shard 8/8)"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 20,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": null,
+  "stableCacheKeys": null,
+  "dockerLayerCache": true,
+  "frozenInstall": true,
+  "shardsConfigured": true,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "pnpm",
+  "fastLint": true,
+  "eslint": false,
+  "testRunner": "vitest",
+  "testResults": null,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "compilerCache",
+    "path": ".github/workflows/docker.yml",
+    "kind": "word"
+   },
+   {
+    "practice": "testResults",
+    "path": ".github/workflows/ci.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/ci-stop-closed.yml",
+   "pathFilters": ".github/workflows/browser-vendor-windows.yml",
+   "mergeQueue": ".github/workflows/ci.yml",
+   "scheduled": ".github/workflows/ci.yml",
+   "depCache": ".github/workflows/browser-vendor-windows.yml",
+   "dockerLayerCache": ".github/workflows/connector-release.yml",
+   "frozenInstall": ".github/workflows/browser-vendor-windows.yml",
+   "shardsConfigured": ".github/workflows/ci.yml",
+   "timeouts": ".github/workflows/browser-vendor-windows.yml",
+   "fastLint": ".oxlintrc.json",
+   "agentRules": ".claude/skills/verify-omb/SKILL.md"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "compilerCache: .github/workflows/docker.yml hints at it, in a form the scorer doesn't check (word)",
+   "testResults: .github/workflows/ci.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "TypeScript",
+    90
+   ],
+   [
+    "JavaScript",
+    8
+   ],
+   [
+    "MDX",
+    0
+   ],
+   [
+    "Shell",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pnpm"
+   ],
+   "tools": [
+    "pnpm workspaces"
+   ]
+  },
+  "packages": {
+   "npm": 7,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "Vitest",
+   "node:test"
+  ],
+  "lintFormat": [
+   "Oxlint"
+  ],
+  "libraries": [
+   {
+    "name": "zod",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "croner",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "lucide-react",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "react",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "react-dom",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "react-markdown",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "tailwindcss",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "wrangler",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "ws",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@1password/sdk",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@clack/prompts",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@cloudflare/vitest-plugin",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@cloudflare/workers-types",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@codemirror/lang-sql",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@codemirror/language",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@codemirror/state",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@duckdb/node-api",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@fishaudio/agent-client",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@fontsource-variable/geist",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@fontsource-variable/geist-mono",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    136
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".claude/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "@openmausbot/docs",
+     "path": "apps/docs/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@openmausbot/control-plane",
+     "path": "cloudflare/control-plane/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "openmausbot",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@openmausbot/relay",
+     "path": "relay/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 4,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 4,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "@openmausbot/control-plane",
+     "dir": "cloudflare/control-plane",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/docs",
+     "dir": "apps/docs",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/relay",
+     "dir": "relay",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "openmausbot",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "@openmausbot/docs"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "packages": 4,
+    "packagesWithEntries": 1,
+    "filesRead": 2,
+    "undecided": 0
+   },
+   "nodes": [
+    {
+     "id": "openmausbot#.",
+     "pkg": "openmausbot",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "electron/boot.mjs",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 91,
+    "edges": 46,
+    "cached": 0,
+    "trackedFiles": 10381
+   },
+   "nodes": [
+    {
+     "id": "@openmausbot/control-plane#check",
+     "pkg": "@openmausbot/control-plane",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@openmausbot/control-plane#dry-run",
+     "pkg": "@openmausbot/control-plane",
+     "name": "dry-run",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/control-plane#test",
+     "pkg": "@openmausbot/control-plane",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/control-plane#types",
+     "pkg": "@openmausbot/control-plane",
+     "name": "types",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/control-plane#types:check",
+     "pkg": "@openmausbot/control-plane",
+     "name": "types:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/docs#assets:sync",
+     "pkg": "@openmausbot/docs",
+     "name": "assets:sync",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/docs#build",
+     "pkg": "@openmausbot/docs",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@openmausbot/docs#dev",
+     "pkg": "@openmausbot/docs",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@openmausbot/docs#lint",
+     "pkg": "@openmausbot/docs",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/docs#prebuild",
+     "pkg": "@openmausbot/docs",
+     "name": "prebuild",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@openmausbot/docs#predev",
+     "pkg": "@openmausbot/docs",
+     "name": "predev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@openmausbot/docs#preview",
+     "pkg": "@openmausbot/docs",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/docs#start",
+     "pkg": "@openmausbot/docs",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/docs#types:check",
+     "pkg": "@openmausbot/docs",
+     "name": "types:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/relay#audit",
+     "pkg": "@openmausbot/relay",
+     "name": "audit",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/relay#check",
+     "pkg": "@openmausbot/relay",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/relay#load",
+     "pkg": "@openmausbot/relay",
+     "name": "load",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/relay#start",
+     "pkg": "@openmausbot/relay",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@openmausbot/relay#test",
+     "pkg": "@openmausbot/relay",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#bench:browser-stream",
+     "pkg": "openmausbot",
+     "name": "bench:browser-stream",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#bench:desktop",
+     "pkg": "openmausbot",
+     "name": "bench:desktop",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#bench:observation",
+     "pkg": "openmausbot",
+     "name": "bench:observation",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#bench:persistence",
+     "pkg": "openmausbot",
+     "name": "bench:persistence",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#bench:registry",
+     "pkg": "openmausbot",
+     "name": "bench:registry",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#bench:runtime-reads",
+     "pkg": "openmausbot",
+     "name": "bench:runtime-reads",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#bench:today",
+     "pkg": "openmausbot",
+     "name": "bench:today",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#broker:check",
+     "pkg": "openmausbot",
+     "name": "broker:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openmausbot#broker:deploy",
+     "pkg": "openmausbot",
+     "name": "broker:deploy",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#broker:test",
+     "pkg": "openmausbot",
+     "name": "broker:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#broker:types",
+     "pkg": "openmausbot",
+     "name": "broker:types",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build",
+     "pkg": "openmausbot",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build:android-tools",
+     "pkg": "openmausbot",
+     "name": "build:android-tools",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build:browser",
+     "pkg": "openmausbot",
+     "name": "build:browser",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build:cloudflared",
+     "pkg": "openmausbot",
+     "name": "build:cloudflared",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build:companion",
+     "pkg": "openmausbot",
+     "name": "build:companion",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build:cua",
+     "pkg": "openmausbot",
+     "name": "build:cua",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build:cua:linux",
+     "pkg": "openmausbot",
+     "name": "build:cua:linux",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build:cua:linux:offline",
+     "pkg": "openmausbot",
+     "name": "build:cua:linux:offline",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build:cua:win",
+     "pkg": "openmausbot",
+     "name": "build:cua:win",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build:duckdb",
+     "pkg": "openmausbot",
+     "name": "build:duckdb",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build:server",
+     "pkg": "openmausbot",
+     "name": "build:server",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build:speech",
+     "pkg": "openmausbot",
+     "name": "build:speech",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#build:updater",
+     "pkg": "openmausbot",
+     "name": "build:updater",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#check:contrast",
+     "pkg": "openmausbot",
+     "name": "check:contrast",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#check:electron",
+     "pkg": "openmausbot",
+     "name": "check:electron",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#clean",
+     "pkg": "openmausbot",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#companion",
+     "pkg": "openmausbot",
+     "name": "companion",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#control-plane:check",
+     "pkg": "openmausbot",
+     "name": "control-plane:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "openmausbot#control-plane:dry-run",
+     "pkg": "openmausbot",
+     "name": "control-plane:dry-run",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openmausbot#control-plane:test",
+     "pkg": "openmausbot",
+     "name": "control-plane:test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "openmausbot#control-plane:types",
+     "pkg": "openmausbot",
+     "name": "control-plane:types",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openmausbot#control:omb",
+     "pkg": "openmausbot",
+     "name": "control:omb",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#dev",
+     "pkg": "openmausbot",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#dev:desktop",
+     "pkg": "openmausbot",
+     "name": "dev:desktop",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#dev:server",
+     "pkg": "openmausbot",
+     "name": "dev:server",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#docs:build",
+     "pkg": "openmausbot",
+     "name": "docs:build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "openmausbot#docs:dev",
+     "pkg": "openmausbot",
+     "name": "docs:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "openmausbot#docs:preview",
+     "pkg": "openmausbot",
+     "name": "docs:preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openmausbot#eval",
+     "pkg": "openmausbot",
+     "name": "eval",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#gen:bodies",
+     "pkg": "openmausbot",
+     "name": "gen:bodies",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#gen:carved",
+     "pkg": "openmausbot",
+     "name": "gen:carved",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#i18n:check",
+     "pkg": "openmausbot",
+     "name": "i18n:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#lint",
+     "pkg": "openmausbot",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#mcp",
+     "pkg": "openmausbot",
+     "name": "mcp",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#omb",
+     "pkg": "openmausbot",
+     "name": "omb",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#package",
+     "pkg": "openmausbot",
+     "name": "package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "openmausbot#package:arch",
+     "pkg": "openmausbot",
+     "name": "package:arch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "openmausbot#package:linux",
+     "pkg": "openmausbot",
+     "name": "package:linux",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "openmausbot#package:linux:dir",
+     "pkg": "openmausbot",
+     "name": "package:linux:dir",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "openmausbot#package:linux:offline",
+     "pkg": "openmausbot",
+     "name": "package:linux:offline",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "openmausbot#package:mac",
+     "pkg": "openmausbot",
+     "name": "package:mac",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "openmausbot#package:prepare",
+     "pkg": "openmausbot",
+     "name": "package:prepare",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openmausbot#package:win",
+     "pkg": "openmausbot",
+     "name": "package:win",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "openmausbot#pair",
+     "pkg": "openmausbot",
+     "name": "pair",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#prepare",
+     "pkg": "openmausbot",
+     "name": "prepare",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#preview",
+     "pkg": "openmausbot",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#shots",
+     "pkg": "openmausbot",
+     "name": "shots",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#smoke:browser",
+     "pkg": "openmausbot",
+     "name": "smoke:browser",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#smoke:cua-win",
+     "pkg": "openmausbot",
+     "name": "smoke:cua-win",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#smoke:cua-win-lend",
+     "pkg": "openmausbot",
+     "name": "smoke:cua-win-lend",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#smoke:cua-x11-input",
+     "pkg": "openmausbot",
+     "name": "smoke:cua-x11-input",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#smoke:deb-command",
+     "pkg": "openmausbot",
+     "name": "smoke:deb-command",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#smoke:linux-package",
+     "pkg": "openmausbot",
+     "name": "smoke:linux-package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#smoke:linux-update",
+     "pkg": "openmausbot",
+     "name": "smoke:linux-update",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#test",
+     "pkg": "openmausbot",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "openmausbot#test:cua",
+     "pkg": "openmausbot",
+     "name": "test:cua",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openmausbot#test:cua-container",
+     "pkg": "openmausbot",
+     "name": "test:cua-container",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#test:electron",
+     "pkg": "openmausbot",
+     "name": "test:electron",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#test:packaged-server",
+     "pkg": "openmausbot",
+     "name": "test:packaged-server",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "openmausbot#test:watch",
+     "pkg": "openmausbot",
+     "name": "test:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "openmausbot#typecheck",
+     "pkg": "openmausbot",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "@openmausbot/control-plane#check",
+     "to": "@openmausbot/control-plane#types",
+     "how": "calls"
+    },
+    {
+     "from": "@openmausbot/docs#prebuild",
+     "to": "@openmausbot/docs#assets:sync",
+     "how": "calls"
+    },
+    {
+     "from": "@openmausbot/docs#predev",
+     "to": "@openmausbot/docs#assets:sync",
+     "how": "calls"
+    },
+    {
+     "from": "@openmausbot/docs#build",
+     "to": "@openmausbot/docs#prebuild",
+     "how": "lifecycle"
+    },
+    {
+     "from": "@openmausbot/docs#dev",
+     "to": "@openmausbot/docs#predev",
+     "how": "lifecycle"
+    },
+    {
+     "from": "openmausbot#docs:dev",
+     "to": "@openmausbot/docs#dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "openmausbot#docs:dev",
+     "to": "openmausbot#dev",
+     "how": "fan-out"
+    },
+    {
+     "from": "openmausbot#docs:build",
+     "to": "@openmausbot/docs#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "openmausbot#docs:build",
+     "to": "openmausbot#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "openmausbot#docs:preview",
+     "to": "@openmausbot/docs#preview",
+     "how": "fan-out"
+    },
+    {
+     "from": "openmausbot#docs:preview",
+     "to": "openmausbot#preview",
+     "how": "fan-out"
+    },
+    {
+     "from": "openmausbot#test",
+     "to": "openmausbot#broker:test",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#test",
+     "to": "openmausbot#test:electron",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#test",
+     "to": "openmausbot#test:packaged-server",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#test:cua",
+     "to": "openmausbot#build:cua",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:prepare",
+     "to": "openmausbot#build",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:prepare",
+     "to": "openmausbot#build:server",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:prepare",
+     "to": "openmausbot#build:companion",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:prepare",
+     "to": "openmausbot#build:updater",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:prepare",
+     "to": "openmausbot#build:android-tools",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:prepare",
+     "to": "openmausbot#build:cloudflared",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:prepare",
+     "to": "openmausbot#build:browser",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:prepare",
+     "to": "openmausbot#build:duckdb",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:mac",
+     "to": "openmausbot#package:prepare",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:mac",
+     "to": "openmausbot#build:speech",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:mac",
+     "to": "openmausbot#build:cua",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:win",
+     "to": "openmausbot#package:prepare",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:win",
+     "to": "openmausbot#build:cua:win",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:linux",
+     "to": "openmausbot#package:prepare",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:linux",
+     "to": "openmausbot#build:cua:linux",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:arch",
+     "to": "openmausbot#package:prepare",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:arch",
+     "to": "openmausbot#build:cua:linux",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:linux:offline",
+     "to": "openmausbot#package:prepare",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:linux:offline",
+     "to": "openmausbot#build:cua:linux:offline",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:linux:dir",
+     "to": "openmausbot#package:prepare",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package:linux:dir",
+     "to": "openmausbot#build:cua:linux",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#package",
+     "to": "openmausbot#package:mac",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#test:packaged-server",
+     "to": "openmausbot#build:server",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#broker:check",
+     "to": "openmausbot#broker:types",
+     "how": "calls"
+    },
+    {
+     "from": "openmausbot#control-plane:types",
+     "to": "@openmausbot/control-plane#types",
+     "how": "fan-out"
+    },
+    {
+     "from": "openmausbot#control-plane:check",
+     "to": "@openmausbot/control-plane#check",
+     "how": "fan-out"
+    },
+    {
+     "from": "openmausbot#control-plane:check",
+     "to": "@openmausbot/relay#check",
+     "how": "fan-out"
+    },
+    {
+     "from": "openmausbot#control-plane:test",
+     "to": "@openmausbot/control-plane#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openmausbot#control-plane:test",
+     "to": "@openmausbot/relay#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openmausbot#control-plane:test",
+     "to": "openmausbot#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "openmausbot#control-plane:dry-run",
+     "to": "@openmausbot/control-plane#dry-run",
+     "how": "fan-out"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 4,
+   "chain": [
+    "openmausbot#docs:dev",
+    "@openmausbot/docs#dev",
+    "@openmausbot/docs#predev",
+    "@openmausbot/docs#assets:sync"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 17,
+    "edges": 22,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "preflight",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 5,
+     "workMin": 1.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "open-source edition builds without enterprise/",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 14,
+     "workMin": 1.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "package + smoke (Ubuntu 24.04 x64)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 6.9,
+     "workMin": 10,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "behavior evals (offline tiers 1-3)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 5.5,
+     "workMin": 4.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "packaged server smoke (ubuntu-latest)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 33.9,
+     "workMin": 1.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "macOS smokes (packaged server + Electron)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 0.9,
+     "workMin": 2.8,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "vitest (ubuntu-latest, shard 3/8)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 10.6,
+     "workMin": 12.3,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "renderer smoke (control-omb ui, Ubuntu 24.04)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 8.6,
+     "workMin": 8.2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "vitest (ubuntu-latest, shard 5/8)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 18.6,
+     "workMin": 10.9,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "browser identity (ubuntu-latest)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 11.9,
+     "workMin": 0.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "browser driver S4 (ubuntu-latest)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 14,
+     "workMin": 5.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "vitest (ubuntu-latest, shard 7/8)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 8.5,
+     "workMin": 15.8,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "vitest (ubuntu-latest, shard 4/8)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 19.6,
+     "workMin": 14.6,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "vitest (ubuntu-latest, shard 2/8)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 32.5,
+     "workMin": 10.9,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "typecheck + build",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 31.7,
+     "workMin": 2.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "vitest (ubuntu-latest, shard 8/8)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 20,
+     "workMin": 15.2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "vitest (ubuntu-latest, shard 6/8)",
+     "needs": [
+      "static"
+     ],
+     "onPath": false,
+     "blockedMin": 6.7,
+     "queueMin": 35.3,
+     "workMin": 9.5,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "vitest (ubuntu-latest, shard 1/8)",
+     "needs": [
+      "static"
+     ],
+     "onPath": true,
+     "blockedMin": 6.7,
+     "queueMin": 35.6,
+     "workMin": 11.5,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "CI",
+     "needs": [
+      "static",
+      "build",
+      "vitest",
+      "behavior-evals",
+      "packaged-server",
+      "windows-cua",
+      "electron-smokes"
+     ],
+     "onPath": true,
+     "blockedMin": 53.9,
+     "queueMin": 10.6,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "open-source edition builds without enterprise/",
+     "to": "static"
+    },
+    {
+     "from": "package + smoke (Ubuntu 24.04 x64)",
+     "to": "static"
+    },
+    {
+     "from": "behavior evals (offline tiers 1-3)",
+     "to": "static"
+    },
+    {
+     "from": "packaged server smoke (ubuntu-latest)",
+     "to": "static"
+    },
+    {
+     "from": "macOS smokes (packaged server + Electron)",
+     "to": "static"
+    },
+    {
+     "from": "vitest (ubuntu-latest, shard 3/8)",
+     "to": "static"
+    },
+    {
+     "from": "renderer smoke (control-omb ui, Ubuntu 24.04)",
+     "to": "static"
+    },
+    {
+     "from": "vitest (ubuntu-latest, shard 5/8)",
+     "to": "static"
+    },
+    {
+     "from": "browser identity (ubuntu-latest)",
+     "to": "static"
+    },
+    {
+     "from": "browser driver S4 (ubuntu-latest)",
+     "to": "static"
+    },
+    {
+     "from": "vitest (ubuntu-latest, shard 7/8)",
+     "to": "static"
+    },
+    {
+     "from": "vitest (ubuntu-latest, shard 4/8)",
+     "to": "static"
+    },
+    {
+     "from": "vitest (ubuntu-latest, shard 2/8)",
+     "to": "static"
+    },
+    {
+     "from": "typecheck + build",
+     "to": "static"
+    },
+    {
+     "from": "vitest (ubuntu-latest, shard 8/8)",
+     "to": "static"
+    },
+    {
+     "from": "vitest (ubuntu-latest, shard 6/8)",
+     "to": "static"
+    },
+    {
+     "from": "vitest (ubuntu-latest, shard 1/8)",
+     "to": "static"
+    },
+    {
+     "from": "CI",
+     "to": "static"
+    },
+    {
+     "from": "CI",
+     "to": "build"
+    },
+    {
+     "from": "CI",
+     "to": "vitest"
+    },
+    {
+     "from": "CI",
+     "to": "behavior-evals"
+    },
+    {
+     "from": "CI",
+     "to": "packaged-server"
+    },
+    {
+     "from": "CI",
+     "to": "windows-cua"
+    },
+    {
+     "from": "CI",
+     "to": "electron-smokes"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "top-blocker",
+     "subject": "preflight",
+     "numbers": {
+      "heldJobs": 21,
+      "jobs": 22,
+      "heldJobMin": 120.9,
+      "runs": 5,
+      "runsOf": 6
+     },
+     "threshold": null
+    }
+   ],
+   "chain": [
+    "preflight",
+    "vitest (ubuntu-latest, shard 1/8)",
+    "CI"
+   ],
+   "pathMinP50": 64.9,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 2,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"vitest (ubuntu-latest, #/8)\": the slowest shard takes 1.37× the median, 20% idle; balance shards by measured time",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "158 test files take over 10 s; the slowest, server/cloud-lending-memory.e2e.test.ts, takes 422 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "4% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "A blocker most jobs wait on: \"preflight\" holds up 21 of 22 jobs, 120.9 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "p90 is 3.9× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 2343 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 156,
+ "read": {
+  "calls": 156,
+  "fromCache": 0
+ }
+}

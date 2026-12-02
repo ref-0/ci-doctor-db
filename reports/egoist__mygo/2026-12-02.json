@@ -1,0 +1,2631 @@
+{
+ "repo": "egoist/mygo",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.2,
+  "stars": 7353,
+  "forks": 476,
+  "languages": [
+   [
+    "Go",
+    92
+   ],
+   [
+    "TypeScript",
+    3
+   ],
+   [
+    "Swift",
+    2
+   ],
+   [
+    "Kotlin",
+    2
+   ]
+  ],
+  "linesOfCode": 829141,
+  "files": 3313,
+  "sourceFiles": 2677,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 550885,
+   "tests": 249050,
+   "integration": 26668,
+   "support": 2538
+  },
+  "testShare": 0.3355955673324909,
+  "packages": {
+   "npm": 15,
+   "cargo": 1,
+   "go": 1,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 38.4,
+  "pace": 6.4,
+  "activeAuthors28d": "≥58",
+  "prsOpenedPerWeek": 260.5,
+  "prsMergedPerWeek": 240.3,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 2.1,
+   "p90": 314.2,
+   "n": 100
+  },
+  "prRunsPerDay": 65.2,
+  "runsPerMergedPr": 1.9
+ },
+ "window": {
+  "days": 7.3,
+  "runs": 473,
+  "runsInPeriod": 479,
+  "truncated": false,
+  "mainDays": 4.9
+ },
+ "size": "large",
+ "headsPerWeek": 453,
+ "score": 34,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 7,
+  "reliability": 72,
+  "efficiency": 80
+ },
+ "detail": {
+  "speed": {
+   "wait": 12,
+   "forSize": 0,
+   "tail": 4
+  },
+  "reliability": {
+   "flakes": 56,
+   "mainRed": 95
+  },
+  "efficiency": {
+   "minutesPerPr": 98,
+   "runsPerPr": 100,
+   "setup": 61,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 6166.5,
+  "prBilledMinutesPerDay": 6528.9,
+  "jobMinutesPerMergedPr": 179.6,
+  "prVcpuMinutesPerDay": 22337.1,
+  "vcpuMinutesPerMergedPr": 650.7,
+  "expectedVcpuMinutesPerMergedPr": 1246.1,
+  "sizedShare": 1,
+  "usdPerMergedPr": 5.15,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.06,
+  "cancelledShare": 0.08,
+  "failedShare": 0.1,
+  "osMatrix": {
+   "minutesShare": 0.34,
+   "jobs": [
+    "*"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "* ARM#",
+    "step": "Install Zig (x86_64)",
+    "runs": 1,
+    "p50Sec": 710,
+    "p90Sec": 710
+   },
+   {
+    "workflow": "CI",
+    "job": "*",
+    "step": "Run go test -timeout 20m ./...",
+    "runs": 3,
+    "p50Sec": 655,
+    "p90Sec": 807
+   },
+   {
+    "workflow": "CI",
+    "job": "Native modules on iOS",
+    "step": "Run on the iOS simulator",
+    "runs": 3,
+    "p50Sec": 628,
+    "p90Sec": 677
+   },
+   {
+    "workflow": "CI",
+    "job": "* ARM#",
+    "step": "Run go test -timeout 20m ./...",
+    "runs": 1,
+    "p50Sec": 578,
+    "p90Sec": 578
+   },
+   {
+    "workflow": "CI",
+    "job": "* ARM#",
+    "step": "Run go test ./...",
+    "runs": 2,
+    "p50Sec": 345,
+    "p90Sec": 557
+   },
+   {
+    "workflow": "CI",
+    "job": "*",
+    "step": "Run go test -timeout 10m ./...",
+    "runs": 6,
+    "p50Sec": 313,
+    "p90Sec": 598
+   },
+   {
+    "workflow": "CI",
+    "job": "Android app on *",
+    "step": "Build the app",
+    "runs": 3,
+    "p50Sec": 248,
+    "p90Sec": 420
+   },
+   {
+    "workflow": "CI",
+    "job": "Native modules on Android",
+    "step": "Build for Android",
+    "runs": 3,
+    "p50Sec": 195,
+    "p90Sec": 245
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "macos-latest",
+    "jobs": 27,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 67,
+    "queueP90Sec": 2084,
+    "setupMinPerJob": 2.05
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 311.5,
+  "expectedWait": 16.7,
+  "workflowsOnPrs": 1
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "43 reruns' first attempts weren't read"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 469,
+  "ranHeads": 462,
+  "timed": 317,
+  "p50": 53.71666666666667,
+  "p75": 92.9,
+  "p90": 137.63333333333333,
+  "redRate": 0.11038961038961038,
+  "rerunRate": 0.18614718614718614,
+  "passedOnRerunRate": 0.05887445887445887,
+  "rerunsUnread": 43,
+  "cancelledRate": 0.1277056277056277,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 4,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "CI",
+    317
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "CI",
+    51
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 53.71666666666667
+ },
+ "main": {
+  "heads": 148,
+  "p50": 40.233333333333334,
+  "p90": 163.46666666666667,
+  "redRate": 0.06756756756756757,
+  "redBy": [
+   [
+    "CI",
+    10
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 9,
+  "spanMin": 52.516666666666666,
+  "jobMinutes": 103.58333333333333,
+  "billedMinutes": 108,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 249,
+  "queueP90Sec": 1958,
+  "setupShare": 0.09800745180625303,
+  "setupMinPerJob": 1.1351851851851853,
+  "critical": {
+   "name": "macOS",
+   "minutes": 21.983333333333334,
+   "shareOfSpan": 0.4293833475419153
+  },
+  "longest": {
+   "name": "macOS",
+   "minutes": 24.166666666666668
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    54
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 4,
+  "edges": 0,
+  "matrixJobs": 3,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "macOS",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "macOS",
+    "minutes": 52.5,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 28.3,
+    "workMin": 22,
+    "setupMin": 1.2
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 52.5,
+  "blockedMinP50": 0,
+  "queueMinP50": 28.3,
+  "hiddenMinP50": 0,
+  "workMinP50": 22,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46813612628,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 58.7,
+    "path": [
+     "macOS"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Windows ARM64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 14.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 14.1,
+      "setupMin": 1.5,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "iOS app",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 32.6,
+      "endMin": 33.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 32.6,
+      "workMin": 0.8,
+      "setupMin": 0.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.1,
+      "endMin": 20.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 18.2,
+      "setupMin": 1.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Native modules on Android",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 6.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 6.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.6,
+      "endMin": 17.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 14.7,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android app on Windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.3,
+      "endMin": 7.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.3,
+      "workMin": 5.6,
+      "setupMin": 1.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android app",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.2,
+      "endMin": 8.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.2,
+      "workMin": 4.3,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 33.5,
+      "endMin": 58.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 33.5,
+      "workMin": 25.2,
+      "setupMin": 1.2,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Native modules on iOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 40.8,
+      "endMin": 51.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 40.8,
+      "workMin": 10.9,
+      "setupMin": 1.1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     }
+    ]
+   },
+   {
+    "id": 46813210215,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 52.5,
+    "path": [
+     "macOS"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "iOS app",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.9,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 1.7,
+      "setupMin": 0.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 17.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 17.5,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android app",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android app on Windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.6,
+      "setupMin": 2.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Native modules on iOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 25.1,
+      "endMin": 40.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 25.1,
+      "workMin": 15.6,
+      "setupMin": 2.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 28.3,
+      "endMin": 52.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 28.3,
+      "workMin": 24.3,
+      "setupMin": 1.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.2,
+      "endMin": 21.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.2,
+      "workMin": 17.7,
+      "setupMin": 1.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows ARM64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 14.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14.1,
+      "setupMin": 1.4,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Native modules on Android",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.9,
+      "endMin": 7.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 5.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46810977679,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 46.7,
+    "path": [
+     "macOS"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 20.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 20.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Native modules on Android",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Native modules on iOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 12.4,
+      "endMin": 29.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 12.4,
+      "workMin": 17.1,
+      "setupMin": 1.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Windows ARM64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 13.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 13.5,
+      "setupMin": 1.5,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "iOS app",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 19.3,
+      "endMin": 20.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 19.3,
+      "workMin": 1.5,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Android app",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android app on Windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 3.8,
+      "setupMin": 1.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 22.5,
+      "endMin": 46.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 22.5,
+      "workMin": 24.2,
+      "setupMin": 1.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5,
+      "endMin": 22.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5,
+      "workMin": 17.6,
+      "setupMin": 1.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46810042701,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 30.4,
+    "path": [
+     "macOS"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Native modules on iOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9.8,
+      "endMin": 20.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9.8,
+      "workMin": 10.5,
+      "setupMin": 1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.8,
+      "endMin": 17.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.8,
+      "workMin": 14.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.5,
+      "endMin": 30.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.5,
+      "workMin": 21.9,
+      "setupMin": 1.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Windows ARM64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.3,
+      "endMin": 16.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.3,
+      "workMin": 13.5,
+      "setupMin": 1.5,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Native modules on Android",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.9,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android app",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.5,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.5,
+      "workMin": 3.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android app on Windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.5,
+      "endMin": 10.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.5,
+      "workMin": 5.3,
+      "setupMin": 1.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.9,
+      "endMin": 18.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 14.8,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "iOS app",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8,
+      "endMin": 9.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8,
+      "workMin": 1.7,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     }
+    ]
+   },
+   {
+    "id": 46803815141,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 59.9,
+    "path": [
+     "macOS"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Native modules on Android",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android app",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "iOS app",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 32.2,
+      "endMin": 33.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 32.2,
+      "workMin": 1.1,
+      "setupMin": 0.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 16.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 16.7,
+      "setupMin": 1.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 37.9,
+      "endMin": 59.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 37.9,
+      "workMin": 22,
+      "setupMin": 1.1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Android app on Windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.5,
+      "setupMin": 1.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Native modules on iOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 40.8,
+      "endMin": 57.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 40.8,
+      "workMin": 16.8,
+      "setupMin": 1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Windows ARM64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 14.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14.2,
+      "setupMin": 1.5,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 19.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 19.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46797462026,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 72.9,
+    "path": [
+     "macOS"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Windows ARM64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.2,
+      "endMin": 21.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.2,
+      "workMin": 13.7,
+      "setupMin": 1.6,
+      "runner": "windows-11-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 23.1,
+      "endMin": 35.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 23.1,
+      "workMin": 12.3,
+      "setupMin": 1.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Native modules on iOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 13.7,
+      "endMin": 33.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 13.7,
+      "workMin": 20.2,
+      "setupMin": 1.1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Android app",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 22.7,
+      "endMin": 26.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 22.7,
+      "workMin": 3.9,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Native modules on Android",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 20.1,
+      "endMin": 25.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 20.1,
+      "workMin": 5.4,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "iOS app",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 14.1,
+      "endMin": 15.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 14.1,
+      "workMin": 1.8,
+      "setupMin": 0.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Linux",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 25,
+      "endMin": 46.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 25,
+      "workMin": 21.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "macOS",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 53.4,
+      "endMin": 72.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 53.4,
+      "workMin": 19.5,
+      "setupMin": 1.1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Android app on Windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 29.3,
+      "endMin": 34.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 29.3,
+      "workMin": 5.4,
+      "setupMin": 1.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 124,
+  "over10s": 21,
+  "top": [
+   {
+    "file": "github.com/egoist/mygo/cmd/mygo",
+    "sec": 852.159,
+    "job": "macOS"
+   },
+   {
+    "file": "github.com/egoist/mygo/internal/nativegen",
+    "sec": 501.425,
+    "job": "macOS"
+   },
+   {
+    "file": "github.com/egoist/mygo/internal/e2e",
+    "sec": 242.749,
+    "job": "macOS"
+   },
+   {
+    "file": "github.com/egoist/mygo/ui/video",
+    "sec": 178.601,
+    "job": "Windows"
+   },
+   {
+    "file": "github.com/egoist/mygo/internal/gpu/metal",
+    "sec": 159.692,
+    "job": "macOS"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 6,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "bun",
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/ci.yml",
+   "pathFilters": ".github/workflows/ci.yml",
+   "scheduled": ".github/workflows/contributors.yml",
+   "depCache": ".github/workflows/bench.yml",
+   "stableCacheKeys": ".github/workflows/ci.yml",
+   "frozenInstall": ".github/workflows/ci.yml",
+   "timeouts": ".github/workflows/bench.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Go",
+    92
+   ],
+   [
+    "TypeScript",
+    3
+   ],
+   [
+    "Swift",
+    2
+   ],
+   [
+    "Kotlin",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Bun",
+    "Cargo",
+    "Go modules"
+   ],
+   "tools": [
+    "npm workspaces"
+   ]
+  },
+  "packages": {
+   "npm": 15,
+   "cargo": 1,
+   "go": 1,
+   "python": 0
+  },
+  "testRunners": [
+   "Bun test",
+   "go test"
+  ],
+  "lintFormat": [],
+  "libraries": [
+   {
+    "name": "github.com/ebitengine/purego",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/go-text/typesetting",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/hajimehoshi/go-mp3",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/jfreymuth/oggvorbis",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/mewkiz/flac",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "github.com/tphakala/go-aac",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "go.digitalxero.dev/rpm",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "golang.org/x/image",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "golang.org/x/net",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "golang.org/x/text",
+    "ecosystem": "go",
+    "packages": 1
+   },
+   {
+    "name": "@base-ui/react",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@fontsource-variable/geist",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@fontsource-variable/geist-mono",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@shikijs/magic-move",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@tailwindcss/vite",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@tanstack/react-router",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@tanstack/react-start",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@tanstack/start-static-server-functions",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "@vitejs/plugin-react",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "class-variance-authority",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    54
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "github.com/egoist/mygo",
+     "path": "go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "roundtrip",
+     "path": "native/internal/roundtrip/rust/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "mygo-dev",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "mygo-bridge",
+     "path": "packages/bridge/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@egoist/mygo-cli-darwin-arm64",
+     "path": "packages/cli/npm/darwin-arm64/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@egoist/mygo-cli-darwin-x64",
+     "path": "packages/cli/npm/darwin-x64/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@egoist/mygo-cli-linux-arm64",
+     "path": "packages/cli/npm/linux-arm64/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@egoist/mygo-cli-linux-x64",
+     "path": "packages/cli/npm/linux-x64/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@egoist/mygo-cli-win32-arm64",
+     "path": "packages/cli/npm/win32-arm64/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@egoist/mygo-cli-win32-x64",
+     "path": "packages/cli/npm/win32-x64/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "mygo-cli",
+     "path": "packages/cli/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@egoist/mygo-cli-darwin-arm64",
+      "@egoist/mygo-cli-darwin-x64",
+      "@egoist/mygo-cli-linux-arm64",
+      "@egoist/mygo-cli-linux-x64",
+      "@egoist/mygo-cli-win32-arm64",
+      "@egoist/mygo-cli-win32-x64"
+     ],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "mygo-runtime",
+     "path": "packages/runtime/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 2,
+      "root": true
+     }
+    },
+    {
+     "name": "@mygo-plugins/fetch",
+     "path": "plugins/fetch/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "mygo-runtime"
+     ],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "@mygo-plugins/sqlite",
+     "path": "plugins/sqlite/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "mygo-runtime"
+     ],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "@mygo-plugins/watch",
+     "path": "plugins/watch/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "mygo-runtime"
+     ],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "@mygo-plugins/websocket",
+     "path": "plugins/websocket/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "mygo-runtime"
+     ],
+     "exports": {
+      "entries": 1,
+      "root": true
+     }
+    },
+    {
+     "name": "mygo-website",
+     "path": "website/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 17,
+   "edges": 10,
+   "cycles": [],
+   "maxDepth": 1,
+   "topFanIn": [
+    {
+     "name": "mygo-runtime",
+     "ecosystem": "npm",
+     "dependents": 4
+    },
+    {
+     "name": "@egoist/mygo-cli-darwin-arm64",
+     "ecosystem": "npm",
+     "dependents": 1
+    },
+    {
+     "name": "@egoist/mygo-cli-darwin-x64",
+     "ecosystem": "npm",
+     "dependents": 1
+    },
+    {
+     "name": "@egoist/mygo-cli-linux-arm64",
+     "ecosystem": "npm",
+     "dependents": 1
+    },
+    {
+     "name": "@egoist/mygo-cli-linux-x64",
+     "ecosystem": "npm",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 17,
+    "edges": 10
+   },
+   "nodes": [
+    {
+     "id": "mygo-runtime",
+     "dir": "packages/runtime",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "@egoist/mygo-cli-darwin-arm64",
+     "dir": "packages/cli/npm/darwin-arm64",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@egoist/mygo-cli-darwin-x64",
+     "dir": "packages/cli/npm/darwin-x64",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@egoist/mygo-cli-linux-arm64",
+     "dir": "packages/cli/npm/linux-arm64",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@egoist/mygo-cli-linux-x64",
+     "dir": "packages/cli/npm/linux-x64",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@egoist/mygo-cli-win32-arm64",
+     "dir": "packages/cli/npm/win32-arm64",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@egoist/mygo-cli-win32-x64",
+     "dir": "packages/cli/npm/win32-x64",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@mygo-plugins/fetch",
+     "dir": "plugins/fetch",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@mygo-plugins/sqlite",
+     "dir": "plugins/sqlite",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@mygo-plugins/watch",
+     "dir": "plugins/watch",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "@mygo-plugins/websocket",
+     "dir": "plugins/websocket",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "github.com/egoist/mygo",
+     "dir": "",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "mygo-bridge",
+     "dir": "packages/bridge",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "mygo-cli",
+     "dir": "packages/cli",
+     "ecosystem": "npm",
+     "dependencies": 6,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "mygo-dev",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "mygo-website",
+     "dir": "website",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "roundtrip",
+     "dir": "native/internal/roundtrip/rust",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "mygo-cli",
+     "to": "@egoist/mygo-cli-darwin-arm64",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "mygo-cli",
+     "to": "@egoist/mygo-cli-darwin-x64",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "mygo-cli",
+     "to": "@egoist/mygo-cli-linux-arm64",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "mygo-cli",
+     "to": "@egoist/mygo-cli-linux-x64",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "mygo-cli",
+     "to": "@egoist/mygo-cli-win32-arm64",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "mygo-cli",
+     "to": "@egoist/mygo-cli-win32-x64",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@mygo-plugins/fetch",
+     "to": "mygo-runtime",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@mygo-plugins/sqlite",
+     "to": "mygo-runtime",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@mygo-plugins/watch",
+     "to": "mygo-runtime",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "@mygo-plugins/websocket",
+     "to": "mygo-runtime",
+     "ecosystem": "npm"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "mygo-cli",
+    "@egoist/mygo-cli-darwin-arm64"
+   ],
+   "topFanIn": [
+    {
+     "name": "mygo-runtime",
+     "ecosystem": "npm",
+     "dependents": 4
+    },
+    {
+     "name": "@egoist/mygo-cli-darwin-arm64",
+     "ecosystem": "npm",
+     "dependents": 1
+    },
+    {
+     "name": "@egoist/mygo-cli-darwin-x64",
+     "ecosystem": "npm",
+     "dependents": 1
+    },
+    {
+     "name": "@egoist/mygo-cli-linux-arm64",
+     "ecosystem": "npm",
+     "dependents": 1
+    },
+    {
+     "name": "@egoist/mygo-cli-linux-x64",
+     "ecosystem": "npm",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 7,
+    "edges": 10,
+    "packages": 15,
+    "packagesWithEntries": 6,
+    "filesRead": 8,
+    "undecided": 0
+   },
+   "nodes": [
+    {
+     "id": "mygo-runtime#./i18n",
+     "pkg": "mygo-runtime",
+     "key": "./i18n",
+     "root": false,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 4,
+      "files": null
+     },
+     "dependents": 4,
+     "loads": null,
+     "file": "packages/runtime/src/i18n.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@mygo-plugins/fetch#.",
+     "pkg": "@mygo-plugins/fetch",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "plugins/fetch/src/index.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@mygo-plugins/sqlite#.",
+     "pkg": "@mygo-plugins/sqlite",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "plugins/sqlite/src/index.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@mygo-plugins/watch#.",
+     "pkg": "@mygo-plugins/watch",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "plugins/watch/src/index.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@mygo-plugins/websocket#.",
+     "pkg": "@mygo-plugins/websocket",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "plugins/websocket/src/index.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "mygo-cli#.",
+     "pkg": "mygo-cli",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "packages/cli/index.js",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "mygo-runtime#.",
+     "pkg": "mygo-runtime",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 4,
+      "files": null
+     },
+     "dependents": 4,
+     "loads": null,
+     "file": "packages/runtime/src/index.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "mygo-cli",
+     "to": "@egoist/mygo-cli-darwin-arm64",
+     "files": null
+    },
+    {
+     "from": "mygo-cli",
+     "to": "@egoist/mygo-cli-darwin-x64",
+     "files": null
+    },
+    {
+     "from": "mygo-cli",
+     "to": "@egoist/mygo-cli-linux-arm64",
+     "files": null
+    },
+    {
+     "from": "mygo-cli",
+     "to": "@egoist/mygo-cli-linux-x64",
+     "files": null
+    },
+    {
+     "from": "mygo-cli",
+     "to": "@egoist/mygo-cli-win32-arm64",
+     "files": null
+    },
+    {
+     "from": "mygo-cli",
+     "to": "@egoist/mygo-cli-win32-x64",
+     "files": null
+    },
+    {
+     "from": "@mygo-plugins/fetch",
+     "to": "mygo-runtime",
+     "files": null
+    },
+    {
+     "from": "@mygo-plugins/sqlite",
+     "to": "mygo-runtime",
+     "files": null
+    },
+    {
+     "from": "@mygo-plugins/watch",
+     "to": "mygo-runtime",
+     "files": null
+    },
+    {
+     "from": "@mygo-plugins/websocket",
+     "to": "mygo-runtime",
+     "files": null
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "1 entry of 7 belong to packages with more than one entry, so which entry each importer imports shows only in the files read: their importers are at least those seen, at most the package's, and only those seen raise a flag"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 22,
+    "edges": 7,
+    "cached": 0,
+    "trackedFiles": 3313
+   },
+   "nodes": [
+    {
+     "id": "@mygo-plugins/fetch#build",
+     "pkg": "@mygo-plugins/fetch",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@mygo-plugins/fetch#test",
+     "pkg": "@mygo-plugins/fetch",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@mygo-plugins/sqlite#build",
+     "pkg": "@mygo-plugins/sqlite",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@mygo-plugins/sqlite#test",
+     "pkg": "@mygo-plugins/sqlite",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@mygo-plugins/watch#build",
+     "pkg": "@mygo-plugins/watch",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@mygo-plugins/watch#test",
+     "pkg": "@mygo-plugins/watch",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@mygo-plugins/websocket#build",
+     "pkg": "@mygo-plugins/websocket",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@mygo-plugins/websocket#test",
+     "pkg": "@mygo-plugins/websocket",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-bridge#build",
+     "pkg": "mygo-bridge",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-bridge#test",
+     "pkg": "mygo-bridge",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-cli#binaries",
+     "pkg": "mygo-cli",
+     "name": "binaries",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-cli#test",
+     "pkg": "mygo-cli",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-dev#build",
+     "pkg": "mygo-dev",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "mygo-dev#test",
+     "pkg": "mygo-dev",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-dev#typecheck",
+     "pkg": "mygo-dev",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-runtime#build",
+     "pkg": "mygo-runtime",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-runtime#test",
+     "pkg": "mygo-runtime",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-website#build",
+     "pkg": "mygo-website",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-website#deploy",
+     "pkg": "mygo-website",
+     "name": "deploy",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-website#dev",
+     "pkg": "mygo-website",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-website#preview",
+     "pkg": "mygo-website",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mygo-website#typecheck",
+     "pkg": "mygo-website",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "mygo-dev#build",
+     "to": "@mygo-plugins/websocket#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "mygo-dev#build",
+     "to": "mygo-runtime#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "mygo-dev#build",
+     "to": "mygo-bridge#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "mygo-dev#build",
+     "to": "@mygo-plugins/sqlite#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "mygo-dev#build",
+     "to": "@mygo-plugins/fetch#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "mygo-dev#build",
+     "to": "@mygo-plugins/watch#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "mygo-dev#build",
+     "to": "mygo-website#build",
+     "how": "fan-out"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "mygo-dev#build",
+    "@mygo-plugins/websocket#build"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 4,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Windows ARM64",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.4,
+     "workMin": 14.1,
+     "runner": "windows-11-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "iOS app",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 32.6,
+     "workMin": 0.8,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Windows",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.1,
+     "workMin": 18.2,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Native modules on Android",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.2,
+     "workMin": 6.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.6,
+     "workMin": 14.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Android app on Windows",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.3,
+     "workMin": 5.6,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Android app",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 4.2,
+     "workMin": 4.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "macOS",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 33.5,
+     "workMin": 25.2,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Native modules on iOS",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 40.8,
+     "workMin": 10.9,
+     "runner": "macos-latest",
+     "vcpus": 3
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "macOS"
+   ],
+   "pathMinP50": 52.5,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 8,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Each job spends 1.1 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "\"macOS\" runs 24 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "21 test files take over 10 s; the slowest, github.com/egoist/mygo/cmd/mygo, takes 852 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "6% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "p90 is 2.6× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 1958 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Go it applies the principles, without a Go-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 87,
+ "read": {
+  "calls": 87,
+  "fromCache": 0
+ }
+}

@@ -1,0 +1,1403 @@
+{
+ "repo": "colmap/colmap",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 12.3,
+  "stars": 13349,
+  "forks": 2246,
+  "languages": [
+   [
+    "C++",
+    87
+   ],
+   [
+    "Python",
+    8
+   ],
+   [
+    "C",
+    2
+   ],
+   [
+    "CMake",
+    2
+   ]
+  ],
+  "linesOfCode": 274545,
+  "files": 2294,
+  "sourceFiles": 896,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 262078,
+   "tests": 12457,
+   "integration": 10,
+   "support": 0
+  },
+  "testShare": 0.045410279382216714,
+  "packages": {
+   "npm": 1,
+   "cargo": 0,
+   "go": 0,
+   "python": 1
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 31.8,
+  "commitsPerWeekYear": 17.3,
+  "pace": 1.9,
+  "activeAuthors28d": 8,
+  "prsOpenedPerWeek": 76.4,
+  "prsMergedPerWeek": 85.2,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 76,
+   "p90": 406.8,
+   "n": 88
+  },
+  "prRunsPerDay": 207.9,
+  "runsPerMergedPr": 17.1
+ },
+ "window": {
+  "days": 4.8,
+  "runs": 1000,
+  "runsInPeriod": 1977,
+  "truncated": true,
+  "mainDays": 4.4
+ },
+ "size": "medium",
+ "headsPerWeek": 244,
+ "score": 30,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 2,
+  "reliability": 96,
+  "efficiency": 47
+ },
+ "detail": {
+  "speed": {
+   "wait": 5,
+   "forSize": 0,
+   "tail": 0
+  },
+  "reliability": {
+   "flakes": 92,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 3,
+   "runsPerPr": 51,
+   "setup": 100,
+   "queue": 3,
+   "shardIdle": null,
+   "path": null,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 10189.4,
+  "prBilledMinutesPerDay": 10486.1,
+  "jobMinutesPerMergedPr": 837.6,
+  "prVcpuMinutesPerDay": 39287.6,
+  "vcpuMinutesPerMergedPr": 3229.6,
+  "expectedVcpuMinutesPerMergedPr": 865.2,
+  "sizedShare": 0.71,
+  "usdPerMergedPr": 10.08,
+  "pricedShare": 0.71,
+  "standardRunnersFree": true,
+  "roundingShare": 0.02,
+  "cancelledShare": 0.18,
+  "failedShare": 0.06,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "PyCOLMAP",
+    "job": "*-vs#",
+    "step": "Build wheels",
+    "runs": 2,
+    "p50Sec": 3414,
+    "p90Sec": 3705
+   },
+   {
+    "workflow": "COLMAP (Ubuntu)",
+    "job": "* ClangTidy",
+    "step": "Configure and build",
+    "runs": 3,
+    "p50Sec": 1902,
+    "p90Sec": 2196
+   },
+   {
+    "workflow": "COLMAP (Windows)",
+    "job": "*-vs# Release CUDA",
+    "step": "Configure and build",
+    "runs": 3,
+    "p50Sec": 1648,
+    "p90Sec": 1669
+   },
+   {
+    "workflow": "COLMAP (Mac)",
+    "job": "* arm# Release",
+    "step": "Configure and build",
+    "runs": 3,
+    "p50Sec": 1243,
+    "p90Sec": 1313
+   },
+   {
+    "workflow": "COLMAP (Ubuntu)",
+    "job": "* Release   Coverage",
+    "step": "Configure and build",
+    "runs": 3,
+    "p50Sec": 987,
+    "p90Sec": 1100
+   },
+   {
+    "workflow": "COLMAP (Ubuntu)",
+    "job": "* Release",
+    "step": "Configure and build",
+    "runs": 6,
+    "p50Sec": 817,
+    "p90Sec": 1010
+   },
+   {
+    "workflow": "COLMAP (Ubuntu)",
+    "job": "* Release  ASan",
+    "step": "Configure and build",
+    "runs": 3,
+    "p50Sec": 705,
+    "p90Sec": 714
+   },
+   {
+    "workflow": "COLMAP (Docker)",
+    "job": "*",
+    "step": "Build and push",
+    "runs": 3,
+    "p50Sec": 651,
+    "p90Sec": 955
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-24.04",
+    "jobs": 42,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 0.72,
+    "queueP50Sec": 3381,
+    "queueP90Sec": 15938,
+    "setupMinPerJob": 1.61
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 216.3,
+  "expectedWait": 20.5,
+  "workflowsOnPrs": 5
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "how the jobs are wired couldn't be measured"
+  ],
+  "measured": 0.97,
+  "missing": [
+   "efficiency.path"
+  ],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 168,
+  "ranHeads": 163,
+  "timed": 85,
+  "p50": 88.45,
+  "p75": 550.7666666666667,
+  "p90": 592.5666666666667,
+  "redRate": 0.10429447852760736,
+  "rerunRate": 0.049079754601226995,
+  "passedOnRerunRate": 0.018404907975460124,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.4294478527607362,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 12,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "PyCOLMAP",
+    36
+   ],
+   [
+    "COLMAP (Ubuntu)",
+    28
+   ],
+   [
+    "COLMAP (Mac)",
+    16
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/build-pycolmap.yml",
+  "redBy": [
+   [
+    "COLMAP (Ubuntu)",
+    11
+   ],
+   [
+    "PyCOLMAP",
+    7
+   ],
+   [
+    "COLMAP (Docker)",
+    3
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "COLMAP (Ubuntu)",
+   "PyCOLMAP",
+   "COLMAP (Mac)"
+  ],
+  "allPushesP50": 88.45
+ },
+ "main": {
+  "heads": 60,
+  "p50": 146.36666666666667,
+  "p90": 221.85,
+  "redRate": 0.05,
+  "redBy": [
+   [
+    "PyCOLMAP",
+    2
+   ],
+   [
+    "COLMAP (Mac)",
+    1
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 5,
+  "spanMin": 61.35,
+  "jobMinutes": 125.55,
+  "billedMinutes": 128,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 3,
+  "queueP90Sec": 268,
+  "setupShare": 0.017932872894704955,
+  "setupMinPerJob": 0.47333333333333333,
+  "critical": {
+   "name": "windows-2025-vs2026",
+   "minutes": 61.31666666666667,
+   "shareOfSpan": 0.9991518235793044
+  },
+  "longest": {
+   "name": "windows-2025-vs2026",
+   "minutes": 61.31666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    30
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 0,
+  "runsLeftOut": 6,
+  "leftOutBecause": [
+   {
+    "why": "a job the YAML doesn't name, or could name two ways",
+    "runs": 6
+   },
+   {
+    "why": "a job GitHub created before a need the YAML names had finished",
+    "runs": 5
+   },
+   {
+    "why": "a job GitHub created as another finished, a need the YAML lacks",
+    "runs": 1
+   }
+  ],
+  "workflows": [
+   ".github/workflows/build-pycolmap.yml"
+  ],
+  "jobs": 4,
+  "edges": 3,
+  "matrixJobs": 2,
+  "reusableCalls": 0,
+  "gateEnd": [],
+  "chain": [],
+  "chainRuns": 0,
+  "pathJobsP50": null,
+  "pathMinP50": null,
+  "blockedMinP50": null,
+  "queueMinP50": null,
+  "hiddenMinP50": null,
+  "workMinP50": null,
+  "setupInPathMinP50": null,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [
+   "ubuntu-24.04",
+   "windows-2025-vs2026"
+  ],
+  "ambiguous": [],
+  "skippedP50": null,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46672447658,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways",
+     "a job GitHub created before a need the YAML names had finished"
+    ],
+    "spanMin": 59,
+    "path": [
+     "windows-2025-vs2026"
+    ],
+    "topBlocker": "ubuntu-24.04  CUDA",
+    "jobs": [
+     {
+      "name": "ubuntu-24.04",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.1,
+      "endMin": 9.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 4.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-2025-vs2026",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 59,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 58.9,
+      "setupMin": 0.3,
+      "runner": "windows-2025-vs2026",
+      "vcpus": null
+     },
+     {
+      "name": "macos-15 arm64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.5,
+      "endMin": 14,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.5,
+      "workMin": 9.6,
+      "setupMin": 0.4,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "ubuntu-24.04  CUDA",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.7,
+      "endMin": 13.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.7,
+      "workMin": 9.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build and deploy documentation",
+      "needs": [
+       "build"
+      ],
+      "readyMin": 9.8,
+      "createdMin": 9.7,
+      "startMin": 9.8,
+      "endMin": 11.8,
+      "blockedMin": 9.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2,
+      "setupMin": 1.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46647672224,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways",
+     "a job GitHub created as another finished, a need the YAML lacks"
+    ],
+    "spanMin": 96.2,
+    "path": [
+     "windows-2025-vs2026"
+    ],
+    "topBlocker": "ubuntu-24.04  CUDA",
+    "jobs": [
+     {
+      "name": "ubuntu-24.04",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.7,
+      "endMin": 36.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.7,
+      "workMin": 33,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-24.04  CUDA",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4,
+      "endMin": 32.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4,
+      "workMin": 28.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-2025-vs2026",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9,
+      "endMin": 96.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9,
+      "workMin": 87.2,
+      "setupMin": 0.4,
+      "runner": "windows-2025-vs2026",
+      "vcpus": null
+     },
+     {
+      "name": "macos-15 arm64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.9,
+      "endMin": 29.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 26,
+      "setupMin": 0.3,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Build and deploy documentation",
+      "needs": [
+       "build"
+      ],
+      "readyMin": 32.7,
+      "createdMin": 36.7,
+      "startMin": 36.7,
+      "endMin": 38.5,
+      "blockedMin": 32.7,
+      "hiddenMin": 3.9,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 1.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46623196999,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways",
+     "a job GitHub created before a need the YAML names had finished"
+    ],
+    "spanMin": 49.2,
+    "path": [
+     "windows-2025-vs2026"
+    ],
+    "topBlocker": "ubuntu-24.04  CUDA",
+    "jobs": [
+     {
+      "name": "ubuntu-24.04",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-15 arm64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 23.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 23.7,
+      "setupMin": 0.4,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "ubuntu-24.04  CUDA",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 26,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 26,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-2025-vs2026",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1,
+      "endMin": 49.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 48.2,
+      "setupMin": 0.6,
+      "runner": "windows-2025-vs2026",
+      "vcpus": null
+     },
+     {
+      "name": "Build and deploy documentation",
+      "needs": [
+       "build"
+      ],
+      "readyMin": 6.3,
+      "createdMin": 4.5,
+      "startMin": 6.3,
+      "endMin": 7.4,
+      "blockedMin": 6.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46622648240,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways",
+     "a job GitHub created before a need the YAML names had finished"
+    ],
+    "spanMin": 84.2,
+    "path": [
+     "windows-2025-vs2026"
+    ],
+    "topBlocker": "ubuntu-24.04  CUDA",
+    "jobs": [
+     {
+      "name": "ubuntu-24.04",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "macos-15 arm64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.2,
+      "endMin": 21.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 21.1,
+      "setupMin": 0.3,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "windows-2025-vs2026",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 84.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 84.2,
+      "setupMin": 0.4,
+      "runner": "windows-2025-vs2026",
+      "vcpus": null
+     },
+     {
+      "name": "ubuntu-24.04  CUDA",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 26.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 26.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build and deploy documentation",
+      "needs": [
+       "build"
+      ],
+      "readyMin": 9,
+      "createdMin": 4.2,
+      "startMin": 9,
+      "endMin": 10.6,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.6,
+      "setupMin": 1.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46615298129,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways",
+     "a job GitHub created before a need the YAML names had finished"
+    ],
+    "spanMin": 61.4,
+    "path": [
+     "windows-2025-vs2026"
+    ],
+    "topBlocker": "ubuntu-24.04  CUDA",
+    "jobs": [
+     {
+      "name": "windows-2025-vs2026",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 61.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 61.3,
+      "setupMin": 0.4,
+      "runner": "windows-2025-vs2026",
+      "vcpus": null
+     },
+     {
+      "name": "macos-15 arm64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 24.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 24,
+      "setupMin": 0.3,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "ubuntu-24.04  CUDA",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 32.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 32.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-24.04",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build and deploy documentation",
+      "needs": [
+       "build"
+      ],
+      "readyMin": 6.4,
+      "createdMin": 6.3,
+      "startMin": 6.4,
+      "endMin": 8.2,
+      "blockedMin": 6.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.8,
+      "setupMin": 1.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46596190581,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways",
+     "a job GitHub created before a need the YAML names had finished"
+    ],
+    "spanMin": 85.3,
+    "path": [
+     "windows-2025-vs2026"
+    ],
+    "topBlocker": "ubuntu-24.04  CUDA",
+    "jobs": [
+     {
+      "name": "ubuntu-24.04",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 21.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 21.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ubuntu-24.04  CUDA",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 25.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 25.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-2025-vs2026",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 85.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 85.2,
+      "setupMin": 0.4,
+      "runner": "windows-2025-vs2026",
+      "vcpus": null
+     },
+     {
+      "name": "macos-15 arm64",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 19.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.5,
+      "setupMin": 0.3,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Build and deploy documentation",
+      "needs": [
+       "build"
+      ],
+      "readyMin": 22,
+      "createdMin": 21.9,
+      "startMin": 22,
+      "endMin": 23.5,
+      "blockedMin": 22,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 1.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 5,
+  "over10s": 0,
+  "top": [
+   {
+    "file": "tests/parser.test.ts",
+    "sec": 0.014,
+    "job": "Build and deploy documentation"
+   },
+   {
+    "file": "tests/bundle.test.ts",
+    "sec": 0.008,
+    "job": "Build and deploy documentation"
+   },
+   {
+    "file": "tests/camera_models.test.ts",
+    "sec": 0.005,
+    "job": "Build and deploy documentation"
+   },
+   {
+    "file": "tests/viewer.test.ts",
+    "sec": 0.003,
+    "job": "Build and deploy documentation"
+   },
+   {
+    "file": "tests/math.test.ts",
+    "sec": 0.002,
+    "job": "Build and deploy documentation"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 5,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": false,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/build-mac.yml",
+   "pathFilters": ".github/workflows/build-pycolmap.yml",
+   "depCache": ".github/workflows/build-pycolmap.yml",
+   "compilerCache": ".github/workflows/build-docker.yml",
+   "stableCacheKeys": ".github/actions/compiler-cache/action.yml",
+   "frozenInstall": ".github/workflows/build-pycolmap.yml",
+   "agentRules": ".agents/skills/colmap-review/SKILL.md"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C++",
+    87
+   ],
+   [
+    "Python",
+    8
+   ],
+   [
+    "C",
+    2
+   ],
+   [
+    "CMake",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pip"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 1,
+   "cargo": 0,
+   "go": 0,
+   "python": 1
+  },
+  "testRunners": [
+   "Vitest",
+   "Playwright",
+   "pytest"
+  ],
+  "lintFormat": [
+   "Ruff"
+  ],
+  "libraries": [
+   {
+    "name": "three",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "vite",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "numpy",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "opencv-python-headless",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "pillow",
+    "ecosystem": "python",
+    "packages": 1
+   },
+   {
+    "name": "tqdm",
+    "ecosystem": "python",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    30
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   ".agents/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "colmap-documentation-viewer",
+     "path": "doc/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "pycolmap",
+     "path": "pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    }
+   ],
+   "count": 2,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 2,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "colmap-documentation-viewer",
+     "dir": "doc",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "pycolmap",
+     "dir": "",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "colmap-documentation-viewer"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 1,
+    "packagesWithEntries": 0,
+    "filesRead": 1,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 5,
+    "edges": 1,
+    "cached": 0,
+    "trackedFiles": 2294
+   },
+   "nodes": [
+    {
+     "id": "colmap-documentation-viewer#build",
+     "pkg": "colmap-documentation-viewer",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "colmap-documentation-viewer#pretest",
+     "pkg": "colmap-documentation-viewer",
+     "name": "pretest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "colmap-documentation-viewer#test",
+     "pkg": "colmap-documentation-viewer",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "colmap-documentation-viewer#test:browser",
+     "pkg": "colmap-documentation-viewer",
+     "name": "test:browser",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "colmap-documentation-viewer#typecheck",
+     "pkg": "colmap-documentation-viewer",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "colmap-documentation-viewer#test",
+     "to": "colmap-documentation-viewer#pretest",
+     "how": "lifecycle"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "colmap-documentation-viewer#test",
+    "colmap-documentation-viewer#pretest"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 4,
+    "edges": 3,
+    "runs": 0,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "ubuntu-24.04",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 5.1,
+     "workMin": 4.5,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "windows-2025-vs2026",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 58.9,
+     "runner": "windows-2025-vs2026",
+     "vcpus": null
+    },
+    {
+     "id": "macos-15 arm64",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 4.5,
+     "workMin": 9.6,
+     "runner": "macos-15",
+     "vcpus": 3
+    },
+    {
+     "id": "ubuntu-24.04  CUDA",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 3.7,
+     "workMin": 9.8,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "Build and deploy documentation",
+     "needs": [
+      "build"
+     ],
+     "onPath": false,
+     "blockedMin": 9.8,
+     "queueMin": 0,
+     "workMin": 2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Build and deploy documentation",
+     "to": "build"
+    }
+   ],
+   "flags": [],
+   "chain": [],
+   "pathMinP50": null,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 1,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"windows-2025-vs2026\" runs 61 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "p90 is 6.7× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 268 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Move broad checks to a scheduled sweep",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C++ it applies the principles, without a C++-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 100,
+ "read": {
+  "calls": 100,
+  "fromCache": 0
+ }
+}

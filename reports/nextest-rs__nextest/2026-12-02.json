@@ -1,0 +1,4443 @@
+{
+ "repo": "nextest-rs/nextest",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 4.8,
+  "stars": 3425,
+  "forks": 190,
+  "languages": [
+   [
+    "Rust",
+    99
+   ],
+   [
+    "CSS",
+    0
+   ],
+   [
+    "Shell",
+    0
+   ],
+   [
+    "HTML",
+    0
+   ]
+  ],
+  "linesOfCode": 151000,
+  "files": 815,
+  "sourceFiles": 260,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 131336,
+   "tests": 1189,
+   "integration": 17281,
+   "support": 1194
+  },
+  "testShare": 0.13022601058849995,
+  "packages": {
+   "npm": 0,
+   "cargo": 11,
+   "go": 0,
+   "python": 1
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 10.3,
+  "commitsPerWeekYear": 21.7,
+  "pace": 0.5,
+  "activeAuthors28d": 4,
+  "prsOpenedPerWeek": 8.6,
+  "prsMergedPerWeek": 4.8,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 24.7,
+   "p90": 169.1,
+   "n": 5
+  },
+  "prRunsPerDay": 17,
+  "runsPerMergedPr": 25
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 125,
+  "runsInPeriod": 125,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "small",
+ "headsPerWeek": 24,
+ "score": 43,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 28,
+  "reliability": 82,
+  "efficiency": 48
+ },
+ "detail": {
+  "speed": {
+   "wait": 35,
+   "forSize": 13,
+   "tail": 45
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 57
+  },
+  "efficiency": {
+   "minutesPerPr": 0,
+   "runsPerPr": 35,
+   "setup": 88,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 582,
+  "prBilledMinutesPerDay": 647.9,
+  "jobMinutesPerMergedPr": 856,
+  "prVcpuMinutesPerDay": 2195,
+  "vcpuMinutesPerMergedPr": 3228.1,
+  "expectedVcpuMinutesPerMergedPr": 710.3,
+  "sizedShare": 1,
+  "usdPerMergedPr": 17.69,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.07,
+  "cancelledShare": 0.04,
+  "failedShare": 0.26,
+  "osMatrix": {
+   "minutesShare": 0.58,
+   "jobs": [
+    "Test",
+    "Build checks",
+    "Collect test coverage"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "Build documentation",
+    "step": "Build rustdoc",
+    "runs": 3,
+    "p50Sec": 621,
+    "p90Sec": 644
+   },
+   {
+    "workflow": "Test coverage",
+    "job": "Collect test coverage",
+    "step": "Collect coverage data",
+    "runs": 6,
+    "p50Sec": 351,
+    "p90Sec": 582
+   },
+   {
+    "workflow": "Docs",
+    "job": "Build and deploy documentation",
+    "step": "Build rustdoc",
+    "runs": 3,
+    "p50Sec": 108,
+    "p90Sec": 112
+   },
+   {
+    "workflow": "CI",
+    "job": "Test with Cargo build-dir",
+    "step": "Build cargo-nextest",
+    "runs": 3,
+    "p50Sec": 103,
+    "p90Sec": 115
+   },
+   {
+    "workflow": "CI",
+    "job": "Test archives with a target runner",
+    "step": "Build cargo-nextest",
+    "runs": 3,
+    "p50Sec": 101,
+    "p90Sec": 121
+   },
+   {
+    "workflow": "CI",
+    "job": "Build checks",
+    "step": "Build all targets with all features",
+    "runs": 24,
+    "p50Sec": 66,
+    "p90Sec": 140
+   },
+   {
+    "workflow": "CI",
+    "job": "Lint",
+    "step": "Lint (clippy)",
+    "runs": 6,
+    "p50Sec": 63,
+    "p90Sec": 219
+   },
+   {
+    "workflow": "CI",
+    "job": "Build checks",
+    "step": "Build all targets",
+    "runs": 24,
+    "p50Sec": 61,
+    "p90Sec": 130
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "windows-latest",
+    "jobs": 111,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 6,
+    "queueP90Sec": 787,
+    "setupMinPerJob": 0.62
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 177.6,
+  "expectedWait": 12.9,
+  "workflowsOnPrs": 5
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 25,
+  "ranHeads": 25,
+  "timed": 23,
+  "p50": 26.083333333333332,
+  "p75": 30.783333333333335,
+  "p90": 34.11666666666667,
+  "redRate": 0.28,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.08,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "CI",
+    23
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "CI",
+    7
+   ],
+   [
+    "Docs",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 26.083333333333332
+ },
+ "main": {
+  "heads": 5,
+  "p50": 15.066666666666666,
+  "p90": 16.2,
+  "redRate": 0.2,
+  "redBy": [
+   [
+    "Docs",
+    1
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 32,
+  "spanMin": 27.116666666666667,
+  "jobMinutes": 132.7,
+  "billedMinutes": 150,
+  "subMinuteJobs": 4,
+  "queueP50Sec": 174,
+  "queueP90Sec": 671,
+  "setupShare": 0.1582085765034255,
+  "setupMinPerJob": 0.640625,
+  "critical": {
+   "name": "Test (macos-latest, stable, compat)",
+   "minutes": 5.783333333333333,
+   "shareOfSpan": 0.20304271503803392
+  },
+  "longest": {
+   "name": "Build documentation (ubuntu-latest)",
+   "minutes": 10.35
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    192
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 8,
+  "edges": 2,
+  "matrixJobs": 6,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Test (macos-latest, stable, compat)",
+    "runs": 2
+   },
+   {
+    "name": "Test (macos-latest, stable, local)",
+    "runs": 1
+   },
+   {
+    "name": "Test archives with a runner (destination) (windows-latest, windows-latest)",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "Test (macos-latest, stable, compat)",
+    "minutes": 27.2,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 20,
+    "workMin": 7.2,
+    "setupMin": 1
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 1,
+  "pathMinP50": 27.1,
+  "blockedMinP50": 0,
+  "queueMinP50": 19,
+  "hiddenMinP50": 0,
+  "workMinP50": 8,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "Build checks",
+    "runs": 6,
+    "heldJobs": 2,
+    "jobs": 32,
+    "tookMin": 14,
+    "heldJobMin": 17.3
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46244441885,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 28.5,
+    "path": [
+     "Test (macos-latest, stable, compat)"
+    ],
+    "topBlocker": "Build checks",
+    "jobs": [
+     {
+      "name": "Build nextest-metadata on MSRV (ubuntu-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Lint (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.7,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.7,
+      "workMin": 2.1,
+      "setupMin": 1.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.5,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 2.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a target runner",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.6,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.6,
+      "workMin": 3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-24.04-arm, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.3,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 3.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test with Cargo build-dir",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.5,
+      "endMin": 14.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.5,
+      "workMin": 8.3,
+      "setupMin": 0.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build checks (ubuntu-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.1,
+      "endMin": 4.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.1,
+      "workMin": 2.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-24.04-arm, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.7,
+      "endMin": 6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.7,
+      "workMin": 3.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build documentation (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.9,
+      "endMin": 11,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.9,
+      "workMin": 8.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (macos-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 11.2,
+      "endMin": 17.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 11.2,
+      "workMin": 6.8,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Lint (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.7,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.7,
+      "workMin": 0.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (windows-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.7,
+      "endMin": 9.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.7,
+      "workMin": 6.7,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (macos-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.2,
+      "endMin": 21.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.2,
+      "workMin": 6.4,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (windows-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.6,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 5.5,
+      "setupMin": 1.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (windows-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3,
+      "endMin": 7.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 4.5,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.1,
+      "endMin": 5.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 2.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 21.6,
+      "endMin": 28,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 21.6,
+      "workMin": 6.4,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.3,
+      "endMin": 7.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.2,
+      "workMin": 3.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.9,
+      "endMin": 10.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.9,
+      "workMin": 7.3,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 22.7,
+      "endMin": 28.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 22.7,
+      "workMin": 5.8,
+      "setupMin": 1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (ubuntu-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.7,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 4.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.5,
+      "endMin": 8.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.5,
+      "workMin": 4.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.5,
+      "endMin": 8.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.5,
+      "workMin": 4.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5,
+      "endMin": 9.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 4.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.5,
+      "endMin": 8.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 4.9,
+      "setupMin": 1.1,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.6,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.6,
+      "workMin": 2.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 23.4,
+      "endMin": 26.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 23.4,
+      "workMin": 3.4,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (windows-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.9,
+      "endMin": 11.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 6.3,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5,
+      "endMin": 12.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5,
+      "workMin": 7.2,
+      "setupMin": 1.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a runner (destination) (windows-latest, windows-latest)",
+      "needs": [
+       "test-archive-target-runner",
+       "build-checks"
+      ],
+      "readyMin": 21.5,
+      "createdMin": 21.5,
+      "startMin": 21.6,
+      "endMin": 22,
+      "blockedMin": 21.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a runner (destination) (ubuntu-24.04, ubuntu-latest)",
+      "needs": [
+       "test-archive-target-runner",
+       "build-checks"
+      ],
+      "readyMin": 21.5,
+      "createdMin": 21.5,
+      "startMin": 21.6,
+      "endMin": 21.8,
+      "blockedMin": 21.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46244429323,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 27.2,
+    "path": [
+     "Test (macos-latest, stable, local)"
+    ],
+    "topBlocker": "Build checks",
+    "jobs": [
+     {
+      "name": "Test archives with a target runner",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.5,
+      "endMin": 6.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 4.8,
+      "setupMin": 3.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (windows-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.5,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 7.4,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Lint (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.7,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.6,
+      "workMin": 1.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build documentation (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.9,
+      "endMin": 14.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.9,
+      "workMin": 11.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.4,
+      "endMin": 6.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 4.9,
+      "setupMin": 1.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.8,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 4.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build nextest-metadata on MSRV (ubuntu-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.3,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.2,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (windows-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4,
+      "endMin": 9.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4,
+      "workMin": 5.7,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test with Cargo build-dir",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.1,
+      "endMin": 4.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 0.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.1,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2,
+      "workMin": 3.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-24.04-arm, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.7,
+      "endMin": 7.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.7,
+      "workMin": 3.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Lint (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.2,
+      "endMin": 7.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.2,
+      "workMin": 3.4,
+      "setupMin": 1.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-24.04-arm, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.8,
+      "endMin": 6.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.8,
+      "workMin": 3.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.5,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (macos-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.5,
+      "endMin": 7.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 5.9,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (ubuntu-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3,
+      "endMin": 7.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 4.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (macos-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 14,
+      "endMin": 19,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 14,
+      "workMin": 5,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (ubuntu-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.6,
+      "endMin": 8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.6,
+      "workMin": 3.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.1,
+      "endMin": 8.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 4.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.8,
+      "endMin": 9.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 4.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 19.1,
+      "endMin": 23.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 19.1,
+      "workMin": 4.5,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.8,
+      "endMin": 9.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 4.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.8,
+      "endMin": 7.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 2.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.2,
+      "endMin": 10.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.2,
+      "workMin": 4.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 14.9,
+      "endMin": 22.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 14.9,
+      "workMin": 7.9,
+      "setupMin": 0.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (windows-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.7,
+      "endMin": 10.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 6.1,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 18.2,
+      "endMin": 26,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 18.2,
+      "workMin": 7.8,
+      "setupMin": 1.1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (windows-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.8,
+      "endMin": 10.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 6.1,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 20,
+      "endMin": 27.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 20,
+      "workMin": 7.2,
+      "setupMin": 1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (windows-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5,
+      "endMin": 12.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 7.5,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a runner (destination) (windows-latest, windows-latest)",
+      "needs": [
+       "test-archive-target-runner",
+       "build-checks"
+      ],
+      "readyMin": 19,
+      "createdMin": 19,
+      "startMin": 19.1,
+      "endMin": 19.3,
+      "blockedMin": 19,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a runner (destination) (ubuntu-24.04, ubuntu-latest)",
+      "needs": [
+       "test-archive-target-runner",
+       "build-checks"
+      ],
+      "readyMin": 19,
+      "createdMin": 19,
+      "startMin": 19.1,
+      "endMin": 19.5,
+      "blockedMin": 19,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46206529813,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 11.3,
+    "path": [
+     "Build checks (macos-latest, 1.91)",
+     "Test archives with a runner (destination) (windows-latest, windows-latest)"
+    ],
+    "topBlocker": "Build checks",
+    "jobs": [
+     {
+      "name": "Test archives with a target runner",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 1.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Test with Cargo build-dir",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build documentation (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 10.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Lint (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.5,
+      "setupMin": 1.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build nextest-metadata on MSRV (ubuntu-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.5,
+      "setupMin": 1.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.3,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.6,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.9,
+      "setupMin": 0.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (macos-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.7,
+      "setupMin": 1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build checks (ubuntu-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.9,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build checks (ubuntu-24.04-arm, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (windows-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (macos-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.3,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build checks (ubuntu-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-24.04-arm, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Lint (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (macos-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3,
+      "endMin": 11,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 8,
+      "setupMin": 1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build checks (windows-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.5,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7,
+      "setupMin": 0.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (windows-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.3,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a runner (destination) (ubuntu-24.04, ubuntu-latest)",
+      "needs": [
+       "test-archive-target-runner",
+       "build-checks"
+      ],
+      "readyMin": 11,
+      "createdMin": 11,
+      "startMin": 11.1,
+      "endMin": 11.2,
+      "blockedMin": 11,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a runner (destination) (windows-latest, windows-latest)",
+      "needs": [
+       "test-archive-target-runner",
+       "build-checks"
+      ],
+      "readyMin": 11,
+      "createdMin": 11,
+      "startMin": 11.1,
+      "endMin": 11.3,
+      "blockedMin": 11,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46182684627,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 10.4,
+    "path": [
+     "Build documentation (ubuntu-latest)"
+    ],
+    "topBlocker": "Build checks",
+    "jobs": [
+     {
+      "name": "Build checks (ubuntu-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (windows-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.5,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build documentation (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 10.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (macos-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test archives with a target runner",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.7,
+      "setupMin": 1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (macos-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build nextest-metadata on MSRV (ubuntu-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-24.04-arm, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (windows-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.6,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Lint (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.6,
+      "setupMin": 1.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Lint (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test with Cargo build-dir",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-24.04-arm, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.8,
+      "setupMin": 0.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.3,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.5,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (windows-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.1,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.6,
+      "endMin": 6.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.6,
+      "workMin": 2.6,
+      "setupMin": 0.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (ubuntu-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.4,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.1,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 8.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 8.4,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a runner (destination) (windows-latest, windows-latest)",
+      "needs": [
+       "test-archive-target-runner",
+       "build-checks"
+      ],
+      "readyMin": 6.5,
+      "createdMin": 6.5,
+      "startMin": 6.5,
+      "endMin": 6.9,
+      "blockedMin": 6.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a runner (destination) (ubuntu-24.04, ubuntu-latest)",
+      "needs": [
+       "test-archive-target-runner",
+       "build-checks"
+      ],
+      "readyMin": 6.5,
+      "createdMin": 6.5,
+      "startMin": 6.6,
+      "endMin": 6.9,
+      "blockedMin": 6.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46143500679,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 34.1,
+    "path": [
+     "Test (macos-latest, 1.91, local)"
+    ],
+    "topBlocker": "Build checks",
+    "jobs": [
+     {
+      "name": "Test with Cargo build-dir",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.6,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.6,
+      "workMin": 2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Lint (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.6,
+      "endMin": 6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 3.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.4,
+      "endMin": 7.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.4,
+      "workMin": 2.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build documentation (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.4,
+      "endMin": 12.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.4,
+      "workMin": 9.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build nextest-metadata on MSRV (ubuntu-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.7,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.7,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.3,
+      "endMin": 11.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.3,
+      "workMin": 8.1,
+      "setupMin": 0.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-24.04-arm, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.9,
+      "endMin": 6.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.9,
+      "workMin": 3.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (macos-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 7.2,
+      "endMin": 14,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 7.2,
+      "workMin": 6.8,
+      "setupMin": 0.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build checks (windows-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4,
+      "endMin": 10.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4,
+      "workMin": 6.9,
+      "setupMin": 0.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Lint (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.6,
+      "endMin": 12.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.6,
+      "workMin": 8.1,
+      "setupMin": 1.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4,
+      "endMin": 8.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4,
+      "workMin": 4.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-24.04-arm, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.1,
+      "endMin": 7.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 3.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.8,
+      "endMin": 7.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.8,
+      "workMin": 2.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a target runner",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.5,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 2.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (macos-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 9.7,
+      "endMin": 11.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 9.7,
+      "workMin": 1.9,
+      "setupMin": 0.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build checks (windows-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5,
+      "endMin": 12.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5,
+      "workMin": 7.6,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.9,
+      "endMin": 8.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 3.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.1,
+      "endMin": 9.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 4.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.4,
+      "endMin": 9.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.4,
+      "workMin": 4.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.8,
+      "endMin": 8.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.8,
+      "workMin": 2.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.3,
+      "endMin": 13,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.3,
+      "workMin": 6.8,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.1,
+      "endMin": 10.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.1,
+      "workMin": 4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.7,
+      "endMin": 13.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.7,
+      "workMin": 7.8,
+      "setupMin": 0.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 26.1,
+      "endMin": 34.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 26.1,
+      "workMin": 8,
+      "setupMin": 1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (macos-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 25.2,
+      "endMin": 32.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 25.2,
+      "workMin": 6.9,
+      "setupMin": 0.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (windows-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.1,
+      "endMin": 14.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.1,
+      "workMin": 8.7,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 21.4,
+      "endMin": 29.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 21.4,
+      "workMin": 8.5,
+      "setupMin": 1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (ubuntu-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.4,
+      "endMin": 9.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.4,
+      "workMin": 3.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.8,
+      "endMin": 9.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.8,
+      "workMin": 4.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 22.9,
+      "endMin": 27.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 22.9,
+      "workMin": 4.2,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test archives with a runner (destination) (ubuntu-24.04, ubuntu-latest)",
+      "needs": [
+       "test-archive-target-runner",
+       "build-checks"
+      ],
+      "readyMin": 14,
+      "createdMin": 14,
+      "startMin": 14,
+      "endMin": 14.2,
+      "blockedMin": 14,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a runner (destination) (windows-latest, windows-latest)",
+      "needs": [
+       "test-archive-target-runner",
+       "build-checks"
+      ],
+      "readyMin": 14,
+      "createdMin": 14,
+      "startMin": 14,
+      "endMin": 14.3,
+      "blockedMin": 14,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46143487778,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 27.1,
+    "path": [
+     "Test (macos-latest, stable, compat)"
+    ],
+    "topBlocker": "Build checks",
+    "jobs": [
+     {
+      "name": "Test with Cargo build-dir",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.9,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 0.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.3,
+      "endMin": 8.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.3,
+      "workMin": 8.4,
+      "setupMin": 1.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.5,
+      "endMin": 6.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 4.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Lint (windows-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.5,
+      "endMin": 11.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 8.2,
+      "setupMin": 1.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4,
+      "endMin": 7.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4,
+      "workMin": 3.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.5,
+      "endMin": 8.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 5.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-24.04-arm, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 3.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4,
+      "endMin": 12.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4,
+      "workMin": 8.6,
+      "setupMin": 0.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-24.04-arm, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.4,
+      "endMin": 8.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.4,
+      "workMin": 4.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 17.4,
+      "endMin": 25.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 17.4,
+      "workMin": 7.9,
+      "setupMin": 0.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test archives with a target runner",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.1,
+      "endMin": 6.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.1,
+      "workMin": 3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, 1.91, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.9,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 3.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.1,
+      "endMin": 12.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 8.7,
+      "setupMin": 0.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 13.1,
+      "endMin": 23,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 13.1,
+      "workMin": 9.9,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build nextest-metadata on MSRV (ubuntu-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.7,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (windows-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.9,
+      "endMin": 15,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.9,
+      "workMin": 11.1,
+      "setupMin": 0.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.3,
+      "endMin": 8.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.3,
+      "workMin": 4.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Lint (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.7,
+      "endMin": 5.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 1.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (macos-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.1,
+      "endMin": 18.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.1,
+      "workMin": 3.8,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build checks (macos-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 14.2,
+      "endMin": 17.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 14.2,
+      "workMin": 3.2,
+      "setupMin": 0.4,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build documentation (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.6,
+      "endMin": 14.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.6,
+      "workMin": 8.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-latest, stable)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.6,
+      "endMin": 8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.6,
+      "workMin": 2.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (windows-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.8,
+      "endMin": 13.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.8,
+      "workMin": 7.6,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.1,
+      "endMin": 8.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 3.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (ubuntu-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.1,
+      "endMin": 9.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.1,
+      "workMin": 3.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build checks (ubuntu-latest, 1.91)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.1,
+      "endMin": 9.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.1,
+      "workMin": 3.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (windows-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.4,
+      "endMin": 11.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.4,
+      "workMin": 6.3,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test (macos-latest, 1.91, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 18.3,
+      "endMin": 26.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 18.3,
+      "workMin": 7.9,
+      "setupMin": 1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (macos-latest, stable, compat)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 19,
+      "endMin": 27.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 19,
+      "workMin": 8.1,
+      "setupMin": 1.1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Test (ubuntu-24.04-arm, stable, local)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.1,
+      "endMin": 9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 3.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a runner (destination) (ubuntu-24.04, ubuntu-latest)",
+      "needs": [
+       "test-archive-target-runner",
+       "build-checks"
+      ],
+      "readyMin": 18.9,
+      "createdMin": 18.9,
+      "startMin": 19,
+      "endMin": 19.1,
+      "blockedMin": 18.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Test archives with a runner (destination) (windows-latest, windows-latest)",
+      "needs": [
+       "test-archive-target-runner",
+       "build-checks"
+      ],
+      "readyMin": 18.9,
+      "createdMin": 18.9,
+      "startMin": 19,
+      "endMin": 19.3,
+      "blockedMin": 18.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 888,
+  "over10s": 3,
+  "top": [
+   {
+    "file": "integration-tests::integration test_run",
+    "sec": 13.339,
+    "job": "Test (windows-latest, stable, compat)"
+   },
+   {
+    "file": "nextest-runner reporter::displayer::status_level::tests::should_load_output_consistent_with_helpers",
+    "sec": 12.8,
+    "job": "Test (macos-latest, 1.91, local)"
+   },
+   {
+    "file": "nextest-runner test_command::imp::tests::concurrent_spawns_do_not_inherit_capture_pipes::combined_relative",
+    "sec": 11.448,
+    "job": "Test (macos-latest, 1.91, local)"
+   },
+   {
+    "file": "nextest-runner test_command::imp::tests::concurrent_spawns_do_not_inherit_capture_pipes::split_relative",
+    "sec": 9.05,
+    "job": "Test (macos-latest, 1.91, local)"
+   },
+   {
+    "file": "integration-tests::integration test_show_config_test_groups",
+    "sec": 6.709,
+    "job": "Test (windows-latest, stable, compat)"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 9,
+  "cancelInProgress": true,
+  "pathFilters": false,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": "nextest",
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/ci.yml",
+   "scheduled": ".github/workflows/winget-update.yml",
+   "depCache": ".github/workflows/ci-riscv64.yml",
+   "compilerCache": ".github/workflows/ci-riscv64.yml",
+   "testResults": ".github/workflows/ci.yml",
+   "agentRules": ".claude/skills/prepare-changelog/SKILL.md"
+  },
+  "unknown": [
+   ".github/renovate.json extends a preset kept in another repo, so whether it batches updates can't be read here"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    99
+   ],
+   [
+    "CSS",
+    0
+   ],
+   [
+    "Shell",
+    0
+   ],
+   [
+    "HTML",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "uv",
+    "Cargo"
+   ],
+   "tools": [
+    "Cargo workspace",
+    "just"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 11,
+   "go": 0,
+   "python": 1
+  },
+  "testRunners": [
+   "cargo nextest",
+   "cargo test"
+  ],
+  "lintFormat": [
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "camino",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "clap",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "color-eyre",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "miette",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "proptest",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "target-spec",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "camino-tempfile",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "cfg-if",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "eazip",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "guppy",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "iddqd",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "insta",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "itertools",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "libc",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "pathdiff",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "quick-junit",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "regex",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "shell-words",
+    "ecosystem": "cargo",
+    "packages": 3
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    192
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".claude/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cargo-nextest",
+     "path": "cargo-nextest/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "nextest-filtering",
+      "nextest-metadata",
+      "nextest-runner",
+      "nextest-workspace-hack"
+     ]
+    },
+    {
+     "name": "fixture-data",
+     "path": "fixture-data/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "nextest-metadata",
+      "nextest-workspace-hack"
+     ]
+    },
+    {
+     "name": "integration-tests",
+     "path": "integration-tests/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cargo-nextest",
+      "fixture-data",
+      "nextest-metadata",
+      "nextest-runner",
+      "nextest-workspace-hack"
+     ]
+    },
+    {
+     "name": "internal-test",
+     "path": "internal-test/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "zstd-dict",
+     "path": "internal-tools/zstd-dict/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "nextest-runner",
+      "nextest-workspace-hack"
+     ]
+    },
+    {
+     "name": "nextest-filtering",
+     "path": "nextest-filtering/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "nextest-metadata",
+      "nextest-workspace-hack"
+     ]
+    },
+    {
+     "name": "nextest-filtering-fuzz",
+     "path": "nextest-filtering/fuzz/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "nextest-filtering"
+     ]
+    },
+    {
+     "name": "nextest-metadata",
+     "path": "nextest-metadata/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "nextest-workspace-hack"
+     ]
+    },
+    {
+     "name": "nextest-runner",
+     "path": "nextest-runner/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "fixture-data",
+      "nextest-filtering",
+      "nextest-metadata",
+      "nextest-workspace-hack"
+     ]
+    },
+    {
+     "name": "site",
+     "path": "site/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "nextest-workspace-hack",
+     "path": "workspace-hack/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    }
+   ],
+   "count": 12,
+   "edges": 21,
+   "cycles": [],
+   "maxDepth": 5,
+   "topFanIn": [
+    {
+     "name": "nextest-workspace-hack",
+     "ecosystem": "cargo",
+     "dependents": 7
+    },
+    {
+     "name": "nextest-metadata",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "nextest-filtering",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "nextest-runner",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "fixture-data",
+     "ecosystem": "cargo",
+     "dependents": 2
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 12,
+    "edges": 21
+   },
+   "nodes": [
+    {
+     "id": "nextest-workspace-hack",
+     "dir": "workspace-hack",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 7,
+     "depth": 0
+    },
+    {
+     "id": "nextest-metadata",
+     "dir": "nextest-metadata",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 5,
+     "depth": 1
+    },
+    {
+     "id": "nextest-filtering",
+     "dir": "nextest-filtering",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 3,
+     "depth": 2
+    },
+    {
+     "id": "nextest-runner",
+     "dir": "nextest-runner",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 3,
+     "depth": 3
+    },
+    {
+     "id": "fixture-data",
+     "dir": "fixture-data",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "cargo-nextest",
+     "dir": "cargo-nextest",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 1,
+     "depth": 4
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "integration-tests",
+     "dir": "integration-tests",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 0,
+     "depth": 5
+    },
+    {
+     "id": "internal-test",
+     "dir": "internal-test",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "nextest-filtering-fuzz",
+     "dir": "nextest-filtering/fuzz",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 3
+    },
+    {
+     "id": "site",
+     "dir": "site",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "zstd-dict",
+     "dir": "internal-tools/zstd-dict",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "cargo-nextest",
+     "to": "nextest-filtering",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cargo-nextest",
+     "to": "nextest-metadata",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cargo-nextest",
+     "to": "nextest-runner",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cargo-nextest",
+     "to": "nextest-workspace-hack",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fixture-data",
+     "to": "nextest-metadata",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "fixture-data",
+     "to": "nextest-workspace-hack",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "integration-tests",
+     "to": "cargo-nextest",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "integration-tests",
+     "to": "fixture-data",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "integration-tests",
+     "to": "nextest-metadata",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "integration-tests",
+     "to": "nextest-runner",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "integration-tests",
+     "to": "nextest-workspace-hack",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "zstd-dict",
+     "to": "nextest-runner",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "zstd-dict",
+     "to": "nextest-workspace-hack",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nextest-filtering",
+     "to": "nextest-metadata",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nextest-filtering",
+     "to": "nextest-workspace-hack",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nextest-filtering-fuzz",
+     "to": "nextest-filtering",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nextest-metadata",
+     "to": "nextest-workspace-hack",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nextest-runner",
+     "to": "fixture-data",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nextest-runner",
+     "to": "nextest-filtering",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nextest-runner",
+     "to": "nextest-metadata",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "nextest-runner",
+     "to": "nextest-workspace-hack",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 5,
+   "chain": [
+    "integration-tests",
+    "cargo-nextest",
+    "nextest-runner",
+    "fixture-data",
+    "nextest-metadata",
+    "nextest-workspace-hack"
+   ],
+   "topFanIn": [
+    {
+     "name": "nextest-workspace-hack",
+     "ecosystem": "cargo",
+     "dependents": 7
+    },
+    {
+     "name": "nextest-metadata",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "nextest-filtering",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "nextest-runner",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "fixture-data",
+     "ecosystem": "cargo",
+     "dependents": 2
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 815
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 8,
+    "edges": 2,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Build nextest-metadata on MSRV (ubuntu-latest, 1.91)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1,
+     "workMin": 0.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Lint (windows-latest)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.7,
+     "workMin": 2.1,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build checks (ubuntu-latest, 1.91)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.5,
+     "workMin": 2.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Test archives with a target runner",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.6,
+     "workMin": 3,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "Build checks (ubuntu-24.04-arm, stable)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 1.3,
+     "workMin": 3.2,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Test with Cargo build-dir",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 3,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Test (macos-latest, 1.91, local)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 6.5,
+     "workMin": 8.3,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Build checks (ubuntu-latest, stable)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.1,
+     "workMin": 2.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build checks (ubuntu-24.04-arm, 1.91)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.7,
+     "workMin": 3.3,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Build documentation (ubuntu-latest)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.9,
+     "workMin": 8.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build checks (macos-latest, 1.91)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 11.2,
+     "workMin": 6.8,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Lint (ubuntu-latest)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 3.7,
+     "workMin": 0.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build checks (windows-latest, 1.91)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.7,
+     "workMin": 6.7,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build checks (macos-latest, stable)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 15.2,
+     "workMin": 6.4,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Test (windows-latest, stable, local)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.6,
+     "workMin": 5.5,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build checks (windows-latest, stable)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 3,
+     "workMin": 4.5,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Test (ubuntu-latest, stable, local)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 3,
+     "workMin": 2.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Test (macos-latest, stable, local)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 21.6,
+     "workMin": 6.4,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Test (ubuntu-24.04-arm, stable, local)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 3.2,
+     "workMin": 3.9,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Test (windows-latest, stable, compat)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.9,
+     "workMin": 7.3,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Test (macos-latest, stable, compat)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 22.7,
+     "workMin": 5.8,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Test (ubuntu-latest, 1.91, compat)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 4.7,
+     "workMin": 4.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Test (ubuntu-24.04-arm, 1.91, compat)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 4.5,
+     "workMin": 4.1,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Test (ubuntu-24.04-arm, 1.91, local)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 4.5,
+     "workMin": 4.2,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Test (ubuntu-latest, 1.91, local)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 4.9,
+     "workMin": 4.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Test (ubuntu-24.04-arm, stable, compat)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 3.5,
+     "workMin": 4.9,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Test (ubuntu-latest, stable, compat)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 4.6,
+     "workMin": 2.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Test (macos-latest, 1.91, compat)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 23.4,
+     "workMin": 3.4,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Test (windows-latest, 1.91, local)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 4.8,
+     "workMin": 6.3,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Test (windows-latest, 1.91, compat)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 5,
+     "workMin": 7.2,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Test archives with a runner (destination) (windows-latest, windows-latest)",
+     "needs": [
+      "test-archive-target-runner",
+      "build-checks"
+     ],
+     "onPath": false,
+     "blockedMin": 21.5,
+     "queueMin": 0,
+     "workMin": 0.4,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Test archives with a runner (destination) (ubuntu-24.04, ubuntu-latest)",
+     "needs": [
+      "test-archive-target-runner",
+      "build-checks"
+     ],
+     "onPath": false,
+     "blockedMin": 21.5,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Test archives with a runner (destination) (windows-latest, windows-latest)",
+     "to": "test-archive-target-runner"
+    },
+    {
+     "from": "Test archives with a runner (destination) (windows-latest, windows-latest)",
+     "to": "build-checks"
+    },
+    {
+     "from": "Test archives with a runner (destination) (ubuntu-24.04, ubuntu-latest)",
+     "to": "test-archive-target-runner"
+    },
+    {
+     "from": "Test archives with a runner (destination) (ubuntu-24.04, ubuntu-latest)",
+     "to": "build-checks"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "Test (macos-latest, stable, compat)"
+   ],
+   "pathMinP50": 27.1,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Run only what a change can reach: no path filters or affected-only selection on PR workflows",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "\"Build documentation (ubuntu-latest)\" runs 10 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "3 test files take over 10 s; the slowest, integration-tests::integration test_run, takes 13 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Jobs wait 671 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 42,
+ "read": {
+  "calls": 42,
+  "fromCache": 0
+ }
+}

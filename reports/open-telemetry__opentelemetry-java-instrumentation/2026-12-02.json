@@ -1,0 +1,985 @@
+{
+ "repo": "open-telemetry/opentelemetry-java-instrumentation",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 7.2,
+  "stars": 2673,
+  "forks": 1200,
+  "languages": [
+   [
+    "Java",
+    98
+   ],
+   [
+    "Scala",
+    1
+   ],
+   [
+    "Kotlin",
+    1
+   ],
+   [
+    "Lex",
+    0
+   ]
+  ],
+  "linesOfCode": 887233,
+  "files": 8769,
+  "sourceFiles": 7482,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 471712,
+   "tests": 277761,
+   "integration": 19502,
+   "support": 118258
+  },
+  "testShare": 0.46833394522325367,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 99,
+  "commitsPerWeekYear": 85.7,
+  "pace": 1.1,
+  "activeAuthors28d": 20,
+  "prsOpenedPerWeek": 318.4,
+  "prsMergedPerWeek": 235.9,
+  "botShareOfMergedPrs": 77,
+  "openToMergeHours": {
+   "p50": 8.8,
+   "p90": 16.6,
+   "n": 23
+  },
+  "prRunsPerDay": 936.4,
+  "runsPerMergedPr": 27.8
+ },
+ "window": {
+  "days": 1.2,
+  "runs": 1000,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 0.7
+ },
+ "size": "large",
+ "headsPerWeek": 1322,
+ "score": 29,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 29,
+  "reliability": 18,
+  "efficiency": 43
+ },
+ "detail": {
+  "speed": {
+   "wait": 30,
+   "forSize": 24,
+   "tail": 39
+  },
+  "reliability": {
+   "flakes": 14,
+   "mainRed": 23
+  },
+  "efficiency": {
+   "minutesPerPr": 0,
+   "runsPerPr": 31,
+   "setup": 77,
+   "queue": 100,
+   "shardIdle": null,
+   "path": null,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 64743.6,
+  "prBilledMinutesPerDay": 70445.4,
+  "jobMinutesPerMergedPr": 1921,
+  "prVcpuMinutesPerDay": 258768.1,
+  "vcpuMinutesPerMergedPr": 7677.9,
+  "expectedVcpuMinutesPerMergedPr": 1274.2,
+  "sizedShare": 1,
+  "usdPerMergedPr": 12.47,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.07,
+  "cancelledShare": 0.14,
+  "failedShare": 0.07,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "CodeQL",
+    "job": "Analyze Java",
+    "step": "Perform CodeQL analysis",
+    "runs": 3,
+    "p50Sec": 1489,
+    "p90Sec": 1500
+   },
+   {
+    "workflow": "PR build fake backend images for smoke tests",
+    "job": "buildWindows",
+    "step": "Build Docker image",
+    "runs": 2,
+    "p50Sec": 716,
+    "p90Sec": 734
+   },
+   {
+    "workflow": "PR build gRPC images for smoke tests",
+    "job": "build / build",
+    "step": "Build Java 8 Docker image",
+    "runs": 2,
+    "p50Sec": 472,
+    "p90Sec": 537
+   },
+   {
+    "workflow": "Build pull request",
+    "job": "build / common / build",
+    "step": "Build",
+    "runs": 3,
+    "p50Sec": 444,
+    "p90Sec": 542
+   },
+   {
+    "workflow": "Build pull request",
+    "job": "build / test-latest-deps / testLatestDeps#",
+    "step": "Test",
+    "runs": 12,
+    "p50Sec": 351,
+    "p90Sec": 767
+   },
+   {
+    "workflow": "Build pull request",
+    "job": "build / common / examples",
+    "step": "Local publish of artifacts",
+    "runs": 3,
+    "p50Sec": 255,
+    "p90Sec": 299
+   },
+   {
+    "workflow": "Build pull request",
+    "job": "build / common / test#",
+    "step": "Test",
+    "runs": 84,
+    "p50Sec": 248,
+    "p90Sec": 671
+   },
+   {
+    "workflow": "Build pull request",
+    "job": "build / test-latest-deps / testLatestDeps#",
+    "step": "List tests",
+    "runs": 12,
+    "p50Sec": 219,
+    "p90Sec": 273
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 213,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 3,
+    "setupMinPerJob": 0.91
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 318.6,
+  "expectedWait": 17.6,
+  "workflowsOnPrs": 9
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "how the jobs are wired couldn't be measured"
+  ],
+  "measured": 0.97,
+  "missing": [
+   "efficiency.path"
+  ],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 221,
+  "ranHeads": 211,
+  "timed": 51,
+  "p50": 30.05,
+  "p75": 33.333333333333336,
+  "p90": 41.35,
+  "redRate": 0.17061611374407584,
+  "rerunRate": 0.16113744075829384,
+  "passedOnRerunRate": 0.10426540284360189,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.2559241706161137,
+  "botHeads": 56,
+  "lightHeads": 16,
+  "neverRan": 0,
+  "botPushes": 46,
+  "bots": [
+   [
+    "otelbot[bot]",
+    41
+   ],
+   [
+    "renovate[bot]",
+    4
+   ],
+   [
+    "otelbot-java-instrumentation[bot]",
+    1
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CodeQL",
+    34
+   ],
+   [
+    "Build pull request",
+    17
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/codeql.yml",
+  "redBy": [
+   [
+    "Build pull request",
+    36
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "Comment on test-* label",
+   "PR Automation Comments"
+  ],
+  "heavyWorkflows": [
+   "Build pull request"
+  ],
+  "allPushesP50": 27.25
+ },
+ "main": {
+  "heads": 50,
+  "p50": 42.31666666666667,
+  "p90": 50.516666666666666,
+  "redRate": 0.32,
+  "redBy": [
+   [
+    "Build",
+    16
+   ]
+  ]
+ },
+ "botRunShare": 0.2700573065902579,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 3,
+  "spanMin": 21.833333333333332,
+  "jobMinutes": 30.26666666666667,
+  "billedMinutes": 31,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 2,
+  "queueP90Sec": 2,
+  "setupShare": 0.07969009407858328,
+  "setupMinPerJob": 0.8055555555555555,
+  "critical": {
+   "name": "Analyze Java (none)",
+   "minutes": 21.783333333333335,
+   "shareOfSpan": 0.9986833443054642
+  },
+  "longest": {
+   "name": "Analyze Java (none)",
+   "minutes": 21.783333333333335
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    18
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/codeql.yml"
+  ],
+  "jobs": 4,
+  "edges": 3,
+  "matrixJobs": 0,
+  "reusableCalls": 1,
+  "gateEnd": [
+   {
+    "name": "Analyze Java (none)",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "Analyze Java (none)",
+    "minutes": 21.8,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 21.8,
+    "setupMin": 1.4
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 21.8,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 0,
+  "workMinP50": 21.8,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [
+   "\"workflow-notification\" calls open-telemetry/shared-workflows/.github/workflows/workflow-failure-issue.yml, in another repo, so the jobs inside it are taken as one"
+  ],
+  "perRun": [
+   {
+    "id": 46821555730,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 25.3,
+    "path": [
+     "Analyze Java (none)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Analyze (actions)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyze Kotlin (manual)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.4,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyze Java (none)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 25.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 25.3,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46821189773,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 29.4,
+    "path": [
+     "Analyze Java (none)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Analyze Kotlin (manual)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyze (actions)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyze Java (none)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 29.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 29.4,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46820578944,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 21.8,
+    "path": [
+     "Analyze Java (none)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Analyze Kotlin (manual)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.6,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyze (actions)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyze Java (none)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 21.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 21.8,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46819316856,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 21.6,
+    "path": [
+     "Analyze Java (none)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Analyze (actions)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyze Kotlin (manual)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.6,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyze Java (none)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 21.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 21.6,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46819094591,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 25.9,
+    "path": [
+     "Analyze Java (none)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Analyze Java (none)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 25.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 25.9,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyze (actions)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyze Kotlin (manual)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.2,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46817026458,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 21.3,
+    "path": [
+     "Analyze Java (none)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Analyze (actions)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyze Kotlin (manual)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.6,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Analyze Java (none)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 21.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 21.3,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 67,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": true,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": false,
+  "frozenInstall": true,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   ".github/copilot-instructions.md"
+  ],
+  "agentRules": true,
+  "preCommit": null,
+  "hints": [
+   {
+    "practice": "shardsConfigured",
+    "path": ".github/workflows/build-common.yml",
+    "kind": "word"
+   },
+   {
+    "practice": "preCommit",
+    "path": ".githooks/pre-commit",
+    "kind": "config"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/build-pull-request.yml",
+   "pathFilters": ".github/workflows/metadata-validation.yml",
+   "affected": ".github/workflows/build-pull-request.yml",
+   "scheduled": ".github/workflows/auto-update-otel-sdk.yml",
+   "depCache": ".github/workflows/agent-startup-benchmark.yml",
+   "remoteCache": ".github/workflows/build-common.yml",
+   "frozenInstall": ".github/workflows/draft-release-notes.yml",
+   "timeouts": ".github/workflows/agent-startup-benchmark.yml",
+   "depBotsBatched": ".github/renovate.json5",
+   "agentRules": ".github/instructions/changelog.instructions.md"
+  },
+  "unknown": [
+   "shardsConfigured: .github/workflows/build-common.yml hints at it, in a form the scorer doesn't check (word)",
+   "preCommit: .githooks/pre-commit hints at it, in a form the scorer doesn't check (config)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Java",
+    98
+   ],
+   [
+    "Scala",
+    1
+   ],
+   [
+    "Kotlin",
+    1
+   ],
+   [
+    "Lex",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [],
+   "tools": [
+    "Gradle"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [],
+  "libraries": [],
+  "runners": [
+   [
+    "GitHub-hosted",
+    18
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   ".github/copilot-instructions.md",
+   ".github/instructions"
+  ],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 8769
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 4,
+    "edges": 3,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Analyze (actions)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Analyze Kotlin (manual)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 7.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Analyze Java (none)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 25.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "Analyze Java (none)"
+   ],
+   "pathMinP50": 21.8,
+   "unknown": [
+    "\"workflow-notification\" calls open-telemetry/shared-workflows/.github/workflows/workflow-failure-issue.yml, in another repo, so the jobs inside it are taken as one"
+   ]
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "10% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Java it applies the principles, without a Java-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 86,
+ "read": {
+  "calls": 86,
+  "fromCache": 0
+ }
+}

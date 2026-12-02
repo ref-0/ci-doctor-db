@@ -1,0 +1,4984 @@
+{
+ "repo": "pgroonga/pgroonga",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 11.9,
+  "stars": 763,
+  "forks": 33,
+  "languages": [
+   [
+    "C",
+    72
+   ],
+   [
+    "Ruby",
+    13
+   ],
+   [
+    "PLpgSQL",
+    6
+   ],
+   [
+    "Dockerfile",
+    4
+   ]
+  ],
+  "linesOfCode": 31633,
+  "files": 3836,
+  "sourceFiles": 117,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 27506,
+   "tests": 4128,
+   "integration": 0,
+   "support": 0
+  },
+  "testShare": 0.13048352952209744,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 7,
+  "commitsPerWeekYear": 1.9,
+  "pace": 3.5,
+  "activeAuthors28d": 4,
+  "prsOpenedPerWeek": 10.4,
+  "prsMergedPerWeek": 4.7,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 2.2,
+   "p90": 114.1,
+   "n": 5
+  },
+  "prRunsPerDay": 9.7,
+  "runsPerMergedPr": 14.4
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 72,
+  "runsInPeriod": 72,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "small",
+ "headsPerWeek": 11,
+ "score": 26,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 10,
+  "reliability": 58,
+  "efficiency": 45
+ },
+ "detail": {
+  "speed": {
+   "wait": 14,
+   "forSize": 0,
+   "tail": 22
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 0
+  },
+  "efficiency": {
+   "minutesPerPr": 0,
+   "runsPerPr": 57,
+   "setup": 92,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 1198.7,
+  "prBilledMinutesPerDay": 1260.5,
+  "jobMinutesPerMergedPr": 1770.9,
+  "prVcpuMinutesPerDay": 4643.8,
+  "vcpuMinutesPerMergedPr": 6860.5,
+  "expectedVcpuMinutesPerMergedPr": 424.1,
+  "sizedShare": 1,
+  "usdPerMergedPr": 24.79,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.03,
+  "cancelledShare": 0.16,
+  "failedShare": 0.27,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "macOS",
+    "job": "Test",
+    "step": "Run unit test",
+    "runs": 15,
+    "p50Sec": 902,
+    "p90Sec": 990
+   },
+   {
+    "workflow": "Linux",
+    "job": "Test",
+    "step": "Run unit test",
+    "runs": 21,
+    "p50Sec": 804,
+    "p90Sec": 907
+   },
+   {
+    "workflow": "Windows",
+    "job": "PostgreSQL # + Groonga main",
+    "step": "Run regression test",
+    "runs": 3,
+    "p50Sec": 328,
+    "p90Sec": 342
+   },
+   {
+    "workflow": "Windows",
+    "job": "PostgreSQL #",
+    "step": "Run regression test",
+    "runs": 16,
+    "p50Sec": 320,
+    "p90Sec": 367
+   },
+   {
+    "workflow": "Windows",
+    "job": "PostgreSQL # + Groonga main",
+    "step": "Build Groonga",
+    "runs": 3,
+    "p50Sec": 293,
+    "p90Sec": 484
+   },
+   {
+    "workflow": "macOS",
+    "job": "Test",
+    "step": "Run regression test",
+    "runs": 15,
+    "p50Sec": 228,
+    "p90Sec": 255
+   },
+   {
+    "workflow": "Windows",
+    "job": "PostgreSQL # + Groonga main",
+    "step": "Run unit test",
+    "runs": 3,
+    "p50Sec": 188,
+    "p90Sec": 240
+   },
+   {
+    "workflow": "Windows",
+    "job": "PostgreSQL #",
+    "step": "Run unit test",
+    "runs": 16,
+    "p50Sec": 184,
+    "p90Sec": 242
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 264,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 1419,
+    "queueP90Sec": 2434,
+    "setupMinPerJob": 1.17
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 106,
+  "expectedWait": 13.7,
+  "workflowsOnPrs": 6
+ },
+ "evidence": {
+  "confidence": "low",
+  "reasons": [
+   "6 pushes were timed, under 10"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 12,
+  "ranHeads": 12,
+  "timed": 6,
+  "p50": 49,
+  "p75": 55.016666666666666,
+  "p90": 65.11666666666666,
+  "redRate": 0.5833333333333334,
+  "rerunRate": 0.16666666666666666,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.3333333333333333,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Package",
+    6
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/package.yml",
+  "redBy": [
+   [
+    "macOS",
+    4
+   ],
+   [
+    "Package",
+    3
+   ],
+   [
+    "Linux",
+    2
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Package",
+   "Linux",
+   "Windows"
+  ],
+  "allPushesP50": 49
+ },
+ "main": {
+  "heads": 5,
+  "p50": 43.71666666666667,
+  "p90": 67.63333333333334,
+  "redRate": 0.6,
+  "redBy": [
+   [
+    "Package",
+    2
+   ],
+   [
+    "Linux",
+    2
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 3,
+  "jobs": 62,
+  "spanMin": 48.983333333333334,
+  "jobMinutes": 444.3666666666667,
+  "billedMinutes": 474,
+  "subMinuteJobs": 2,
+  "queueP50Sec": 1429,
+  "queueP90Sec": 2260,
+  "setupShare": 0.08681425089318508,
+  "setupMinPerJob": 0.5946236559139785,
+  "critical": {
+   "name": "Prepare for release",
+   "minutes": 0.2833333333333333,
+   "shareOfSpan": 0.006124532153793807
+  },
+  "longest": {
+   "name": "Linux (postgresql-18-pgdg-pgroonga-almalinux-8)",
+   "minutes": 11.75
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    196
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 3,
+  "runsUsed": 3,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/package.yml"
+  ],
+  "jobs": 3,
+  "edges": 2,
+  "matrixJobs": 1,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Prepare for release",
+    "runs": 3
+   }
+  ],
+  "chain": [
+   {
+    "name": "Source",
+    "minutes": 0.3,
+    "share": 0,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.2,
+    "setupMin": 0.1
+   },
+   {
+    "name": "Linux (postgresql-15-pgdg-pgroonga-almalinux-10)",
+    "minutes": 48.5,
+    "share": 0.99,
+    "blockedMin": 0.3,
+    "hiddenMin": 0,
+    "queueMin": 38.5,
+    "workMin": 10,
+    "setupMin": 0.6
+   },
+   {
+    "name": "Prepare for release",
+    "minutes": 0.3,
+    "share": 0.01,
+    "blockedMin": 48.7,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.3,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 3,
+  "pathJobsP50": 3,
+  "pathMinP50": 49,
+  "blockedMinP50": 48.7,
+  "queueMinP50": 38.6,
+  "hiddenMinP50": 0,
+  "workMinP50": 10.4,
+  "setupInPathMinP50": 0.7,
+  "topBlockers": [
+   {
+    "name": "Linux",
+    "runs": 3,
+    "heldJobs": 1,
+    "jobs": 62,
+    "tookMin": 48.5,
+    "heldJobMin": 48.5
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46373648755,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 65.1,
+    "path": [
+     "Source",
+     "Linux (postgresql-15-pgdg-pgroonga-almalinux-10)",
+     "Prepare for release"
+    ],
+    "topBlocker": "Linux",
+    "jobs": [
+     {
+      "name": "Source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 1.8,
+      "endMin": 9.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 1.5,
+      "workMin": 7.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 2.2,
+      "endMin": 10.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 7.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 17,
+      "endMin": 24.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 16.7,
+      "workMin": 7.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 17.4,
+      "endMin": 23.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 17.1,
+      "workMin": 6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 9.6,
+      "endMin": 17.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 9.3,
+      "workMin": 7.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 17.3,
+      "endMin": 23.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 17,
+      "workMin": 6.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 19.6,
+      "endMin": 27.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 19.3,
+      "workMin": 8.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 18.9,
+      "endMin": 25.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 18.6,
+      "workMin": 7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 18.2,
+      "endMin": 24.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 17.9,
+      "workMin": 6.7,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 17.4,
+      "endMin": 28.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 17.1,
+      "workMin": 11,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 26.8,
+      "endMin": 33.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 26.5,
+      "workMin": 7,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 17.4,
+      "endMin": 22.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 17.1,
+      "workMin": 5.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 10.1,
+      "endMin": 20.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 9.8,
+      "workMin": 10.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 15.2,
+      "endMin": 21.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 14.9,
+      "workMin": 6.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 26.5,
+      "endMin": 33.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 26.2,
+      "workMin": 6.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 18.6,
+      "endMin": 26.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 18.3,
+      "workMin": 8.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 15.9,
+      "endMin": 24,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 15.6,
+      "workMin": 8.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 24.7,
+      "endMin": 30.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 24.4,
+      "workMin": 6.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 23.9,
+      "endMin": 30,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 23.6,
+      "workMin": 6,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 24.9,
+      "endMin": 30.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 24.6,
+      "workMin": 5.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 28.3,
+      "endMin": 36.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 28,
+      "workMin": 7.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 25.1,
+      "endMin": 32.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 24.8,
+      "workMin": 7.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 24.5,
+      "endMin": 32.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 24.2,
+      "workMin": 7.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 20.3,
+      "endMin": 29.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 20,
+      "workMin": 9.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 23.5,
+      "endMin": 31.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 23.2,
+      "workMin": 8.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 22.1,
+      "endMin": 28.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 21.8,
+      "workMin": 6.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 23.4,
+      "endMin": 34.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 23.1,
+      "workMin": 10.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 31.5,
+      "endMin": 37.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 31.2,
+      "workMin": 6.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 28.4,
+      "endMin": 36.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 28.1,
+      "workMin": 8.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 20.4,
+      "endMin": 31.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 20.1,
+      "workMin": 11,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 27.7,
+      "endMin": 34.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 27.4,
+      "workMin": 6.6,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 20.8,
+      "endMin": 27.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 20.5,
+      "workMin": 7.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 27.8,
+      "endMin": 33.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 27.5,
+      "workMin": 5.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 23,
+      "endMin": 28.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 22.7,
+      "workMin": 5.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 21.5,
+      "endMin": 27.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 21.2,
+      "workMin": 6.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 51.7,
+      "endMin": 58,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 51.4,
+      "workMin": 6.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 25.9,
+      "endMin": 31.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 25.6,
+      "workMin": 5.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 57.3,
+      "endMin": 64.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 57,
+      "workMin": 7.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 36.2,
+      "endMin": 43,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 35.9,
+      "workMin": 6.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 28,
+      "endMin": 33.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 27.7,
+      "workMin": 5.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 51.7,
+      "endMin": 57.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 51.4,
+      "workMin": 5.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 28.6,
+      "endMin": 35.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 28.3,
+      "workMin": 6.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 45.9,
+      "endMin": 52,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 45.6,
+      "workMin": 6.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 40.3,
+      "endMin": 47.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 40,
+      "workMin": 7,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 52,
+      "endMin": 63.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 51.7,
+      "workMin": 11.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 41.3,
+      "endMin": 48.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 41,
+      "workMin": 7.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 28.9,
+      "endMin": 36.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 28.6,
+      "workMin": 7.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 33.7,
+      "endMin": 39.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 33.4,
+      "workMin": 5.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 49,
+      "endMin": 59.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 48.7,
+      "workMin": 10.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 43,
+      "endMin": 49,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 42.7,
+      "workMin": 5.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 33.4,
+      "endMin": 41.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 33.1,
+      "workMin": 7.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 50.5,
+      "endMin": 59.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 50.2,
+      "workMin": 8.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 51.2,
+      "endMin": 58.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 50.9,
+      "workMin": 7.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 21.6,
+      "endMin": 28.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 21.3,
+      "workMin": 7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 57.2,
+      "endMin": 63.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 56.9,
+      "workMin": 6.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 24,
+      "endMin": 31.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 23.7,
+      "workMin": 7.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 52.1,
+      "endMin": 57.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 51.8,
+      "workMin": 5.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 49.8,
+      "endMin": 62.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 49.5,
+      "workMin": 12.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 33.6,
+      "endMin": 40.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 33.3,
+      "workMin": 6.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 55.7,
+      "endMin": 62.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 55.4,
+      "workMin": 6.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Prepare for release",
+      "needs": [
+       "linux"
+      ],
+      "readyMin": 64.4,
+      "createdMin": 64.4,
+      "startMin": 64.8,
+      "endMin": 65.1,
+      "blockedMin": 64.4,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 45826932943,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 49,
+    "path": [
+     "Source",
+     "Linux (postgresql-14-pgdg-pgroonga-almalinux-10)",
+     "Prepare for release"
+    ],
+    "topBlocker": "Linux",
+    "jobs": [
+     {
+      "name": "Source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-19-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2,
+      "endMin": 8.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 1.8,
+      "workMin": 6.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 26.9,
+      "endMin": 38.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 26.8,
+      "workMin": 11.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.5,
+      "endMin": 9.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2.3,
+      "workMin": 6.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-19-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 25.4,
+      "endMin": 31.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 25.3,
+      "workMin": 5.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.4,
+      "endMin": 7.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 6.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-19-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 14,
+      "endMin": 20.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 13.8,
+      "workMin": 6.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-19-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 14.6,
+      "endMin": 20.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 14.4,
+      "workMin": 5.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 15.4,
+      "endMin": 21.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 15.3,
+      "workMin": 6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 11.1,
+      "endMin": 16.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 11,
+      "workMin": 5.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 33.9,
+      "endMin": 40.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 33.7,
+      "workMin": 6.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 14.8,
+      "endMin": 21.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 14.6,
+      "workMin": 7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-19-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 18.7,
+      "endMin": 24.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 18.6,
+      "workMin": 6.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 17.3,
+      "endMin": 24.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 17.1,
+      "workMin": 7.1,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 20.5,
+      "endMin": 26.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 20.4,
+      "workMin": 6.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-19-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 23.9,
+      "endMin": 31.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 23.7,
+      "workMin": 7.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 18.7,
+      "endMin": 26.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 18.6,
+      "workMin": 7.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 20.8,
+      "endMin": 28.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 20.6,
+      "workMin": 7.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 15.2,
+      "endMin": 26.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 15,
+      "workMin": 11.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 17.6,
+      "endMin": 23.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 17.4,
+      "workMin": 6.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 16.9,
+      "endMin": 27.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 16.7,
+      "workMin": 10.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 21.8,
+      "endMin": 32.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 21.6,
+      "workMin": 10.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 24.6,
+      "endMin": 32.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 24.4,
+      "workMin": 8.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-19-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 26.3,
+      "endMin": 32.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 26.1,
+      "workMin": 5.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 16.2,
+      "endMin": 23.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 16,
+      "workMin": 7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 34.7,
+      "endMin": 41.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 34.5,
+      "workMin": 6.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 20.2,
+      "endMin": 28.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 20,
+      "workMin": 7.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 23.2,
+      "endMin": 33.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 23,
+      "workMin": 10.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 26.6,
+      "endMin": 32.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 26.4,
+      "workMin": 5.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 28.7,
+      "endMin": 34.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 28.5,
+      "workMin": 5.9,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 20.5,
+      "endMin": 26.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 20.3,
+      "workMin": 5.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 23.9,
+      "endMin": 31.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 23.7,
+      "workMin": 7.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 33.9,
+      "endMin": 40.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 33.8,
+      "workMin": 6.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 17,
+      "endMin": 24.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 16.8,
+      "workMin": 7.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 26.1,
+      "endMin": 32.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 26,
+      "workMin": 6.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 26.4,
+      "endMin": 32.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 26.2,
+      "workMin": 6.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 21.5,
+      "endMin": 26.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 21.3,
+      "workMin": 5.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-19-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 37.1,
+      "endMin": 43.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 36.9,
+      "workMin": 6.7,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 24.9,
+      "endMin": 30.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 24.7,
+      "workMin": 5.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 33.2,
+      "endMin": 40.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 33,
+      "workMin": 7.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 20.1,
+      "endMin": 30.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 19.9,
+      "workMin": 10.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 7.2,
+      "endMin": 15.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 7,
+      "workMin": 8.2,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-19-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 27.9,
+      "endMin": 36.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 27.7,
+      "workMin": 8.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 24.4,
+      "endMin": 32.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 24.3,
+      "workMin": 7.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 30.4,
+      "endMin": 37.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 30.2,
+      "workMin": 6.7,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 32.9,
+      "endMin": 38.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 32.8,
+      "workMin": 6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 30.6,
+      "endMin": 38,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 30.4,
+      "workMin": 7.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 32.7,
+      "endMin": 40,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 32.5,
+      "workMin": 7.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 31.3,
+      "endMin": 37.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 31.1,
+      "workMin": 6.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-19-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 31.1,
+      "endMin": 37.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 31,
+      "workMin": 6.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 32.2,
+      "endMin": 39.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 32,
+      "workMin": 7.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 32.5,
+      "endMin": 40.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 32.3,
+      "workMin": 7.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 37.7,
+      "endMin": 43.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 37.5,
+      "workMin": 5.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 32.2,
+      "endMin": 39.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 32,
+      "workMin": 7.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 32.3,
+      "endMin": 38,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 32.1,
+      "workMin": 5.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 30.9,
+      "endMin": 37.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 30.7,
+      "workMin": 6.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 28.1,
+      "endMin": 35.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 28,
+      "workMin": 7.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 27.1,
+      "endMin": 33.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 27,
+      "workMin": 6.7,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 32.9,
+      "endMin": 39.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 32.7,
+      "workMin": 6.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 16.7,
+      "endMin": 23.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 16.5,
+      "workMin": 7.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 37.1,
+      "endMin": 44.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 36.9,
+      "workMin": 7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 26.8,
+      "endMin": 33.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 26.7,
+      "workMin": 6.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 31.8,
+      "endMin": 37.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 31.6,
+      "workMin": 6.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 35.2,
+      "endMin": 43.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 35.1,
+      "workMin": 8.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 36.2,
+      "endMin": 43.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 36.1,
+      "workMin": 7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 38,
+      "endMin": 45.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 37.8,
+      "workMin": 7.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 37.7,
+      "endMin": 43.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 37.5,
+      "workMin": 5.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 38.7,
+      "endMin": 48.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 38.5,
+      "workMin": 10,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 38.9,
+      "endMin": 46.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 38.8,
+      "workMin": 7.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 38,
+      "endMin": 45,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 37.8,
+      "workMin": 7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 37.9,
+      "endMin": 48.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 37.7,
+      "workMin": 10.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Prepare for release",
+      "needs": [
+       "linux"
+      ],
+      "readyMin": 48.7,
+      "createdMin": 48.7,
+      "startMin": 48.7,
+      "endMin": 49,
+      "blockedMin": 48.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 45548861833,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 41.5,
+    "path": [
+     "Source",
+     "Linux (postgresql-16-pgdg-pgroonga-almalinux-8)",
+     "Prepare for release"
+    ],
+    "topBlocker": "Linux",
+    "jobs": [
+     {
+      "name": "Source",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 2.2,
+      "endMin": 7.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 5.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 2.2,
+      "endMin": 7.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 5.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 12.5,
+      "endMin": 18.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 12.2,
+      "workMin": 6.3,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 17,
+      "endMin": 23.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 16.7,
+      "workMin": 6.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 15.6,
+      "endMin": 22.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 15.3,
+      "workMin": 7.1,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 2.5,
+      "endMin": 9.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 2.3,
+      "workMin": 7.3,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 7.3,
+      "endMin": 12.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 7.1,
+      "workMin": 5.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 13.5,
+      "endMin": 20.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 13.3,
+      "workMin": 6.6,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 20.1,
+      "endMin": 26.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 19.8,
+      "workMin": 6,
+      "setupMin": 1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 12.8,
+      "endMin": 18.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 12.5,
+      "workMin": 5.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 22.2,
+      "endMin": 28.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 21.9,
+      "workMin": 6.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 28,
+      "endMin": 37.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 27.8,
+      "workMin": 9.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 18.7,
+      "endMin": 24.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 18.5,
+      "workMin": 6.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 9.9,
+      "endMin": 15.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 9.6,
+      "workMin": 5.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 12,
+      "endMin": 16.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 11.8,
+      "workMin": 4.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 24.8,
+      "endMin": 31.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 24.5,
+      "workMin": 6.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 23,
+      "endMin": 29.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 22.7,
+      "workMin": 6.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 16.5,
+      "endMin": 22.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 16.2,
+      "workMin": 6.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 15.5,
+      "endMin": 22.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 15.2,
+      "workMin": 7.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 18.8,
+      "endMin": 33.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 18.5,
+      "workMin": 14.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 15.9,
+      "endMin": 24.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 15.6,
+      "workMin": 8.2,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 17,
+      "endMin": 22.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 16.7,
+      "workMin": 5.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 16.8,
+      "endMin": 22.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 16.5,
+      "workMin": 5.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 20.2,
+      "endMin": 28,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 19.9,
+      "workMin": 7.8,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 28.3,
+      "endMin": 34.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 28.1,
+      "workMin": 6.3,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 17.2,
+      "endMin": 23.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 16.9,
+      "workMin": 6.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 14.7,
+      "endMin": 23.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 14.5,
+      "workMin": 8.7,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 24.3,
+      "endMin": 32.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 24,
+      "workMin": 8.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 17,
+      "endMin": 22.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 16.7,
+      "workMin": 5.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 16.9,
+      "endMin": 25.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 16.6,
+      "workMin": 8.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 24.1,
+      "endMin": 31.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 23.8,
+      "workMin": 7.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-18-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 22.9,
+      "endMin": 30,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 22.6,
+      "workMin": 7.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 30.4,
+      "endMin": 41.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 30.1,
+      "workMin": 10.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 27.8,
+      "endMin": 39.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 27.6,
+      "workMin": 12,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 29.8,
+      "endMin": 36.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 29.6,
+      "workMin": 7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 22.3,
+      "endMin": 27.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 22.1,
+      "workMin": 5.5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 31.7,
+      "endMin": 39.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 31.4,
+      "workMin": 7.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 30.9,
+      "endMin": 36.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 30.7,
+      "workMin": 5.4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 22.7,
+      "endMin": 28.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 22.5,
+      "workMin": 6.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-resolute-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 30,
+      "endMin": 35.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 29.7,
+      "workMin": 5.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 17.9,
+      "endMin": 24.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 17.6,
+      "workMin": 6.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 30.1,
+      "endMin": 36.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 29.8,
+      "workMin": 6.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 24.9,
+      "endMin": 31.6,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 24.6,
+      "workMin": 6.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-debian-trixie-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 16.5,
+      "endMin": 23,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 16.2,
+      "workMin": 6.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 32.3,
+      "endMin": 39.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 32,
+      "workMin": 7.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-16-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 22.2,
+      "endMin": 29.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 22,
+      "workMin": 7.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-noble-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 29.6,
+      "endMin": 35.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 29.3,
+      "workMin": 6.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 23.5,
+      "endMin": 29.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 23.2,
+      "workMin": 5.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-jammy-arm64)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 27.2,
+      "endMin": 32.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 27,
+      "workMin": 5.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 28.8,
+      "endMin": 39.1,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 28.5,
+      "workMin": 10.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 31.2,
+      "endMin": 36.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 30.9,
+      "workMin": 5.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-almalinux-8)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 26.1,
+      "endMin": 36.5,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 25.9,
+      "workMin": 10.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 23,
+      "endMin": 30.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 22.7,
+      "workMin": 7.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-almalinux-9)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 24.1,
+      "endMin": 32.9,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 23.8,
+      "workMin": 8.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 25.1,
+      "endMin": 32.2,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 24.8,
+      "workMin": 7.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-resolute)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 31.6,
+      "endMin": 38.7,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 31.3,
+      "workMin": 7.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-jammy)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 23.6,
+      "endMin": 30.3,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 23.3,
+      "workMin": 6.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-noble)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 29.1,
+      "endMin": 35.4,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 28.8,
+      "workMin": 6.3,
+      "setupMin": 0.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-15-pgdg-pgroonga-debian-trixie)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 22.9,
+      "endMin": 29.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 22.6,
+      "workMin": 6.9,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux (postgresql-14-pgdg-pgroonga-almalinux-10)",
+      "needs": [
+       "source"
+      ],
+      "readyMin": 0.3,
+      "createdMin": 0.3,
+      "startMin": 32.5,
+      "endMin": 38.8,
+      "blockedMin": 0.3,
+      "hiddenMin": 0,
+      "queueMin": 32.3,
+      "workMin": 6.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Prepare for release",
+      "needs": [
+       "linux"
+      ],
+      "readyMin": 41.2,
+      "createdMin": 41.2,
+      "startMin": 41.3,
+      "endMin": 41.5,
+      "blockedMin": 41.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 7,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": false,
+  "agentsMd": [
+   ".github/copilot-instructions.md"
+  ],
+  "agentRules": false,
+  "preCommit": true,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/lint.yml",
+   "pathFilters": ".github/workflows/release.yml",
+   "scheduled": ".github/workflows/linux.yml",
+   "depCache": ".github/workflows/lint.yml",
+   "compilerCache": ".github/workflows/package.yml",
+   "stableCacheKeys": ".github/workflows/lint.yml",
+   "timeouts": ".github/workflows/linux.yml",
+   "preCommit": ".pre-commit-config.yaml"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "C",
+    72
+   ],
+   [
+    "Ruby",
+    13
+   ],
+   [
+    "PLpgSQL",
+    6
+   ],
+   [
+    "Dockerfile",
+    4
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Bundler"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [],
+  "libraries": [
+   {
+    "name": "octokit",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "rake",
+    "ecosystem": "ruby",
+    "packages": 1
+   },
+   {
+    "name": "test-unit",
+    "ecosystem": "ruby",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    196
+   ]
+  ],
+  "agentFiles": [
+   ".github/copilot-instructions.md"
+  ],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 3836
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 3,
+    "edges": 2,
+    "runs": 3,
+    "runsOf": 3
+   },
+   "nodes": [
+    {
+     "id": "Source",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-noble)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 1.5,
+     "workMin": 7.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgdg-pgroonga-debian-trixie)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 1.9,
+     "workMin": 7.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-jammy)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 16.7,
+     "workMin": 7.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-jammy-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 17.1,
+     "workMin": 6,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-18-pgdg-pgroonga-almalinux-10)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 9.3,
+     "workMin": 7.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-resolute-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 17,
+     "workMin": 6.6,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-18-pgdg-pgroonga-almalinux-9)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 19.3,
+     "workMin": 8.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-18-pgroonga-ubuntu-resolute)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 18.6,
+     "workMin": 7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-resolute)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 17.9,
+     "workMin": 6.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-18-pgdg-pgroonga-almalinux-8)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 17.1,
+     "workMin": 11,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-18-pgdg-pgroonga-debian-trixie)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 26.5,
+     "workMin": 7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-noble-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 17.1,
+     "workMin": 5.5,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgdg-pgroonga-almalinux-8)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 9.8,
+     "workMin": 10.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgdg-pgroonga-debian-trixie-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 14.9,
+     "workMin": 6.3,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-18-pgdg-pgroonga-debian-trixie-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 26.2,
+     "workMin": 6.9,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-noble)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 18.3,
+     "workMin": 8.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgdg-pgroonga-almalinux-9)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 15.6,
+     "workMin": 8.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-resolute-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 24.4,
+     "workMin": 6.2,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-resolute)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 23.6,
+     "workMin": 6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-jammy-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 24.6,
+     "workMin": 5.7,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgdg-pgroonga-almalinux-10)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 28,
+     "workMin": 7.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-jammy)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 24.8,
+     "workMin": 7.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgroonga-debian-trixie)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 24.2,
+     "workMin": 7.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-16-pgdg-pgroonga-almalinux-9)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 20,
+     "workMin": 9.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-jammy)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 23.2,
+     "workMin": 8.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgroonga-debian-trixie-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 21.8,
+     "workMin": 6.2,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-15-pgdg-pgroonga-almalinux-8)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 23.1,
+     "workMin": 10.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-16-pgdg-pgroonga-debian-trixie-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 31.2,
+     "workMin": 6.4,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-noble)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 28.1,
+     "workMin": 8.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-16-pgdg-pgroonga-almalinux-8)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 20.1,
+     "workMin": 11,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-resolute)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 27.4,
+     "workMin": 6.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-16-pgdg-pgroonga-debian-trixie)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 20.5,
+     "workMin": 7.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-noble-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 27.5,
+     "workMin": 5.5,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-jammy-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 22.7,
+     "workMin": 5.9,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-jammy-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 21.2,
+     "workMin": 6.1,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-15-pgdg-pgroonga-debian-trixie-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 51.4,
+     "workMin": 6.3,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-resolute-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 25.6,
+     "workMin": 5.6,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-15-pgdg-pgroonga-almalinux-10)",
+     "needs": [
+      "source"
+     ],
+     "onPath": true,
+     "blockedMin": 0.3,
+     "queueMin": 57,
+     "workMin": 7.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-noble-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 35.9,
+     "workMin": 6.8,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-resolute-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 27.7,
+     "workMin": 5.6,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-jammy-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 51.4,
+     "workMin": 5.6,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-jammy)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 28.3,
+     "workMin": 6.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-14-pgdg-pgroonga-almalinux-9)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 45.6,
+     "workMin": 6.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-15-pgdg-pgroonga-almalinux-9)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 40,
+     "workMin": 7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-16-pgroonga-ubuntu-noble)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 51.7,
+     "workMin": 11.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-noble)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 41,
+     "workMin": 7.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-15-pgdg-pgroonga-debian-trixie)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 28.6,
+     "workMin": 7.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-resolute-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 33.4,
+     "workMin": 5.8,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-14-pgdg-pgroonga-almalinux-8)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 48.7,
+     "workMin": 10.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-14-pgdg-pgroonga-debian-trixie-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 42.7,
+     "workMin": 5.9,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-jammy)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 33.1,
+     "workMin": 7.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-resolute)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 50.2,
+     "workMin": 8.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-14-pgdg-pgroonga-debian-trixie)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 50.9,
+     "workMin": 7.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-resolute)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 21.3,
+     "workMin": 7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-14-pgdg-pgroonga-almalinux-10)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 56.9,
+     "workMin": 6.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-14-pgroonga-ubuntu-jammy)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 23.7,
+     "workMin": 7.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-16-pgdg-pgroonga-almalinux-10)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 51.8,
+     "workMin": 5.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-noble)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 49.5,
+     "workMin": 12.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-noble-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 33.3,
+     "workMin": 6.6,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-noble-arm64)",
+     "needs": [
+      "source"
+     ],
+     "onPath": false,
+     "blockedMin": 0.3,
+     "queueMin": 55.4,
+     "workMin": 6.5,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Prepare for release",
+     "needs": [
+      "linux"
+     ],
+     "onPath": true,
+     "blockedMin": 64.4,
+     "queueMin": 0.5,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-noble)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgdg-pgroonga-debian-trixie)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-jammy)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-jammy-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-18-pgdg-pgroonga-almalinux-10)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-resolute-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-18-pgdg-pgroonga-almalinux-9)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-18-pgroonga-ubuntu-resolute)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-resolute)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-18-pgdg-pgroonga-almalinux-8)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-18-pgdg-pgroonga-debian-trixie)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-18-pgdg-pgroonga-ubuntu-noble-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgdg-pgroonga-almalinux-8)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgdg-pgroonga-debian-trixie-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-18-pgdg-pgroonga-debian-trixie-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-noble)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgdg-pgroonga-almalinux-9)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-resolute-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-resolute)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-jammy-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgdg-pgroonga-almalinux-10)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-jammy)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgroonga-debian-trixie)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-16-pgdg-pgroonga-almalinux-9)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-jammy)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgroonga-debian-trixie-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-15-pgdg-pgroonga-almalinux-8)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-16-pgdg-pgroonga-debian-trixie-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-noble)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-16-pgdg-pgroonga-almalinux-8)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-resolute)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-16-pgdg-pgroonga-debian-trixie)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-17-pgdg-pgroonga-ubuntu-noble-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-jammy-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-jammy-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-15-pgdg-pgroonga-debian-trixie-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-resolute-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-15-pgdg-pgroonga-almalinux-10)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-noble-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-resolute-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-jammy-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-jammy)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-14-pgdg-pgroonga-almalinux-9)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-15-pgdg-pgroonga-almalinux-9)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-16-pgroonga-ubuntu-noble)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-15-pgdg-pgroonga-ubuntu-noble)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-15-pgdg-pgroonga-debian-trixie)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-resolute-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-14-pgdg-pgroonga-almalinux-8)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-14-pgdg-pgroonga-debian-trixie-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-jammy)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-resolute)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-14-pgdg-pgroonga-debian-trixie)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-resolute)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-14-pgdg-pgroonga-almalinux-10)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-14-pgroonga-ubuntu-jammy)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-16-pgdg-pgroonga-almalinux-10)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-noble)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-14-pgdg-pgroonga-ubuntu-noble-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Linux (postgresql-16-pgdg-pgroonga-ubuntu-noble-arm64)",
+     "to": "source"
+    },
+    {
+     "from": "Prepare for release",
+     "to": "linux"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "Source",
+    "Linux (postgresql-15-pgdg-pgroonga-almalinux-10)",
+    "Prepare for release"
+   ],
+   "pathMinP50": 49,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"Linux (postgresql-18-pgdg-pgroonga-almalinux-8)\" runs 12 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "Jobs wait 2260 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C it applies the principles, without a C-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 47,
+ "read": {
+  "calls": 47,
+  "fromCache": 0
+ }
+}

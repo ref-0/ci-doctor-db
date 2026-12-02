@@ -1,0 +1,2997 @@
+{
+ "repo": "jdx/mise",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 3.9,
+  "stars": 36717,
+  "forks": 1562,
+  "languages": [
+   [
+    "Rust",
+    82
+   ],
+   [
+    "Shell",
+    15
+   ],
+   [
+    "PowerShell",
+    1
+   ],
+   [
+    "Python",
+    0
+   ]
+  ],
+  "linesOfCode": 968267,
+  "files": 6126,
+  "sourceFiles": 1388,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 940116,
+   "tests": 25699,
+   "integration": 2301,
+   "support": 151
+  },
+  "testShare": 0.02907338174651114,
+  "packages": {
+   "npm": 1,
+   "cargo": 22,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 114.9,
+  "pace": 1.3,
+  "activeAuthors28d": "≥4",
+  "prsOpenedPerWeek": 183.7,
+  "prsMergedPerWeek": 207.6,
+  "botShareOfMergedPrs": 10,
+  "openToMergeHours": {
+   "p50": 1.8,
+   "p90": 15.8,
+   "n": 90
+  },
+  "prRunsPerDay": 1895,
+  "runsPerMergedPr": 63.9
+ },
+ "window": {
+  "days": 0.5,
+  "runs": 1000,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 2.6
+ },
+ "size": "large",
+ "headsPerWeek": 1740,
+ "score": 29,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 8,
+  "reliability": 71,
+  "efficiency": 48
+ },
+ "detail": {
+  "speed": {
+   "wait": 13,
+   "forSize": 0,
+   "tail": 16
+  },
+  "reliability": {
+   "flakes": 76,
+   "mainRed": 66
+  },
+  "efficiency": {
+   "minutesPerPr": 42,
+   "runsPerPr": 0,
+   "setup": 100,
+   "queue": 0,
+   "shardIdle": null,
+   "path": null,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 16194.6,
+  "prBilledMinutesPerDay": 18446.1,
+  "jobMinutesPerMergedPr": 546,
+  "prVcpuMinutesPerDay": 64778.3,
+  "vcpuMinutesPerMergedPr": 2184.1,
+  "expectedVcpuMinutesPerMergedPr": 1311.5,
+  "sizedShare": 0.74,
+  "usdPerMergedPr": 4.19,
+  "pricedShare": 0.74,
+  "standardRunnersFree": true,
+  "roundingShare": 0.07,
+  "cancelledShare": 0.41,
+  "failedShare": 0.11,
+  "osMatrix": {
+   "minutesShare": 0.17,
+   "jobs": [
+    "untrusted / build-*",
+    "trusted / build-*",
+    "trusted / *"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "test",
+    "job": "untrusted / lint",
+    "step": "Run Clippy with all features and targets",
+    "runs": 1,
+    "p50Sec": 63931756004,
+    "p90Sec": 63931756004
+   },
+   {
+    "workflow": "test",
+    "job": "untrusted / lint",
+    "step": "Run Clippy with default features",
+    "runs": 1,
+    "p50Sec": 63931756004,
+    "p90Sec": 63931756004
+   },
+   {
+    "workflow": "test",
+    "job": "untrusted / e#e",
+    "step": "Test tranches 2 and 6",
+    "runs": 1,
+    "p50Sec": 1981,
+    "p90Sec": 1981
+   },
+   {
+    "workflow": "test",
+    "job": "untrusted / e#e",
+    "step": "Test tranches 1 and 5",
+    "runs": 1,
+    "p50Sec": 1913,
+    "p90Sec": 1913
+   },
+   {
+    "workflow": "test",
+    "job": "untrusted / e#e",
+    "step": "Test tranches 3 and 7",
+    "runs": 1,
+    "p50Sec": 1795,
+    "p90Sec": 1795
+   },
+   {
+    "workflow": "test",
+    "job": "untrusted / e#e",
+    "step": "Test tranches 0 and 4",
+    "runs": 1,
+    "p50Sec": 1784,
+    "p90Sec": 1784
+   },
+   {
+    "workflow": "test",
+    "job": "untrusted / unit-*",
+    "step": "Run mise run test:unit-ci",
+    "runs": 1,
+    "p50Sec": 1301,
+    "p90Sec": 1301
+   },
+   {
+    "workflow": "test",
+    "job": "untrusted / *",
+    "step": "cargo test",
+    "runs": 1,
+    "p50Sec": 1271,
+    "p90Sec": 1271
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "windows-latest",
+    "jobs": 41,
+    "minutesShare": 0.75,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 244,
+    "setupMinPerJob": 0.22
+   },
+   {
+    "name": "Namespace",
+    "label": "namespace-profile-endev-linux-amd64-large;overrides.cache-tag=cache",
+    "jobs": 22,
+    "minutesShare": 0.13,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 18,
+    "queueP90Sec": 418,
+    "setupMinPerJob": 0.2
+   },
+   {
+    "name": "self-hosted",
+    "label": "jdx-mac-trusted-v1",
+    "jobs": 5,
+    "minutesShare": 0.12,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 393,
+    "queueP90Sec": 777,
+    "setupMinPerJob": 0.42
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 327.9,
+  "expectedWait": 19.8,
+  "workflowsOnPrs": 7
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "how the jobs are wired couldn't be measured"
+  ],
+  "measured": 0.97,
+  "missing": [
+   "efficiency.path"
+  ],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 136,
+  "ranHeads": 136,
+  "timed": 35,
+  "p50": 52.766666666666666,
+  "p75": 67.43333333333334,
+  "p90": 76.18333333333334,
+  "redRate": 0.11764705882352941,
+  "rerunRate": 0.03676470588235294,
+  "passedOnRerunRate": 0.03676470588235294,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.5735294117647058,
+  "botHeads": 14,
+  "lightHeads": 4,
+  "neverRan": 0,
+  "botPushes": 22,
+  "bots": [
+   [
+    "renovate[bot]",
+    17
+   ],
+   [
+    "jdx-aube-lock[bot]",
+    5
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "test",
+    35
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/test.yml",
+  "redBy": [
+   [
+    "test",
+    15
+   ],
+   [
+    "docs",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "release-window",
+   "release"
+  ],
+  "heavyWorkflows": [
+   "test"
+  ],
+  "allPushesP50": 47.016666666666666
+ },
+ "main": {
+  "heads": 88,
+  "p50": 112.8,
+  "p90": 194.95,
+  "redRate": 0.17045454545454544,
+  "redBy": [
+   [
+    "test",
+    7
+   ],
+   [
+    "perf",
+    6
+   ],
+   [
+    "docs",
+    3
+   ]
+  ]
+ },
+ "botRunShare": 0.24457741211667913,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 12,
+  "spanMin": 31.166666666666668,
+  "jobMinutes": 55.83333333333332,
+  "billedMinutes": 63,
+  "subMinuteJobs": 4,
+  "queueP50Sec": 3,
+  "queueP90Sec": 435,
+  "setupShare": 0.02555502315923974,
+  "setupMinPerJob": 0.2263888888888889,
+  "critical": {
+   "name": "test-ci",
+   "minutes": 0.05,
+   "shareOfSpan": 0.0010695187165775401
+  },
+  "longest": {
+   "name": "trusted / windows-e2e",
+   "minutes": 13.433333333333334
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    38
+   ],
+   [
+    "Namespace",
+    21
+   ],
+   [
+    "self-hosted",
+    16
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/test.yml"
+  ],
+  "jobs": 3,
+  "edges": 2,
+  "matrixJobs": 0,
+  "reusableCalls": 2,
+  "gateEnd": [
+   {
+    "name": "test-ci",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "trusted / test-ci",
+    "minutes": 25.4,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 25.2,
+    "queueMin": 0,
+    "workMin": 0,
+    "setupMin": 0
+   },
+   {
+    "name": "test-ci",
+    "minutes": 0.1,
+    "share": 0,
+    "blockedMin": 25.4,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 2,
+  "pathMinP50": 31.2,
+  "blockedMinP50": 31.1,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 28,
+  "workMinP50": 0.1,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "trusted",
+    "runs": 4,
+    "heldJobs": 1,
+    "jobs": 12,
+    "tookMin": 25.4,
+    "heldJobMin": 25.4
+   },
+   {
+    "name": "untrusted",
+    "runs": 2,
+    "heldJobs": 1,
+    "jobs": 13,
+    "tookMin": 59.8,
+    "heldJobMin": 59.8
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [
+   "\"trusted\" calls $/.github/workflows/test-impl.yml, in another repo, so the jobs inside it are taken as one",
+   "\"untrusted\" calls $/.github/workflows/test-impl.yml, in another repo, so the jobs inside it are taken as one"
+  ],
+  "perRun": [
+   {
+    "id": 46806330627,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 39.3,
+    "path": [
+     "trusted / test-ci",
+     "test-ci"
+    ],
+    "topBlocker": "trusted",
+    "jobs": [
+     {
+      "name": "trusted / build-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 3.3,
+      "setupMin": 0.2,
+      "runner": "namespace-profile-endev-linux-amd64-large;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / classify-changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "trusted / build-windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 10.2,
+      "endMin": 14.5,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 9.9,
+      "workMin": 4.3,
+      "setupMin": 0.2,
+      "runner": "jdx-win-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / windows-lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 5.4,
+      "endMin": 7.5,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 5.2,
+      "workMin": 2.1,
+      "setupMin": 0,
+      "runner": "jdx-win-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / check-freebsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 0.5,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 0.2,
+      "workMin": 3.4,
+      "setupMin": 0.2,
+      "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / unit-macos",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 11.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 0,
+      "workMin": 10.9,
+      "setupMin": 0.5,
+      "runner": "jdx-mac-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / windows-unit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 7.5,
+      "endMin": 16.5,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 7.3,
+      "workMin": 8.9,
+      "setupMin": 0.2,
+      "runner": "jdx-win-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / bootstrap-linux-host",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 3.8,
+      "startMin": 3.8,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 3.8,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 3.8,
+      "startMin": 5.9,
+      "endMin": 11.1,
+      "blockedMin": 0,
+      "hiddenMin": 3.8,
+      "queueMin": 2.2,
+      "workMin": 5.1,
+      "setupMin": 0.4,
+      "runner": "namespace-profile-endev-linux-amd64-large;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / windows-e2e",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 14.5,
+      "startMin": 14.6,
+      "endMin": 28,
+      "blockedMin": 0,
+      "hiddenMin": 14.5,
+      "queueMin": 0,
+      "workMin": 13.4,
+      "setupMin": 0.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "trusted / test-ci",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 28,
+      "startMin": 39.2,
+      "endMin": 39.2,
+      "blockedMin": 0,
+      "hiddenMin": 28,
+      "queueMin": 11.2,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "test-ci",
+      "needs": [
+       "trusted",
+       "untrusted"
+      ],
+      "readyMin": 39.2,
+      "createdMin": 39.2,
+      "startMin": 39.2,
+      "endMin": 39.3,
+      "blockedMin": 39.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46801904119,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 25.5,
+    "path": [
+     "trusted / test-ci",
+     "test-ci"
+    ],
+    "topBlocker": "trusted",
+    "jobs": [
+     {
+      "name": "trusted / classify-changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "trusted / build-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.4,
+      "endMin": 6.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.4,
+      "workMin": 4.4,
+      "setupMin": 0.1,
+      "runner": "namespace-profile-endev-linux-amd64-large;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / unit-macos",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.5,
+      "endMin": 11.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0.3,
+      "workMin": 11.4,
+      "setupMin": 0.6,
+      "runner": "jdx-mac-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / check-freebsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.9,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0.7,
+      "workMin": 2.8,
+      "setupMin": 0.2,
+      "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / windows-unit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0,
+      "workMin": 5.7,
+      "setupMin": 0.2,
+      "runner": "jdx-win-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / build-windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 5.9,
+      "endMin": 9.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.7,
+      "workMin": 3.7,
+      "setupMin": 0.2,
+      "runner": "jdx-win-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / windows-lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 6.6,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 6.4,
+      "workMin": 2.3,
+      "setupMin": 0,
+      "runner": "jdx-win-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / e2e",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.8,
+      "startMin": 8.9,
+      "endMin": 19.2,
+      "blockedMin": 0,
+      "hiddenMin": 6.8,
+      "queueMin": 2.1,
+      "workMin": 10.3,
+      "setupMin": 0.2,
+      "runner": "namespace-profile-endev-linux-amd64-large;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / bootstrap-linux-host",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.8,
+      "startMin": 7,
+      "endMin": 7.5,
+      "blockedMin": 0,
+      "hiddenMin": 6.8,
+      "queueMin": 0.2,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 6.8,
+      "startMin": 15.7,
+      "endMin": 21.6,
+      "blockedMin": 0,
+      "hiddenMin": 6.8,
+      "queueMin": 8.9,
+      "workMin": 6,
+      "setupMin": 0.2,
+      "runner": "namespace-profile-endev-linux-amd64-large;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / windows-e2e",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 9.7,
+      "startMin": 9.7,
+      "endMin": 25.2,
+      "blockedMin": 0,
+      "hiddenMin": 9.7,
+      "queueMin": 0,
+      "workMin": 15.5,
+      "setupMin": 0.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "trusted / test-ci",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 25.2,
+      "startMin": 25.3,
+      "endMin": 25.4,
+      "blockedMin": 0,
+      "hiddenMin": 25.2,
+      "queueMin": 0.2,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "test-ci",
+      "needs": [
+       "trusted",
+       "untrusted"
+      ],
+      "readyMin": 25.4,
+      "createdMin": 25.4,
+      "startMin": 25.4,
+      "endMin": 25.5,
+      "blockedMin": 25.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46799152491,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 31.2,
+    "path": [
+     "trusted / test-ci",
+     "test-ci"
+    ],
+    "topBlocker": "trusted",
+    "jobs": [
+     {
+      "name": "trusted / classify-changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "trusted / build-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 6.9,
+      "endMin": 10,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 6.9,
+      "workMin": 3.1,
+      "setupMin": 0.1,
+      "runner": "namespace-profile-endev-linux-amd64-large;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / unit-macos",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 0.3,
+      "endMin": 10.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 0,
+      "workMin": 10,
+      "setupMin": 0.5,
+      "runner": "jdx-mac-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / windows-lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 9.3,
+      "endMin": 12,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 9.1,
+      "workMin": 2.7,
+      "setupMin": 0.2,
+      "runner": "jdx-win-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / build-windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 12,
+      "endMin": 16,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 11.7,
+      "workMin": 4,
+      "setupMin": 0.2,
+      "runner": "jdx-win-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / check-freebsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 0.5,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 0.2,
+      "workMin": 3.4,
+      "setupMin": 0.2,
+      "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / windows-unit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 19.9,
+      "endMin": 28.8,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 19.6,
+      "workMin": 8.9,
+      "setupMin": 0.2,
+      "runner": "jdx-win-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / bootstrap-linux-host",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 10,
+      "startMin": 10.2,
+      "endMin": 10.5,
+      "blockedMin": 0,
+      "hiddenMin": 10,
+      "queueMin": 0.2,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 10,
+      "startMin": 22.4,
+      "endMin": 28,
+      "blockedMin": 0,
+      "hiddenMin": 10,
+      "queueMin": 12.4,
+      "workMin": 5.7,
+      "setupMin": 0.2,
+      "runner": "namespace-profile-endev-linux-amd64-large;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / windows-e2e",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 16,
+      "startMin": 16.1,
+      "endMin": 31.1,
+      "blockedMin": 0,
+      "hiddenMin": 16,
+      "queueMin": 0.1,
+      "workMin": 15,
+      "setupMin": 0.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "trusted / test-ci",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 31.1,
+      "startMin": 31.1,
+      "endMin": 31.1,
+      "blockedMin": 0,
+      "hiddenMin": 31.1,
+      "queueMin": 0,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "test-ci",
+      "needs": [
+       "trusted",
+       "untrusted"
+      ],
+      "readyMin": 31.1,
+      "createdMin": 31.1,
+      "startMin": 31.1,
+      "endMin": 31.2,
+      "blockedMin": 31.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46790380568,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 59.9,
+    "path": [
+     "untrusted / test-ci",
+     "test-ci"
+    ],
+    "topBlocker": "untrusted",
+    "jobs": [
+     {
+      "name": "untrusted / build-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.3,
+      "endMin": 9.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 8.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / classify-changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 1.3,
+      "endMin": 1.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 1.3,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / windows-unit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 23.6,
+      "blockedMin": 0,
+      "hiddenMin": 1.5,
+      "queueMin": 0.1,
+      "workMin": 22,
+      "setupMin": 0.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / check-freebsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 6.5,
+      "blockedMin": 0,
+      "hiddenMin": 1.5,
+      "queueMin": 0.1,
+      "workMin": 4.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / unit-macos",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 1.5,
+      "startMin": 1.6,
+      "endMin": 59.7,
+      "blockedMin": 0,
+      "hiddenMin": 1.5,
+      "queueMin": 0.1,
+      "workMin": 58.2,
+      "setupMin": 1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "untrusted / build-windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 1.5,
+      "startMin": 1.5,
+      "endMin": 14.9,
+      "blockedMin": 0,
+      "hiddenMin": 1.5,
+      "queueMin": 0,
+      "workMin": 13.3,
+      "setupMin": 0.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / windows-lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 1.5,
+      "startMin": 1.5,
+      "endMin": 12.1,
+      "blockedMin": 0,
+      "hiddenMin": 1.5,
+      "queueMin": 0,
+      "workMin": 10.6,
+      "setupMin": 0.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / bootstrap-linux-host",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 10.3,
+      "blockedMin": 0,
+      "hiddenMin": 9.3,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / e2e",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 38.3,
+      "blockedMin": 0,
+      "hiddenMin": 9.3,
+      "queueMin": 0,
+      "workMin": 29,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 27.5,
+      "blockedMin": 0,
+      "hiddenMin": 9.3,
+      "queueMin": 0,
+      "workMin": 18.2,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / windows-e2e",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 14.9,
+      "startMin": 14.9,
+      "endMin": 31.5,
+      "blockedMin": 0,
+      "hiddenMin": 14.9,
+      "queueMin": 0,
+      "workMin": 16.6,
+      "setupMin": 0.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / test-ci",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 59.7,
+      "startMin": 59.8,
+      "endMin": 59.8,
+      "blockedMin": 0,
+      "hiddenMin": 59.7,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-ci",
+      "needs": [
+       "trusted",
+       "untrusted"
+      ],
+      "readyMin": 59.8,
+      "createdMin": 59.8,
+      "startMin": 59.9,
+      "endMin": 59.9,
+      "blockedMin": 59.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46786075542,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 17.8,
+    "path": [
+     "trusted / test-ci",
+     "test-ci"
+    ],
+    "topBlocker": "trusted",
+    "jobs": [
+     {
+      "name": "trusted / classify-changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "trusted / build-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.5,
+      "endMin": 7.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.5,
+      "workMin": 3.7,
+      "setupMin": 0.6,
+      "runner": "namespace-profile-endev-linux-amd64-large;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / check-freebsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 0,
+      "workMin": 4.3,
+      "setupMin": 0.2,
+      "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / unit-macos",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 9.8,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 0,
+      "workMin": 9.4,
+      "setupMin": 0.5,
+      "runner": "jdx-mac-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / windows-unit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 10.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 0,
+      "workMin": 10.3,
+      "setupMin": 0.9,
+      "runner": "jdx-win-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / build-windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 0.4,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 0,
+      "workMin": 5.2,
+      "setupMin": 0.8,
+      "runner": "jdx-win-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / windows-lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.3,
+      "startMin": 5.6,
+      "endMin": 7.8,
+      "blockedMin": 0,
+      "hiddenMin": 0.3,
+      "queueMin": 5.3,
+      "workMin": 2.2,
+      "setupMin": 0,
+      "runner": "jdx-win-trusted-v1",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / windows-e2e",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 5.6,
+      "startMin": 5.6,
+      "endMin": 17.6,
+      "blockedMin": 0,
+      "hiddenMin": 5.6,
+      "queueMin": 0,
+      "workMin": 12,
+      "setupMin": 0.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "trusted / lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7.2,
+      "startMin": 7.4,
+      "endMin": 15,
+      "blockedMin": 0,
+      "hiddenMin": 7.2,
+      "queueMin": 0.3,
+      "workMin": 7.6,
+      "setupMin": 0.8,
+      "runner": "namespace-profile-endev-linux-amd64-large;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / bootstrap-linux-host",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7.2,
+      "startMin": 7.3,
+      "endMin": 8,
+      "blockedMin": 0,
+      "hiddenMin": 7.2,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "trusted / test-ci",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 17.6,
+      "startMin": 17.7,
+      "endMin": 17.7,
+      "blockedMin": 0,
+      "hiddenMin": 17.6,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+      "vcpus": null
+     },
+     {
+      "name": "test-ci",
+      "needs": [
+       "trusted",
+       "untrusted"
+      ],
+      "readyMin": 17.7,
+      "createdMin": 17.7,
+      "startMin": 17.7,
+      "endMin": 17.8,
+      "blockedMin": 17.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46774892207,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 66.8,
+    "path": [
+     "untrusted / test-ci",
+     "test-ci"
+    ],
+    "topBlocker": "untrusted",
+    "jobs": [
+     {
+      "name": "untrusted / build-ubuntu",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / classify-changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / unit-macos",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 66.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0.1,
+      "workMin": 66.3,
+      "setupMin": 1,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "untrusted / windows-lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 11.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0.1,
+      "workMin": 10.9,
+      "setupMin": 0.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / build-windows",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 12,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0.1,
+      "workMin": 11.7,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / check-freebsd",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 6.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0,
+      "workMin": 6.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / windows-unit",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 16.5,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0.1,
+      "workMin": 16.2,
+      "setupMin": 1.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / lint",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7.3,
+      "startMin": 7.4,
+      "endMin": 28.7,
+      "blockedMin": 0,
+      "hiddenMin": 7.3,
+      "queueMin": 0,
+      "workMin": 21.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / bootstrap-linux-host",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7.3,
+      "startMin": 7.3,
+      "endMin": 8.3,
+      "blockedMin": 0,
+      "hiddenMin": 7.3,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / e2e",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7.3,
+      "startMin": 7.4,
+      "endMin": 35.9,
+      "blockedMin": 0,
+      "hiddenMin": 7.3,
+      "queueMin": 0,
+      "workMin": 28.5,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / windows-e2e",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 12,
+      "startMin": 12.3,
+      "endMin": 25.9,
+      "blockedMin": 0,
+      "hiddenMin": 12,
+      "queueMin": 0.3,
+      "workMin": 13.6,
+      "setupMin": 0.5,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "untrusted / test-ci",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 66.6,
+      "startMin": 66.6,
+      "endMin": 66.7,
+      "blockedMin": 0,
+      "hiddenMin": 66.6,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "test-ci",
+      "needs": [
+       "trusted",
+       "untrusted"
+      ],
+      "readyMin": 66.7,
+      "createdMin": 66.7,
+      "startMin": 66.7,
+      "endMin": 66.8,
+      "blockedMin": 66.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 8162,
+  "over10s": 0,
+  "top": [
+   {
+    "file": "mise-system-packages brew::source::tests::shim_virtualenv_install_with_resources",
+    "sec": 4.487,
+    "job": "trusted / unit-macos"
+   },
+   {
+    "file": "mise::aube_node_gyp_bootstrap mise_binary_services_aube_node_gyp_bootstrap_trampoline",
+    "sec": 3.743,
+    "job": "trusted / unit-macos"
+   },
+   {
+    "file": "mise-system history::sync::secrets::tests::an_allowed_value_is_blanked_and_nothing_else",
+    "sec": 2.644,
+    "job": "trusted / unit-macos"
+   },
+   {
+    "file": "mise-system remote_rollout::tests::a_timed_out_check_stops_its_children",
+    "sec": 1.716,
+    "job": "trusted / unit-macos"
+   },
+   {
+    "file": "mise errors::docs_reference::quoted_messages_are_in_the_source",
+    "sec": 1.127,
+    "job": "trusted / unit-macos"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 39,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": true,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": null,
+  "dockerLayerCache": false,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": true,
+  "testRunner": "nextest",
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/docs-showreel.yml",
+   "pathFilters": ".github/workflows/docs-showreel.yml",
+   "affected": ".github/workflows/aube-lock.yml",
+   "draftSkip": ".github/workflows/auto-merge-release.yml",
+   "scheduled": ".github/workflows/auto-merge-release.yml",
+   "depCache": ".github/workflows/docs-impl.yml",
+   "compilerCache": ".github/workflows/registry-impl.yml",
+   "frozenInstall": ".github/workflows/ppa-publish.yml",
+   "timeouts": ".github/workflows/aube-lock.yml",
+   "eslint": "eslint.config.mjs",
+   "depBotsBatched": ".github/renovate.json",
+   "agentRules": ".agents/skills/entire-search/SKILL.md"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    82
+   ],
+   [
+    "Shell",
+    15
+   ],
+   [
+    "PowerShell",
+    1
+   ],
+   [
+    "Python",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Cargo"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 1,
+   "cargo": 22,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "node:test",
+   "cargo nextest",
+   "cargo test"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Oxfmt",
+   "Ruff",
+   "Clippy"
+  ],
+  "libraries": [
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 15
+   },
+   {
+    "name": "eyre",
+    "ecosystem": "cargo",
+    "packages": 14
+   },
+   {
+    "name": "log",
+    "ecosystem": "cargo",
+    "packages": 14
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 14
+   },
+   {
+    "name": "tokio",
+    "ecosystem": "cargo",
+    "packages": 12
+   },
+   {
+    "name": "tempfile",
+    "ecosystem": "cargo",
+    "packages": 11
+   },
+   {
+    "name": "indexmap",
+    "ecosystem": "cargo",
+    "packages": 10
+   },
+   {
+    "name": "strum",
+    "ecosystem": "cargo",
+    "packages": 9
+   },
+   {
+    "name": "base64",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "regex",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "reqwest",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "toml",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "futures-util",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "hex",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "itertools",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "sha2",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "shell-words",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "url",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "walkdir",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "nix",
+    "ecosystem": "cargo",
+    "packages": 6
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    38
+   ],
+   [
+    "Namespace",
+    21
+   ],
+   [
+    "self-hosted",
+    16
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".cursor/rules",
+   ".agents/skills",
+   ".claude/agents"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "mise",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "aqua-registry",
+      "mise-cache-core",
+      "mise-config",
+      "mise-daemons",
+      "mise-dotenv",
+      "mise-interactive-config",
+      "mise-lsp",
+      "mise-oci",
+      "mise-settings",
+      "mise-system",
+      "mise-tls",
+      "mise-ui",
+      "mise-util",
+      "vfox"
+     ]
+    },
+    {
+     "name": "aqua-registry",
+     "path": "crates/aqua-registry/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "mise-agent-env",
+     "path": "crates/mise-agent-env/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "mise-bootstrap",
+     "path": "crates/mise-bootstrap/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "mise-brew-metadata",
+     "path": "crates/mise-brew-metadata/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "mise-brew-relocation",
+     "path": "crates/mise-brew-relocation/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "mise-cache-core",
+     "path": "crates/mise-cache-core/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "mise-tls"
+     ]
+    },
+    {
+     "name": "mise-config",
+     "path": "crates/mise-config/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "mise-bootstrap"
+     ]
+    },
+    {
+     "name": "mise-daemons",
+     "path": "crates/mise-daemons/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "mise-config",
+      "mise-settings",
+      "mise-util"
+     ]
+    },
+    {
+     "name": "mise-dotenv",
+     "path": "crates/mise-dotenv/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "mise-interactive-config",
+     "path": "crates/mise-interactive-config/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "mise-lsp",
+     "path": "crates/mise-lsp/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "mise-oci",
+     "path": "crates/mise-oci/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "mise-config",
+      "mise-settings",
+      "mise-system",
+      "mise-ui",
+      "mise-util"
+     ]
+    },
+    {
+     "name": "mise-settings",
+     "path": "crates/mise-settings/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "mise-cache-core",
+      "mise-config"
+     ]
+    },
+    {
+     "name": "mise-shim",
+     "path": "crates/mise-shim/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "mise-sigstore",
+     "path": "crates/mise-sigstore/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "mise-tls"
+     ]
+    },
+    {
+     "name": "mise-system-packages",
+     "path": "crates/mise-system-packages/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "mise-brew-metadata",
+      "mise-brew-relocation",
+      "mise-settings",
+      "mise-ui",
+      "mise-util"
+     ]
+    },
+    {
+     "name": "mise-system",
+     "path": "crates/mise-system/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "mise-bootstrap",
+      "mise-config",
+      "mise-settings",
+      "mise-system-packages",
+      "mise-ui",
+      "mise-util",
+      "vfox"
+     ]
+    },
+    {
+     "name": "mise-tls",
+     "path": "crates/mise-tls/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "mise-ui",
+     "path": "crates/mise-ui/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "mise-settings",
+      "mise-util"
+     ]
+    },
+    {
+     "name": "mise-util",
+     "path": "crates/mise-util/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "mise-agent-env",
+      "mise-cache-core",
+      "mise-config",
+      "mise-settings",
+      "mise-sigstore",
+      "mise-tls"
+     ]
+    },
+    {
+     "name": "vfox",
+     "path": "crates/vfox/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "mise-sigstore",
+      "mise-tls"
+     ]
+    },
+    {
+     "name": "mise",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 23,
+   "edges": 49,
+   "cycles": [],
+   "maxDepth": 8,
+   "topFanIn": [
+    {
+     "name": "mise-settings",
+     "ecosystem": "cargo",
+     "dependents": 7
+    },
+    {
+     "name": "mise-config",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "mise-util",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "mise-tls",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "mise-ui",
+     "ecosystem": "cargo",
+     "dependents": 4
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 23,
+    "edges": 49
+   },
+   "nodes": [
+    {
+     "id": "mise-settings",
+     "dir": "crates/mise-settings",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 7,
+     "depth": 2
+    },
+    {
+     "id": "mise-config",
+     "dir": "crates/mise-config",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 6,
+     "depth": 1
+    },
+    {
+     "id": "mise-util",
+     "dir": "crates/mise-util",
+     "ecosystem": "cargo",
+     "dependencies": 6,
+     "dependents": 6,
+     "depth": 3
+    },
+    {
+     "id": "mise-tls",
+     "dir": "crates/mise-tls",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 5,
+     "depth": 0
+    },
+    {
+     "id": "mise-ui",
+     "dir": "crates/mise-ui",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 4,
+     "depth": 4
+    },
+    {
+     "id": "mise-cache-core",
+     "dir": "crates/mise-cache-core",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 3,
+     "depth": 1
+    },
+    {
+     "id": "mise-bootstrap",
+     "dir": "crates/mise-bootstrap",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "mise-sigstore",
+     "dir": "crates/mise-sigstore",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "mise-system",
+     "dir": "crates/mise-system",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 2,
+     "depth": 6
+    },
+    {
+     "id": "vfox",
+     "dir": "crates/vfox",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "aqua-registry",
+     "dir": "crates/aqua-registry",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "mise-agent-env",
+     "dir": "crates/mise-agent-env",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "mise-brew-metadata",
+     "dir": "crates/mise-brew-metadata",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "mise-brew-relocation",
+     "dir": "crates/mise-brew-relocation",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "mise-daemons",
+     "dir": "crates/mise-daemons",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 1,
+     "depth": 4
+    },
+    {
+     "id": "mise-dotenv",
+     "dir": "crates/mise-dotenv",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "mise-interactive-config",
+     "dir": "crates/mise-interactive-config",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "mise-lsp",
+     "dir": "crates/mise-lsp",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "mise-oci",
+     "dir": "crates/mise-oci",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 1,
+     "depth": 7
+    },
+    {
+     "id": "mise-system-packages",
+     "dir": "crates/mise-system-packages",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 1,
+     "depth": 5
+    },
+    {
+     "id": "mise",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 14,
+     "dependents": 0,
+     "depth": 8
+    },
+    {
+     "id": "mise",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "mise-shim",
+     "dir": "crates/mise-shim",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "mise",
+     "to": "aqua-registry",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "mise-cache-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "mise-config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "mise-daemons",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "mise-dotenv",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "mise-interactive-config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "mise-lsp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "mise-oci",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "mise-settings",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "mise-system",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "mise-tls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "mise-ui",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "mise-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise",
+     "to": "vfox",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-cache-core",
+     "to": "mise-tls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-config",
+     "to": "mise-bootstrap",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-daemons",
+     "to": "mise-config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-daemons",
+     "to": "mise-settings",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-daemons",
+     "to": "mise-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-oci",
+     "to": "mise-config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-oci",
+     "to": "mise-settings",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-oci",
+     "to": "mise-system",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-oci",
+     "to": "mise-ui",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-oci",
+     "to": "mise-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-settings",
+     "to": "mise-cache-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-settings",
+     "to": "mise-config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-sigstore",
+     "to": "mise-tls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-system-packages",
+     "to": "mise-brew-metadata",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-system-packages",
+     "to": "mise-brew-relocation",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-system-packages",
+     "to": "mise-settings",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-system-packages",
+     "to": "mise-ui",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-system-packages",
+     "to": "mise-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-system",
+     "to": "mise-bootstrap",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-system",
+     "to": "mise-config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-system",
+     "to": "mise-settings",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-system",
+     "to": "mise-system-packages",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-system",
+     "to": "mise-ui",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-system",
+     "to": "mise-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-system",
+     "to": "vfox",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-ui",
+     "to": "mise-settings",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-ui",
+     "to": "mise-util",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-util",
+     "to": "mise-agent-env",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-util",
+     "to": "mise-cache-core",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-util",
+     "to": "mise-config",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-util",
+     "to": "mise-settings",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-util",
+     "to": "mise-sigstore",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mise-util",
+     "to": "mise-tls",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "vfox",
+     "to": "mise-sigstore",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "vfox",
+     "to": "mise-tls",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 8,
+   "chain": [
+    "mise",
+    "mise-oci",
+    "mise-system",
+    "mise-system-packages",
+    "mise-ui",
+    "mise-util",
+    "mise-settings",
+    "mise-cache-core",
+    "mise-tls"
+   ],
+   "topFanIn": [
+    {
+     "name": "mise-settings",
+     "ecosystem": "cargo",
+     "dependents": 7
+    },
+    {
+     "name": "mise-config",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "mise-util",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "mise-tls",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "mise-ui",
+     "ecosystem": "cargo",
+     "dependents": 4
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 1,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 8,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 6126
+   },
+   "nodes": [
+    {
+     "id": "mise#docs:build",
+     "pkg": "mise",
+     "name": "docs:build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mise#docs:dev",
+     "pkg": "mise",
+     "name": "docs:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mise#docs:preview",
+     "pkg": "mise",
+     "name": "docs:preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mise#showreel:frames",
+     "pkg": "mise",
+     "name": "showreel:frames",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mise#showreel:video",
+     "pkg": "mise",
+     "name": "showreel:video",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mise#test",
+     "pkg": "mise",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mise#test:showreel",
+     "pkg": "mise",
+     "name": "test:showreel",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "mise#typecheck:showreel",
+     "pkg": "mise",
+     "name": "typecheck:showreel",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "mise#test"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 3,
+    "edges": 2,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "trusted / build-ubuntu",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.5,
+     "workMin": 3.3,
+     "runner": "namespace-profile-endev-linux-amd64-large;overrides.cache-tag=cache",
+     "vcpus": null
+    },
+    {
+     "id": "trusted / classify-changes",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "trusted / build-windows",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 9.9,
+     "workMin": 4.3,
+     "runner": "jdx-win-trusted-v1",
+     "vcpus": null
+    },
+    {
+     "id": "trusted / windows-lint",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 5.2,
+     "workMin": 2.1,
+     "runner": "jdx-win-trusted-v1",
+     "vcpus": null
+    },
+    {
+     "id": "trusted / check-freebsd",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.2,
+     "workMin": 3.4,
+     "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+     "vcpus": null
+    },
+    {
+     "id": "trusted / unit-macos",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 10.9,
+     "runner": "jdx-mac-trusted-v1",
+     "vcpus": null
+    },
+    {
+     "id": "trusted / windows-unit",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 7.3,
+     "workMin": 8.9,
+     "runner": "jdx-win-trusted-v1",
+     "vcpus": null
+    },
+    {
+     "id": "trusted / bootstrap-linux-host",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.5,
+     "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+     "vcpus": null
+    },
+    {
+     "id": "trusted / lint",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 2.2,
+     "workMin": 5.1,
+     "runner": "namespace-profile-endev-linux-amd64-large;overrides.cache-tag=cache",
+     "vcpus": null
+    },
+    {
+     "id": "trusted / windows-e2e",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 13.4,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "trusted / test-ci",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 11.2,
+     "workMin": 0,
+     "runner": "namespace-profile-endev-linux-amd64;overrides.cache-tag=cache",
+     "vcpus": null
+    },
+    {
+     "id": "test-ci",
+     "needs": [
+      "trusted",
+      "untrusted"
+     ],
+     "onPath": true,
+     "blockedMin": 39.2,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "test-ci",
+     "to": "trusted"
+    },
+    {
+     "from": "test-ci",
+     "to": "untrusted"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "trusted / test-ci",
+    "test-ci"
+   ],
+   "pathMinP50": 31.2,
+   "unknown": [
+    "\"trusted\" calls $/.github/workflows/test-impl.yml, in another repo, so the jobs inside it are taken as one",
+    "\"untrusted\" calls $/.github/workflows/test-impl.yml, in another repo, so the jobs inside it are taken as one"
+   ]
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"trusted / windows-e2e\" runs 13 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "4% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Jobs wait 435 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Lint with Oxlint or Biome",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/09-workspace-tooling.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 76,
+ "read": {
+  "calls": 76,
+  "fromCache": 0
+ }
+}

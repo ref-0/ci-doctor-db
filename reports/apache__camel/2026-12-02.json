@@ -1,0 +1,762 @@
+{
+ "repo": "apache/camel",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 17.5,
+  "stars": 6428,
+  "forks": 5207,
+  "languages": [
+   [
+    "Java",
+    99
+   ],
+   [
+    "HTML",
+    0
+   ],
+   [
+    "XSLT",
+    0
+   ],
+   [
+    "JavaScript",
+    0
+   ]
+  ],
+  "linesOfCode": 7279617,
+  "files": 27237,
+  "sourceFiles": 15908,
+  "treeTruncated": true,
+  "sourceLines": {
+   "implementation": 1331300,
+   "tests": 1514503,
+   "integration": 197055,
+   "support": 368
+  },
+  "testShare": 0.5625365846584317,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "languages",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 202.3,
+  "pace": 2.4,
+  "activeAuthors28d": "≥26",
+  "prsOpenedPerWeek": 457.7,
+  "prsMergedPerWeek": 432.4,
+  "botShareOfMergedPrs": 8,
+  "openToMergeHours": {
+   "p50": 2.6,
+   "p90": 21.9,
+   "n": 92
+  },
+  "prRunsPerDay": 835.7,
+  "runsPerMergedPr": 13.5
+ },
+ "window": {
+  "days": 1.3,
+  "runs": 999,
+  "runsInPeriod": 2500,
+  "truncated": true,
+  "mainDays": 5.4
+ },
+ "size": "large",
+ "headsPerWeek": 1024,
+ "score": 67,
+ "grade": "C",
+ "band": "ok",
+ "parts": {
+  "speed": 58,
+  "reliability": 94,
+  "efficiency": 68
+ },
+ "detail": {
+  "speed": {
+   "wait": 44,
+   "forSize": 78,
+   "tail": 51
+  },
+  "reliability": {
+   "flakes": 89,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 60,
+   "setup": 55,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 2467.5,
+  "prBilledMinutesPerDay": 2778.4,
+  "jobMinutesPerMergedPr": 39.9,
+  "prVcpuMinutesPerDay": 8904.1,
+  "vcpuMinutesPerMergedPr": 144.1,
+  "expectedVcpuMinutesPerMergedPr": 2552,
+  "sizedShare": 1,
+  "usdPerMergedPr": 0.24,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.07,
+  "cancelledShare": 0.07,
+  "failedShare": 0.17,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Build and test",
+    "job": "build",
+    "step": "maven build",
+    "runs": 3,
+    "p50Sec": 553,
+    "p90Sec": 659
+   },
+   {
+    "workflow": "camel-pqc Bouncy Castle compatibility",
+    "job": "compatibility",
+    "step": "Run camel-pqc Bouncy Castle compatibility matrix",
+    "runs": 3,
+    "p50Sec": 466,
+    "p90Sec": 491
+   },
+   {
+    "workflow": "PR doc validation",
+    "job": "build",
+    "step": "Validate documentation",
+    "runs": 3,
+    "p50Sec": 246,
+    "p90Sec": 254
+   },
+   {
+    "workflow": "Build and test",
+    "job": "build",
+    "step": "mvn test",
+    "runs": 3,
+    "p50Sec": 166,
+    "p90Sec": 382
+   },
+   {
+    "workflow": "PR license check",
+    "job": "license-check",
+    "step": "Check license headers",
+    "runs": 3,
+    "p50Sec": 34,
+    "p90Sec": 40
+   },
+   {
+    "workflow": "Build and test",
+    "job": "build",
+    "step": "Set up JDK 21",
+    "runs": 3,
+    "p50Sec": 34,
+    "p90Sec": 48
+   },
+   {
+    "workflow": "PR id uploader",
+    "job": "upload",
+    "step": "Checkout code",
+    "runs": 3,
+    "p50Sec": 30,
+    "p90Sec": 37
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 21,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 227,
+    "queueP90Sec": 257,
+    "setupMinPerJob": 0.57
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 638,
+  "expectedWait": 28.6,
+  "workflowsOnPrs": 8
+ },
+ "evidence": {
+  "confidence": "medium",
+  "reasons": [
+   "7 reruns' first attempts weren't read"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [
+    {
+     "ci": "Jenkins",
+     "path": "Jenkinsfile"
+    }
+   ],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 186,
+  "ranHeads": 181,
+  "timed": 131,
+  "p50": 20.316666666666666,
+  "p75": 24.9,
+  "p90": 28.866666666666667,
+  "redRate": 0.23204419889502761,
+  "rerunRate": 0.09944751381215469,
+  "passedOnRerunRate": 0.022099447513812154,
+  "rerunsUnread": 7,
+  "cancelledRate": 0.14917127071823205,
+  "botHeads": 4,
+  "lightHeads": 1,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Build and test",
+    121
+   ],
+   [
+    "PR license check",
+    6
+   ],
+   [
+    "PR doc validation",
+    1
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/pr-build-main.yml",
+  "redBy": [
+   [
+    "Build and test",
+    39
+   ],
+   [
+    "PR doc validation",
+    5
+   ],
+   [
+    "Dependency Review",
+    3
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Build and test",
+   "PR doc validation"
+  ],
+  "allPushesP50": 20.15
+ },
+ "main": {
+  "heads": 297,
+  "p50": 13.033333333333333,
+  "p90": 19.783333333333335,
+  "redRate": 0.010101010101010102,
+  "redBy": [
+   [
+    "Main build",
+    3
+   ]
+  ]
+ },
+ "botRunShare": 0.012472487160674981,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 1,
+  "spanMin": 23.666666666666668,
+  "jobMinutes": 16.45,
+  "billedMinutes": 17,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 150,
+  "queueP90Sec": 486,
+  "setupShare": 0.057704918032786885,
+  "setupMinPerJob": 1.2666666666666666,
+  "critical": {
+   "name": "build (21, false)",
+   "minutes": 16.45,
+   "shareOfSpan": 0.8819617622610141
+  },
+  "longest": {
+   "name": "build (21, false)",
+   "minutes": 16.45
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/pr-build-main.yml"
+  ],
+  "jobs": 2,
+  "edges": 0,
+  "matrixJobs": 1,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "build (21, false)",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "build (21, false)",
+    "minutes": 23.7,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 2.5,
+    "workMin": 16.5,
+    "setupMin": 1.3
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 23.7,
+  "blockedMinP50": 0,
+  "queueMinP50": 2.5,
+  "hiddenMinP50": 0,
+  "workMinP50": 16.5,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46805668960,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 15.1,
+    "path": [
+     "build (21, false)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "build (21, false)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.5,
+      "endMin": 15.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 12.6,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46789284600,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 17,
+    "path": [
+     "build (21, false)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "build (21, false)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.5,
+      "endMin": 17,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.5,
+      "workMin": 16.5,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46764363268,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 28.6,
+    "path": [
+     "build (21, false)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "build (21, false)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 3.1,
+      "endMin": 28.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 3.1,
+      "workMin": 25.5,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46764342730,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 40.1,
+    "path": [
+     "build (21, false)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "build (21, false)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 4.7,
+      "endMin": 40.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 35.4,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46764320404,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 26.4,
+    "path": [
+     "build (21, false)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "build (21, false)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 2.3,
+      "endMin": 26.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 2.3,
+      "workMin": 24,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46760972278,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 23.7,
+    "path": [
+     "build (21, false)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "build (21, false)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 8.1,
+      "endMin": 23.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 8.1,
+      "workMin": 15.6,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 24,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": null,
+  "mergeQueue": null,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": null,
+  "compilerCache": null,
+  "stableCacheKeys": true,
+  "dockerLayerCache": null,
+  "frozenInstall": null,
+  "shardsConfigured": null,
+  "timeouts": true,
+  "taskRunner": null,
+  "packageManager": null,
+  "fastLint": null,
+  "eslint": null,
+  "testRunner": null,
+  "testResults": null,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": null,
+  "preCommit": null,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/camel-launcher-native-exe.yml",
+   "pathFilters": ".github/workflows/camel-launcher-native-exe.yml",
+   "affected": ".github/workflows/camel-launcher-native-exe.yml",
+   "scheduled": ".github/workflows/alternative-os-build-main.yml",
+   "depCache": ".github/workflows/alternative-os-build-main.yml",
+   "stableCacheKeys": ".github/workflows/main-build.yml",
+   "timeouts": ".github/workflows/camel-pqc-bouncycastle-compatibility.yml",
+   "depBotsBatched": ".github/dependabot.yml"
+  },
+  "unknown": [
+   "GitHub cut the file tree short, so a file past the cut can't be checked"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Java",
+    99
+   ],
+   [
+    "HTML",
+    0
+   ],
+   [
+    "XSLT",
+    0
+   ],
+   [
+    "JavaScript",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pip"
+   ],
+   "tools": null
+  },
+  "packages": null,
+  "testRunners": null,
+  "lintFormat": null,
+  "libraries": null,
+  "runners": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "graph": {
+   "packages": [],
+   "count": null,
+   "edges": null,
+   "cycles": null,
+   "maxDepth": null,
+   "topFanIn": null
+  },
+  "unknown": [
+   "GitHub cut the file tree short, so a file past the cut can't be checked",
+   "Not every workflow file was read"
+  ]
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": null,
+    "edges": null
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": null,
+   "chain": [],
+   "topFanIn": null,
+   "unknown": [
+    "Not every manifest, or a file that declares a workspace, was read, so packages or edges may be missing"
+   ]
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": null,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 1
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "The package graph is unknown, so each entry's importers and overload count only what the files read show"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": null
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": [
+    "GitHub cut the file tree short, so how many files each task's inputs cover is unknown, and none is flagged wide"
+   ]
+  },
+  "jobs": {
+   "count": {
+    "nodes": 2,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "build (21, false)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 2.5,
+     "workMin": 12.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "build (21, false)"
+   ],
+   "pathMinP50": 23.7,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Each job spends 1.3 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Jobs wait 486 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Java it applies the principles, without a Java-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 88,
+ "read": {
+  "calls": 88,
+  "fromCache": 0
+ }
+}
