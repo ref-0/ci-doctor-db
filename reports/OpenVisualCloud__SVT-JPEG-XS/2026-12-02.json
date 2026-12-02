@@ -1,0 +1,4658 @@
+{
+ "repo": "OpenVisualCloud/SVT-JPEG-XS",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 2.7,
+  "stars": 105,
+  "forks": 28,
+  "languages": [
+   [
+    "C",
+    60
+   ],
+   [
+    "C++",
+    23
+   ],
+   [
+    "Shell",
+    15
+   ],
+   [
+    "CMake",
+    2
+   ]
+  ],
+  "linesOfCode": 98642,
+  "files": 712,
+  "sourceFiles": 263,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 69998,
+   "tests": 28644,
+   "integration": 0,
+   "support": 0
+  },
+  "testShare": 0.2903853685586754,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 9.5,
+  "commitsPerWeekYear": 3.6,
+  "pace": 2.8,
+  "activeAuthors28d": 4,
+  "prsOpenedPerWeek": 8.5,
+  "prsMergedPerWeek": 7.5,
+  "botShareOfMergedPrs": 12.5,
+  "openToMergeHours": {
+   "p50": 19.6,
+   "p90": 120,
+   "n": 7
+  },
+  "prRunsPerDay": 6.5,
+  "runsPerMergedPr": 6
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 48,
+  "runsInPeriod": 48,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "small",
+ "headsPerWeek": 15,
+ "score": 55,
+ "grade": "D",
+ "band": "ok",
+ "parts": {
+  "speed": 41,
+  "reliability": 76,
+  "efficiency": 75
+ },
+ "detail": {
+  "speed": {
+   "wait": 40,
+   "forSize": 41,
+   "tail": 48
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 43
+  },
+  "efficiency": {
+   "minutesPerPr": 43,
+   "runsPerPr": 93,
+   "setup": 100,
+   "queue": 92,
+   "shardIdle": null,
+   "path": 67,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 270.7,
+  "prBilledMinutesPerDay": 310,
+  "jobMinutesPerMergedPr": 251.2,
+  "prVcpuMinutesPerDay": 1083,
+  "vcpuMinutesPerMergedPr": 1004.8,
+  "expectedVcpuMinutesPerMergedPr": 617.2,
+  "sizedShare": 0.7,
+  "usdPerMergedPr": 1.83,
+  "pricedShare": 0.7,
+  "standardRunnersFree": true,
+  "roundingShare": 0.08,
+  "cancelledShare": 0,
+  "failedShare": 0.3,
+  "osMatrix": {
+   "minutesShare": 0.53,
+   "jobs": [
+    "ffmpeg-plugin-build / ffmpeg-9-0-*",
+    "ffmpeg-plugin-build / ffmpeg-8-0-*",
+    "ffmpeg-plugin-build / ffmpeg-8-1-*"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Base Build",
+    "job": "performance-tests-avx#",
+    "step": "Run: SvtJpegxsEncApp/SvtJpegxsDecApp performance (avx2)",
+    "runs": 1,
+    "p50Sec": 512,
+    "p90Sec": 512
+   },
+   {
+    "workflow": "Base Build",
+    "job": "performance-tests-avx#",
+    "step": "Run: SvtJpegxsEncApp/SvtJpegxsDecApp performance (avx512)",
+    "runs": 1,
+    "p50Sec": 416,
+    "p90Sec": 416
+   },
+   {
+    "workflow": "Base Build",
+    "job": "gstreamer-plugin-build / gstreamer-performance-tests",
+    "step": "Run: GStreamer plugin performance",
+    "runs": 2,
+    "p50Sec": 333,
+    "p90Sec": 334
+   },
+   {
+    "workflow": "Base Build",
+    "job": "*-tests-valgrind",
+    "step": "Unit tests: Release with valgrind",
+    "runs": 3,
+    "p50Sec": 316,
+    "p90Sec": 325
+   },
+   {
+    "workflow": "Base Build",
+    "job": "performance-tests",
+    "step": "Run: SvtJpegxsEncApp/SvtJpegxsDecApp performance",
+    "runs": 2,
+    "p50Sec": 315,
+    "p90Sec": 315
+   },
+   {
+    "workflow": "Base Build",
+    "job": "ffmpeg-plugin-build / ffmpeg-#-#-performance-tests",
+    "step": "Run: ffmpeg plugin performance",
+    "runs": 2,
+    "p50Sec": 309,
+    "p90Sec": 309
+   },
+   {
+    "workflow": "Base Build",
+    "job": "ffmpeg-plugin-build / ffmpeg-#-#-*",
+    "step": "install ffmpeg plugin",
+    "runs": 24,
+    "p50Sec": 265,
+    "p90Sec": 852
+   },
+   {
+    "workflow": "Base Build",
+    "job": "*",
+    "step": "Build",
+    "runs": 3,
+    "p50Sec": 187,
+    "p90Sec": 213
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "windows-2022",
+    "jobs": 54,
+    "minutesShare": 0.7,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 2,
+    "setupMinPerJob": 3.97
+   },
+   {
+    "name": "self-hosted",
+    "label": "linux",
+    "jobs": 48,
+    "minutesShare": 0.3,
+    "usdShare": 0,
+    "pricedShare": 0,
+    "queueP50Sec": 2,
+    "queueP90Sec": 252,
+    "setupMinPerJob": 0.23
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 154.3,
+  "expectedWait": 17.8,
+  "workflowsOnPrs": 3
+ },
+ "evidence": {
+  "confidence": "low",
+  "reasons": [
+   "6 pushes were timed, under 10"
+  ],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 16,
+  "ranHeads": 12,
+  "timed": 6,
+  "p50": 23.066666666666666,
+  "p75": 24.866666666666667,
+  "p90": 31.25,
+  "redRate": 0.25,
+  "rerunRate": 0.4166666666666667,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0,
+  "botHeads": 1,
+  "lightHeads": 0,
+  "neverRan": 3,
+  "botPushes": 1,
+  "bots": [
+   [
+    "dependabot[bot]",
+    1
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "Base Build",
+    6
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/base_build.yaml",
+  "redBy": [
+   [
+    "Base Build",
+    3
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Base Build"
+  ],
+  "allPushesP50": 23.066666666666666
+ },
+ "main": {
+  "heads": 8,
+  "p50": 25.85,
+  "p90": 38.56666666666667,
+  "redRate": 0.25,
+  "redBy": [
+   [
+    "Base Build",
+    2
+   ]
+  ]
+ },
+ "botRunShare": 0.041666666666666664,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 16,
+  "spanMin": 23.05,
+  "jobMinutes": 42.18333333333333,
+  "billedMinutes": 53,
+  "subMinuteJobs": 6,
+  "queueP50Sec": 2,
+  "queueP90Sec": 13,
+  "setupShare": 0.10212418300653595,
+  "setupMinPerJob": 0.2604166666666667,
+  "critical": {
+   "name": "performance-tests-avx2",
+   "minutes": 8.816666666666666,
+   "shareOfSpan": 0.3832248734634852
+  },
+  "longest": {
+   "name": "performance-tests-avx2",
+   "minutes": 8.833333333333334
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    79
+   ],
+   [
+    "self-hosted",
+    79
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 5,
+  "runsLeftOut": 1,
+  "leftOutBecause": [
+   {
+    "why": "a job the YAML doesn't name, or could name two ways",
+    "runs": 1
+   }
+  ],
+  "workflows": [
+   ".github/workflows/base_build.yaml"
+  ],
+  "jobs": 41,
+  "edges": 133,
+  "matrixJobs": 0,
+  "reusableCalls": 4,
+  "gateEnd": [
+   {
+    "name": "performance-tests-avx2",
+    "runs": 4
+   },
+   {
+    "name": "ffmpeg-plugin-build / ffmpeg-9-0-windows-build",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "changes",
+    "minutes": 0.2,
+    "share": 0.01,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.1,
+    "setupMin": 0.1
+   },
+   {
+    "name": "linux-build",
+    "minutes": 1.1,
+    "share": 0.05,
+    "blockedMin": 0.2,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 1.1,
+    "setupMin": 0.9
+   },
+   {
+    "name": "linux-unit-tests-valgrind",
+    "minutes": 5.7,
+    "share": 0.25,
+    "blockedMin": 1.3,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 5.6,
+    "setupMin": 0.1
+   },
+   {
+    "name": "performance-tests-avx2",
+    "minutes": 16.1,
+    "share": 0.7,
+    "blockedMin": 6.9,
+    "hiddenMin": 0,
+    "queueMin": 7.3,
+    "workMin": 8.8,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 4,
+  "pathMinP50": 23.1,
+  "blockedMinP50": 6.9,
+  "queueMinP50": 7.4,
+  "hiddenMinP50": 0,
+  "workMinP50": 15.6,
+  "setupInPathMinP50": 1.2,
+  "topBlockers": [
+   {
+    "name": "linux-unit-tests-valgrind",
+    "runs": 4,
+    "heldJobs": 8,
+    "jobs": 16,
+    "tookMin": 5.7,
+    "heldJobMin": 20.4
+   },
+   {
+    "name": "ffmpeg-plugin-build / windows-mingw-lib-build",
+    "runs": 1,
+    "heldJobs": 6,
+    "jobs": 29,
+    "tookMin": 2.4,
+    "heldJobMin": 11.5
+   }
+  ],
+  "stepWaits": [
+   {
+    "job": "fuzzy-tests / encoder",
+    "waitsOn": "fuzzy-tests / decoder",
+    "step": "Build: fuzzer binaries",
+    "earlyMin": 2.2,
+    "runs": 5,
+    "guess": true
+   }
+  ],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [
+   "performance-tests"
+  ],
+  "ambiguous": [],
+  "skippedP50": 25,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46676488556,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 31.2,
+    "path": [
+     "changes",
+     "linux-build",
+     "linux-unit-tests-valgrind",
+     "performance-tests-avx2"
+    ],
+    "topBlocker": "linux-unit-tests-valgrind",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "linux-build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 1.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.9,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "windows-build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 5.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.1,
+      "setupMin": 1.3,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "linux-conformance-tests",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 2.5,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-valgrind",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 7.2,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.8,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-release",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 2.3,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-debug",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 2.3,
+      "endMin": 5.5,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 3.2,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "windows-unit-tests",
+      "needs": [
+       "windows-build"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.3,
+      "startMin": 5.4,
+      "endMin": 8.9,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.2,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "performance-tests-avx2",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 23.5,
+      "endMin": 31.2,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 16.3,
+      "workMin": 7.8,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "performance-tests-avx512",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 13.3,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.1,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "fuzzy-tests / build-lib",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 7.5,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "oomify-tests / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 7.4,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 7.3,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gstreamer-plugin-build / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 7.3,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gstreamer-plugin-build / gstreamer-linux-build-test",
+      "needs": [
+       "gstreamer-plugin-build/changes@gstreamer-plugin-build"
+      ],
+      "readyMin": 7.3,
+      "createdMin": 7.3,
+      "startMin": 7.4,
+      "endMin": 8.3,
+      "blockedMin": 7.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / linux-lib-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.3,
+      "createdMin": 7.3,
+      "startMin": 7.4,
+      "endMin": 7.9,
+      "blockedMin": 7.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-source-fetch",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.3,
+      "createdMin": 7.3,
+      "startMin": 7.4,
+      "endMin": 7.9,
+      "blockedMin": 7.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / windows-mingw-lib-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.3,
+      "createdMin": 7.3,
+      "startMin": 7.4,
+      "endMin": 9.3,
+      "blockedMin": 7.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 0.9,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "oomify-tests / OOMify: malloc failure injection",
+      "needs": [
+       "oomify-tests/changes@oomify-tests"
+      ],
+      "readyMin": 7.4,
+      "createdMin": 7.4,
+      "startMin": 7.4,
+      "endMin": 8.1,
+      "blockedMin": 7.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "fuzzy-tests / decoder",
+      "needs": [
+       "fuzzy-tests/build-lib@fuzzy-tests"
+      ],
+      "readyMin": 7.5,
+      "createdMin": 7.5,
+      "startMin": 7.5,
+      "endMin": 9.9,
+      "blockedMin": 7.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-1-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.9,
+      "createdMin": 7.9,
+      "startMin": 8,
+      "endMin": 12.5,
+      "blockedMin": 7.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.5,
+      "setupMin": 4.2,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-0-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.9,
+      "createdMin": 7.9,
+      "startMin": 8,
+      "endMin": 13.4,
+      "blockedMin": 7.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.4,
+      "setupMin": 5.1,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-0-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.9,
+      "createdMin": 7.9,
+      "startMin": 8,
+      "endMin": 14.2,
+      "blockedMin": 7.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.2,
+      "setupMin": 5.8,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-6-1-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.9,
+      "createdMin": 7.9,
+      "startMin": 8,
+      "endMin": 13.5,
+      "blockedMin": 7.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.5,
+      "setupMin": 5.2,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-1-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.9,
+      "createdMin": 7.9,
+      "startMin": 8,
+      "endMin": 12.7,
+      "blockedMin": 7.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.8,
+      "setupMin": 4.5,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-9-0-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.9,
+      "createdMin": 7.9,
+      "startMin": 8,
+      "endMin": 13.5,
+      "blockedMin": 7.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.6,
+      "setupMin": 5.2,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "gstreamer-plugin-build / gstreamer-performance-tests",
+      "needs": [
+       "gstreamer-plugin-build/gstreamer-linux-build-test@gstreamer-plugin-build"
+      ],
+      "readyMin": 8.3,
+      "createdMin": 8.3,
+      "startMin": 13.4,
+      "endMin": 18.8,
+      "blockedMin": 8.3,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 5.4,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-1-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 23.7,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 14.4,
+      "setupMin": 14.2,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-9-0-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 26.4,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 17.1,
+      "setupMin": 16.9,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-1-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 25.7,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 16.4,
+      "setupMin": 16.2,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-0-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 18.7,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 9.4,
+      "setupMin": 9.3,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-0-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 25.5,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 16.2,
+      "setupMin": 16,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-6-1-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 9.3,
+      "createdMin": 9.3,
+      "startMin": 9.3,
+      "endMin": 22.2,
+      "blockedMin": 9.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 12.9,
+      "setupMin": 12.7,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "fuzzy-tests / encoder",
+      "needs": [
+       "fuzzy-tests/build-lib@fuzzy-tests",
+       "fuzzy-tests/decoder@fuzzy-tests"
+      ],
+      "readyMin": 9.9,
+      "createdMin": 9.9,
+      "startMin": 9.9,
+      "endMin": 12.2,
+      "blockedMin": 9.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-1-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-7-1-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 12.5,
+      "createdMin": 12.5,
+      "startMin": 12.5,
+      "endMin": 12.9,
+      "blockedMin": 12.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-1-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-8-1-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 12.7,
+      "createdMin": 12.7,
+      "startMin": 12.7,
+      "endMin": 13.3,
+      "blockedMin": 12.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-0-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-7-0-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 13.4,
+      "createdMin": 13.4,
+      "startMin": 13.4,
+      "endMin": 13.8,
+      "blockedMin": 13.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-6-1-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-6-1-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 13.5,
+      "createdMin": 13.5,
+      "startMin": 13.5,
+      "endMin": 14,
+      "blockedMin": 13.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-9-0-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-9-0-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 13.5,
+      "createdMin": 13.5,
+      "startMin": 13.5,
+      "endMin": 14.2,
+      "blockedMin": 13.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-0-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-8-0-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 14.2,
+      "createdMin": 14.2,
+      "startMin": 14.2,
+      "endMin": 14.7,
+      "blockedMin": 14.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-9-0-performance-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-9-0-linux-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-6-1-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-7-0-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-7-1-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-8-0-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-8-1-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-9-0-linux-tests@ffmpeg-plugin-build"
+      ],
+      "readyMin": 14.7,
+      "createdMin": 14.7,
+      "startMin": 18.8,
+      "endMin": 23.4,
+      "blockedMin": 14.7,
+      "hiddenMin": 0,
+      "queueMin": 4.1,
+      "workMin": 4.6,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46592344310,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 23,
+    "path": [
+     "changes",
+     "linux-build",
+     "linux-unit-tests-valgrind",
+     "performance-tests-avx2"
+    ],
+    "topBlocker": "linux-unit-tests-valgrind",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 4.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.7,
+      "setupMin": 1.2,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "linux-build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 1.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.9,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-debug",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 1.3,
+      "endMin": 4.3,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.1,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-valgrind",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 1.3,
+      "endMin": 6.9,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.6,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-conformance-tests",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 2.3,
+      "endMin": 3.5,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 1.3,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-release",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.2,
+      "createdMin": 1.2,
+      "startMin": 1.3,
+      "endMin": 2.2,
+      "blockedMin": 1.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "windows-unit-tests",
+      "needs": [
+       "windows-build"
+      ],
+      "readyMin": 4.9,
+      "createdMin": 4.9,
+      "startMin": 4.9,
+      "endMin": 7.6,
+      "blockedMin": 4.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.7,
+      "setupMin": 0.1,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "performance-tests-avx512",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 6.9,
+      "endMin": 14.2,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.2,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "performance-tests-avx2",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 14.2,
+      "endMin": 23,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 7.3,
+      "workMin": 8.8,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "fuzzy-tests / build-lib",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 6.9,
+      "endMin": 7.2,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "oomify-tests / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 6.9,
+      "endMin": 7.1,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gstreamer-plugin-build / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 6.9,
+      "endMin": 7.1,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 7,
+      "endMin": 7.1,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "fuzzy-tests / decoder",
+      "needs": [
+       "fuzzy-tests/build-lib@fuzzy-tests"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 9.6,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "fuzzy-tests / encoder",
+      "needs": [
+       "fuzzy-tests/build-lib@fuzzy-tests",
+       "fuzzy-tests/decoder@fuzzy-tests"
+      ],
+      "readyMin": 9.6,
+      "createdMin": 9.6,
+      "startMin": 9.6,
+      "endMin": 11.9,
+      "blockedMin": 9.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46582542471,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 26.6,
+    "path": [
+     "changes",
+     "linux-build",
+     "linux-unit-tests-valgrind",
+     "ffmpeg-plugin-build / changes",
+     "ffmpeg-plugin-build / windows-mingw-lib-build",
+     "ffmpeg-plugin-build / ffmpeg-8-0-windows-build"
+    ],
+    "topBlocker": "linux-unit-tests-valgrind",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 4.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 1.2,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "linux-build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 1.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.9,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-release",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 2.3,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-valgrind",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 2.3,
+      "endMin": 7,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 4.7,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-debug",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 4.1,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.8,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-conformance-tests",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 2.5,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "windows-unit-tests",
+      "needs": [
+       "windows-build"
+      ],
+      "readyMin": 4.7,
+      "createdMin": 4.7,
+      "startMin": 4.8,
+      "endMin": 8.3,
+      "blockedMin": 4.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.5,
+      "setupMin": 0.1,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "performance-tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 7,
+      "startMin": 7,
+      "endMin": 12.6,
+      "blockedMin": 0,
+      "hiddenMin": 7,
+      "queueMin": 0,
+      "workMin": 5.6,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "fuzzy-tests / build-lib",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7,
+      "createdMin": 7,
+      "startMin": 7,
+      "endMin": 7.3,
+      "blockedMin": 7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "oomify-tests / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7,
+      "createdMin": 7,
+      "startMin": 7,
+      "endMin": 7.2,
+      "blockedMin": 7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7,
+      "createdMin": 7,
+      "startMin": 7,
+      "endMin": 7.2,
+      "blockedMin": 7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gstreamer-plugin-build / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7,
+      "createdMin": 7,
+      "startMin": 7,
+      "endMin": 7.2,
+      "blockedMin": 7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gstreamer-plugin-build / gstreamer-linux-build-test",
+      "needs": [
+       "gstreamer-plugin-build/changes@gstreamer-plugin-build"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 8.2,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "oomify-tests / OOMify: malloc failure injection",
+      "needs": [
+       "oomify-tests/changes@oomify-tests"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 8,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / linux-lib-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 8,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / windows-mingw-lib-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 9.4,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.2,
+      "setupMin": 1.2,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-source-fetch",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 7.7,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "fuzzy-tests / decoder",
+      "needs": [
+       "fuzzy-tests/build-lib@fuzzy-tests"
+      ],
+      "readyMin": 7.3,
+      "createdMin": 7.3,
+      "startMin": 7.4,
+      "endMin": 9.7,
+      "blockedMin": 7.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-0-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 8,
+      "createdMin": 8,
+      "startMin": 8,
+      "endMin": 12.9,
+      "blockedMin": 8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.9,
+      "setupMin": 4.6,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-6-1-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 8,
+      "createdMin": 8,
+      "startMin": 8,
+      "endMin": 12.2,
+      "blockedMin": 8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.2,
+      "setupMin": 4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-1-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 8,
+      "createdMin": 8,
+      "startMin": 8,
+      "endMin": 12.6,
+      "blockedMin": 8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 4.3,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-0-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 8,
+      "createdMin": 8,
+      "startMin": 8,
+      "endMin": 12.6,
+      "blockedMin": 8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 4.3,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-1-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 8,
+      "createdMin": 8,
+      "startMin": 8,
+      "endMin": 12.1,
+      "blockedMin": 8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 3.9,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-9-0-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 8,
+      "createdMin": 8,
+      "startMin": 8,
+      "endMin": 12.9,
+      "blockedMin": 8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.8,
+      "setupMin": 4.5,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "gstreamer-plugin-build / gstreamer-performance-tests",
+      "needs": [
+       "gstreamer-plugin-build/gstreamer-linux-build-test@gstreamer-plugin-build"
+      ],
+      "readyMin": 8.2,
+      "createdMin": 8.2,
+      "startMin": 12.6,
+      "endMin": 18.5,
+      "blockedMin": 8.2,
+      "hiddenMin": 0,
+      "queueMin": 4.4,
+      "workMin": 5.9,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-6-1-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 9.4,
+      "createdMin": 9.4,
+      "startMin": 9.5,
+      "endMin": 19.4,
+      "blockedMin": 9.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10,
+      "setupMin": 9.8,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-0-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 9.4,
+      "createdMin": 9.4,
+      "startMin": 9.5,
+      "endMin": 26.6,
+      "blockedMin": 9.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 17.1,
+      "setupMin": 16.9,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-1-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 9.4,
+      "createdMin": 9.4,
+      "startMin": 9.5,
+      "endMin": 20.5,
+      "blockedMin": 9.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 11.1,
+      "setupMin": 10.9,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-0-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 9.4,
+      "createdMin": 9.4,
+      "startMin": 9.5,
+      "endMin": 23.7,
+      "blockedMin": 9.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14.2,
+      "setupMin": 14,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-1-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 9.4,
+      "createdMin": 9.4,
+      "startMin": 9.5,
+      "endMin": 22,
+      "blockedMin": 9.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 12.6,
+      "setupMin": 12.4,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-9-0-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 9.4,
+      "createdMin": 9.4,
+      "startMin": 9.5,
+      "endMin": 26.4,
+      "blockedMin": 9.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 16.9,
+      "setupMin": 16.7,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "fuzzy-tests / encoder",
+      "needs": [
+       "fuzzy-tests/build-lib@fuzzy-tests",
+       "fuzzy-tests/decoder@fuzzy-tests"
+      ],
+      "readyMin": 9.7,
+      "createdMin": 9.7,
+      "startMin": 9.8,
+      "endMin": 12.1,
+      "blockedMin": 9.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-1-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-7-1-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.2,
+      "startMin": 12.2,
+      "endMin": 12.6,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-6-1-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-6-1-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 12.2,
+      "createdMin": 12.3,
+      "startMin": 12.3,
+      "endMin": 12.7,
+      "blockedMin": 12.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-0-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-7-0-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 12.6,
+      "createdMin": 12.6,
+      "startMin": 12.6,
+      "endMin": 13.1,
+      "blockedMin": 12.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-1-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-8-1-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 12.6,
+      "createdMin": 12.6,
+      "startMin": 12.7,
+      "endMin": 13.2,
+      "blockedMin": 12.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-9-0-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-9-0-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 12.9,
+      "createdMin": 12.9,
+      "startMin": 12.9,
+      "endMin": 13.5,
+      "blockedMin": 12.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-0-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-8-0-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 12.9,
+      "createdMin": 12.9,
+      "startMin": 13.1,
+      "endMin": 13.6,
+      "blockedMin": 12.9,
+      "hiddenMin": 0,
+      "queueMin": 0.2,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-9-0-performance-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-9-0-linux-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-6-1-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-7-0-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-7-1-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-8-0-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-8-1-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-9-0-linux-tests@ffmpeg-plugin-build"
+      ],
+      "readyMin": 13.6,
+      "createdMin": 13.6,
+      "startMin": 18.6,
+      "endMin": 24.1,
+      "blockedMin": 13.6,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 5.6,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46428436830,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 23.1,
+    "path": [
+     "changes",
+     "linux-build",
+     "linux-unit-tests-valgrind",
+     "performance-tests-avx2"
+    ],
+    "topBlocker": "linux-unit-tests-valgrind",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 3.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 1.1,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "linux-build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 1.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.9,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-release",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 2.3,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-debug",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 4,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.7,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-conformance-tests",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 2.6,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-valgrind",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 2.3,
+      "endMin": 6.9,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 4.6,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "windows-unit-tests",
+      "needs": [
+       "windows-build"
+      ],
+      "readyMin": 3.8,
+      "createdMin": 3.8,
+      "startMin": 3.9,
+      "endMin": 6.7,
+      "blockedMin": 3.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.8,
+      "setupMin": 0.2,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "performance-tests-avx512",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 7,
+      "endMin": 14.2,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.3,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "performance-tests-avx2",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 14.2,
+      "endMin": 23.1,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 7.3,
+      "workMin": 8.8,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "fuzzy-tests / build-lib",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 7,
+      "endMin": 7.3,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "gstreamer-plugin-build / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 7,
+      "endMin": 7.1,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "oomify-tests / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 7,
+      "endMin": 7.1,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 6.9,
+      "createdMin": 6.9,
+      "startMin": 7,
+      "endMin": 7.1,
+      "blockedMin": 6.9,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "fuzzy-tests / decoder",
+      "needs": [
+       "fuzzy-tests/build-lib@fuzzy-tests"
+      ],
+      "readyMin": 7.3,
+      "createdMin": 7.3,
+      "startMin": 7.3,
+      "endMin": 9.7,
+      "blockedMin": 7.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "fuzzy-tests / encoder",
+      "needs": [
+       "fuzzy-tests/build-lib@fuzzy-tests",
+       "fuzzy-tests/decoder@fuzzy-tests"
+      ],
+      "readyMin": 9.7,
+      "createdMin": 9.7,
+      "startMin": 9.7,
+      "endMin": 12,
+      "blockedMin": 9.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46424413594,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 23.1,
+    "path": [
+     "changes",
+     "linux-build",
+     "linux-unit-tests-valgrind",
+     "performance-tests-avx2"
+    ],
+    "topBlocker": "linux-unit-tests-valgrind",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "windows-build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 5.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.1,
+      "setupMin": 1.4,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "linux-build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 1.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.1,
+      "setupMin": 0.9,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-debug",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 4.4,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.1,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-conformance-tests",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 2.6,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.3,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-valgrind",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 7,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.7,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "linux-unit-tests-release",
+      "needs": [
+       "linux-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 2.7,
+      "endMin": 3.6,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 1.4,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "windows-unit-tests",
+      "needs": [
+       "windows-build"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.3,
+      "startMin": 5.4,
+      "endMin": 8.7,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.4,
+      "setupMin": 0.2,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "performance-tests-avx2",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7,
+      "createdMin": 7,
+      "startMin": 14.2,
+      "endMin": 23.1,
+      "blockedMin": 7,
+      "hiddenMin": 0,
+      "queueMin": 7.3,
+      "workMin": 8.9,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "performance-tests-avx512",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7,
+      "createdMin": 7,
+      "startMin": 7,
+      "endMin": 14.2,
+      "blockedMin": 7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.2,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "fuzzy-tests / build-lib",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7,
+      "createdMin": 7,
+      "startMin": 7,
+      "endMin": 7.3,
+      "blockedMin": 7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "oomify-tests / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7,
+      "createdMin": 7,
+      "startMin": 7,
+      "endMin": 7.1,
+      "blockedMin": 7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7,
+      "createdMin": 7,
+      "startMin": 7,
+      "endMin": 7.1,
+      "blockedMin": 7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "gstreamer-plugin-build / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 7,
+      "createdMin": 7,
+      "startMin": 7,
+      "endMin": 7.1,
+      "blockedMin": 7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "fuzzy-tests / decoder",
+      "needs": [
+       "fuzzy-tests/build-lib@fuzzy-tests"
+      ],
+      "readyMin": 7.3,
+      "createdMin": 7.3,
+      "startMin": 7.3,
+      "endMin": 9.8,
+      "blockedMin": 7.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "fuzzy-tests / encoder",
+      "needs": [
+       "fuzzy-tests/build-lib@fuzzy-tests",
+       "fuzzy-tests/decoder@fuzzy-tests"
+      ],
+      "readyMin": 9.8,
+      "createdMin": 9.8,
+      "startMin": 9.8,
+      "endMin": 12.1,
+      "blockedMin": 9.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     }
+    ]
+   },
+   {
+    "id": 46375166009,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 19.3,
+    "path": [
+     "changes",
+     "ffmpeg-plugin-build / changes",
+     "ffmpeg-plugin-build / windows-mingw-lib-build",
+     "ffmpeg-plugin-build / ffmpeg-9-0-windows-build"
+    ],
+    "topBlocker": "ffmpeg-plugin-build / windows-mingw-lib-build",
+    "jobs": [
+     {
+      "name": "changes",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "fuzzy-tests / build-lib",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 1.2,
+      "endMin": 1.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 1,
+      "workMin": 0.5,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "gstreamer-plugin-build / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 0.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "oomify-tests / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 0.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / changes",
+      "needs": [
+       "linux-build",
+       "linux-unit-tests-release",
+       "linux-unit-tests-debug",
+       "linux-unit-tests-valgrind",
+       "linux-conformance-tests"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 0.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / linux-lib-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 0.4,
+      "endMin": 1.3,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / windows-mingw-lib-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 0.4,
+      "endMin": 2.8,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 1.3,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-source-fetch",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+      ],
+      "readyMin": 0.4,
+      "createdMin": 0.4,
+      "startMin": 0.4,
+      "endMin": 0.9,
+      "blockedMin": 0.4,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-1-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 7.8,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.5,
+      "setupMin": 6.1,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-9-0-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 7.6,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 6.3,
+      "setupMin": 5.9,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-0-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 5.1,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.8,
+      "setupMin": 3.5,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-1-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 6.1,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.8,
+      "setupMin": 4.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-6-1-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 6.5,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.2,
+      "setupMin": 4.8,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-0-linux-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 1.3,
+      "createdMin": 1.3,
+      "startMin": 1.3,
+      "endMin": 7.1,
+      "blockedMin": 1.3,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.8,
+      "setupMin": 5.5,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "fuzzy-tests / decoder",
+      "needs": [
+       "fuzzy-tests/build-lib@fuzzy-tests"
+      ],
+      "readyMin": 1.7,
+      "createdMin": 1.7,
+      "startMin": 1.7,
+      "endMin": 4.1,
+      "blockedMin": 1.7,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-6-1-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 2.8,
+      "createdMin": 2.8,
+      "startMin": 2.8,
+      "endMin": 12.9,
+      "blockedMin": 2.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 10.1,
+      "setupMin": 9.9,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-0-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 2.8,
+      "createdMin": 2.8,
+      "startMin": 2.8,
+      "endMin": 18.8,
+      "blockedMin": 2.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 16,
+      "setupMin": 15.8,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-0-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 2.8,
+      "createdMin": 2.8,
+      "startMin": 2.8,
+      "endMin": 17,
+      "blockedMin": 2.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 14.2,
+      "setupMin": 14,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-9-0-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 2.8,
+      "createdMin": 2.8,
+      "startMin": 2.8,
+      "endMin": 19.3,
+      "blockedMin": 2.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 16.5,
+      "setupMin": 16.4,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-1-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 2.8,
+      "createdMin": 2.8,
+      "startMin": 2.8,
+      "endMin": 14.2,
+      "blockedMin": 2.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11.3,
+      "setupMin": 11.2,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-1-windows-build",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+      ],
+      "readyMin": 2.8,
+      "createdMin": 2.8,
+      "startMin": 2.8,
+      "endMin": 15.8,
+      "blockedMin": 2.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 13,
+      "setupMin": 12.8,
+      "runner": "windows-2022",
+      "vcpus": 4
+     },
+     {
+      "name": "fuzzy-tests / encoder",
+      "needs": [
+       "fuzzy-tests/build-lib@fuzzy-tests",
+       "fuzzy-tests/decoder@fuzzy-tests"
+      ],
+      "readyMin": 4.1,
+      "createdMin": 4.1,
+      "startMin": 4.2,
+      "endMin": 6.4,
+      "blockedMin": 4.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.1,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-0-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-8-0-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 5.1,
+      "createdMin": 5.1,
+      "startMin": 5.2,
+      "endMin": 5.6,
+      "blockedMin": 5.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-1-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-7-1-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 6.1,
+      "createdMin": 6.1,
+      "startMin": 6.1,
+      "endMin": 6.5,
+      "blockedMin": 6.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-6-1-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-6-1-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 6.5,
+      "createdMin": 6.5,
+      "startMin": 6.5,
+      "endMin": 6.9,
+      "blockedMin": 6.5,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-7-0-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-7-0-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.1,
+      "createdMin": 7.1,
+      "startMin": 7.1,
+      "endMin": 7.5,
+      "blockedMin": 7.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-9-0-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-9-0-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.6,
+      "createdMin": 7.6,
+      "startMin": 7.6,
+      "endMin": 8.2,
+      "blockedMin": 7.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.2,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-8-1-linux-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-8-1-linux-build@ffmpeg-plugin-build"
+      ],
+      "readyMin": 7.8,
+      "createdMin": 7.8,
+      "startMin": 7.8,
+      "endMin": 8.4,
+      "blockedMin": 7.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     },
+     {
+      "name": "ffmpeg-plugin-build / ffmpeg-9-0-performance-tests",
+      "needs": [
+       "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-9-0-linux-build@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-6-1-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-7-0-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-7-1-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-8-0-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-8-1-linux-tests@ffmpeg-plugin-build",
+       "ffmpeg-plugin-build/ffmpeg-9-0-linux-tests@ffmpeg-plugin-build"
+      ],
+      "readyMin": 8.4,
+      "createdMin": 8.4,
+      "startMin": 13.3,
+      "endMin": 18.9,
+      "blockedMin": 8.4,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 5.6,
+      "setupMin": 0.3,
+      "runner": "linux",
+      "vcpus": null
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 3,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 10,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": null,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "depCache",
+    "path": ".github/workflows/ffmpeg_plugin_build.yaml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "cancelInProgress": ".github/workflows/base_build.yaml",
+   "pathFilters": ".github/workflows/base_build.yaml",
+   "affected": ".github/workflows/base_build.yaml",
+   "scheduled": ".github/workflows/codeql.yml",
+   "timeouts": ".github/workflows/base_build.yaml",
+   "depBotsBatched": ".github/dependabot.yml"
+  },
+  "unknown": [
+   "depCache: .github/workflows/ffmpeg_plugin_build.yaml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C",
+    60
+   ],
+   [
+    "C++",
+    23
+   ],
+   [
+    "Shell",
+    15
+   ],
+   [
+    "CMake",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [],
+  "libraries": [],
+  "runners": [
+   [
+    "GitHub-hosted",
+    79
+   ],
+   [
+    "self-hosted",
+    79
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [],
+   "count": 0,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 0,
+    "edges": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 712
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 41,
+    "edges": 133,
+    "runs": 5,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "changes",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "linux-build",
+     "needs": [
+      "changes"
+     ],
+     "onPath": true,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 1.1,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "windows-build",
+     "needs": [
+      "changes"
+     ],
+     "onPath": false,
+     "blockedMin": 0.2,
+     "queueMin": 0,
+     "workMin": 5.1,
+     "runner": "windows-2022",
+     "vcpus": 4
+    },
+    {
+     "id": "linux-conformance-tests",
+     "needs": [
+      "linux-build"
+     ],
+     "onPath": false,
+     "blockedMin": 1.3,
+     "queueMin": 0,
+     "workMin": 1.2,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "linux-unit-tests-valgrind",
+     "needs": [
+      "linux-build"
+     ],
+     "onPath": true,
+     "blockedMin": 1.3,
+     "queueMin": 0,
+     "workMin": 5.8,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "linux-unit-tests-release",
+     "needs": [
+      "linux-build"
+     ],
+     "onPath": false,
+     "blockedMin": 1.3,
+     "queueMin": 0,
+     "workMin": 1,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "linux-unit-tests-debug",
+     "needs": [
+      "linux-build"
+     ],
+     "onPath": false,
+     "blockedMin": 1.3,
+     "queueMin": 1,
+     "workMin": 3.2,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "windows-unit-tests",
+     "needs": [
+      "windows-build"
+     ],
+     "onPath": false,
+     "blockedMin": 5.3,
+     "queueMin": 0.1,
+     "workMin": 3.5,
+     "runner": "windows-2022",
+     "vcpus": 4
+    },
+    {
+     "id": "performance-tests-avx2",
+     "needs": [
+      "linux-build",
+      "linux-unit-tests-release",
+      "linux-unit-tests-debug",
+      "linux-unit-tests-valgrind",
+      "linux-conformance-tests"
+     ],
+     "onPath": true,
+     "blockedMin": 7.2,
+     "queueMin": 16.3,
+     "workMin": 7.8,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "performance-tests-avx512",
+     "needs": [
+      "linux-build",
+      "linux-unit-tests-release",
+      "linux-unit-tests-debug",
+      "linux-unit-tests-valgrind",
+      "linux-conformance-tests"
+     ],
+     "onPath": false,
+     "blockedMin": 7.2,
+     "queueMin": 0,
+     "workMin": 6.1,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "fuzzy-tests / build-lib",
+     "needs": [
+      "linux-build",
+      "linux-unit-tests-release",
+      "linux-unit-tests-debug",
+      "linux-unit-tests-valgrind",
+      "linux-conformance-tests"
+     ],
+     "onPath": false,
+     "blockedMin": 7.2,
+     "queueMin": 0,
+     "workMin": 0.3,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "oomify-tests / changes",
+     "needs": [
+      "linux-build",
+      "linux-unit-tests-release",
+      "linux-unit-tests-debug",
+      "linux-unit-tests-valgrind",
+      "linux-conformance-tests"
+     ],
+     "onPath": false,
+     "blockedMin": 7.2,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / changes",
+     "needs": [
+      "linux-build",
+      "linux-unit-tests-release",
+      "linux-unit-tests-debug",
+      "linux-unit-tests-valgrind",
+      "linux-conformance-tests"
+     ],
+     "onPath": false,
+     "blockedMin": 7.2,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "gstreamer-plugin-build / changes",
+     "needs": [
+      "linux-build",
+      "linux-unit-tests-release",
+      "linux-unit-tests-debug",
+      "linux-unit-tests-valgrind",
+      "linux-conformance-tests"
+     ],
+     "onPath": false,
+     "blockedMin": 7.2,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "gstreamer-plugin-build / gstreamer-linux-build-test",
+     "needs": [
+      "gstreamer-plugin-build/changes@gstreamer-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 7.3,
+     "queueMin": 0.1,
+     "workMin": 0.9,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "ffmpeg-plugin-build / linux-lib-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 7.3,
+     "queueMin": 0,
+     "workMin": 0.6,
+     "runner": "ubuntu-22.04",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-source-fetch",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 7.3,
+     "queueMin": 0,
+     "workMin": 0.5,
+     "runner": "ubuntu-22.04",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / windows-mingw-lib-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 7.3,
+     "queueMin": 0,
+     "workMin": 1.9,
+     "runner": "windows-2022",
+     "vcpus": 4
+    },
+    {
+     "id": "oomify-tests / OOMify: malloc failure injection",
+     "needs": [
+      "oomify-tests/changes@oomify-tests"
+     ],
+     "onPath": false,
+     "blockedMin": 7.4,
+     "queueMin": 0,
+     "workMin": 0.8,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "fuzzy-tests / decoder",
+     "needs": [
+      "fuzzy-tests/build-lib@fuzzy-tests"
+     ],
+     "onPath": false,
+     "blockedMin": 7.5,
+     "queueMin": 0,
+     "workMin": 2.4,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-7-1-linux-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 7.9,
+     "queueMin": 0,
+     "workMin": 4.5,
+     "runner": "ubuntu-22.04",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-7-0-linux-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 7.9,
+     "queueMin": 0,
+     "workMin": 5.4,
+     "runner": "ubuntu-22.04",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-8-0-linux-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 7.9,
+     "queueMin": 0.1,
+     "workMin": 6.2,
+     "runner": "ubuntu-22.04",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-6-1-linux-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 7.9,
+     "queueMin": 0,
+     "workMin": 5.5,
+     "runner": "ubuntu-22.04",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-8-1-linux-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 7.9,
+     "queueMin": 0,
+     "workMin": 4.8,
+     "runner": "ubuntu-22.04",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-9-0-linux-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 7.9,
+     "queueMin": 0,
+     "workMin": 5.6,
+     "runner": "ubuntu-22.04",
+     "vcpus": 4
+    },
+    {
+     "id": "gstreamer-plugin-build / gstreamer-performance-tests",
+     "needs": [
+      "gstreamer-plugin-build/gstreamer-linux-build-test@gstreamer-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 8.3,
+     "queueMin": 5.1,
+     "workMin": 5.4,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-7-1-windows-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0.1,
+     "workMin": 14.4,
+     "runner": "windows-2022",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-9-0-windows-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0,
+     "workMin": 17.1,
+     "runner": "windows-2022",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-8-1-windows-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0,
+     "workMin": 16.4,
+     "runner": "windows-2022",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-7-0-windows-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0,
+     "workMin": 9.4,
+     "runner": "windows-2022",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-8-0-windows-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0,
+     "workMin": 16.2,
+     "runner": "windows-2022",
+     "vcpus": 4
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-6-1-windows-build",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 9.3,
+     "queueMin": 0,
+     "workMin": 12.9,
+     "runner": "windows-2022",
+     "vcpus": 4
+    },
+    {
+     "id": "fuzzy-tests / encoder",
+     "needs": [
+      "fuzzy-tests/build-lib@fuzzy-tests",
+      "fuzzy-tests/decoder@fuzzy-tests"
+     ],
+     "onPath": false,
+     "blockedMin": 9.9,
+     "queueMin": 0,
+     "workMin": 2.3,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-7-1-linux-tests",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-7-1-linux-build@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 12.5,
+     "queueMin": 0,
+     "workMin": 0.4,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-8-1-linux-tests",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-8-1-linux-build@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 12.7,
+     "queueMin": 0,
+     "workMin": 0.6,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-7-0-linux-tests",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-7-0-linux-build@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 13.4,
+     "queueMin": 0,
+     "workMin": 0.4,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-6-1-linux-tests",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-6-1-linux-build@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 13.5,
+     "queueMin": 0,
+     "workMin": 0.5,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-9-0-linux-tests",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-9-0-linux-build@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 13.5,
+     "queueMin": 0,
+     "workMin": 0.6,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-8-0-linux-tests",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-8-0-linux-build@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 14.2,
+     "queueMin": 0,
+     "workMin": 0.5,
+     "runner": "linux",
+     "vcpus": null
+    },
+    {
+     "id": "ffmpeg-plugin-build / ffmpeg-9-0-performance-tests",
+     "needs": [
+      "ffmpeg-plugin-build/changes@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-9-0-linux-build@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-6-1-linux-tests@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-7-0-linux-tests@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-7-1-linux-tests@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-8-0-linux-tests@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-8-1-linux-tests@ffmpeg-plugin-build",
+      "ffmpeg-plugin-build/ffmpeg-9-0-linux-tests@ffmpeg-plugin-build"
+     ],
+     "onPath": false,
+     "blockedMin": 14.7,
+     "queueMin": 4.1,
+     "workMin": 4.6,
+     "runner": "linux",
+     "vcpus": null
+    }
+   ],
+   "edges": [
+    {
+     "from": "linux-build",
+     "to": "changes"
+    },
+    {
+     "from": "windows-build",
+     "to": "changes"
+    },
+    {
+     "from": "linux-conformance-tests",
+     "to": "linux-build"
+    },
+    {
+     "from": "linux-unit-tests-valgrind",
+     "to": "linux-build"
+    },
+    {
+     "from": "linux-unit-tests-release",
+     "to": "linux-build"
+    },
+    {
+     "from": "linux-unit-tests-debug",
+     "to": "linux-build"
+    },
+    {
+     "from": "windows-unit-tests",
+     "to": "windows-build"
+    },
+    {
+     "from": "performance-tests-avx2",
+     "to": "linux-build"
+    },
+    {
+     "from": "performance-tests-avx2",
+     "to": "linux-unit-tests-release"
+    },
+    {
+     "from": "performance-tests-avx2",
+     "to": "linux-unit-tests-debug"
+    },
+    {
+     "from": "performance-tests-avx2",
+     "to": "linux-unit-tests-valgrind"
+    },
+    {
+     "from": "performance-tests-avx2",
+     "to": "linux-conformance-tests"
+    },
+    {
+     "from": "performance-tests-avx512",
+     "to": "linux-build"
+    },
+    {
+     "from": "performance-tests-avx512",
+     "to": "linux-unit-tests-release"
+    },
+    {
+     "from": "performance-tests-avx512",
+     "to": "linux-unit-tests-debug"
+    },
+    {
+     "from": "performance-tests-avx512",
+     "to": "linux-unit-tests-valgrind"
+    },
+    {
+     "from": "performance-tests-avx512",
+     "to": "linux-conformance-tests"
+    },
+    {
+     "from": "fuzzy-tests / build-lib",
+     "to": "linux-build"
+    },
+    {
+     "from": "fuzzy-tests / build-lib",
+     "to": "linux-unit-tests-release"
+    },
+    {
+     "from": "fuzzy-tests / build-lib",
+     "to": "linux-unit-tests-debug"
+    },
+    {
+     "from": "fuzzy-tests / build-lib",
+     "to": "linux-unit-tests-valgrind"
+    },
+    {
+     "from": "fuzzy-tests / build-lib",
+     "to": "linux-conformance-tests"
+    },
+    {
+     "from": "oomify-tests / changes",
+     "to": "linux-build"
+    },
+    {
+     "from": "oomify-tests / changes",
+     "to": "linux-unit-tests-release"
+    },
+    {
+     "from": "oomify-tests / changes",
+     "to": "linux-unit-tests-debug"
+    },
+    {
+     "from": "oomify-tests / changes",
+     "to": "linux-unit-tests-valgrind"
+    },
+    {
+     "from": "oomify-tests / changes",
+     "to": "linux-conformance-tests"
+    },
+    {
+     "from": "ffmpeg-plugin-build / changes",
+     "to": "linux-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / changes",
+     "to": "linux-unit-tests-release"
+    },
+    {
+     "from": "ffmpeg-plugin-build / changes",
+     "to": "linux-unit-tests-debug"
+    },
+    {
+     "from": "ffmpeg-plugin-build / changes",
+     "to": "linux-unit-tests-valgrind"
+    },
+    {
+     "from": "ffmpeg-plugin-build / changes",
+     "to": "linux-conformance-tests"
+    },
+    {
+     "from": "gstreamer-plugin-build / changes",
+     "to": "linux-build"
+    },
+    {
+     "from": "gstreamer-plugin-build / changes",
+     "to": "linux-unit-tests-release"
+    },
+    {
+     "from": "gstreamer-plugin-build / changes",
+     "to": "linux-unit-tests-debug"
+    },
+    {
+     "from": "gstreamer-plugin-build / changes",
+     "to": "linux-unit-tests-valgrind"
+    },
+    {
+     "from": "gstreamer-plugin-build / changes",
+     "to": "linux-conformance-tests"
+    },
+    {
+     "from": "gstreamer-plugin-build / gstreamer-linux-build-test",
+     "to": "gstreamer-plugin-build/changes@gstreamer-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / linux-lib-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-source-fetch",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / windows-mingw-lib-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "oomify-tests / OOMify: malloc failure injection",
+     "to": "oomify-tests/changes@oomify-tests"
+    },
+    {
+     "from": "fuzzy-tests / decoder",
+     "to": "fuzzy-tests/build-lib@fuzzy-tests"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-1-linux-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-1-linux-build",
+     "to": "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-1-linux-build",
+     "to": "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-0-linux-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-0-linux-build",
+     "to": "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-0-linux-build",
+     "to": "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-0-linux-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-0-linux-build",
+     "to": "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-0-linux-build",
+     "to": "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-6-1-linux-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-6-1-linux-build",
+     "to": "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-6-1-linux-build",
+     "to": "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-1-linux-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-1-linux-build",
+     "to": "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-1-linux-build",
+     "to": "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-linux-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-linux-build",
+     "to": "ffmpeg-plugin-build/linux-lib-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-linux-build",
+     "to": "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+    },
+    {
+     "from": "gstreamer-plugin-build / gstreamer-performance-tests",
+     "to": "gstreamer-plugin-build/gstreamer-linux-build-test@gstreamer-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-1-windows-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-1-windows-build",
+     "to": "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-1-windows-build",
+     "to": "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-windows-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-windows-build",
+     "to": "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-windows-build",
+     "to": "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-1-windows-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-1-windows-build",
+     "to": "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-1-windows-build",
+     "to": "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-0-windows-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-0-windows-build",
+     "to": "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-0-windows-build",
+     "to": "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-0-windows-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-0-windows-build",
+     "to": "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-0-windows-build",
+     "to": "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-6-1-windows-build",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-6-1-windows-build",
+     "to": "ffmpeg-plugin-build/windows-mingw-lib-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-6-1-windows-build",
+     "to": "ffmpeg-plugin-build/ffmpeg-source-fetch@ffmpeg-plugin-build"
+    },
+    {
+     "from": "fuzzy-tests / encoder",
+     "to": "fuzzy-tests/build-lib@fuzzy-tests"
+    },
+    {
+     "from": "fuzzy-tests / encoder",
+     "to": "fuzzy-tests/decoder@fuzzy-tests"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-1-linux-tests",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-1-linux-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-7-1-linux-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-1-linux-tests",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-1-linux-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-8-1-linux-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-0-linux-tests",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-7-0-linux-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-7-0-linux-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-6-1-linux-tests",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-6-1-linux-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-6-1-linux-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-linux-tests",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-linux-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-9-0-linux-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-0-linux-tests",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-8-0-linux-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-8-0-linux-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-performance-tests",
+     "to": "ffmpeg-plugin-build/changes@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-performance-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-9-0-linux-build@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-performance-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-6-1-linux-tests@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-performance-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-7-0-linux-tests@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-performance-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-7-1-linux-tests@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-performance-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-8-0-linux-tests@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-performance-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-8-1-linux-tests@ffmpeg-plugin-build"
+    },
+    {
+     "from": "ffmpeg-plugin-build / ffmpeg-9-0-performance-tests",
+     "to": "ffmpeg-plugin-build/ffmpeg-9-0-linux-tests@ffmpeg-plugin-build"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "top-blocker",
+     "subject": "linux-unit-tests-valgrind",
+     "numbers": {
+      "heldJobs": 8,
+      "jobs": 16,
+      "heldJobMin": 20.4,
+      "runs": 4,
+      "runsOf": 5
+     },
+     "threshold": null
+    }
+   ],
+   "chain": [
+    "changes",
+    "linux-build",
+    "linux-unit-tests-valgrind",
+    "performance-tests-avx2"
+   ],
+   "pathMinP50": 23.1,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"performance-tests-avx2\" runs 9 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "A blocker most jobs wait on: \"linux-unit-tests-valgrind\" holds up 8 of 16 jobs, 20.4 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C it applies the principles, without a C-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 49,
+ "read": {
+  "calls": 49,
+  "fromCache": 0
+ }
+}

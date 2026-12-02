@@ -1,0 +1,3306 @@
+{
+ "repo": "Azure/azure-sdk-tools",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "unscored": "Pull requests here wait on Azure Pipelines, outside GitHub Actions: on 2 of 3 sampled pushes it was still running when the Actions checks finished, until at least 7.1 minutes after the push against 0.9 minutes at the median. The score reads only GitHub Actions.",
+ "profile": {
+  "ageYears": 7.8,
+  "stars": 134,
+  "forks": 261,
+  "languages": [
+   [
+    "C#",
+    52
+   ],
+   [
+    "Python",
+    21
+   ],
+   [
+    "TypeScript",
+    11
+   ],
+   [
+    "PowerShell",
+    9
+   ]
+  ],
+  "linesOfCode": 557993,
+  "files": 6006,
+  "sourceFiles": 2245,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 458871,
+   "tests": 95524,
+   "integration": 619,
+   "support": 2979
+  },
+  "testShare": 0.17764028103100457,
+  "packages": {
+   "npm": 23,
+   "cargo": 1,
+   "go": 20,
+   "python": 10
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 17.8,
+  "commitsPerWeekYear": 39.8,
+  "pace": 0.4,
+  "activeAuthors28d": 20,
+  "prsOpenedPerWeek": 72.7,
+  "prsMergedPerWeek": 28.3,
+  "botShareOfMergedPrs": 3.3,
+  "openToMergeHours": {
+   "p50": 124.6,
+   "p90": 819.7,
+   "n": 29
+  },
+  "prRunsPerDay": 203.5,
+  "runsPerMergedPr": 50.3
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 899,
+  "runsInPeriod": 899,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "large",
+ "headsPerWeek": 293,
+ "score": null,
+ "grade": null,
+ "band": null,
+ "parts": {},
+ "detail": {
+  "speed": {
+   "wait": 100,
+   "forSize": 100,
+   "tail": 100
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 7,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": null
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 96.5,
+  "prBilledMinutesPerDay": 226.2,
+  "jobMinutesPerMergedPr": 23.8,
+  "prVcpuMinutesPerDay": 347.3,
+  "vcpuMinutesPerMergedPr": 85.8,
+  "expectedVcpuMinutesPerMergedPr": 1093.4,
+  "sizedShare": 1,
+  "usdPerMergedPr": 0.32,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.52,
+  "cancelledShare": 0,
+  "failedShare": 0.04,
+  "osMatrix": {
+   "minutesShare": 0.19,
+   "jobs": [
+    "tsp-client"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "tsp-client - Test",
+    "job": "tsp-client",
+    "step": "Run npm run test",
+    "runs": 6,
+    "p50Sec": 140,
+    "p90Sec": 290
+   },
+   {
+    "workflow": "eng/common/tsp-client - Test",
+    "job": "test",
+    "step": "npm run test:ci",
+    "runs": 3,
+    "p50Sec": 97,
+    "p90Sec": 98
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 25,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 4,
+    "queueP90Sec": 5,
+    "setupMinPerJob": 0.21
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 273.4,
+  "expectedWait": 14.9,
+  "workflowsOnPrs": 8
+ },
+ "evidence": {
+  "confidence": null,
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [
+    {
+     "ci": "Azure Pipelines",
+     "path": "eng/pipelines/agent-pool-migration.yml"
+    }
+   ],
+   "pushes": [
+    {
+     "sha": "eb17fc67e7b6362fc34fd2d5c206468430a79342",
+     "actionsMin": 0.3,
+     "ci": [
+      {
+       "name": "Azure Pipelines",
+       "minutes": null
+      }
+     ]
+    },
+    {
+     "sha": "2e67af6b2a13c127646a6b076bb8a2fcab25278b",
+     "actionsMin": 0.9,
+     "ci": [
+      {
+       "name": "Azure Pipelines",
+       "minutes": 11.7
+      }
+     ]
+    },
+    {
+     "sha": "c02dcc0a3a1791e84b3b56d774e67aacbece6374",
+     "actionsMin": 1,
+     "ci": [
+      {
+       "name": "Azure Pipelines",
+       "minutes": 7.1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "wait": {
+  "heads": 310,
+  "ranHeads": 303,
+  "timed": 273,
+  "p50": 0.9,
+  "p75": 0.9833333333333333,
+  "p90": 3.1,
+  "redRate": 0.0891089108910891,
+  "rerunRate": 0.013201320132013201,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0,
+  "botHeads": 26,
+  "lightHeads": 0,
+  "neverRan": 5,
+  "botPushes": 26,
+  "bots": [
+   [
+    "dependabot[bot]",
+    26
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CodeQL Actions",
+    191
+   ],
+   [
+    "GitHub Event Processor",
+    35
+   ],
+   [
+    "tsp-client - Test",
+    21
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/codeql-actions.yml",
+  "redBy": [
+   [
+    "Verify Links",
+    22
+   ],
+   [
+    "CodeQL Actions",
+    4
+   ],
+   [
+    "tsp-client - Test",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [
+   "azsdk-cli Copilot review pilot"
+  ],
+  "heavyWorkflows": [
+   "CodeQL Actions",
+   "tsp-client - Test",
+   "GitHub Event Processor",
+   "Verify Links"
+  ],
+  "allPushesP50": 0.9
+ },
+ "main": {
+  "heads": 30,
+  "p50": 0.95,
+  "p90": 1.0666666666666667,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.11658031088082901,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 1,
+  "spanMin": 0.9,
+  "jobMinutes": 0.8,
+  "billedMinutes": 1,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 6,
+  "queueP90Sec": 8,
+  "setupShare": 0.17647058823529413,
+  "setupMinPerJob": 0.13333333333333333,
+  "critical": {
+   "name": "Analyze GitHub Actions",
+   "minutes": 0.8,
+   "shareOfSpan": 0.8870967741935483
+  },
+  "longest": {
+   "name": "Analyze GitHub Actions",
+   "minutes": 0.8
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/codeql-actions.yml"
+  ],
+  "jobs": 1,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Analyze GitHub Actions",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "Analyze GitHub Actions",
+    "minutes": 0.9,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.8,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 0.9,
+  "blockedMinP50": 0,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 0.8,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46854343000,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.9,
+    "path": [
+     "Analyze GitHub Actions"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Analyze GitHub Actions",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46848944168,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.9,
+    "path": [
+     "Analyze GitHub Actions"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Analyze GitHub Actions",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46843737863,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.9,
+    "path": [
+     "Analyze GitHub Actions"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Analyze GitHub Actions",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46841180703,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.8,
+    "path": [
+     "Analyze GitHub Actions"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Analyze GitHub Actions",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46841174257,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 1,
+    "path": [
+     "Analyze GitHub Actions"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Analyze GitHub Actions",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46840652901,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.9,
+    "path": [
+     "Analyze GitHub Actions"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Analyze GitHub Actions",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 16,
+  "cancelInProgress": false,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": true,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": "npm",
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": true,
+  "agentsMd": [
+   ".github/copilot-instructions.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "pathFilters": ".github/workflows/actionlint.yml",
+   "draftSkip": ".github/workflows/azsdk-cli-copilot-review.yml",
+   "scheduled": ".github/workflows/scheduled-event-processor.yml",
+   "depCache": ".github/workflows/eng-common-tsp-client-test.yml",
+   "frozenInstall": ".github/workflows/eng-common-tsp-client-test.yml",
+   "timeouts": ".github/workflows/skill-eval-coverage-comment.yml",
+   "depBotsBatched": ".github/dependabot.yml",
+   "agentRules": ".github/instructions/no-hardcoded-resources.instructions.md"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "C#",
+    52
+   ],
+   [
+    "Python",
+    21
+   ],
+   [
+    "TypeScript",
+    11
+   ],
+   [
+    "PowerShell",
+    9
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "npm",
+    "pip",
+    "Cargo",
+    "Go modules"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 23,
+   "cargo": 1,
+   "go": 20,
+   "python": 10
+  },
+  "testRunners": [
+   "Vitest",
+   "Jest",
+   "node:test",
+   "pytest"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Prettier",
+   "Black",
+   "Pylint"
+  ],
+  "libraries": [
+   {
+    "name": "@typespec/compiler",
+    "ecosystem": "npm",
+    "packages": 6
+   },
+   {
+    "name": "rimraf",
+    "ecosystem": "npm",
+    "packages": 6
+   },
+   {
+    "name": "ts-node",
+    "ecosystem": "npm",
+    "packages": 6
+   },
+   {
+    "name": "@eslint/js",
+    "ecosystem": "npm",
+    "packages": 5
+   },
+   {
+    "name": "typescript-eslint",
+    "ecosystem": "npm",
+    "packages": 5
+   },
+   {
+    "name": "yaml",
+    "ecosystem": "npm",
+    "packages": 4
+   },
+   {
+    "name": "@typespec/http",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "@typespec/openapi3",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "globals",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "semver",
+    "ecosystem": "npm",
+    "packages": 3
+   },
+   {
+    "name": "@azure/core-rest-pipeline",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@azure/data-tables",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@azure/identity",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@azure/keyvault-keys",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@azure/storage-blob",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@microsoft/vally-cli",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@typespec/openapi",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "@typespec/rest",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "chai",
+    "ecosystem": "npm",
+    "packages": 2
+   },
+   {
+    "name": "cross-env",
+    "ecosystem": "npm",
+    "packages": 2
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    6
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   ".github/copilot-instructions.md",
+   ".github/instructions",
+   ".mcp.json"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "@azure-tools/eng-common-tsp-client-tests",
+     "path": "eng/common-tests/tsp-client/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@azure-tools/eval-scripts",
+     "path": "eng/common/scripts/eval/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@azure-tools/eval-result-publisher",
+     "path": "eng/common/scripts/eval/publisher/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@azure-tools/skill-eval-coverage",
+     "path": "eng/common/scripts/skill-eval-coverage/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "cspell-version-pin",
+     "path": "eng/common/spelling/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "eng/common/tsp-client/package.json",
+     "path": "eng/common/tsp-client/package.json",
+     "ecosystem": "npm",
+     "internal": [
+      "@azure-tools/typespec-client-generator-cli"
+     ],
+     "exports": false
+    },
+    {
+     "name": "azure-typespec-author-benchmark",
+     "path": "eng/pipelines/azure-typespec-author-eval/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "azure-sdk-tools-skill-eval",
+     "path": "eng/skill-eval/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "package.json",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "packages/python-packages/apiview-copilot/pyproject.toml",
+     "path": "packages/python-packages/apiview-copilot/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "APIView Copilot",
+     "path": "packages/python-packages/apiview-copilot/tsp/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "apiview-stub-generator-test",
+     "path": "packages/python-packages/apiview-stub-generator-test/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "apiview-stub-generator",
+     "path": "packages/python-packages/apiview-stub-generator/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "packages/python-packages/tox-monorepo/pyproject.toml",
+     "path": "packages/python-packages/tox-monorepo/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "test_alias_diagnostics",
+     "path": "src/go/cmd/testdata/test_alias_diagnostics/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_alias_export",
+     "path": "src/go/cmd/testdata/test_alias_export/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_alias_export_major_version/v2",
+     "path": "src/go/cmd/testdata/test_alias_export_major_version/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "test_diagnostics",
+     "path": "src/go/cmd/testdata/test_diagnostics/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_external_alias_exporter",
+     "path": "src/go/cmd/testdata/test_external_alias_exporter/go.mod",
+     "ecosystem": "go",
+     "internal": [
+      "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_external_alias_source"
+     ]
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_external_alias_source",
+     "path": "src/go/cmd/testdata/test_external_alias_source/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "test_external_module",
+     "path": "src/go/cmd/testdata/test_external_module/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "test_major_version/v2",
+     "path": "src/go/cmd/testdata/test_major_version/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "test_multi_module/B",
+     "path": "src/go/cmd/testdata/test_multi_module/A/B/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "test_multi_module/A",
+     "path": "src/go/cmd/testdata/test_multi_module/A/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "test_multi_module",
+     "path": "src/go/cmd/testdata/test_multi_module/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-for-go/sdk/test_multi_recursive_alias",
+     "path": "src/go/cmd/testdata/test_multi_recursive_alias/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_output",
+     "path": "src/go/cmd/testdata/test_output/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "test_package_name",
+     "path": "src/go/cmd/testdata/test_package_name/test_package_name@v1.0.0/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-for-go/sdk/test_recursive_alias",
+     "path": "src/go/cmd/testdata/test_recursive_alias/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_service_group/group/internal",
+     "path": "src/go/cmd/testdata/test_service_group/group/internal/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_service_group/group/test_alias_export",
+     "path": "src/go/cmd/testdata/test_service_group/group/test_alias_export/go.mod",
+     "ecosystem": "go",
+     "internal": [
+      "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_service_group/group/internal"
+     ]
+    },
+    {
+     "name": "test_subpackage",
+     "path": "src/go/cmd/testdata/test_subpackage/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "test_vars",
+     "path": "src/go/cmd/testdata/test_vars/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "apiviewgo",
+     "path": "src/go/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "apiview-treestyle-parser-schema",
+     "path": "tools/apiview/parsers/apiview-treestyle-parser-schema/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@azure-tools/ts-genapi",
+     "path": "tools/apiview/parsers/js-api-parser/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@azure-tools/rust-genapi",
+     "path": "tools/apiview/parsers/rust-api-parser/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "rustdoc-types",
+     "path": "tools/apiview/parsers/rust-api-parser/rustdoc-types/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "@azure-samples/test",
+     "path": "tools/azure-rest-api-specs-examples-automation/js/lint/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "keyvault-mock-attestation",
+     "path": "tools/keyvault-mock-attestation/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "tools/sdk-ai-bots/azure-sdk-qa-bot-agent/pyproject.toml",
+     "path": "tools/sdk-ai-bots/azure-sdk-qa-bot-agent/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "azure-sdk-qa-agent-tsp",
+     "path": "tools/sdk-ai-bots/azure-sdk-qa-bot-agent/tsp/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "tools/sdk-ai-bots/azure-sdk-qa-bot-evaluation/pyproject.toml",
+     "path": "tools/sdk-ai-bots/azure-sdk-qa-bot-evaluation/pyproject.toml",
+     "ecosystem": "python",
+     "internal": []
+    },
+    {
+     "name": "azure-sdk-qa-bot-knowledge-sync",
+     "path": "tools/sdk-ai-bots/azure-sdk-qa-bot-knowledge-sync/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "azuresdkqabot",
+     "path": "tools/sdk-ai-bots/azure-sdk-qa-bot/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@autorest/testmodeler",
+     "path": "tools/sdk-testgen/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@azure-tools/spec-gen-sdk",
+     "path": "tools/spec-gen-sdk/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "test-proxy",
+     "path": "tools/test-proxy/typespec/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@azure-tools/typespec-client-generator-cli",
+     "path": "tools/tsp-client/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@azure-tools/typespec-bump-deps",
+     "path": "tools/typespec-bump-deps/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 50,
+   "edges": 3,
+   "cycles": [],
+   "maxDepth": 1,
+   "topFanIn": [
+    {
+     "name": "@azure-tools/typespec-client-generator-cli",
+     "ecosystem": "npm",
+     "dependents": 1
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_external_alias_source",
+     "ecosystem": "go",
+     "dependents": 1
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_service_group/group/internal",
+     "ecosystem": "go",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 50,
+    "edges": 3
+   },
+   "nodes": [
+    {
+     "id": "@azure-tools/typespec-client-generator-cli",
+     "dir": "tools/tsp-client",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_external_alias_source",
+     "dir": "src/go/cmd/testdata/test_external_alias_source",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_service_group/group/internal",
+     "dir": "src/go/cmd/testdata/test_service_group/group/internal",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "@autorest/testmodeler",
+     "dir": "tools/sdk-testgen",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@azure-samples/test",
+     "dir": "tools/azure-rest-api-specs-examples-automation/js/lint",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eng-common-tsp-client-tests",
+     "dir": "eng/common-tests/tsp-client",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eval-result-publisher",
+     "dir": "eng/common/scripts/eval/publisher",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eval-scripts",
+     "dir": "eng/common/scripts/eval",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/rust-genapi",
+     "dir": "tools/apiview/parsers/rust-api-parser",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/skill-eval-coverage",
+     "dir": "eng/common/scripts/skill-eval-coverage",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk",
+     "dir": "tools/spec-gen-sdk",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/ts-genapi",
+     "dir": "tools/apiview/parsers/js-api-parser",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-bump-deps",
+     "dir": "tools/typespec-bump-deps",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "APIView Copilot",
+     "dir": "packages/python-packages/apiview-copilot/tsp",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "apiview-stub-generator",
+     "dir": "packages/python-packages/apiview-stub-generator",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "apiview-stub-generator-test",
+     "dir": "packages/python-packages/apiview-stub-generator-test",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "apiview-treestyle-parser-schema",
+     "dir": "tools/apiview/parsers/apiview-treestyle-parser-schema",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "apiviewgo",
+     "dir": "src/go",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-qa-agent-tsp",
+     "dir": "tools/sdk-ai-bots/azure-sdk-qa-bot-agent/tsp",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-qa-bot-knowledge-sync",
+     "dir": "tools/sdk-ai-bots/azure-sdk-qa-bot-knowledge-sync",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-tools-skill-eval",
+     "dir": "eng/skill-eval",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "azure-typespec-author-benchmark",
+     "dir": "eng/pipelines/azure-typespec-author-eval",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "azuresdkqabot",
+     "dir": "tools/sdk-ai-bots/azure-sdk-qa-bot",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cspell-version-pin",
+     "dir": "eng/common/spelling",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "eng/common/tsp-client/package.json",
+     "dir": "eng/common/tsp-client",
+     "ecosystem": "npm",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "github.com/Azure/azure-sdk-for-go/sdk/test_multi_recursive_alias",
+     "dir": "src/go/cmd/testdata/test_multi_recursive_alias",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/Azure/azure-sdk-for-go/sdk/test_recursive_alias",
+     "dir": "src/go/cmd/testdata/test_recursive_alias",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_alias_export",
+     "dir": "src/go/cmd/testdata/test_alias_export",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_alias_export_major_version/v2",
+     "dir": "src/go/cmd/testdata/test_alias_export_major_version",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_external_alias_exporter",
+     "dir": "src/go/cmd/testdata/test_external_alias_exporter",
+     "ecosystem": "go",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_output",
+     "dir": "src/go/cmd/testdata/test_output",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_service_group/group/test_alias_export",
+     "dir": "src/go/cmd/testdata/test_service_group/group/test_alias_export",
+     "ecosystem": "go",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    },
+    {
+     "id": "keyvault-mock-attestation",
+     "dir": "tools/keyvault-mock-attestation",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "package.json",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "packages/python-packages/apiview-copilot/pyproject.toml",
+     "dir": "packages/python-packages/apiview-copilot",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "packages/python-packages/tox-monorepo/pyproject.toml",
+     "dir": "packages/python-packages/tox-monorepo",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "rustdoc-types",
+     "dir": "tools/apiview/parsers/rust-api-parser/rustdoc-types",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "test_alias_diagnostics",
+     "dir": "src/go/cmd/testdata/test_alias_diagnostics",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "test_diagnostics",
+     "dir": "src/go/cmd/testdata/test_diagnostics",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "test_external_module",
+     "dir": "src/go/cmd/testdata/test_external_module",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "test_major_version/v2",
+     "dir": "src/go/cmd/testdata/test_major_version",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "test_multi_module",
+     "dir": "src/go/cmd/testdata/test_multi_module",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "test_multi_module/A",
+     "dir": "src/go/cmd/testdata/test_multi_module/A",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "test_multi_module/B",
+     "dir": "src/go/cmd/testdata/test_multi_module/A/B",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "test_package_name",
+     "dir": "src/go/cmd/testdata/test_package_name/test_package_name@v1.0.0",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "test_subpackage",
+     "dir": "src/go/cmd/testdata/test_subpackage",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "test_vars",
+     "dir": "src/go/cmd/testdata/test_vars",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "test-proxy",
+     "dir": "tools/test-proxy/typespec",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "tools/sdk-ai-bots/azure-sdk-qa-bot-agent/pyproject.toml",
+     "dir": "tools/sdk-ai-bots/azure-sdk-qa-bot-agent",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "tools/sdk-ai-bots/azure-sdk-qa-bot-evaluation/pyproject.toml",
+     "dir": "tools/sdk-ai-bots/azure-sdk-qa-bot-evaluation",
+     "ecosystem": "python",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "eng/common/tsp-client/package.json",
+     "to": "@azure-tools/typespec-client-generator-cli",
+     "ecosystem": "npm"
+    },
+    {
+     "from": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_external_alias_exporter",
+     "to": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_external_alias_source",
+     "ecosystem": "go"
+    },
+    {
+     "from": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_service_group/group/test_alias_export",
+     "to": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_service_group/group/internal",
+     "ecosystem": "go"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "eng/common/tsp-client/package.json",
+    "@azure-tools/typespec-client-generator-cli"
+   ],
+   "topFanIn": [
+    {
+     "name": "@azure-tools/typespec-client-generator-cli",
+     "ecosystem": "npm",
+     "dependents": 1
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_external_alias_source",
+     "ecosystem": "go",
+     "dependents": 1
+    },
+    {
+     "name": "github.com/Azure/azure-sdk-tools/src/go/cmd/testdata/test_service_group/group/internal",
+     "ecosystem": "go",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 9,
+    "edges": 1,
+    "packages": 23,
+    "packagesWithEntries": 9,
+    "filesRead": 8,
+    "undecided": 4
+   },
+   "nodes": [
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#.",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": null,
+      "atLeast": 0,
+      "atMost": 1,
+      "files": null
+     },
+     "dependents": 1,
+     "loads": null,
+     "file": "tools/tsp-client/src/index.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": null,
+     "overloadAtLeast": 0,
+     "overloadAtMost": 0
+    },
+    {
+     "id": "@autorest/testmodeler#.",
+     "pkg": "@autorest/testmodeler",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "tools/sdk-testgen/src/index.ts",
+     "guessed": true,
+     "reexports": 3,
+     "stars": 3,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "azure-sdk-qa-bot-knowledge-sync#.",
+     "pkg": "azure-sdk-qa-bot-knowledge-sync",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "tools/sdk-ai-bots/azure-sdk-qa-bot-knowledge-sync/src/index.ts",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "azuresdkqabot#.",
+     "pkg": "azuresdkqabot",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "tools/sdk-ai-bots/azure-sdk-qa-bot/src/index.ts",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "keyvault-mock-attestation#.",
+     "pkg": "keyvault-mock-attestation",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "tools/keyvault-mock-attestation/src/index.js",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@azure-tools/rust-genapi#.",
+     "pkg": "@azure-tools/rust-genapi",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#.",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@azure-tools/ts-genapi#.",
+     "pkg": "@azure-tools/ts-genapi",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@azure-tools/typespec-bump-deps#.",
+     "pkg": "@azure-tools/typespec-bump-deps",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    }
+   ],
+   "edges": [
+    {
+     "from": "eng/common/tsp-client/package.json",
+     "to": "@azure-tools/typespec-client-generator-cli",
+     "files": null
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 1,
+   "worst": null,
+   "unknown": [
+    "1 entry of 9 belong to packages with more than one entry, so which entry each importer imports shows only in the files read: their importers are at least those seen, at most the package's, and only those seen raise a flag",
+    "4 entries of 9 unknown, such as @azure-tools/rust-genapi#.: every target is build output that isn't in the tree, with no source beside it"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 94,
+    "edges": 33,
+    "cached": 0,
+    "trackedFiles": 6006
+   },
+   "nodes": [
+    {
+     "id": "@autorest/testmodeler#build",
+     "pkg": "@autorest/testmodeler",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@autorest/testmodeler#build:prod",
+     "pkg": "@autorest/testmodeler",
+     "name": "build:prod",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@autorest/testmodeler#clean",
+     "pkg": "@autorest/testmodeler",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@autorest/testmodeler#clean-bash",
+     "pkg": "@autorest/testmodeler",
+     "name": "clean-bash",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@autorest/testmodeler#clean-cmd",
+     "pkg": "@autorest/testmodeler",
+     "name": "clean-cmd",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@autorest/testmodeler#debug",
+     "pkg": "@autorest/testmodeler",
+     "name": "debug",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@autorest/testmodeler#lint",
+     "pkg": "@autorest/testmodeler",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@autorest/testmodeler#lint:fix",
+     "pkg": "@autorest/testmodeler",
+     "name": "lint:fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@autorest/testmodeler#prepack",
+     "pkg": "@autorest/testmodeler",
+     "name": "prepack",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@autorest/testmodeler#start",
+     "pkg": "@autorest/testmodeler",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@autorest/testmodeler#test",
+     "pkg": "@autorest/testmodeler",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@autorest/testmodeler#unittest",
+     "pkg": "@autorest/testmodeler",
+     "name": "unittest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@autorest/testmodeler#unittest-update",
+     "pkg": "@autorest/testmodeler",
+     "name": "unittest-update",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@autorest/testmodeler#watch",
+     "pkg": "@autorest/testmodeler",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eng-common-tsp-client-tests#check",
+     "pkg": "@azure-tools/eng-common-tsp-client-tests",
+     "name": "check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@azure-tools/eng-common-tsp-client-tests#format",
+     "pkg": "@azure-tools/eng-common-tsp-client-tests",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eng-common-tsp-client-tests#format:check",
+     "pkg": "@azure-tools/eng-common-tsp-client-tests",
+     "name": "format:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eng-common-tsp-client-tests#format:check:ci",
+     "pkg": "@azure-tools/eng-common-tsp-client-tests",
+     "name": "format:check:ci",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eng-common-tsp-client-tests#lint",
+     "pkg": "@azure-tools/eng-common-tsp-client-tests",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-tools/eng-common-tsp-client-tests#lint:eslint",
+     "pkg": "@azure-tools/eng-common-tsp-client-tests",
+     "name": "lint:eslint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eng-common-tsp-client-tests#lint:tsc",
+     "pkg": "@azure-tools/eng-common-tsp-client-tests",
+     "name": "lint:tsc",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eng-common-tsp-client-tests#test",
+     "pkg": "@azure-tools/eng-common-tsp-client-tests",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eng-common-tsp-client-tests#test:ci",
+     "pkg": "@azure-tools/eng-common-tsp-client-tests",
+     "name": "test:ci",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eval-result-publisher#test",
+     "pkg": "@azure-tools/eval-result-publisher",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/eval-scripts#test",
+     "pkg": "@azure-tools/eval-scripts",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/rust-genapi#build",
+     "pkg": "@azure-tools/rust-genapi",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-tools/rust-genapi#clean",
+     "pkg": "@azure-tools/rust-genapi",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/rust-genapi#format",
+     "pkg": "@azure-tools/rust-genapi",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/rust-genapi#lint",
+     "pkg": "@azure-tools/rust-genapi",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/rust-genapi#pretest",
+     "pkg": "@azure-tools/rust-genapi",
+     "name": "pretest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@azure-tools/rust-genapi#test",
+     "pkg": "@azure-tools/rust-genapi",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "@azure-tools/rust-genapi#watch",
+     "pkg": "@azure-tools/rust-genapi",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/skill-eval-coverage#test",
+     "pkg": "@azure-tools/skill-eval-coverage",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#build",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#build-test",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "build-test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#clean",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#copy",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "copy",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#lint",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#lint-fix",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "lint-fix",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#purge",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "purge",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#spec-gen-sdk",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "spec-gen-sdk",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#start",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#test",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#test-reportFormat",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "test-reportFormat",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#test-utils",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "test-utils",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#test:coverage",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "test:coverage",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#test:update",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "test:update",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#test:watch",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "test:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/spec-gen-sdk#watch",
+     "pkg": "@azure-tools/spec-gen-sdk",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/ts-genapi#build",
+     "pkg": "@azure-tools/ts-genapi",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-tools/ts-genapi#clean",
+     "pkg": "@azure-tools/ts-genapi",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/ts-genapi#format",
+     "pkg": "@azure-tools/ts-genapi",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/ts-genapi#lint",
+     "pkg": "@azure-tools/ts-genapi",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/ts-genapi#test",
+     "pkg": "@azure-tools/ts-genapi",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/ts-genapi#watch",
+     "pkg": "@azure-tools/ts-genapi",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-bump-deps#build",
+     "pkg": "@azure-tools/typespec-bump-deps",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-bump-deps#clean",
+     "pkg": "@azure-tools/typespec-bump-deps",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-bump-deps#prepack",
+     "pkg": "@azure-tools/typespec-bump-deps",
+     "name": "prepack",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-tools/typespec-bump-deps#test",
+     "pkg": "@azure-tools/typespec-bump-deps",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-bump-deps#watch",
+     "pkg": "@azure-tools/typespec-bump-deps",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#build",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#build:tsc",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "name": "build:tsc",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#clean",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#example",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "name": "example",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#format",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#format:check",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "name": "format:check",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#prepack",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "name": "prepack",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#purge",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "name": "purge",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#test",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#test:commands",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "name": "test:commands",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#tsp-client",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "name": "tsp-client",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@azure-tools/typespec-client-generator-cli#watch",
+     "pkg": "@azure-tools/typespec-client-generator-cli",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-qa-agent-tsp#build",
+     "pkg": "azure-sdk-qa-agent-tsp",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-qa-agent-tsp#format",
+     "pkg": "azure-sdk-qa-agent-tsp",
+     "name": "format",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-qa-agent-tsp#watch",
+     "pkg": "azure-sdk-qa-agent-tsp",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-qa-bot-knowledge-sync#build",
+     "pkg": "azure-sdk-qa-bot-knowledge-sync",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "azure-sdk-qa-bot-knowledge-sync#build:webjob",
+     "pkg": "azure-sdk-qa-bot-knowledge-sync",
+     "name": "build:webjob",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-qa-bot-knowledge-sync#clean",
+     "pkg": "azure-sdk-qa-bot-knowledge-sync",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-qa-bot-knowledge-sync#copy-config",
+     "pkg": "azure-sdk-qa-bot-knowledge-sync",
+     "name": "copy-config",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-qa-bot-knowledge-sync#prestart",
+     "pkg": "azure-sdk-qa-bot-knowledge-sync",
+     "name": "prestart",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "azure-sdk-qa-bot-knowledge-sync#start",
+     "pkg": "azure-sdk-qa-bot-knowledge-sync",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "azure-sdk-qa-bot-knowledge-sync#sync",
+     "pkg": "azure-sdk-qa-bot-knowledge-sync",
+     "name": "sync",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 4
+    },
+    {
+     "id": "azure-sdk-qa-bot-knowledge-sync#test",
+     "pkg": "azure-sdk-qa-bot-knowledge-sync",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-qa-bot-knowledge-sync#test:watch",
+     "pkg": "azure-sdk-qa-bot-knowledge-sync",
+     "name": "test:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azure-sdk-qa-bot-knowledge-sync#watch",
+     "pkg": "azure-sdk-qa-bot-knowledge-sync",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "azuresdkqabot#build",
+     "pkg": "azuresdkqabot",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azuresdkqabot#dev",
+     "pkg": "azuresdkqabot",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azuresdkqabot#dev:teamsfx",
+     "pkg": "azuresdkqabot",
+     "name": "dev:teamsfx",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azuresdkqabot#dev:teamsfx:launch-teams-testtool",
+     "pkg": "azuresdkqabot",
+     "name": "dev:teamsfx:launch-teams-testtool",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azuresdkqabot#dev:teamsfx:testtool",
+     "pkg": "azuresdkqabot",
+     "name": "dev:teamsfx:testtool",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azuresdkqabot#start",
+     "pkg": "azuresdkqabot",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azuresdkqabot#test",
+     "pkg": "azuresdkqabot",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "azuresdkqabot#watch",
+     "pkg": "azuresdkqabot",
+     "name": "watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "keyvault-mock-attestation#start",
+     "pkg": "keyvault-mock-attestation",
+     "name": "start",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "azure-sdk-qa-bot-knowledge-sync#build",
+     "to": "azure-sdk-qa-bot-knowledge-sync#copy-config",
+     "how": "calls"
+    },
+    {
+     "from": "azure-sdk-qa-bot-knowledge-sync#watch",
+     "to": "azure-sdk-qa-bot-knowledge-sync#copy-config",
+     "how": "calls"
+    },
+    {
+     "from": "azure-sdk-qa-bot-knowledge-sync#prestart",
+     "to": "azure-sdk-qa-bot-knowledge-sync#clean",
+     "how": "calls"
+    },
+    {
+     "from": "azure-sdk-qa-bot-knowledge-sync#prestart",
+     "to": "azure-sdk-qa-bot-knowledge-sync#build",
+     "how": "calls"
+    },
+    {
+     "from": "azure-sdk-qa-bot-knowledge-sync#start",
+     "to": "azure-sdk-qa-bot-knowledge-sync#prestart",
+     "how": "lifecycle"
+    },
+    {
+     "from": "azure-sdk-qa-bot-knowledge-sync#sync",
+     "to": "azure-sdk-qa-bot-knowledge-sync#build",
+     "how": "calls"
+    },
+    {
+     "from": "azure-sdk-qa-bot-knowledge-sync#sync",
+     "to": "azure-sdk-qa-bot-knowledge-sync#start",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/rust-genapi#build",
+     "to": "@azure-tools/rust-genapi#clean",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/rust-genapi#pretest",
+     "to": "@azure-tools/rust-genapi#build",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/rust-genapi#test",
+     "to": "@azure-tools/rust-genapi#pretest",
+     "how": "lifecycle"
+    },
+    {
+     "from": "@azure-tools/ts-genapi#build",
+     "to": "@azure-tools/ts-genapi#clean",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/eng-common-tsp-client-tests#check",
+     "to": "@azure-tools/eng-common-tsp-client-tests#lint",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/eng-common-tsp-client-tests#check",
+     "to": "@azure-tools/eng-common-tsp-client-tests#format:check",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/eng-common-tsp-client-tests#check",
+     "to": "@azure-tools/eng-common-tsp-client-tests#test:ci",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/eng-common-tsp-client-tests#lint",
+     "to": "@azure-tools/eng-common-tsp-client-tests#lint:eslint",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/eng-common-tsp-client-tests#lint",
+     "to": "@azure-tools/eng-common-tsp-client-tests#lint:tsc",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/typespec-bump-deps#prepack",
+     "to": "@azure-tools/typespec-bump-deps#clean",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/typespec-bump-deps#prepack",
+     "to": "@azure-tools/typespec-bump-deps#build",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/spec-gen-sdk#build",
+     "to": "@azure-tools/spec-gen-sdk#clean",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/spec-gen-sdk#build",
+     "to": "@azure-tools/spec-gen-sdk#lint",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/spec-gen-sdk#build",
+     "to": "@azure-tools/spec-gen-sdk#copy",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/spec-gen-sdk#build-test",
+     "to": "@azure-tools/spec-gen-sdk#build",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/spec-gen-sdk#build-test",
+     "to": "@azure-tools/spec-gen-sdk#test",
+     "how": "calls"
+    },
+    {
+     "from": "@autorest/testmodeler#test",
+     "to": "@autorest/testmodeler#build",
+     "how": "calls"
+    },
+    {
+     "from": "@autorest/testmodeler#unittest",
+     "to": "@autorest/testmodeler#build",
+     "how": "calls"
+    },
+    {
+     "from": "@autorest/testmodeler#unittest-update",
+     "to": "@autorest/testmodeler#build",
+     "how": "calls"
+    },
+    {
+     "from": "@autorest/testmodeler#clean",
+     "to": "@autorest/testmodeler#clean-cmd",
+     "how": "calls"
+    },
+    {
+     "from": "@autorest/testmodeler#clean",
+     "to": "@autorest/testmodeler#clean-bash",
+     "how": "calls"
+    },
+    {
+     "from": "@autorest/testmodeler#prepack",
+     "to": "@autorest/testmodeler#clean",
+     "how": "calls"
+    },
+    {
+     "from": "@autorest/testmodeler#prepack",
+     "to": "@autorest/testmodeler#build:prod",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/typespec-client-generator-cli#build",
+     "to": "@azure-tools/typespec-client-generator-cli#clean",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/typespec-client-generator-cli#build",
+     "to": "@azure-tools/typespec-client-generator-cli#build:tsc",
+     "how": "calls"
+    },
+    {
+     "from": "@azure-tools/typespec-client-generator-cli#prepack",
+     "to": "@azure-tools/typespec-client-generator-cli#build",
+     "how": "calls"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 5,
+   "chain": [
+    "azure-sdk-qa-bot-knowledge-sync#sync",
+    "azure-sdk-qa-bot-knowledge-sync#start",
+    "azure-sdk-qa-bot-knowledge-sync#prestart",
+    "azure-sdk-qa-bot-knowledge-sync#build",
+    "azure-sdk-qa-bot-knowledge-sync#copy-config"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 1,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Analyze GitHub Actions",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "Analyze GitHub Actions"
+   ],
+   "pathMinP50": 0.9,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 8,
+   "calls": 2
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C# it applies the principles, without a C#-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 87,
+ "read": {
+  "calls": 87,
+  "fromCache": 0
+ }
+}

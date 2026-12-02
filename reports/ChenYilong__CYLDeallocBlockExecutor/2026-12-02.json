@@ -1,0 +1,1700 @@
+{
+ "repo": "ChenYilong/CYLDeallocBlockExecutor",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 11.7,
+  "stars": 254,
+  "forks": 38,
+  "languages": [
+   [
+    "Swift",
+    26
+   ],
+   [
+    "TypeScript",
+    21
+   ],
+   [
+    "Kotlin",
+    16
+   ],
+   [
+    "JavaScript",
+    12
+   ]
+  ],
+  "linesOfCode": 20076,
+  "files": 476,
+  "sourceFiles": 119,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 12755,
+   "tests": 7321,
+   "integration": 0,
+   "support": 0
+  },
+  "testShare": 0.3646505249141193,
+  "packages": {
+   "npm": 3,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 81.3,
+  "commitsPerWeekYear": 5.6,
+  "pace": 13,
+  "activeAuthors28d": 2,
+  "prsOpenedPerWeek": 19.8,
+  "prsMergedPerWeek": 17,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 21.4,
+   "p90": 96.1,
+   "n": 18
+  },
+  "prRunsPerDay": 16.8,
+  "runsPerMergedPr": 6.9
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 125,
+  "runsInPeriod": 126,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "medium",
+ "headsPerWeek": 118,
+ "score": 33,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 4,
+  "reliability": 76,
+  "efficiency": 78
+ },
+ "detail": {
+  "speed": {
+   "wait": 7,
+   "forSize": 0,
+   "tail": 0
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 43
+  },
+  "efficiency": {
+   "minutesPerPr": 78,
+   "runsPerPr": 87,
+   "setup": 97,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 224.3,
+  "prBilledMinutesPerDay": 282.9,
+  "jobMinutesPerMergedPr": 92.5,
+  "prVcpuMinutesPerDay": 704.4,
+  "vcpuMinutesPerMergedPr": 290.5,
+  "expectedVcpuMinutesPerMergedPr": 365,
+  "sizedShare": 1,
+  "usdPerMergedPr": 5.87,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.15,
+  "cancelledShare": 0.43,
+  "failedShare": 0.09,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "Lifecycle tests",
+    "step": "Run (exchange swizzle after and before the hooks)",
+    "runs": 6,
+    "p50Sec": 184,
+    "p90Sec": 237
+   },
+   {
+    "workflow": "CI",
+    "job": "SPM + Example build",
+    "step": "Example app (pod install, then the workspace)",
+    "runs": 2,
+    "p50Sec": 155,
+    "p90Sec": 269
+   },
+   {
+    "workflow": "CI",
+    "job": "Lifecycle tests",
+    "step": "Boot an iPhone simulator",
+    "runs": 6,
+    "p50Sec": 105,
+    "p90Sec": 129
+   },
+   {
+    "workflow": "CI",
+    "job": "Carthage",
+    "step": "Build the shared framework scheme",
+    "runs": 3,
+    "p50Sec": 90,
+    "p90Sec": 95
+   },
+   {
+    "workflow": "CI",
+    "job": "Android",
+    "step": "Run cd Android && ./gradlew :core:test :binding:testDebugUnitTest --console=plai",
+    "runs": 3,
+    "p50Sec": 83,
+    "p90Sec": 90
+   },
+   {
+    "workflow": "CI",
+    "job": "pod lib lint",
+    "step": "Run pod --version && pod lib lint",
+    "runs": 3,
+    "p50Sec": 76,
+    "p90Sec": 107
+   },
+   {
+    "workflow": "CI",
+    "job": "SPM + Example build",
+    "step": "Swift Package (warnings are errors)",
+    "runs": 3,
+    "p50Sec": 49,
+    "p90Sec": 60
+   },
+   {
+    "workflow": "CI",
+    "job": "SPM + Example build",
+    "step": "Example app",
+    "runs": 1,
+    "p50Sec": 37,
+    "p90Sec": 37
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "macos-26",
+    "jobs": 27,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 904,
+    "queueP90Sec": 4121,
+    "setupMinPerJob": 0.41
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 91.2,
+  "expectedWait": 8.1,
+  "workflowsOnPrs": 1
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 125,
+  "ranHeads": 125,
+  "timed": 49,
+  "p50": 73.51666666666667,
+  "p75": 118.91666666666667,
+  "p90": 230.53333333333333,
+  "redRate": 0.072,
+  "rerunRate": 0.016,
+  "passedOnRerunRate": 0.008,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.592,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "CI",
+    49
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "CI",
+    9
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 73.51666666666667
+ },
+ "main": {
+  "heads": 12,
+  "p50": 77.38333333333334,
+  "p90": 219.01666666666668,
+  "redRate": 0.25,
+  "redBy": [
+   [
+    "CI",
+    3
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 9,
+  "spanMin": 45.016666666666666,
+  "jobMinutes": 25.75,
+  "billedMinutes": 32,
+  "subMinuteJobs": 3,
+  "queueP50Sec": 460,
+  "queueP90Sec": 2659,
+  "setupShare": 0.22243226212980466,
+  "setupMinPerJob": 0.5348484848484849,
+  "critical": {
+   "name": "pod lib lint",
+   "minutes": 0.9333333333333333,
+   "shareOfSpan": 0.019871420222092345
+  },
+  "longest": {
+   "name": "SPM + Example build",
+   "minutes": 7.2
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    49
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 10,
+  "edges": 9,
+  "matrixJobs": 1,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "pod lib lint",
+    "runs": 3
+   },
+   {
+    "name": "changes (documents only?)",
+    "runs": 1
+   },
+   {
+    "name": "SPM remote consumer (cold, by revision)",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "pod lib lint",
+    "minutes": 45,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 44.3,
+    "workMin": 0.7,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 2,
+  "pathJobsP50": 1,
+  "pathMinP50": 45,
+  "blockedMinP50": 0,
+  "queueMinP50": 44.3,
+  "hiddenMinP50": 0,
+  "workMinP50": 1,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "changes (documents only?)",
+    "runs": 1,
+    "heldJobs": 10,
+    "jobs": 11,
+    "tookMin": 0.1,
+    "heldJobMin": 1.2
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 2,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46816817903,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.2,
+    "path": [
+     "changes (documents only?)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "changes (documents only?)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46811203026,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 45.8,
+    "path": [
+     "changes (documents only?)",
+     "pod lib lint"
+    ],
+    "topBlocker": "changes (documents only?)",
+    "jobs": [
+     {
+      "name": "changes (documents only?)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "SPM + Example build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 17.2,
+      "endMin": 24.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 17.1,
+      "workMin": 7.2,
+      "setupMin": 4.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "pod lib lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 44.8,
+      "endMin": 45.8,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 44.7,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "SPM remote consumer (cold, by revision)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 28.7,
+      "endMin": 30.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 28.6,
+      "workMin": 1.9,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Carthage",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 10.6,
+      "endMin": 11.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 10.5,
+      "workMin": 1.1,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Android (core and binding)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 1.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Flutter (analyze and test)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 1.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Lifecycle tests (debug)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 11,
+      "endMin": 17.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 10.9,
+      "workMin": 6.1,
+      "setupMin": 0.6,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "shellcheck",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 0.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Node suites (React Native, HarmonyOS, Mini Program)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 0.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Lifecycle tests (release)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 9.5,
+      "endMin": 16.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 9.4,
+      "workMin": 6.9,
+      "setupMin": 0.4,
+      "runner": "macos-26",
+      "vcpus": 3
+     }
+    ]
+   },
+   {
+    "id": 46805425329,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 40.7,
+    "path": [
+     "SPM remote consumer (cold, by revision)"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Carthage",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.9,
+      "endMin": 2.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.9,
+      "workMin": 1.3,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Lifecycle tests (release)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 24.5,
+      "endMin": 30.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 24.5,
+      "workMin": 6.4,
+      "setupMin": 0.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "shellcheck",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Lifecycle tests (debug)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 7.7,
+      "endMin": 15.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 7.7,
+      "workMin": 7.8,
+      "setupMin": 0.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Flutter (analyze and test)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Node suites (React Native, HarmonyOS, Mini Program)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android (core and binding)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "SPM + Example build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 20.4,
+      "endMin": 26.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 20.4,
+      "workMin": 6.5,
+      "setupMin": 4.3,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "SPM remote consumer (cold, by revision)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 38.4,
+      "endMin": 40.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 38.4,
+      "workMin": 2.2,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "pod lib lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 35.2,
+      "endMin": 37.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 35.2,
+      "workMin": 2.1,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     }
+    ]
+   },
+   {
+    "id": 46762172580,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 45,
+    "path": [
+     "pod lib lint"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "shellcheck",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "SPM + Example build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 5.9,
+      "endMin": 14.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 5.9,
+      "workMin": 8.3,
+      "setupMin": 6.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Lifecycle tests (debug)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 19.6,
+      "endMin": 26.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 19.6,
+      "workMin": 7.3,
+      "setupMin": 0.6,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Android (core and binding)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pod lib lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 44.3,
+      "endMin": 45,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 44.3,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Flutter (analyze and test)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Node suites (React Native, HarmonyOS, Mini Program)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Lifecycle tests (release)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 24,
+      "endMin": 31.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 24,
+      "workMin": 7.7,
+      "setupMin": 0.6,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Carthage",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 31,
+      "endMin": 33.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 31,
+      "workMin": 2.7,
+      "setupMin": 0.2,
+      "runner": "macos-26",
+      "vcpus": 3
+     }
+    ]
+   },
+   {
+    "id": 46596285950,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 57,
+    "path": [
+     "pod lib lint"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Carthage",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 15.4,
+      "endMin": 17.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 15.4,
+      "workMin": 2.4,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Node suites (React Native, HarmonyOS, Mini Program)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "SPM + Example build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 48.8,
+      "endMin": 52,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 48.8,
+      "workMin": 3.3,
+      "setupMin": 2.8,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Flutter (analyze and test)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Lifecycle tests (debug)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 23.7,
+      "endMin": 29.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 23.7,
+      "workMin": 5.7,
+      "setupMin": 0.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Lifecycle tests (release)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 35.9,
+      "endMin": 42.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 35.9,
+      "workMin": 7,
+      "setupMin": 0.6,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "shellcheck",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Android (core and binding)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.4,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pod lib lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 55.9,
+      "endMin": 57,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 55.9,
+      "workMin": 1.1,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     }
+    ]
+   },
+   {
+    "id": 46596197850,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 54.1,
+    "path": [
+     "SPM + Example build"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Carthage",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 13.7,
+      "endMin": 15.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 13.7,
+      "workMin": 2.3,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Lifecycle tests (debug)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 24.8,
+      "endMin": 31.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 24.8,
+      "workMin": 6.9,
+      "setupMin": 0.6,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Lifecycle tests (release)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 30.2,
+      "endMin": 36.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 30.2,
+      "workMin": 6.1,
+      "setupMin": 0.5,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Android (core and binding)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "shellcheck",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "pod lib lint",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 32.5,
+      "endMin": 34.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 32.5,
+      "workMin": 2.2,
+      "setupMin": 0.1,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Flutter (analyze and test)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "SPM + Example build",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 48.8,
+      "endMin": 54.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 48.8,
+      "workMin": 5.4,
+      "setupMin": 4.6,
+      "runner": "macos-26",
+      "vcpus": 3
+     },
+     {
+      "name": "Node suites (React Native, HarmonyOS, Mini Program)",
+      "needs": [
+       "changes"
+      ],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 2,
+  "cancelInProgress": false,
+  "pathFilters": false,
+  "affected": null,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": false,
+  "depCache": false,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": null,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "affected",
+    "path": ".github/workflows/ci.yml",
+    "kind": "job"
+   }
+  ],
+  "where": {
+   "timeouts": ".github/workflows/ci.yml",
+   "agentRules": ".agents/skills/cyl-ci-wait/SKILL.md"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "affected: .github/workflows/ci.yml hints at it, in a form the scorer doesn't check (job)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Swift",
+    26
+   ],
+   [
+    "TypeScript",
+    21
+   ],
+   [
+    "Kotlin",
+    16
+   ],
+   [
+    "JavaScript",
+    12
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [],
+   "tools": []
+  },
+  "packages": {
+   "npm": 3,
+   "cargo": 0,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "node:test"
+  ],
+  "lintFormat": [],
+  "libraries": [
+   {
+    "name": "react",
+    "ecosystem": "npm",
+    "packages": 1
+   },
+   {
+    "name": "react-native",
+    "ecosystem": "npm",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    49
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".agents/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "cyl-dealloc-block-executor-harmonyos",
+     "path": "HarmonyOS/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "cyl-dealloc-block-executor-miniprogram",
+     "path": "MiniProgram/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "cyl-dealloc-block-executor",
+     "path": "ReactNative/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 3,
+   "edges": 0,
+   "cycles": [],
+   "maxDepth": 0,
+   "topFanIn": []
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 3,
+    "edges": 0
+   },
+   "nodes": [
+    {
+     "id": "cyl-dealloc-block-executor",
+     "dir": "ReactNative",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cyl-dealloc-block-executor-harmonyos",
+     "dir": "HarmonyOS",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cyl-dealloc-block-executor-miniprogram",
+     "dir": "MiniProgram",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [
+    "cyl-dealloc-block-executor-harmonyos"
+   ],
+   "topFanIn": [],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 3,
+    "edges": 0,
+    "packages": 3,
+    "packagesWithEntries": 3,
+    "filesRead": 13,
+    "undecided": 0
+   },
+   "nodes": [
+    {
+     "id": "cyl-dealloc-block-executor-harmonyos#.",
+     "pkg": "cyl-dealloc-block-executor-harmonyos",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "HarmonyOS/cyldeallocblockexecutor/src/main/ets/index.ts",
+     "reexports": 5,
+     "stars": 0,
+     "barrel": true,
+     "overload": 0
+    },
+    {
+     "id": "cyl-dealloc-block-executor#.",
+     "pkg": "cyl-dealloc-block-executor",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "ReactNative/src/index.ts",
+     "reexports": 5,
+     "stars": 1,
+     "barrel": true,
+     "overload": 0
+    },
+    {
+     "id": "cyl-dealloc-block-executor-miniprogram#.",
+     "pkg": "cyl-dealloc-block-executor-miniprogram",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "MiniProgram/index.js",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 1,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 5,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 476
+   },
+   "nodes": [
+    {
+     "id": "cyl-dealloc-block-executor-harmonyos#test",
+     "pkg": "cyl-dealloc-block-executor-harmonyos",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cyl-dealloc-block-executor-harmonyos#typecheck",
+     "pkg": "cyl-dealloc-block-executor-harmonyos",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cyl-dealloc-block-executor-miniprogram#test",
+     "pkg": "cyl-dealloc-block-executor-miniprogram",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cyl-dealloc-block-executor#test",
+     "pkg": "cyl-dealloc-block-executor",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "cyl-dealloc-block-executor#typecheck",
+     "pkg": "cyl-dealloc-block-executor",
+     "name": "typecheck",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "cyl-dealloc-block-executor#test"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 10,
+    "edges": 9,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "changes (documents only?)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "pod lib lint"
+   ],
+   "pathMinP50": 45,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 13,
+   "calls": 2
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "p90 is 3.1× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 2659 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
+  },
+  {
+   "text": "Move broad checks to a scheduled sweep",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For Swift it applies the principles, without a Swift-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 42,
+ "read": {
+  "calls": 42,
+  "fromCache": 0
+ }
+}

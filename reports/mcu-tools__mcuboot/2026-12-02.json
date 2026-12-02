@@ -1,0 +1,4455 @@
+{
+ "repo": "mcu-tools/mcuboot",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 10,
+  "stars": 2221,
+  "forks": 1055,
+  "languages": [
+   [
+    "C",
+    83
+   ],
+   [
+    "Rust",
+    6
+   ],
+   [
+    "Python",
+    4
+   ],
+   [
+    "Linker Script",
+    3
+   ]
+  ],
+  "linesOfCode": 109537,
+  "files": 872,
+  "sourceFiles": 440,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 88819,
+   "tests": 11610,
+   "integration": 9108,
+   "support": 0
+  },
+  "testShare": 0.18913929025940157,
+  "packages": {
+   "npm": 0,
+   "cargo": 5,
+   "go": 1,
+   "python": 1
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 28.3,
+  "commitsPerWeekYear": 7.7,
+  "pace": 2.4,
+  "activeAuthors28d": 24,
+  "prsOpenedPerWeek": 8.5,
+  "prsMergedPerWeek": 24.5,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 263.2,
+   "p90": 3138.8,
+   "n": 26
+  },
+  "prRunsPerDay": 38.7,
+  "runsPerMergedPr": 11
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 287,
+  "runsInPeriod": 287,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "small",
+ "headsPerWeek": 39,
+ "score": 26,
+ "grade": "F",
+ "band": "slow",
+ "parts": {
+  "speed": 8,
+  "reliability": 48,
+  "efficiency": 58
+ },
+ "detail": {
+  "speed": {
+   "wait": 15,
+   "forSize": 2,
+   "tail": 0
+  },
+  "reliability": {
+   "flakes": 64,
+   "mainRed": 26
+  },
+  "efficiency": {
+   "minutesPerPr": 46,
+   "runsPerPr": 68,
+   "setup": 46,
+   "queue": 0,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 863.5,
+  "prBilledMinutesPerDay": 1049.9,
+  "jobMinutesPerMergedPr": 246.5,
+  "prVcpuMinutesPerDay": 3454,
+  "vcpuMinutesPerMergedPr": 986,
+  "expectedVcpuMinutesPerMergedPr": 638.9,
+  "sizedShare": 1,
+  "usdPerMergedPr": 1.8,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.19,
+  "cancelledShare": 0.14,
+  "failedShare": 0.1,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Build Zephyr samples with Twister",
+    "job": "build_zephyr_with_twister",
+    "step": "Run Twister tests",
+    "runs": 3,
+    "p50Sec": 538,
+    "p90Sec": 606
+   },
+   {
+    "workflow": "Sim",
+    "job": "environment (sig-ecdsa-psa ram-load mbedtls-v#,sig-ecdsa-psa direct-xip mbedtls-v#,sig-ecdsa-psa ...",
+    "step": "Sim run",
+    "runs": 3,
+    "p50Sec": 131,
+    "p90Sec": 134
+   },
+   {
+    "workflow": "Sim",
+    "job": "environment (sig-ecdsa-psa swap-offset mbedtls-v#,sig-ecdsa-psa validate-primary-slot mbedtls-v#,...",
+    "step": "Sim run",
+    "runs": 3,
+    "p50Sec": 120,
+    "p90Sec": 121
+   },
+   {
+    "workflow": "Sim",
+    "job": "environment (sig-ecdsa-psa mbedtls-v#,sig-ecdsa-psa sig-p# mbedtls-v#,sig-ecdsa-psa swap-move b...",
+    "step": "Sim run",
+    "runs": 3,
+    "p50Sec": 100,
+    "p90Sec": 140
+   },
+   {
+    "workflow": "Build Zephyr samples with Twister",
+    "job": "build_zephyr_with_twister",
+    "step": "Setup toolchains",
+    "runs": 3,
+    "p50Sec": 99,
+    "p90Sec": 100
+   },
+   {
+    "workflow": "Sim",
+    "job": "environment (sig-ecdsa-psa enc-ec# mbedtls-v#,sig-ecdsa-psa enc-ec# swap-offset validate-prim...",
+    "step": "Sim run",
+    "runs": 3,
+    "p50Sec": 99,
+    "p90Sec": 115
+   },
+   {
+    "workflow": "Sim",
+    "job": "environment (sig-ecdsa-psa enc-aes#-ec# mbedtls-v#,sig-ecdsa-psa enc-aes#-ec# swap-offset...",
+    "step": "Sim run",
+    "runs": 3,
+    "p50Sec": 98,
+    "p90Sec": 119
+   },
+   {
+    "workflow": "Sim",
+    "job": "environment (sig-ecdsa-psa ram-load mbedtls-v#,sig-ecdsa-psa direct-xip mbedtls-v#,sig-ecdsa-psa ...",
+    "step": "Run actions/checkout@v4",
+    "runs": 3,
+    "p50Sec": 93,
+    "p90Sec": 102
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 222,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 967,
+    "queueP90Sec": 2127,
+    "setupMinPerJob": 1.57
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 159.7,
+  "expectedWait": 18.3,
+  "workflowsOnPrs": 7
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 41,
+  "ranHeads": 40,
+  "timed": 22,
+  "p50": 44.4,
+  "p75": 213.33333333333334,
+  "p90": 232.63333333333333,
+  "redRate": 0.225,
+  "rerunRate": 0.175,
+  "passedOnRerunRate": 0.05,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.275,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "Sim",
+    12
+   ],
+   [
+    "Build Zephyr samples with Twister",
+    6
+   ],
+   [
+    "Espressif",
+    3
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/sim.yaml",
+  "redBy": [
+   [
+    "Sim",
+    6
+   ],
+   [
+    "Espressif",
+    3
+   ],
+   [
+    "Signed commit",
+    2
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Sim",
+   "Espressif"
+  ],
+  "allPushesP50": 44.4
+ },
+ "main": {
+  "heads": 26,
+  "p50": 24.783333333333335,
+  "p90": 42.95,
+  "redRate": 0.3076923076923077,
+  "redBy": [
+   [
+    "FIH hardening",
+    7
+   ],
+   [
+    "Espressif",
+    1
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 43,
+  "spanMin": 17.683333333333334,
+  "jobMinutes": 108.38333333333333,
+  "billedMinutes": 131,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 525,
+  "queueP90Sec": 1497,
+  "setupShare": 0.6151910677779525,
+  "setupMinPerJob": 1.5236434108527133,
+  "critical": {
+   "name": "environment (enc-ec256,enc-ec256 overwrite-only validate-primary-slot max-align-16,enc-ec256 max-...",
+   "minutes": 100.26666666666667,
+   "shareOfSpan": 0.7522821057896711
+  },
+  "longest": {
+   "name": "environment (enc-ec256,enc-ec256 overwrite-only validate-primary-slot max-align-16,enc-ec256 max-...",
+   "minutes": 100.26666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    220
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 1,
+  "runsLeftOut": 5,
+  "leftOutBecause": [
+   {
+    "why": "a job the YAML doesn't name, or could name two ways",
+    "runs": 5
+   }
+  ],
+  "workflows": [
+   ".github/workflows/sim.yaml"
+  ],
+  "jobs": 2,
+  "edges": 1,
+  "matrixJobs": 1,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Validation gate",
+    "runs": 1
+   }
+  ],
+  "chain": [
+   {
+    "name": "Validation gate",
+    "minutes": 0.2,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 0.2,
+    "setupMin": 0.1
+   }
+  ],
+  "chainRuns": 1,
+  "pathJobsP50": 1,
+  "pathMinP50": 0.2,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 0,
+  "workMinP50": 0.2,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [
+   "environment (sig-rsa validate-primary-slot,sig-ecdsa validate-primary-slot,sig-ecdsa-mbedtls vali...",
+   "environment (enc-aes256-x25519,enc-aes256-x25519 max-align-32,enc-aes256-x25519 max-align-64,enc-...",
+   "environment (enc-aes256-ec256,enc-aes256-ec256 max-align-32,enc-aes256-ec256 max-align-64,enc-aes...",
+   "environment (sig-rsa overwrite-only,sig-ecdsa overwrite-only,sig-ecdsa-mbedtls overwrite-only,mul...",
+   "environment (enc-ec256,enc-ec256 overwrite-only validate-primary-slot max-align-16,enc-ec256 max-..."
+  ],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46743259751,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 18.7,
+    "path": [
+     "environment (sig-ecdsa-psa mbedtls-v4,sig-ecdsa-psa sig-p384 mbedtls-v4,sig-ecdsa-psa swap-move b..."
+    ],
+    "topBlocker": "Validation gate",
+    "jobs": [
+     {
+      "name": "Validation gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa,sig-ecdsa-mbedtls,sig-ed25519,enc-kw,bootstrap)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 11.3,
+      "endMin": 14.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 11.2,
+      "workMin": 2.8,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot,sig-ecdsa validate-primary-slot,sig-ecdsa-mbedtls vali...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 3.7,
+      "endMin": 6.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 3.5,
+      "workMin": 2.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-x25519,enc-x25519 max-align-32,enc-x25519 max-align-64,enc-x25519 max-align-128)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 10.6,
+      "endMin": 13.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 10.5,
+      "workMin": 2.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-x25519,enc-aes256-x25519 max-align-32,enc-aes256-x25519 max-align-64,enc-...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 6.1,
+      "endMin": 8.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 6,
+      "workMin": 2.6,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-ec256,enc-aes256-ec256 max-align-32,enc-aes256-ec256 max-align-64,enc-aes...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 3.4,
+      "endMin": 6.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 3.3,
+      "workMin": 2.6,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa overwrite-only,sig-ecdsa overwrite-only,sig-ecdsa-mbedtls overwrite-only,mul...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.6,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.5,
+      "workMin": 3.1,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-ec256,enc-ec256 overwrite-only validate-primary-slot max-align-16,enc-ec256 max-...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 9,
+      "endMin": 12.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8.8,
+      "workMin": 3.2,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa,sig-rsa3072,overwrite-only,validate-primary-slot,swap-move,swap-offset)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 3.1,
+      "endMin": 6.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 2.9,
+      "workMin": 3,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-rsa overwrite-only,enc-rsa overwrite-only max-align-32,enc-rsa overwrite-only ma...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 8.7,
+      "endMin": 11.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8.5,
+      "workMin": 2.6,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-rsa,enc-aes256-rsa max-align-32,enc-aes256-rsa max-align-64,enc-aes256-rs...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 5.9,
+      "endMin": 9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.8,
+      "workMin": 3.1,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-aes256-ec256 validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 11.4,
+      "endMin": 13.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 11.3,
+      "workMin": 1.8,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-rsa validate-primary-slot,swap-move enc-rsa sig-rsa validate-primary-slo...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 13.6,
+      "endMin": 16.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 13.4,
+      "workMin": 3.1,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-kw validate-primary-slot bootstrap,sig-ed25519 enc-x25519 validate-prima...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.3,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.2,
+      "workMin": 3.2,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-kw overwrite-only,enc-kw overwrite-only max-align-32,enc-kw overwrite-only max-a...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 13.6,
+      "endMin": 16.5,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 13.5,
+      "workMin": 2.8,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot direct-xip)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 3.3,
+      "endMin": 5.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 3.2,
+      "workMin": 2.3,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-kw validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 15.5,
+      "endMin": 17.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 15.3,
+      "workMin": 2.2,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa enc-kw validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 10,
+      "endMin": 12.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 9.9,
+      "workMin": 2.5,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ed25519 sig-second-key)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 3,
+      "endMin": 4.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 2.8,
+      "workMin": 1.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot overwrite-only,sig-rsa validate-primary-slot overwrite...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 5.8,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.6,
+      "workMin": 2.4,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-ec256-mbedtls validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 13.3,
+      "endMin": 15.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 13.2,
+      "workMin": 2.4,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot ram-load multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 12.4,
+      "endMin": 14.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 12.3,
+      "workMin": 2.3,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-rsa validate-primary-slot ram-load)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 12.5,
+      "endMin": 14.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 12.4,
+      "workMin": 1.9,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (no-erase swap-offset enc-rsa sig-rsa validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 4.7,
+      "endMin": 7.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 4.6,
+      "workMin": 2.3,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa ram-load mbedtls-v4,sig-ecdsa-psa direct-xip mbedtls-v4,sig-ecdsa-psa ...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 11.3,
+      "endMin": 15.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 11.2,
+      "workMin": 4.1,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-rsa,enc-rsa max-align-32,enc-rsa max-align-64,enc-rsa max-align-128)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 13.2,
+      "endMin": 15.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 13.1,
+      "workMin": 2.5,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (custom-crypto,custom-crypto overwrite-only,custom-crypto validate-primary-slot,custo...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 3.7,
+      "endMin": 6.8,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 3.5,
+      "workMin": 3.1,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (logical-sectors-4k,logical-sectors-4k swap-move,logical-sectors-4k swap-offset,logic...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 6.8,
+      "endMin": 9.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 6.7,
+      "workMin": 2.8,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot direct-xip multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 11.6,
+      "endMin": 13.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 11.4,
+      "workMin": 2,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot ram-load)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 9.6,
+      "endMin": 11.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 9.5,
+      "workMin": 1.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa,sig-ecdsa-psa sig-p384,sig-ecdsa-psa swap-move bootstrap max-align-16)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 7.1,
+      "endMin": 10.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 6.9,
+      "workMin": 3.5,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-kw overwrite-only,enc-aes256-kw overwrite-only max-align-32,enc-aes256-kw...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 10.9,
+      "endMin": 13.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 10.7,
+      "workMin": 2.7,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-aes256-ec256 mbedtls-v4,sig-ecdsa-psa enc-aes256-ec256 swap-offset...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 14.1,
+      "endMin": 17.8,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 14,
+      "workMin": 3.7,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (no-erase swap-move,no-erase swap-offset,no-erase swap-move max-align-16 validate-pri...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 12.2,
+      "endMin": 15.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 12,
+      "workMin": 2.9,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-ec256 max-align-16, sig-ecdsa-psa enc-ec256 swap-offset validate-p...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 12.3,
+      "endMin": 15.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 12.2,
+      "workMin": 3,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa enc-ec256 validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 15.2,
+      "endMin": 18.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 15,
+      "workMin": 2.9,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (ram-load enc-aes256-kw multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 9.1,
+      "endMin": 11.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 8.9,
+      "workMin": 2.5,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (logical-sectors-128k,logical-sectors-128k swap-move,logical-sectors-128k swap-offset...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 5.6,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.5,
+      "workMin": 3.3,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa hw-rollback-protection multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 13.4,
+      "endMin": 15.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 13.2,
+      "workMin": 2.4,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa swap-offset mbedtls-v4,sig-ecdsa-psa validate-primary-slot mbedtls-v4,...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 14.5,
+      "endMin": 17.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 14.3,
+      "workMin": 3,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa mbedtls-v4,sig-ecdsa-psa sig-p384 mbedtls-v4,sig-ecdsa-psa swap-move b...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 15.3,
+      "endMin": 18.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 15.2,
+      "workMin": 3.4,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-ec256 mbedtls-v4,sig-ecdsa-psa enc-ec256 swap-offset validate-prim...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 15.3,
+      "endMin": 18.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 15.1,
+      "workMin": 3,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (ram-load enc-aes256-kw sig-ecdsa-mbedtls multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 14.7,
+      "endMin": 16.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 14.6,
+      "workMin": 2.2,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (custom-enc-crypto,custom-enc-crypto validate-primary-slot,custom-enc-crypto swap-off...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 8.2,
+      "endMin": 11.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8,
+      "workMin": 3.3,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot overwrite-only downgrade-prevention)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.2,
+      "startMin": 15.1,
+      "endMin": 17.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 14.9,
+      "workMin": 2.4,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46708061529,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 169.9,
+    "path": [
+     "environment (enc-ec256,enc-ec256 overwrite-only validate-primary-slot max-align-16,enc-ec256 max-..."
+    ],
+    "topBlocker": "Validation gate",
+    "jobs": [
+     {
+      "name": "Validation gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-rsa,enc-aes256-rsa max-align-32,enc-aes256-rsa max-align-64,enc-aes256-rs...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.5,
+      "endMin": 53.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.3,
+      "workMin": 50.6,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa,sig-ecdsa-mbedtls,sig-ed25519,enc-kw,bootstrap)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.5,
+      "endMin": 43.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2.3,
+      "workMin": 41.4,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-rsa,enc-rsa max-align-32,enc-rsa max-align-64,enc-rsa max-align-128)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.5,
+      "endMin": 57.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2.4,
+      "workMin": 55.3,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-ec256,enc-aes256-ec256 max-align-32,enc-aes256-ec256 max-align-64,enc-aes...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 42.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.6,
+      "workMin": 39.5,
+      "setupMin": 2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-ec256,enc-ec256 overwrite-only validate-primary-slot max-align-16,enc-ec256 max-...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 15.7,
+      "endMin": 169.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 15.6,
+      "workMin": 154.2,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-x25519,enc-x25519 max-align-32,enc-x25519 max-align-64,enc-x25519 max-align-128)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 107.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 104.5,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-kw overwrite-only,enc-kw overwrite-only max-align-32,enc-kw overwrite-only max-a...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 8.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.6,
+      "workMin": 5.5,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa,sig-rsa3072,overwrite-only,validate-primary-slot,swap-move,swap-offset)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.6,
+      "endMin": 22.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 20,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-kw validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 13.3,
+      "endMin": 32.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 13.1,
+      "workMin": 19.4,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa enc-ec256 validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.3,
+      "endMin": 102.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 102.4,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-rsa overwrite-only,enc-rsa overwrite-only max-align-32,enc-rsa overwrite-only ma...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 13.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.5,
+      "workMin": 10.5,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot,sig-ecdsa validate-primary-slot,sig-ecdsa-mbedtls vali...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 25.9,
+      "endMin": 51.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 25.7,
+      "workMin": 25.3,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot overwrite-only downgrade-prevention)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 9.5,
+      "endMin": 12.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 9.3,
+      "workMin": 3.3,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-ec256-mbedtls validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 21.7,
+      "endMin": 43.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 21.5,
+      "workMin": 22.1,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa enc-kw validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 64,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 61.3,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-x25519,enc-aes256-x25519 max-align-32,enc-aes256-x25519 max-align-64,enc-...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 5,
+      "endMin": 30.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 4.8,
+      "workMin": 25.5,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot ram-load)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 4.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 2.2,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa hw-rollback-protection multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 4.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 2.3,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-rsa validate-primary-slot ram-load)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 4.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2.5,
+      "workMin": 1.8,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot overwrite-only,sig-rsa validate-primary-slot overwrite...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 12.8,
+      "endMin": 15.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 12.6,
+      "workMin": 2.9,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-kw validate-primary-slot bootstrap,sig-ed25519 enc-x25519 validate-prima...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 3.1,
+      "endMin": 74.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 3,
+      "workMin": 71.6,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (logical-sectors-4k,logical-sectors-4k swap-move,logical-sectors-4k swap-offset,logic...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 9.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.6,
+      "workMin": 6.7,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-kw overwrite-only,enc-aes256-kw overwrite-only max-align-32,enc-aes256-kw...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 8.3,
+      "endMin": 14.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8.1,
+      "workMin": 6.1,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (logical-sectors-128k,logical-sectors-128k swap-move,logical-sectors-128k swap-offset...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.6,
+      "endMin": 12.5,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.5,
+      "workMin": 9.9,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa mbedtls-v4,sig-ecdsa-psa sig-p384 mbedtls-v4,sig-ecdsa-psa swap-move b...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 24.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.5,
+      "workMin": 21.5,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-aes256-ec256 validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 21.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2.6,
+      "workMin": 19.2,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-ec256 max-align-16, sig-ecdsa-psa enc-ec256 swap-offset validate-p...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 40.3,
+      "endMin": 90,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 40.2,
+      "workMin": 49.6,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa swap-offset mbedtls-v4,sig-ecdsa-psa validate-primary-slot mbedtls-v4,...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 5,
+      "endMin": 21.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 4.8,
+      "workMin": 16.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot direct-xip multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 35.6,
+      "endMin": 37.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 35.4,
+      "workMin": 2.2,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (no-erase swap-offset enc-rsa sig-rsa validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 14.6,
+      "endMin": 47.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 14.4,
+      "workMin": 32.9,
+      "setupMin": 2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot ram-load multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 25.8,
+      "endMin": 28,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 25.6,
+      "workMin": 2.2,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa overwrite-only,sig-ecdsa overwrite-only,sig-ecdsa-mbedtls overwrite-only,mul...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 13.2,
+      "endMin": 18,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 13.1,
+      "workMin": 4.8,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (ram-load enc-aes256-kw multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 21.9,
+      "endMin": 23.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 21.7,
+      "workMin": 1.8,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa,sig-ecdsa-psa sig-p384,sig-ecdsa-psa swap-move bootstrap max-align-16)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 28,
+      "endMin": 45.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 27.8,
+      "workMin": 17.9,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa ram-load mbedtls-v4,sig-ecdsa-psa direct-xip mbedtls-v4,sig-ecdsa-psa ...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.5,
+      "workMin": 5.4,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot direct-xip)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 38.5,
+      "endMin": 40.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 38.4,
+      "workMin": 1.8,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (ram-load enc-aes256-kw sig-ecdsa-mbedtls multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 12.5,
+      "endMin": 14.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 12.4,
+      "workMin": 2,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (no-erase swap-move,no-erase swap-offset,no-erase swap-move max-align-16 validate-pri...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 38.5,
+      "endMin": 43.5,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 38.3,
+      "workMin": 5,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-rsa validate-primary-slot,swap-move enc-rsa sig-rsa validate-primary-slo...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 4.5,
+      "endMin": 55.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 4.4,
+      "workMin": 50.6,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-aes256-ec256 mbedtls-v4,sig-ecdsa-psa enc-aes256-ec256 swap-offset...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 18,
+      "endMin": 100.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 17.9,
+      "workMin": 82,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (custom-enc-crypto,custom-enc-crypto validate-primary-slot,custom-enc-crypto swap-off...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 26.4,
+      "endMin": 60.5,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 26.2,
+      "workMin": 34.1,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (custom-crypto,custom-crypto overwrite-only,custom-crypto validate-primary-slot,custo...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 8.1,
+      "endMin": 22.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8,
+      "workMin": 14.6,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ed25519 sig-second-key)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 35.5,
+      "endMin": 43.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 35.3,
+      "workMin": 7.6,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-ec256 mbedtls-v4,sig-ecdsa-psa enc-ec256 swap-offset validate-prim...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 14.4,
+      "endMin": 86.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 14.2,
+      "workMin": 72.5,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46598783337,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 16,
+    "path": [
+     "environment (sig-ecdsa-psa enc-aes256-ec256 mbedtls-v4,sig-ecdsa-psa enc-aes256-ec256 swap-offset..."
+    ],
+    "topBlocker": "Validation gate",
+    "jobs": [
+     {
+      "name": "Validation gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-rsa,enc-aes256-rsa max-align-32,enc-aes256-rsa max-align-64,enc-aes256-rs...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.6,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0.4,
+      "workMin": 2.6,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-ec256,enc-aes256-ec256 max-align-32,enc-aes256-ec256 max-align-64,enc-aes...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.6,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0.4,
+      "workMin": 2.8,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-ec256,enc-ec256 overwrite-only validate-primary-slot max-align-16,enc-ec256 max-...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 3.2,
+      "endMin": 6.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 3,
+      "workMin": 3.5,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-x25519,enc-aes256-x25519 max-align-32,enc-aes256-x25519 max-align-64,enc-...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.8,
+      "endMin": 3.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0.7,
+      "workMin": 2.3,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot overwrite-only,sig-rsa validate-primary-slot overwrite...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 3.7,
+      "endMin": 6.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 3.5,
+      "workMin": 2.4,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-rsa overwrite-only,enc-rsa overwrite-only max-align-32,enc-rsa overwrite-only ma...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 7.2,
+      "endMin": 10,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 7,
+      "workMin": 2.8,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-rsa,enc-rsa max-align-32,enc-rsa max-align-64,enc-rsa max-align-128)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.9,
+      "endMin": 3.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0.7,
+      "workMin": 2.6,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa,sig-rsa3072,overwrite-only,validate-primary-slot,swap-move,swap-offset)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 3.1,
+      "endMin": 5.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 3,
+      "workMin": 2.5,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa,sig-ecdsa-mbedtls,sig-ed25519,enc-kw,bootstrap)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 5.2,
+      "endMin": 8.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 5,
+      "workMin": 3.4,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-kw validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 3.5,
+      "endMin": 5.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 3.3,
+      "workMin": 2.5,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-rsa validate-primary-slot,swap-move enc-rsa sig-rsa validate-primary-slo...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 5.6,
+      "endMin": 8.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.5,
+      "workMin": 2.7,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-x25519,enc-x25519 max-align-32,enc-x25519 max-align-64,enc-x25519 max-align-128)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 9.8,
+      "endMin": 12.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 9.6,
+      "workMin": 2.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa overwrite-only,sig-ecdsa overwrite-only,sig-ecdsa-mbedtls overwrite-only,mul...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 3.4,
+      "endMin": 5.8,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 3.3,
+      "workMin": 2.4,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-kw validate-primary-slot bootstrap,sig-ed25519 enc-x25519 validate-prima...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 8.9,
+      "endMin": 11.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8.8,
+      "workMin": 2.6,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-kw overwrite-only,enc-kw overwrite-only max-align-32,enc-kw overwrite-only max-a...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 5.8,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.6,
+      "workMin": 2.3,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-ec256-mbedtls validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 6.8,
+      "endMin": 8.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 6.6,
+      "workMin": 2.1,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-rsa validate-primary-slot ram-load)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 7.6,
+      "endMin": 9.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 7.4,
+      "workMin": 2.2,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ed25519 sig-second-key)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 10.4,
+      "endMin": 12.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 10.2,
+      "workMin": 2.2,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa enc-ec256 validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 8.3,
+      "endMin": 11.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 8.2,
+      "workMin": 2.8,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-kw overwrite-only,enc-aes256-kw overwrite-only max-align-32,enc-aes256-kw...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 10.9,
+      "endMin": 12.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 10.7,
+      "workMin": 1.8,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot ram-load multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 9.8,
+      "endMin": 11.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 9.6,
+      "workMin": 1.9,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa mbedtls-v4,sig-ecdsa-psa sig-p384 mbedtls-v4,sig-ecdsa-psa swap-move b...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 6.1,
+      "endMin": 9.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.9,
+      "workMin": 3.2,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-aes256-ec256 validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 5.5,
+      "endMin": 7.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 5.3,
+      "workMin": 2.1,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa enc-kw validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 9,
+      "endMin": 11.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 8.8,
+      "workMin": 2.8,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot ram-load)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 11,
+      "endMin": 13,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 10.8,
+      "workMin": 2,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (ram-load enc-aes256-kw multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 6.7,
+      "endMin": 8.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 6.5,
+      "workMin": 1.9,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot overwrite-only downgrade-prevention)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 8.1,
+      "endMin": 10.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 8,
+      "workMin": 2.2,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-ec256 max-align-16, sig-ecdsa-psa enc-ec256 swap-offset validate-p...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 6.6,
+      "endMin": 9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 6.4,
+      "workMin": 2.5,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (logical-sectors-4k,logical-sectors-4k swap-move,logical-sectors-4k swap-offset,logic...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 11.6,
+      "endMin": 14.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 11.4,
+      "workMin": 2.8,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa hw-rollback-protection multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 9.8,
+      "endMin": 12.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 9.6,
+      "workMin": 2.4,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (logical-sectors-128k,logical-sectors-128k swap-move,logical-sectors-128k swap-offset...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 8.5,
+      "endMin": 11,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8.4,
+      "workMin": 2.5,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (ram-load enc-aes256-kw sig-ecdsa-mbedtls multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 9,
+      "endMin": 10.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 8.9,
+      "workMin": 1.8,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa swap-offset mbedtls-v4,sig-ecdsa-psa validate-primary-slot mbedtls-v4,...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 9.3,
+      "endMin": 13.5,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 9.1,
+      "workMin": 4.3,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot direct-xip multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 11.8,
+      "endMin": 13.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 11.6,
+      "workMin": 1.6,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa ram-load mbedtls-v4,sig-ecdsa-psa direct-xip mbedtls-v4,sig-ecdsa-psa ...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 6,
+      "endMin": 8.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.8,
+      "workMin": 3,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa,sig-ecdsa-psa sig-p384,sig-ecdsa-psa swap-move bootstrap max-align-16)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 11.1,
+      "endMin": 14.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 10.9,
+      "workMin": 3.6,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-ec256 mbedtls-v4,sig-ecdsa-psa enc-ec256 swap-offset validate-prim...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 9.8,
+      "endMin": 12.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 9.6,
+      "workMin": 3.1,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (custom-enc-crypto,custom-enc-crypto validate-primary-slot,custom-enc-crypto swap-off...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 8.6,
+      "endMin": 11.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8.4,
+      "workMin": 2.7,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot direct-xip)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 11.4,
+      "endMin": 13.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 11.2,
+      "workMin": 1.9,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (custom-crypto,custom-crypto overwrite-only,custom-crypto validate-primary-slot,custo...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 10.1,
+      "endMin": 12.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 9.9,
+      "workMin": 2.8,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot,sig-ecdsa validate-primary-slot,sig-ecdsa-mbedtls vali...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 11.7,
+      "endMin": 14.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 11.5,
+      "workMin": 2.6,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-aes256-ec256 mbedtls-v4,sig-ecdsa-psa enc-aes256-ec256 swap-offset...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 12.3,
+      "endMin": 16,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 12.1,
+      "workMin": 3.8,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46478457022,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 133.3,
+    "path": [
+     "environment (enc-ec256,enc-ec256 overwrite-only validate-primary-slot max-align-16,enc-ec256 max-..."
+    ],
+    "topBlocker": "Validation gate",
+    "jobs": [
+     {
+      "name": "Validation gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa overwrite-only,sig-ecdsa overwrite-only,sig-ecdsa-mbedtls overwrite-only,mul...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.3,
+      "endMin": 8.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.2,
+      "workMin": 6,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa,sig-rsa3072,overwrite-only,validate-primary-slot,swap-move,swap-offset)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 4.8,
+      "endMin": 22.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 4.7,
+      "workMin": 17.6,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-ec256,enc-aes256-ec256 max-align-32,enc-aes256-ec256 max-align-64,enc-aes...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 7.7,
+      "endMin": 39.8,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 7.6,
+      "workMin": 32.1,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-rsa,enc-rsa max-align-32,enc-rsa max-align-64,enc-rsa max-align-128)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 19.8,
+      "endMin": 55,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 19.6,
+      "workMin": 35.2,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa enc-ec256 validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 12,
+      "endMin": 82.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 11.8,
+      "workMin": 70.6,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-x25519,enc-aes256-x25519 max-align-32,enc-aes256-x25519 max-align-64,enc-...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 5.6,
+      "endMin": 21.8,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.4,
+      "workMin": 16.2,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-ec256-mbedtls validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2.4,
+      "endMin": 15.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 2.2,
+      "workMin": 12.8,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa enc-kw validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 7.6,
+      "endMin": 70.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 7.5,
+      "workMin": 62.9,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot overwrite-only,sig-rsa validate-primary-slot overwrite...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 5.3,
+      "endMin": 8.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.1,
+      "workMin": 2.8,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot overwrite-only downgrade-prevention)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 3.4,
+      "endMin": 5.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 3.3,
+      "workMin": 2.4,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-kw validate-primary-slot bootstrap,sig-ed25519 enc-x25519 validate-prima...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 34.8,
+      "endMin": 129.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 34.7,
+      "workMin": 94.6,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-rsa,enc-aes256-rsa max-align-32,enc-aes256-rsa max-align-64,enc-aes256-rs...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 19.6,
+      "endMin": 69.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 19.5,
+      "workMin": 50,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot,sig-ecdsa validate-primary-slot,sig-ecdsa-mbedtls vali...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 5.7,
+      "endMin": 33,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.5,
+      "workMin": 27.3,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa,sig-ecdsa-mbedtls,sig-ed25519,enc-kw,bootstrap)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 5,
+      "endMin": 43.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 4.9,
+      "workMin": 38,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-kw overwrite-only,enc-aes256-kw overwrite-only max-align-32,enc-aes256-kw...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 7.3,
+      "endMin": 12,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 7.1,
+      "workMin": 4.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-kw overwrite-only,enc-kw overwrite-only max-align-32,enc-kw overwrite-only max-a...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 6,
+      "endMin": 12.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.8,
+      "workMin": 6.2,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot direct-xip)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 6,
+      "endMin": 8.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 5.8,
+      "workMin": 2.5,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-rsa overwrite-only,enc-rsa overwrite-only max-align-32,enc-rsa overwrite-only ma...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 8.5,
+      "endMin": 19.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8.3,
+      "workMin": 10.7,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot direct-xip multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 23.8,
+      "endMin": 25.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 23.6,
+      "workMin": 1.8,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-aes256-ec256 validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 5.2,
+      "endMin": 29.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 5.1,
+      "workMin": 23.8,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-x25519,enc-x25519 max-align-32,enc-x25519 max-align-64,enc-x25519 max-align-128)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 15.2,
+      "endMin": 90.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 15.1,
+      "workMin": 75.6,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-rsa validate-primary-slot ram-load)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 8.1,
+      "endMin": 10.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 8,
+      "workMin": 2.2,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-rsa validate-primary-slot,swap-move enc-rsa sig-rsa validate-primary-slo...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 23.2,
+      "endMin": 62,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 23,
+      "workMin": 38.9,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (logical-sectors-4k,logical-sectors-4k swap-move,logical-sectors-4k swap-offset,logic...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 25.6,
+      "endMin": 30.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 25.4,
+      "workMin": 4.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot ram-load)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 29.3,
+      "endMin": 31.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 29.2,
+      "workMin": 2.4,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa hw-rollback-protection multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 19.2,
+      "endMin": 21.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 19.1,
+      "workMin": 2.6,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-ec256 max-align-16, sig-ecdsa-psa enc-ec256 swap-offset validate-p...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 27.5,
+      "endMin": 58.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 27.3,
+      "workMin": 31.1,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (logical-sectors-128k,logical-sectors-128k swap-move,logical-sectors-128k swap-offset...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 13,
+      "endMin": 19.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 12.8,
+      "workMin": 6.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-aes256-ec256 mbedtls-v4,sig-ecdsa-psa enc-aes256-ec256 swap-offset...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 34.1,
+      "endMin": 111.8,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 34,
+      "workMin": 77.7,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa ram-load mbedtls-v4,sig-ecdsa-psa direct-xip mbedtls-v4,sig-ecdsa-psa ...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 27,
+      "endMin": 31.8,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 26.8,
+      "workMin": 4.8,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa,sig-ecdsa-psa sig-p384,sig-ecdsa-psa swap-move bootstrap max-align-16)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 24.8,
+      "endMin": 38.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 24.7,
+      "workMin": 13.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-kw validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 25.1,
+      "endMin": 40.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 25,
+      "workMin": 15.5,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (ram-load enc-aes256-kw sig-ecdsa-mbedtls multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 25.2,
+      "endMin": 27,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 25.1,
+      "workMin": 1.7,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot ram-load multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 32.5,
+      "endMin": 34.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 32.3,
+      "workMin": 2.3,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa mbedtls-v4,sig-ecdsa-psa sig-p384 mbedtls-v4,sig-ecdsa-psa swap-move b...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 13.8,
+      "endMin": 27.5,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 13.6,
+      "workMin": 13.7,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-ec256 mbedtls-v4,sig-ecdsa-psa enc-ec256 swap-offset validate-prim...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 24.9,
+      "endMin": 78.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 24.8,
+      "workMin": 53.9,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ed25519 sig-second-key)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 29.1,
+      "endMin": 34.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 28.9,
+      "workMin": 5.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-ec256,enc-ec256 overwrite-only validate-primary-slot max-align-16,enc-ec256 max-...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 33,
+      "endMin": 133.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 32.9,
+      "workMin": 100.3,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa swap-offset mbedtls-v4,sig-ecdsa-psa validate-primary-slot mbedtls-v4,...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 18,
+      "endMin": 29.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 17.9,
+      "workMin": 11.3,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (ram-load enc-aes256-kw multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 31.7,
+      "endMin": 34.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 31.5,
+      "workMin": 2.4,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (custom-crypto,custom-crypto overwrite-only,custom-crypto validate-primary-slot,custo...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 31.8,
+      "endMin": 45.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 31.7,
+      "workMin": 13.5,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (custom-enc-crypto,custom-enc-crypto validate-primary-slot,custom-enc-crypto swap-off...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 30.3,
+      "endMin": 64.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 30.1,
+      "workMin": 34.2,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46428988689,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 0.2,
+    "path": [
+     "Validation gate"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Validation gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46374740078,
+    "fits": false,
+    "leftOutBecause": [
+     "a job the YAML doesn't name, or could name two ways"
+    ],
+    "spanMin": 17.7,
+    "path": [
+     "environment (sig-ecdsa-psa swap-offset mbedtls-v4,sig-ecdsa-psa validate-primary-slot mbedtls-v4,..."
+    ],
+    "topBlocker": "Validation gate",
+    "jobs": [
+     {
+      "name": "Validation gate",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-rsa,enc-aes256-rsa max-align-32,enc-aes256-rsa max-align-64,enc-aes256-rs...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 3.3,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 3.1,
+      "workMin": 2.5,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-ec256,enc-aes256-ec256 max-align-32,enc-aes256-ec256 max-align-64,enc-aes...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.8,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.6,
+      "workMin": 2.8,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-kw overwrite-only,enc-aes256-kw overwrite-only max-align-32,enc-aes256-kw...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 2.8,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-ec256,enc-ec256 overwrite-only validate-primary-slot max-align-16,enc-ec256 max-...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.7,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.5,
+      "workMin": 2.9,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa enc-ec256 validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 2.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.4,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot overwrite-only,sig-rsa validate-primary-slot overwrite...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 8.3,
+      "endMin": 10.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8.2,
+      "workMin": 1.9,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-rsa,enc-rsa max-align-32,enc-rsa max-align-64,enc-rsa max-align-128)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 2,
+      "endMin": 4.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 1.9,
+      "workMin": 2.5,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-kw validate-primary-slot bootstrap,sig-ed25519 enc-x25519 validate-prima...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0,
+      "workMin": 3.1,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa enc-kw validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 2.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-kw validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 11.7,
+      "endMin": 14,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 11.5,
+      "workMin": 2.3,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-aes256-ec256 validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 2.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa overwrite-only,sig-ecdsa overwrite-only,sig-ecdsa-mbedtls overwrite-only,mul...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 2.8,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 2.7,
+      "workMin": 2.4,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-rsa overwrite-only,enc-rsa overwrite-only max-align-32,enc-rsa overwrite-only ma...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 8.9,
+      "endMin": 11.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8.8,
+      "workMin": 2.9,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa,sig-ecdsa-mbedtls,sig-ed25519,enc-kw,bootstrap)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 5.8,
+      "endMin": 8.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 5.6,
+      "workMin": 3.1,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot,sig-ecdsa validate-primary-slot,sig-ecdsa-mbedtls vali...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 0,
+      "workMin": 3,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-mbedtls enc-ec256-mbedtls validate-primary-slot)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 5.6,
+      "endMin": 7.7,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 5.5,
+      "workMin": 2.1,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa,sig-rsa3072,overwrite-only,validate-primary-slot,swap-move,swap-offset)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 9.6,
+      "endMin": 12.3,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 9.4,
+      "workMin": 2.7,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-kw overwrite-only,enc-kw overwrite-only max-align-32,enc-kw overwrite-only max-a...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 8.7,
+      "endMin": 11.6,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8.5,
+      "workMin": 3,
+      "setupMin": 1.9,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-ec256 max-align-16, sig-ecdsa-psa enc-ec256 swap-offset validate-p...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 9.7,
+      "endMin": 12.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 9.5,
+      "workMin": 2.7,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-aes256-x25519,enc-aes256-x25519 max-align-32,enc-aes256-x25519 max-align-64,enc-...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 12.4,
+      "endMin": 15.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 12.3,
+      "workMin": 2.9,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (custom-enc-crypto,custom-enc-crypto validate-primary-slot,custom-enc-crypto swap-off...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 8.7,
+      "endMin": 11.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 8.6,
+      "workMin": 2.4,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-rsa validate-primary-slot,swap-move enc-rsa sig-rsa validate-primary-slo...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 9.7,
+      "endMin": 12.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 9.5,
+      "workMin": 2.6,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (ram-load enc-aes256-kw multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 8.6,
+      "endMin": 10.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 8.5,
+      "workMin": 1.7,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (enc-x25519,enc-x25519 max-align-32,enc-x25519 max-align-64,enc-x25519 max-align-128)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 7.5,
+      "endMin": 10.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 7.3,
+      "workMin": 2.7,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (logical-sectors-128k,logical-sectors-128k swap-move,logical-sectors-128k swap-offset...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 5.3,
+      "endMin": 7.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 5.1,
+      "workMin": 2.1,
+      "setupMin": 1.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa hw-rollback-protection multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 0.2,
+      "endMin": 2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.8,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa enc-rsa validate-primary-slot ram-load)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 13.9,
+      "endMin": 15.9,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 13.7,
+      "workMin": 2.1,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot ram-load)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 7.4,
+      "endMin": 9.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 7.3,
+      "workMin": 1.8,
+      "setupMin": 1.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-aes256-ec256 mbedtls-v4,sig-ecdsa-psa enc-aes256-ec256 swap-offset...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 6.8,
+      "endMin": 9.9,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 6.6,
+      "workMin": 3.1,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ed25519 sig-second-key)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 13.4,
+      "endMin": 15.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 13.3,
+      "workMin": 2.2,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa enc-ec256 mbedtls-v4,sig-ecdsa-psa enc-ec256 swap-offset validate-prim...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 9.7,
+      "endMin": 12.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 9.5,
+      "workMin": 2.7,
+      "setupMin": 1.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa ram-load mbedtls-v4,sig-ecdsa-psa direct-xip mbedtls-v4,sig-ecdsa-psa ...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 11.9,
+      "endMin": 15.2,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 11.7,
+      "workMin": 3.3,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot direct-xip multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 11.1,
+      "endMin": 13.2,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 10.9,
+      "workMin": 2.1,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot ram-load multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 9,
+      "endMin": 11.1,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 8.9,
+      "workMin": 2,
+      "setupMin": 1.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa,sig-ecdsa-psa sig-p384,sig-ecdsa-psa swap-move bootstrap max-align-16)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 10.1,
+      "endMin": 13.4,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 10,
+      "workMin": 3.3,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (ram-load enc-aes256-kw sig-ecdsa-mbedtls multiimage)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 12.5,
+      "endMin": 14.6,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 12.3,
+      "workMin": 2.1,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot direct-xip)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 12.3,
+      "endMin": 14.5,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 12.1,
+      "workMin": 2.3,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (logical-sectors-4k,logical-sectors-4k swap-move,logical-sectors-4k swap-offset,logic...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 12.3,
+      "endMin": 15.1,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 12.2,
+      "workMin": 2.8,
+      "setupMin": 1.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa mbedtls-v4,sig-ecdsa-psa sig-p384 mbedtls-v4,sig-ecdsa-psa swap-move b...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 14,
+      "endMin": 17.4,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 13.9,
+      "workMin": 3.4,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (custom-crypto,custom-crypto overwrite-only,custom-crypto validate-primary-slot,custo...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 13.2,
+      "endMin": 16.3,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 13,
+      "workMin": 3.2,
+      "setupMin": 1.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-ecdsa-psa swap-offset mbedtls-v4,sig-ecdsa-psa validate-primary-slot mbedtls-v4,...",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0.2,
+      "startMin": 13.8,
+      "endMin": 17.7,
+      "blockedMin": 0,
+      "hiddenMin": 0.2,
+      "queueMin": 13.6,
+      "workMin": 3.9,
+      "setupMin": 1.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "environment (sig-rsa validate-primary-slot overwrite-only downgrade-prevention)",
+      "needs": [
+       "gate"
+      ],
+      "readyMin": 0.2,
+      "createdMin": 0.2,
+      "startMin": 12.3,
+      "endMin": 13.8,
+      "blockedMin": 0.2,
+      "hiddenMin": 0,
+      "queueMin": 12.2,
+      "workMin": 1.5,
+      "setupMin": 1.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 12,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": true,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": true,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/espressif.yaml",
+   "pathFilters": ".github/workflows/espressif.yaml",
+   "affected": ".github/workflows/espressif.yaml",
+   "scheduled": ".github/workflows/mynewt.yaml",
+   "depCache": ".github/workflows/imgtool.yaml",
+   "compilerCache": ".github/workflows/zephyr_build.yaml",
+   "stableCacheKeys": ".github/workflows/imgtool.yaml",
+   "testResults": ".github/workflows/imgtool.yaml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C",
+    83
+   ],
+   [
+    "Rust",
+    6
+   ],
+   [
+    "Python",
+    4
+   ],
+   [
+    "Linker Script",
+    3
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pip",
+    "Cargo",
+    "Go modules",
+    "Bundler"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 5,
+   "go": 1,
+   "python": 1
+  },
+  "testRunners": [
+   "pytest"
+  ],
+  "lintFormat": [
+   "Ruff"
+  ],
+  "libraries": [
+   {
+    "name": "log",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "env_logger",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "libc",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "rand",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "aes",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "base64",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "byteorder",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "cc",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "chrono",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "cipher",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "clap",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "cmake",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "docopt",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "failure",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "num_cpus",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "pem",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "ring",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "serde_derive",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "std-semaphore",
+    "ecosystem": "cargo",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    220
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "github.com/mcu-tools/mcuboot",
+     "path": "go.mod",
+     "ecosystem": "go",
+     "internal": []
+    },
+    {
+     "name": "bootsim",
+     "path": "sim/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "mcuboot-sys",
+      "simflash"
+     ]
+    },
+    {
+     "name": "mcuboot-sys",
+     "path": "sim/mcuboot-sys/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "simflash"
+     ]
+    },
+    {
+     "name": "simflash",
+     "path": "sim/simflash/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    }
+   ],
+   "count": 5,
+   "edges": 3,
+   "cycles": [],
+   "maxDepth": 2,
+   "topFanIn": [
+    {
+     "name": "simflash",
+     "ecosystem": "cargo",
+     "dependents": 2
+    },
+    {
+     "name": "mcuboot-sys",
+     "ecosystem": "cargo",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 5,
+    "edges": 3
+   },
+   "nodes": [
+    {
+     "id": "simflash",
+     "dir": "sim/simflash",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "mcuboot-sys",
+     "dir": "sim/mcuboot-sys",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 1
+    },
+    {
+     "id": "bootsim",
+     "dir": "sim",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "github.com/mcu-tools/mcuboot",
+     "dir": "",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "bootsim",
+     "to": "mcuboot-sys",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bootsim",
+     "to": "simflash",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "mcuboot-sys",
+     "to": "simflash",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 2,
+   "chain": [
+    "bootsim",
+    "mcuboot-sys",
+    "simflash"
+   ],
+   "topFanIn": [
+    {
+     "name": "simflash",
+     "ecosystem": "cargo",
+     "dependents": 2
+    },
+    {
+     "name": "mcuboot-sys",
+     "ecosystem": "cargo",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 872
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 2,
+    "edges": 1,
+    "runs": 1,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Validation gate",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "Validation gate"
+   ],
+   "pathMinP50": 0.2,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Each job spends 1.5 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "\"environment (enc-ec256,enc-ec256 overwrite-only validate-primary-slot max-align-16,enc-ec256 max-...\" runs 100 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "5% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "p90 is 5.2× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Jobs wait 1497 s for a runner at p90: GitHub-hosted runners are often slow to start, so price a faster provider",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/02-runners-blacksmith-and-the-cost-of-getting-fast.md#when-jobs-wait-to-start",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C it applies the principles, without a C-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 61,
+ "read": {
+  "calls": 61,
+  "fromCache": 0
+ }
+}

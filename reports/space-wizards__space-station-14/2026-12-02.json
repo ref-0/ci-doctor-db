@@ -1,0 +1,981 @@
+{
+ "repo": "space-wizards/space-station-14",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "master",
+ "profile": {
+  "ageYears": 9.5,
+  "stars": 3921,
+  "forks": 5907,
+  "languages": [
+   [
+    "C#",
+    93
+   ],
+   [
+    "Fluent",
+    6
+   ],
+   [
+    "Python",
+    0
+   ],
+   [
+    "Lua",
+    0
+   ]
+  ],
+  "linesOfCode": 1035729,
+  "files": 42872,
+  "sourceFiles": 8205,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 980753,
+   "tests": 53838,
+   "integration": 0,
+   "support": 1137
+  },
+  "testShare": 0.053078646253981294,
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 2,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 41.3,
+  "commitsPerWeekYear": 66.3,
+  "pace": 0.6,
+  "activeAuthors28d": 42,
+  "prsOpenedPerWeek": 98.2,
+  "prsMergedPerWeek": 55.7,
+  "botShareOfMergedPrs": 6.8,
+  "openToMergeHours": {
+   "p50": 24,
+   "p90": 1577.5,
+   "n": 55
+  },
+  "prRunsPerDay": 505.6,
+  "runsPerMergedPr": 63.5
+ },
+ "window": {
+  "days": 2.4,
+  "runs": 1000,
+  "runsInPeriod": 2162,
+  "truncated": true,
+  "mainDays": 4.9
+ },
+ "size": "large",
+ "headsPerWeek": 351,
+ "score": 83,
+ "grade": "B",
+ "band": "fast",
+ "parts": {
+  "speed": 78,
+  "reliability": 100,
+  "efficiency": 78
+ },
+ "detail": {
+  "speed": {
+   "wait": 70,
+   "forSize": 88,
+   "tail": 80
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 0,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 67,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 1305.1,
+  "prBilledMinutesPerDay": 1611.4,
+  "jobMinutesPerMergedPr": 164,
+  "prVcpuMinutesPerDay": 5220.5,
+  "vcpuMinutesPerMergedPr": 656,
+  "expectedVcpuMinutesPerMergedPr": 1341,
+  "sizedShare": 1,
+  "usdPerMergedPr": 1.21,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.19,
+  "cancelledShare": 0.06,
+  "failedShare": 0.17,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "Build & Test Debug",
+    "job": "build",
+    "step": "Run Content.IntegrationTests",
+    "runs": 3,
+    "p50Sec": 390,
+    "p90Sec": 397
+   },
+   {
+    "workflow": "YAML Linter",
+    "job": "YAML Linter",
+    "step": "Build",
+    "runs": 3,
+    "p50Sec": 169,
+    "p90Sec": 173
+   },
+   {
+    "workflow": "Build & Test Debug",
+    "job": "build",
+    "step": "Build Project",
+    "runs": 3,
+    "p50Sec": 143,
+    "p90Sec": 150
+   },
+   {
+    "workflow": "Build & Test Map Renderer",
+    "job": "build",
+    "step": "Build Project",
+    "runs": 3,
+    "p50Sec": 139,
+    "p90Sec": 140
+   },
+   {
+    "workflow": "Map file schema validator",
+    "job": "YAML map schema validator",
+    "step": "Run PaulRitter/yaml-schema-validator@v1",
+    "runs": 3,
+    "p50Sec": 77,
+    "p90Sec": 78
+   },
+   {
+    "workflow": "Test Packaging",
+    "job": "Test Packaging",
+    "step": "Package client",
+    "runs": 3,
+    "p50Sec": 75,
+    "p90Sec": 76
+   },
+   {
+    "workflow": "YAML Linter",
+    "job": "YAML Linter",
+    "step": "Run Linter",
+    "runs": 3,
+    "p50Sec": 55,
+    "p90Sec": 56
+   },
+   {
+    "workflow": "Run Pre-Commit Checks",
+    "job": "Run Pre-Commit",
+    "step": "Run actions/checkout@v7",
+    "runs": 3,
+    "p50Sec": 38,
+    "p90Sec": 39
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 41,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 4,
+    "setupMinPerJob": 0.32
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 335.2,
+  "expectedWait": 17.2,
+  "workflowsOnPrs": 13
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 118,
+  "ranHeads": 115,
+  "timed": 94,
+  "p50": 10.416666666666666,
+  "p75": 11.9,
+  "p90": 12.25,
+  "redRate": 0.4,
+  "rerunRate": 0.008695652173913044,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.1391304347826087,
+  "botHeads": 2,
+  "lightHeads": 2,
+  "neverRan": 0,
+  "botPushes": 1,
+  "bots": [
+   [
+    "github-actions[bot]",
+    1
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "Build & Test Debug",
+    72
+   ],
+   [
+    "Check Merge Conflicts",
+    9
+   ],
+   [
+    "Test Packaging",
+    9
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/build-test-debug.yml",
+  "redBy": [
+   [
+    "Run Pre-Commit Checks",
+    34
+   ],
+   [
+    "Build & Test Debug",
+    25
+   ],
+   [
+    "YAML Linter",
+    20
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "Build & Test Debug",
+   "Test Packaging",
+   "YAML Linter",
+   "Build & Test Map Renderer"
+  ],
+  "allPushesP50": 10.366666666666667
+ },
+ "main": {
+  "heads": 43,
+  "p50": 10.383333333333333,
+  "p90": 10.816666666666666,
+  "redRate": 0.046511627906976744,
+  "redBy": [
+   [
+    "Build & Test Debug",
+    2
+   ]
+  ]
+ },
+ "botRunShare": 0.1938296445338699,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 2,
+  "spanMin": 9.483333333333333,
+  "jobMinutes": 9.383333333333333,
+  "billedMinutes": 11,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 3,
+  "queueP90Sec": 3,
+  "setupShare": 0.04864091559370529,
+  "setupMinPerJob": 0.275,
+  "critical": {
+   "name": "Build & Test Debug",
+   "minutes": 0.06666666666666667,
+   "shareOfSpan": 0.005625879043600563
+  },
+  "longest": {
+   "name": "build (ubuntu-latest)",
+   "minutes": 9.316666666666666
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    12
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/build-test-debug.yml"
+  ],
+  "jobs": 2,
+  "edges": 1,
+  "matrixJobs": 1,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Build & Test Debug",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "build (ubuntu-latest)",
+    "minutes": 9.4,
+    "share": 0.99,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 9.3,
+    "setupMin": 0.6
+   },
+   {
+    "name": "Build & Test Debug",
+    "minutes": 0.1,
+    "share": 0.01,
+    "blockedMin": 9.4,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0.1,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 2,
+  "pathMinP50": 9.5,
+  "blockedMinP50": 9.4,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 9.4,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "build (ubuntu-latest)",
+    "runs": 6,
+    "heldJobs": 1,
+    "jobs": 2,
+    "tookMin": 9.4,
+    "heldJobMin": 9.4
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46848439616,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.5,
+    "path": [
+     "build (ubuntu-latest)",
+     "Build & Test Debug"
+    ],
+    "topBlocker": "build (ubuntu-latest)",
+    "jobs": [
+     {
+      "name": "build (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build & Test Debug",
+      "needs": [
+       "build"
+      ],
+      "readyMin": 9.4,
+      "createdMin": 9.4,
+      "startMin": 9.4,
+      "endMin": 9.5,
+      "blockedMin": 9.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46832617930,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.1,
+    "path": [
+     "build (ubuntu-latest)",
+     "Build & Test Debug"
+    ],
+    "topBlocker": "build (ubuntu-latest)",
+    "jobs": [
+     {
+      "name": "build (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.4,
+      "endMin": 9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.4,
+      "workMin": 8.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build & Test Debug",
+      "needs": [
+       "build"
+      ],
+      "readyMin": 9,
+      "createdMin": 9,
+      "startMin": 9.1,
+      "endMin": 9.1,
+      "blockedMin": 9,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46822897009,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 11.9,
+    "path": [
+     "build (ubuntu-latest)",
+     "Build & Test Debug"
+    ],
+    "topBlocker": "build (ubuntu-latest)",
+    "jobs": [
+     {
+      "name": "build (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 11.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 11.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build & Test Debug",
+      "needs": [
+       "build"
+      ],
+      "readyMin": 11.7,
+      "createdMin": 11.7,
+      "startMin": 11.8,
+      "endMin": 11.9,
+      "blockedMin": 11.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46808604746,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 9.5,
+    "path": [
+     "build (ubuntu-latest)",
+     "Build & Test Debug"
+    ],
+    "topBlocker": "build (ubuntu-latest)",
+    "jobs": [
+     {
+      "name": "build (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build & Test Debug",
+      "needs": [
+       "build"
+      ],
+      "readyMin": 9.4,
+      "createdMin": 9.4,
+      "startMin": 9.4,
+      "endMin": 9.5,
+      "blockedMin": 9.4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46806310164,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 13.5,
+    "path": [
+     "build (ubuntu-latest)",
+     "Build & Test Debug"
+    ],
+    "topBlocker": "build (ubuntu-latest)",
+    "jobs": [
+     {
+      "name": "build (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 13.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build & Test Debug",
+      "needs": [
+       "build"
+      ],
+      "readyMin": 13.3,
+      "createdMin": 13.3,
+      "startMin": 13.4,
+      "endMin": 13.5,
+      "blockedMin": 13.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46802149641,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 12.6,
+    "path": [
+     "build (ubuntu-latest)",
+     "Build & Test Debug"
+    ],
+    "topBlocker": "build (ubuntu-latest)",
+    "jobs": [
+     {
+      "name": "build (ubuntu-latest)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 12.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build & Test Debug",
+      "needs": [
+       "build"
+      ],
+      "readyMin": 12.5,
+      "createdMin": 12.5,
+      "startMin": 12.5,
+      "endMin": 12.6,
+      "blockedMin": 12.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 1,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 24,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": true,
+  "mergeQueue": true,
+  "scheduled": true,
+  "depCache": false,
+  "remoteCache": false,
+  "compilerCache": false,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": true,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": true,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/build-map-renderer.yml",
+   "pathFilters": ".github/workflows/no-submodule-update.yml",
+   "draftSkip": ".github/workflows/build-map-renderer.yml",
+   "mergeQueue": ".github/workflows/build-map-renderer.yml",
+   "scheduled": ".github/workflows/heisendetector.yml",
+   "timeouts": ".github/workflows/build-test-debug.yml",
+   "artifactRetention": ".github/workflows/build-test-debug.yml",
+   "preCommit": ".pre-commit-config.yaml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "C#",
+    93
+   ],
+   [
+    "Fluent",
+    6
+   ],
+   [
+    "Python",
+    0
+   ],
+   [
+    "Lua",
+    0
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Go modules"
+   ],
+   "tools": []
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 0,
+   "go": 2,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [],
+  "libraries": [
+   {
+    "name": "gopkg.in/yaml.v3",
+    "ecosystem": "go",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    12
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [
+    {
+     "name": "spacestation14.io/markings_executable",
+     "path": "Tools/markings/go.mod",
+     "ecosystem": "go",
+     "internal": [
+      "spacestation14.io/markings"
+     ]
+    },
+    {
+     "name": "spacestation14.io/markings",
+     "path": "Tools/markings/markings/go.mod",
+     "ecosystem": "go",
+     "internal": []
+    }
+   ],
+   "count": 2,
+   "edges": 1,
+   "cycles": [],
+   "maxDepth": 1,
+   "topFanIn": [
+    {
+     "name": "spacestation14.io/markings",
+     "ecosystem": "go",
+     "dependents": 1
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 2,
+    "edges": 1
+   },
+   "nodes": [
+    {
+     "id": "spacestation14.io/markings",
+     "dir": "Tools/markings/markings",
+     "ecosystem": "go",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "spacestation14.io/markings_executable",
+     "dir": "Tools/markings",
+     "ecosystem": "go",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "spacestation14.io/markings_executable",
+     "to": "spacestation14.io/markings",
+     "ecosystem": "go"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "spacestation14.io/markings_executable",
+    "spacestation14.io/markings"
+   ],
+   "topFanIn": [
+    {
+     "name": "spacestation14.io/markings",
+     "ecosystem": "go",
+     "dependents": 1
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 42872
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 2,
+    "edges": 1,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "build (ubuntu-latest)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 9.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build & Test Debug",
+     "needs": [
+      "build"
+     ],
+     "onPath": true,
+     "blockedMin": 9.4,
+     "queueMin": 0.1,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Build & Test Debug",
+     "to": "build"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "top-blocker",
+     "subject": "build (ubuntu-latest)",
+     "numbers": {
+      "heldJobs": 1,
+      "jobs": 2,
+      "heldJobMin": 9.4,
+      "runs": 6,
+      "runsOf": 6
+     },
+     "threshold": null
+    }
+   ],
+   "chain": [
+    "build (ubuntu-latest)",
+    "Build & Test Debug"
+   ],
+   "pathMinP50": 9.5,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "\"build (ubuntu-latest)\" runs 9 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "A blocker most jobs wait on: \"build (ubuntu-latest)\" holds up 1 of 2 jobs, 9.4 job-min past their other needs; shorten it, or let them start setup and wait only for what they need",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#ci-jobs",
+   "wait": "down",
+   "bill": "same"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  },
+  {
+   "text": "ci-doctor's guides are strongest for TypeScript and Rust. For C# it applies the principles, without a C#-specific page",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/01-principles.md"
+  }
+ ],
+ "apiCalls": 74,
+ "read": {
+  "calls": 74,
+  "fromCache": 0
+ }
+}

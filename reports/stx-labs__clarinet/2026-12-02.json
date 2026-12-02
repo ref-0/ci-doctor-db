@@ -1,0 +1,3576 @@
+{
+ "repo": "stx-labs/clarinet",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 6.5,
+  "stars": 350,
+  "forks": 187,
+  "languages": [
+   [
+    "Rust",
+    75
+   ],
+   [
+    "Clarity",
+    19
+   ],
+   [
+    "TypeScript",
+    6
+   ],
+   [
+    "JavaScript",
+    1
+   ]
+  ],
+  "linesOfCode": 150379,
+  "files": 581,
+  "sourceFiles": 314,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 122098,
+   "tests": 28100,
+   "integration": 0,
+   "support": 180
+  },
+  "testShare": 0.18806201141428877,
+  "packages": {
+   "npm": 8,
+   "cargo": 15,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 8.3,
+  "commitsPerWeekYear": 7.6,
+  "pace": 1.1,
+  "activeAuthors28d": 5,
+  "prsOpenedPerWeek": 9.4,
+  "prsMergedPerWeek": 6.6,
+  "botShareOfMergedPrs": 28.6,
+  "openToMergeHours": {
+   "p50": 39.3,
+   "p90": 181,
+   "n": 5
+  },
+  "prRunsPerDay": 21,
+  "runsPerMergedPr": 22.3
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 156,
+  "runsInPeriod": 156,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "small",
+ "headsPerWeek": 35,
+ "score": 83,
+ "grade": "B",
+ "band": "fast",
+ "parts": {
+  "speed": 81,
+  "reliability": 100,
+  "efficiency": 69
+ },
+ "detail": {
+  "speed": {
+   "wait": 79,
+   "forSize": 85,
+   "tail": 77
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 39,
+   "runsPerPr": 40,
+   "setup": 95,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 75
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 321.1,
+  "prBilledMinutesPerDay": 378.6,
+  "jobMinutesPerMergedPr": 340.4,
+  "prVcpuMinutesPerDay": 1189.1,
+  "vcpuMinutesPerMergedPr": 1260.5,
+  "expectedVcpuMinutesPerMergedPr": 709.4,
+  "sizedShare": 1,
+  "usdPerMergedPr": 8.78,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.15,
+  "cancelledShare": 0.02,
+  "failedShare": 0.19,
+  "osMatrix": {
+   "minutesShare": 0.49,
+   "jobs": [
+    "nix-build",
+    "Build Clarinet Distributions",
+    "Run cargo tests"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "Nix build",
+    "job": "nix-build",
+    "step": "Run nix build -L",
+    "runs": 6,
+    "p50Sec": 337,
+    "p90Sec": 864
+   },
+   {
+    "workflow": "CI",
+    "job": "Run cargo tests",
+    "step": "Run unit test",
+    "runs": 12,
+    "p50Sec": 187,
+    "p90Sec": 261
+   },
+   {
+    "workflow": "CI - VSCode Extension",
+    "job": "Build and test",
+    "step": "Run tests",
+    "runs": 3,
+    "p50Sec": 173,
+    "p90Sec": 184
+   },
+   {
+    "workflow": "CI - Clarinet SDK",
+    "job": "Build and test Wasm packages",
+    "step": "Build Wasm packages",
+    "runs": 3,
+    "p50Sec": 157,
+    "p90Sec": 161
+   },
+   {
+    "workflow": "CI",
+    "job": "Sanity checks",
+    "step": "Run clippy",
+    "runs": 3,
+    "p50Sec": 111,
+    "p90Sec": 160
+   },
+   {
+    "workflow": "CI",
+    "job": "Build Clarinet Distributions",
+    "step": "Build - Cargo",
+    "runs": 21,
+    "p50Sec": 95,
+    "p90Sec": 200
+   },
+   {
+    "workflow": "CI - Clarinet SDK",
+    "job": "Build and test Wasm packages",
+    "step": "Run wasm-bindgen-test",
+    "runs": 3,
+    "p50Sec": 47,
+    "p90Sec": 49
+   },
+   {
+    "workflow": "CI - VSCode Extension",
+    "job": "Sanity checks",
+    "step": "Run clippy (wasm target)",
+    "runs": 3,
+    "p50Sec": 41,
+    "p90Sec": 46
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 82,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 2,
+    "queueP90Sec": 4,
+    "setupMinPerJob": 0.47
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 177.3,
+  "expectedWait": 12.9,
+  "workflowsOnPrs": 6
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 37,
+  "ranHeads": 37,
+  "timed": 33,
+  "p50": 8.166666666666666,
+  "p75": 10.366666666666667,
+  "p90": 13.733333333333333,
+  "redRate": 0.2972972972972973,
+  "rerunRate": 0,
+  "passedOnRerunRate": 0,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.05405405405405406,
+  "botHeads": 2,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 2,
+  "bots": [
+   [
+    "dependabot[bot]",
+    2
+   ]
+  ],
+  "lastToFinish": [
+   [
+    "CI",
+    21
+   ],
+   [
+    "Nix build",
+    5
+   ],
+   [
+    "CI - VSCode Extension",
+    4
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yaml",
+  "redBy": [
+   [
+    "CI",
+    10
+   ],
+   [
+    "Nix",
+    3
+   ],
+   [
+    "CI - VSCode Extension",
+    1
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "CI",
+   "CI - Clarinet SDK"
+  ],
+  "allPushesP50": 8.166666666666666
+ },
+ "main": {
+  "heads": 7,
+  "p50": 6.8,
+  "p90": 15.983333333333333,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.05405405405405406,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 13,
+  "spanMin": 5.45,
+  "jobMinutes": 39.949999999999996,
+  "billedMinutes": 46,
+  "subMinuteJobs": 1,
+  "queueP50Sec": 3,
+  "queueP90Sec": 5,
+  "setupShare": 0.18463497453310695,
+  "setupMinPerJob": 0.5564102564102564,
+  "critical": {
+   "name": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+   "minutes": 6.266666666666667,
+   "shareOfSpan": 0.9930069930069929
+  },
+  "longest": {
+   "name": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+   "minutes": 6.266666666666667
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    78
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yaml"
+  ],
+  "jobs": 5,
+  "edges": 5,
+  "matrixJobs": 2,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+    "runs": 3
+   },
+   {
+    "name": "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+    "runs": 3
+   }
+  ],
+  "chain": [
+   {
+    "name": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+    "minutes": 5.5,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0,
+    "workMin": 5.4,
+    "setupMin": 0.6
+   }
+  ],
+  "chainRuns": 6,
+  "pathJobsP50": 1,
+  "pathMinP50": 5.5,
+  "blockedMinP50": 0,
+  "queueMinP50": 0,
+  "hiddenMinP50": 0,
+  "workMinP50": 5.4,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "Get Release Info",
+    "runs": 6,
+    "heldJobs": 7,
+    "jobs": 13,
+    "tookMin": 0.1,
+    "heldJobMin": 0.8
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 1,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46850658707,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.2,
+    "path": [
+     "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)"
+    ],
+    "topBlocker": "Get Release Info",
+    "jobs": [
+     {
+      "name": "Get Release Info",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.5,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Sanity checks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.6,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.2,
+      "setupMin": 0.9,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 1.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (macos-latest, darwin, x86_64-apple-darwin, x64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 4.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-gnu, arm64, glibc)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.4,
+      "setupMin": 0.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-latest, linux, x86_64-unknown-linux-musl, x64, musl)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 5.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46725669556,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.2,
+    "path": [
+     "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)"
+    ],
+    "topBlocker": "Get Release Info",
+    "jobs": [
+     {
+      "name": "Get Release Info",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.1,
+      "setupMin": 1.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Sanity checks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.6,
+      "setupMin": 0.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-latest, linux, x86_64-unknown-linux-musl, x64, musl)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.8,
+      "setupMin": 0.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (macos-latest, darwin, x86_64-apple-darwin, x64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.3,
+      "setupMin": 0.5,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-gnu, arm64, glibc)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46719227376,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 6.3,
+    "path": [
+     "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)"
+    ],
+    "topBlocker": "Get Release Info",
+    "jobs": [
+     {
+      "name": "Get Release Info",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.3,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Sanity checks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.6,
+      "setupMin": 1.2,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.6,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-latest, linux, x86_64-unknown-linux-musl, x64, musl)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.9,
+      "setupMin": 0.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-gnu, arm64, glibc)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (macos-latest, darwin, x86_64-apple-darwin, x64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.5,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.3,
+      "endMin": 2.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.4,
+      "setupMin": 0.8,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46714824279,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.8,
+    "path": [
+     "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)"
+    ],
+    "topBlocker": "Get Release Info",
+    "jobs": [
+     {
+      "name": "Sanity checks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Get Release Info",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.8,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.1,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (macos-latest, darwin, x86_64-apple-darwin, x64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.3,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-latest, linux, x86_64-unknown-linux-musl, x64, musl)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 4.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.7,
+      "setupMin": 1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-gnu, arm64, glibc)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 1.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.2,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.3,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.1,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46714532420,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.1,
+    "path": [
+     "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)"
+    ],
+    "topBlocker": "Get Release Info",
+    "jobs": [
+     {
+      "name": "Get Release Info",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5,
+      "setupMin": 1.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Sanity checks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.2,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-latest, linux, x86_64-unknown-linux-musl, x64, musl)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-gnu, arm64, glibc)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 1.9,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.1,
+      "endMin": 1.4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.2,
+      "setupMin": 0.3,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 1.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 1.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (macos-latest, darwin, x86_64-apple-darwin, x64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.8,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.8,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 4.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.9,
+      "setupMin": 0.9,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46714499318,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 5.5,
+    "path": [
+     "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)"
+    ],
+    "topBlocker": "Get Release Info",
+    "jobs": [
+     {
+      "name": "Sanity checks",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 2.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Get Release Info",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 0.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Run cargo tests (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 3.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 3.6,
+      "setupMin": 0.6,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.4,
+      "setupMin": 1.1,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 4,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.8,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-latest, linux, x86_64-unknown-linux-musl, x64, musl)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.7,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 2.5,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (macos-latest, darwin, x86_64-apple-darwin, x64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 3.8,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.6,
+      "setupMin": 0.7,
+      "runner": "macos-latest",
+      "vcpus": 3
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-gnu, arm64, glibc)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.5,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.4,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 4.6,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.5,
+      "setupMin": 0.8,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+      "needs": [
+       "get_release_info"
+      ],
+      "readyMin": 0.1,
+      "createdMin": 0.1,
+      "startMin": 0.2,
+      "endMin": 2.1,
+      "blockedMin": 0.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 494,
+  "over10s": 1,
+  "top": [
+   {
+    "file": "clarinet-cli::mxs_project test_session_with_testnet_accounts",
+    "sec": 44.03,
+    "job": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)"
+   },
+   {
+    "file": "clarity-repl repl::session::tests::a_rejectable_parse_error_outranks_a_non_rejectable_analysis_error",
+    "sec": 8.702,
+    "job": "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)"
+   },
+   {
+    "file": "clarity-repl::empty_session_with_mxs test_mxs_session_test::it_handles_clarity2_get_block_info_in_epoch3",
+    "sec": 7.98,
+    "job": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)"
+   },
+   {
+    "file": "clarity-repl::empty_session_with_mxs test_mxs_session_test::it_handles_clarity2_block_height_in_epoch3",
+    "sec": 7.504,
+    "job": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)"
+   },
+   {
+    "file": "clarity-repl repl::raw_transaction::tests::rejected_payload_rolls_back_fee_and_nonce",
+    "sec": 7.287,
+    "job": "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 9,
+  "cancelInProgress": true,
+  "pathFilters": true,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": true,
+  "dockerLayerCache": false,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": "pnpm",
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": "nextest",
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": false,
+  "agentsMd": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "agentRules": true,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/ci-sdk.yaml",
+   "pathFilters": ".github/workflows/ci-sdk.yaml",
+   "scheduled": ".github/workflows/nix-build.yaml",
+   "depCache": ".github/workflows/ci-sdk.yaml",
+   "compilerCache": ".github/workflows/ci-vscode.yaml",
+   "stableCacheKeys": ".github/workflows/ci-sdk.yaml",
+   "frozenInstall": ".github/workflows/ci-sdk.yaml",
+   "agentRules": ".agents/skills/clarinet-cli/SKILL.md"
+  },
+  "unknown": []
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    75
+   ],
+   [
+    "Clarity",
+    19
+   ],
+   [
+    "TypeScript",
+    6
+   ],
+   [
+    "JavaScript",
+    1
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "pnpm",
+    "Cargo"
+   ],
+   "tools": [
+    "pnpm workspaces",
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 8,
+   "cargo": 15,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "Vitest",
+   "Playwright",
+   "Mocha",
+   "node:test",
+   "cargo nextest"
+  ],
+  "lintFormat": [
+   "ESLint",
+   "Prettier",
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "clarity",
+    "ecosystem": "cargo",
+    "packages": 12
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 9
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 9
+   },
+   {
+    "name": "indoc",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "tokio",
+    "ecosystem": "cargo",
+    "packages": 7
+   },
+   {
+    "name": "mockito",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "reqwest",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "stacks-common",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "strum",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "colored",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "divan",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "js-sys",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "serde-wasm-bindgen",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "stacks-codec",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "tempfile",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "toml",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "wasm-bindgen",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "web-sys",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "bitcoincore-rpc",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "chrono",
+    "ecosystem": "cargo",
+    "packages": 3
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    78
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   ".agents/skills"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "clarinet-cli",
+     "path": "components/clarinet-cli/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clarinet-defaults",
+      "clarinet-deployments",
+      "clarinet-files",
+      "clarinet-format",
+      "clarinet-utils",
+      "clarity-lsp",
+      "clarity-repl",
+      "hiro-system-kit",
+      "stacks-network"
+     ]
+    },
+    {
+     "name": "clarinet-defaults",
+     "path": "components/clarinet-defaults/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "clarinet-deployments",
+     "path": "components/clarinet-deployments/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clarinet-defaults",
+      "clarinet-files",
+      "clarinet-utils",
+      "clarity-repl",
+      "stacks-rpc-client"
+     ]
+    },
+    {
+     "name": "clarinet-files",
+     "path": "components/clarinet-files/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clarinet-defaults",
+      "clarinet-utils",
+      "clarity-repl"
+     ]
+    },
+    {
+     "name": "clarinet-format",
+     "path": "components/clarinet-format/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clarinet-defaults"
+     ]
+    },
+    {
+     "name": "clarinet-sdk-wasm",
+     "path": "components/clarinet-sdk-wasm/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clarinet-defaults",
+      "clarinet-deployments",
+      "clarinet-files",
+      "clarity-repl"
+     ]
+    },
+    {
+     "name": "@stacks/clarinet-sdk-browser",
+     "path": "components/clarinet-sdk/browser/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@stacks/clarinet-sdk-common",
+     "path": "components/clarinet-sdk/common/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@stacks/clarinet-sdk",
+     "path": "components/clarinet-sdk/node/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": {
+      "entries": 2,
+      "root": true
+     }
+    },
+    {
+     "name": "clarinet-utils",
+     "path": "components/clarinet-utils/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "clarity-lsp",
+     "path": "components/clarity-lsp/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clarinet-defaults",
+      "clarinet-deployments",
+      "clarinet-files",
+      "clarinet-format",
+      "clarinet-utils",
+      "clarity-repl",
+      "clarity-static-cost"
+     ]
+    },
+    {
+     "name": "clarity-repl",
+     "path": "components/clarity-repl/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clarinet-defaults",
+      "clarinet-deployments",
+      "clarinet-files",
+      "hiro-system-kit"
+     ]
+    },
+    {
+     "name": "clarity-static-cost",
+     "path": "components/clarity-static-cost/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "@stacks/clarity-vs-code-web-client",
+     "path": "components/clarity-vscode/client/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@stacks/clarity-dap",
+     "path": "components/clarity-vscode/debug/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "clarity-stacks",
+     "path": "components/clarity-vscode/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "@stacks/clarity-lsp-server",
+     "path": "components/clarity-vscode/server/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "hiro-system-kit",
+     "path": "components/hiro-system-kit/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "observer",
+     "path": "components/observer/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "hiro-system-kit"
+     ]
+    },
+    {
+     "name": "stacks-network",
+     "path": "components/stacks-network/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clarinet-deployments",
+      "clarinet-files",
+      "hiro-system-kit",
+      "observer",
+      "stacks-rpc-client"
+     ]
+    },
+    {
+     "name": "stacks-rpc-client",
+     "path": "components/stacks-rpc-client/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "clarinet-utils"
+     ]
+    },
+    {
+     "name": "@stacks/clarinet-sdk-workspace",
+     "path": "package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 23,
+   "edges": 40,
+   "cycles": [
+    {
+     "ecosystem": "cargo",
+     "packages": [
+      "clarinet-deployments",
+      "clarinet-files",
+      "clarity-repl"
+     ]
+    }
+   ],
+   "maxDepth": 4,
+   "topFanIn": [
+    {
+     "name": "clarinet-defaults",
+     "ecosystem": "cargo",
+     "dependents": 7
+    },
+    {
+     "name": "clarinet-files",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "clarinet-deployments",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "clarinet-utils",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "clarity-repl",
+     "ecosystem": "cargo",
+     "dependents": 5
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 23,
+    "edges": 40
+   },
+   "nodes": [
+    {
+     "id": "clarinet-defaults",
+     "dir": "components/clarinet-defaults",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 7,
+     "depth": 0
+    },
+    {
+     "id": "clarinet-files",
+     "dir": "components/clarinet-files",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 6,
+     "depth": 2
+    },
+    {
+     "id": "clarinet-deployments",
+     "dir": "components/clarinet-deployments",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 5,
+     "depth": 2
+    },
+    {
+     "id": "clarinet-utils",
+     "dir": "components/clarinet-utils",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 5,
+     "depth": 0
+    },
+    {
+     "id": "clarity-repl",
+     "dir": "components/clarity-repl",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 5,
+     "depth": 2
+    },
+    {
+     "id": "hiro-system-kit",
+     "dir": "components/hiro-system-kit",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "clarinet-format",
+     "dir": "components/clarinet-format",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "stacks-rpc-client",
+     "dir": "components/stacks-rpc-client",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 2,
+     "depth": 1
+    },
+    {
+     "id": "clarity-lsp",
+     "dir": "components/clarity-lsp",
+     "ecosystem": "cargo",
+     "dependencies": 7,
+     "dependents": 1,
+     "depth": 3
+    },
+    {
+     "id": "clarity-static-cost",
+     "dir": "components/clarity-static-cost",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "observer",
+     "dir": "components/observer",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 1
+    },
+    {
+     "id": "stacks-network",
+     "dir": "components/stacks-network",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 1,
+     "depth": 3
+    },
+    {
+     "id": "@stacks/clarinet-sdk",
+     "dir": "components/clarinet-sdk/node",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk-browser",
+     "dir": "components/clarinet-sdk/browser",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk-common",
+     "dir": "components/clarinet-sdk/common",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk-workspace",
+     "dir": "",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarity-dap",
+     "dir": "components/clarity-vscode/debug",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarity-lsp-server",
+     "dir": "components/clarity-vscode/server",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarity-vs-code-web-client",
+     "dir": "components/clarity-vscode/client",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "clarinet-cli",
+     "dir": "components/clarinet-cli",
+     "ecosystem": "cargo",
+     "dependencies": 9,
+     "dependents": 0,
+     "depth": 4
+    },
+    {
+     "id": "clarinet-sdk-wasm",
+     "dir": "components/clarinet-sdk-wasm",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 0,
+     "depth": 3
+    },
+    {
+     "id": "clarity-stacks",
+     "dir": "components/clarity-vscode",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "clarinet-cli",
+     "to": "clarinet-defaults",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-cli",
+     "to": "clarinet-deployments",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-cli",
+     "to": "clarinet-files",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-cli",
+     "to": "clarinet-format",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-cli",
+     "to": "clarinet-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-cli",
+     "to": "clarity-lsp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-cli",
+     "to": "clarity-repl",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-cli",
+     "to": "hiro-system-kit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-cli",
+     "to": "stacks-network",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-deployments",
+     "to": "clarinet-defaults",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-deployments",
+     "to": "clarinet-files",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-deployments",
+     "to": "clarinet-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-deployments",
+     "to": "clarity-repl",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-deployments",
+     "to": "stacks-rpc-client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-files",
+     "to": "clarinet-defaults",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-files",
+     "to": "clarinet-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-files",
+     "to": "clarity-repl",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-format",
+     "to": "clarinet-defaults",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-sdk-wasm",
+     "to": "clarinet-defaults",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-sdk-wasm",
+     "to": "clarinet-deployments",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-sdk-wasm",
+     "to": "clarinet-files",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarinet-sdk-wasm",
+     "to": "clarity-repl",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarity-lsp",
+     "to": "clarinet-defaults",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarity-lsp",
+     "to": "clarinet-deployments",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarity-lsp",
+     "to": "clarinet-files",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarity-lsp",
+     "to": "clarinet-format",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarity-lsp",
+     "to": "clarinet-utils",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarity-lsp",
+     "to": "clarity-repl",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarity-lsp",
+     "to": "clarity-static-cost",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarity-repl",
+     "to": "clarinet-defaults",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarity-repl",
+     "to": "clarinet-deployments",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarity-repl",
+     "to": "clarinet-files",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "clarity-repl",
+     "to": "hiro-system-kit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "observer",
+     "to": "hiro-system-kit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "stacks-network",
+     "to": "clarinet-deployments",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "stacks-network",
+     "to": "clarinet-files",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "stacks-network",
+     "to": "hiro-system-kit",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "stacks-network",
+     "to": "observer",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "stacks-network",
+     "to": "stacks-rpc-client",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "stacks-rpc-client",
+     "to": "clarinet-utils",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [
+    {
+     "kind": "package-cycle",
+     "subject": "clarinet-deployments ↔ clarinet-files ↔ clarity-repl",
+     "numbers": {
+      "packages": 3,
+      "packagesOf": 23
+     },
+     "threshold": null,
+     "detail": "cargo manifest dependencies"
+    }
+   ],
+   "flagCounts": {
+    "package-cycle": 1
+   },
+   "depth": 4,
+   "chain": [
+    "clarinet-cli",
+    "clarity-lsp",
+    "clarinet-deployments + clarinet-files + clarity-repl",
+    "stacks-rpc-client",
+    "clarinet-utils"
+   ],
+   "topFanIn": [
+    {
+     "name": "clarinet-defaults",
+     "ecosystem": "cargo",
+     "dependents": 7
+    },
+    {
+     "name": "clarinet-files",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "clarinet-deployments",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "clarinet-utils",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "clarity-repl",
+     "ecosystem": "cargo",
+     "dependents": 5
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 5,
+    "edges": 0,
+    "packages": 8,
+    "packagesWithEntries": 4,
+    "filesRead": 5,
+    "undecided": 2
+   },
+   "nodes": [
+    {
+     "id": "@stacks/clarinet-sdk-browser#.",
+     "pkg": "@stacks/clarinet-sdk-browser",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "components/clarinet-sdk/browser/src/index.ts",
+     "reexports": 2,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@stacks/clarity-dap#.",
+     "pkg": "@stacks/clarity-dap",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "components/clarity-vscode/debug/debug.ts",
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "clarity-stacks#.",
+     "pkg": "clarity-stacks",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": "components/clarity-vscode/client/src/clientNode.ts",
+     "guessed": true,
+     "reexports": 0,
+     "stars": 0,
+     "barrel": false,
+     "overload": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk#.",
+     "pkg": "@stacks/clarinet-sdk",
+     "key": ".",
+     "root": true,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    },
+    {
+     "id": "@stacks/clarinet-sdk#./vitest",
+     "pkg": "@stacks/clarinet-sdk",
+     "key": "./vitest",
+     "root": false,
+     "importedBy": {
+      "packages": 0,
+      "files": null
+     },
+     "dependents": 0,
+     "loads": null,
+     "file": null,
+     "reexports": null,
+     "stars": null,
+     "barrel": null,
+     "overload": null,
+     "unknown": "every target is build output that isn't in the tree, with no source beside it"
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": [
+    "2 entries of 5 unknown, such as @stacks/clarinet-sdk#.: every target is build output that isn't in the tree, with no source beside it"
+   ]
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 34,
+    "edges": 16,
+    "cached": 0,
+    "trackedFiles": 581
+   },
+   "nodes": [
+    {
+     "id": "@stacks/clarinet-sdk-browser#build",
+     "pkg": "@stacks/clarinet-sdk-browser",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@stacks/clarinet-sdk-browser#clean",
+     "pkg": "@stacks/clarinet-sdk-browser",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk-browser#compile",
+     "pkg": "@stacks/clarinet-sdk-browser",
+     "name": "compile",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk-browser#prepublishOnly",
+     "pkg": "@stacks/clarinet-sdk-browser",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@stacks/clarinet-sdk-workspace#build:sdk",
+     "pkg": "@stacks/clarinet-sdk-workspace",
+     "name": "build:sdk",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@stacks/clarinet-sdk-workspace#build:sdk-wasm",
+     "pkg": "@stacks/clarinet-sdk-workspace",
+     "name": "build:sdk-wasm",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk-workspace#build:sdk-wasm:dev",
+     "pkg": "@stacks/clarinet-sdk-workspace",
+     "name": "build:sdk-wasm:dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk-workspace#prepublishOnly",
+     "pkg": "@stacks/clarinet-sdk-workspace",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk-workspace#publish:sdk",
+     "pkg": "@stacks/clarinet-sdk-workspace",
+     "name": "publish:sdk",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk-workspace#publish:sdk-wasm",
+     "pkg": "@stacks/clarinet-sdk-workspace",
+     "name": "publish:sdk-wasm",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk-workspace#test",
+     "pkg": "@stacks/clarinet-sdk-workspace",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 3
+    },
+    {
+     "id": "@stacks/clarinet-sdk#bench",
+     "pkg": "@stacks/clarinet-sdk",
+     "name": "bench",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk#build",
+     "pkg": "@stacks/clarinet-sdk",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@stacks/clarinet-sdk#clean",
+     "pkg": "@stacks/clarinet-sdk",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk#compile",
+     "pkg": "@stacks/clarinet-sdk",
+     "name": "compile",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk#prepublishOnly",
+     "pkg": "@stacks/clarinet-sdk",
+     "name": "prepublishOnly",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@stacks/clarinet-sdk#pretest",
+     "pkg": "@stacks/clarinet-sdk",
+     "name": "pretest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "@stacks/clarinet-sdk#test",
+     "pkg": "@stacks/clarinet-sdk",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 2
+    },
+    {
+     "id": "@stacks/clarinet-sdk#test:no-mxs",
+     "pkg": "@stacks/clarinet-sdk",
+     "name": "test:no-mxs",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "@stacks/clarinet-sdk#test:types",
+     "pkg": "@stacks/clarinet-sdk",
+     "name": "test:types",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clarity-stacks#build:dap",
+     "pkg": "clarity-stacks",
+     "name": "build:dap",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clarity-stacks#clean",
+     "pkg": "clarity-stacks",
+     "name": "clean",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clarity-stacks#dev",
+     "pkg": "clarity-stacks",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "clarity-stacks#dev:browser",
+     "pkg": "clarity-stacks",
+     "name": "dev:browser",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clarity-stacks#dev:watch",
+     "pkg": "clarity-stacks",
+     "name": "dev:watch",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clarity-stacks#lint",
+     "pkg": "clarity-stacks",
+     "name": "lint",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clarity-stacks#pretest",
+     "pkg": "clarity-stacks",
+     "name": "pretest",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clarity-stacks#test",
+     "pkg": "clarity-stacks",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    },
+    {
+     "id": "clarity-stacks#test:dap",
+     "pkg": "clarity-stacks",
+     "name": "test:dap",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clarity-stacks#test:server",
+     "pkg": "clarity-stacks",
+     "name": "test:server",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clarity-stacks#vsce:package",
+     "pkg": "clarity-stacks",
+     "name": "vsce:package",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clarity-stacks#vsce:prerelease",
+     "pkg": "clarity-stacks",
+     "name": "vsce:prerelease",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clarity-stacks#vsce:publish",
+     "pkg": "clarity-stacks",
+     "name": "vsce:publish",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "clarity-stacks#vscode:prepublish",
+     "pkg": "clarity-stacks",
+     "name": "vscode:prepublish",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 1
+    }
+   ],
+   "edges": [
+    {
+     "from": "@stacks/clarinet-sdk-browser#build",
+     "to": "@stacks/clarinet-sdk-browser#clean",
+     "how": "calls"
+    },
+    {
+     "from": "@stacks/clarinet-sdk-browser#build",
+     "to": "@stacks/clarinet-sdk-browser#compile",
+     "how": "calls"
+    },
+    {
+     "from": "@stacks/clarinet-sdk-browser#prepublishOnly",
+     "to": "@stacks/clarinet-sdk-browser#build",
+     "how": "calls"
+    },
+    {
+     "from": "@stacks/clarinet-sdk#build",
+     "to": "@stacks/clarinet-sdk#clean",
+     "how": "calls"
+    },
+    {
+     "from": "@stacks/clarinet-sdk#build",
+     "to": "@stacks/clarinet-sdk#compile",
+     "how": "calls"
+    },
+    {
+     "from": "@stacks/clarinet-sdk#pretest",
+     "to": "@stacks/clarinet-sdk#test:types",
+     "how": "calls"
+    },
+    {
+     "from": "@stacks/clarinet-sdk#test",
+     "to": "@stacks/clarinet-sdk#pretest",
+     "how": "lifecycle"
+    },
+    {
+     "from": "@stacks/clarinet-sdk#prepublishOnly",
+     "to": "@stacks/clarinet-sdk#build",
+     "how": "calls"
+    },
+    {
+     "from": "clarity-stacks#test",
+     "to": "clarity-stacks#pretest",
+     "how": "lifecycle"
+    },
+    {
+     "from": "clarity-stacks#dev",
+     "to": "clarity-stacks#dev:watch",
+     "how": "calls"
+    },
+    {
+     "from": "clarity-stacks#dev",
+     "to": "clarity-stacks#dev:browser",
+     "how": "calls"
+    },
+    {
+     "from": "clarity-stacks#vscode:prepublish",
+     "to": "clarity-stacks#clean",
+     "how": "calls"
+    },
+    {
+     "from": "@stacks/clarinet-sdk-workspace#build:sdk",
+     "to": "@stacks/clarinet-sdk-browser#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "@stacks/clarinet-sdk-workspace#build:sdk",
+     "to": "@stacks/clarinet-sdk#build",
+     "how": "fan-out"
+    },
+    {
+     "from": "@stacks/clarinet-sdk-workspace#test",
+     "to": "@stacks/clarinet-sdk#test",
+     "how": "fan-out"
+    },
+    {
+     "from": "@stacks/clarinet-sdk-workspace#test",
+     "to": "clarity-stacks#test",
+     "how": "fan-out"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 4,
+   "chain": [
+    "@stacks/clarinet-sdk-workspace#test",
+    "@stacks/clarinet-sdk#test",
+    "@stacks/clarinet-sdk#pretest",
+    "@stacks/clarinet-sdk#test:types"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 5,
+    "edges": 5,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Get Release Info",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 0.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Run cargo tests (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 5.5,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Sanity checks",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 2.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 7.1,
+     "runner": "ubuntu-22.04",
+     "vcpus": 4
+    },
+    {
+     "id": "Run cargo tests (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 3.6,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Run cargo tests (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 5.2,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Build Clarinet Distributions (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+     "needs": [
+      "get_release_info"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 1.7,
+     "runner": "ubuntu-22.04",
+     "vcpus": 4
+    },
+    {
+     "id": "Build Clarinet Distributions (macos-latest, darwin, x86_64-apple-darwin, x64)",
+     "needs": [
+      "get_release_info"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 3.9,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-gnu, arm64, glibc)",
+     "needs": [
+      "get_release_info"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 1.9,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Build Clarinet Distributions (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+     "needs": [
+      "get_release_info"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 3.4,
+     "runner": "macos-latest",
+     "vcpus": 3
+    },
+    {
+     "id": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+     "needs": [
+      "get_release_info"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 2,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Build Clarinet Distributions (ubuntu-latest, linux, x86_64-unknown-linux-musl, x64, musl)",
+     "needs": [
+      "get_release_info"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0,
+     "workMin": 1.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build Clarinet Distributions (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+     "needs": [
+      "get_release_info"
+     ],
+     "onPath": false,
+     "blockedMin": 0.1,
+     "queueMin": 0.1,
+     "workMin": 5,
+     "runner": "windows-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Build Clarinet Distributions (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)",
+     "to": "get_release_info"
+    },
+    {
+     "from": "Build Clarinet Distributions (macos-latest, darwin, x86_64-apple-darwin, x64)",
+     "to": "get_release_info"
+    },
+    {
+     "from": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-gnu, arm64, glibc)",
+     "to": "get_release_info"
+    },
+    {
+     "from": "Build Clarinet Distributions (macos-latest, darwin, aarch64-apple-darwin, arm64)",
+     "to": "get_release_info"
+    },
+    {
+     "from": "Build Clarinet Distributions (ubuntu-24.04-arm, linux, aarch64-unknown-linux-musl, arm64, musl)",
+     "to": "get_release_info"
+    },
+    {
+     "from": "Build Clarinet Distributions (ubuntu-latest, linux, x86_64-unknown-linux-musl, x64, musl)",
+     "to": "get_release_info"
+    },
+    {
+     "from": "Build Clarinet Distributions (windows-latest, windows, x86_64-pc-windows-msvc, x64)",
+     "to": "get_release_info"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "Run cargo tests (ubuntu-22.04, linux, x86_64-unknown-linux-gnu, x64, glibc)"
+   ],
+   "pathMinP50": 5.5,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 5,
+   "calls": 2
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "1 test file takes over 10 s; the slowest, clarinet-cli::mxs_project test_session_with_testnet_accounts, takes 44 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Docker images build with no layer cache: give the build `cache-from` and `cache-to`",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Packages depend on each other in a cycle, clarinet-deployments ↔ clarinet-files ↔ clarity-repl: break it, so an edit to one stops reaching the rest",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/21-optimize-all-of-your-graphs.md#package-dependencies-declared-and-checked",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 46,
+ "read": {
+  "calls": 46,
+  "fromCache": 0
+ }
+}

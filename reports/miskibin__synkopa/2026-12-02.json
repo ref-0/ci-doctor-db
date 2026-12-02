@@ -1,0 +1,1849 @@
+{
+ "repo": "miskibin/synkopa",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 0.3,
+  "stars": 190,
+  "forks": 14,
+  "languages": [
+   [
+    "Rust",
+    50
+   ],
+   [
+    "TypeScript",
+    39
+   ],
+   [
+    "HTML",
+    5
+   ],
+   [
+    "JavaScript",
+    2
+   ]
+  ],
+  "linesOfCode": 385341,
+  "files": 1649,
+  "sourceFiles": 846,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 316277,
+   "tests": 64960,
+   "integration": 4105,
+   "support": 0
+  },
+  "testShare": 0.17923007148120257,
+  "packages": {
+   "npm": 2,
+   "cargo": 21,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": "≥125",
+  "commitsPerWeekYear": 18.4,
+  "pace": 11.5,
+  "activeAuthors28d": "≥4",
+  "prsOpenedPerWeek": 110.4,
+  "prsMergedPerWeek": 101,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 0.8,
+   "p90": 3.9,
+   "n": 100
+  },
+  "prRunsPerDay": 33.7,
+  "runsPerMergedPr": 2.3
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 250,
+  "runsInPeriod": 253,
+  "truncated": false,
+  "mainDays": 7
+ },
+ "size": "medium",
+ "headsPerWeek": 236,
+ "score": 63,
+ "grade": "C",
+ "band": "ok",
+ "parts": {
+  "speed": 41,
+  "reliability": 98,
+  "efficiency": 93
+ },
+ "detail": {
+  "speed": {
+   "wait": 41,
+   "forSize": 37,
+   "tail": 50
+  },
+  "reliability": {
+   "flakes": 100,
+   "mainRed": 94
+  },
+  "efficiency": {
+   "minutesPerPr": 100,
+   "runsPerPr": 100,
+   "setup": 60,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 1265.9,
+  "prBilledMinutesPerDay": 1298.1,
+  "jobMinutesPerMergedPr": 87.8,
+  "prVcpuMinutesPerDay": 5063.4,
+  "vcpuMinutesPerMergedPr": 351.1,
+  "expectedVcpuMinutesPerMergedPr": 967.7,
+  "sizedShare": 1,
+  "usdPerMergedPr": 0.72,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.02,
+  "cancelledShare": 0.17,
+  "failedShare": 0.2,
+  "osMatrix": null,
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "* — ASIO build + installer",
+    "step": "Tests",
+    "runs": 3,
+    "p50Sec": 786,
+    "p90Sec": 794
+   },
+   {
+    "workflow": "CI",
+    "job": "* — format, lints, engine tests, UI tests",
+    "step": "Run xvfb-run -a -s \"-screen 0 1600x900x24\" cargo test --workspace",
+    "runs": 3,
+    "p50Sec": 436,
+    "p90Sec": 643
+   },
+   {
+    "workflow": "CI",
+    "job": "* — ASIO build + installer",
+    "step": "Build app with ASIO and the session CLI",
+    "runs": 3,
+    "p50Sec": 224,
+    "p90Sec": 229
+   },
+   {
+    "workflow": "CI",
+    "job": "* — builds on * # and needs at most glibc #",
+    "step": "Build",
+    "runs": 3,
+    "p50Sec": 201,
+    "p90Sec": 225
+   },
+   {
+    "workflow": "CI",
+    "job": "* — format, lints, engine tests, UI tests",
+    "step": "UI end-to-end (Playwright)",
+    "runs": 3,
+    "p50Sec": 195,
+    "p90Sec": 436
+   },
+   {
+    "workflow": "CI",
+    "job": "* — ASIO build + installer",
+    "step": "ASIO device recovery tests",
+    "runs": 3,
+    "p50Sec": 122,
+    "p90Sec": 125
+   },
+   {
+    "workflow": "CI",
+    "job": "* — ASIO build + installer",
+    "step": "Bundle NSIS installer",
+    "runs": 3,
+    "p50Sec": 50,
+    "p90Sec": 67
+   },
+   {
+    "workflow": "CI",
+    "job": "* — format, lints, engine tests, UI tests",
+    "step": "System libraries (ALSA, WebKitGTK)",
+    "runs": 3,
+    "p50Sec": 39,
+    "p90Sec": 274
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "windows-latest",
+    "jobs": 9,
+    "minutesShare": 1,
+    "usdShare": 1,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 5,
+    "setupMinPerJob": 1.1
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 241.9,
+  "expectedWait": 16.1,
+  "workflowsOnPrs": 1
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 250,
+  "ranHeads": 250,
+  "timed": 177,
+  "p50": 22.083333333333332,
+  "p75": 25.216666666666665,
+  "p90": 29.5,
+  "redRate": 0.172,
+  "rerunRate": 0.004,
+  "passedOnRerunRate": 0.004,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.288,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "CI",
+    177
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "CI",
+    43
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 22.083333333333332
+ },
+ "main": {
+  "heads": 113,
+  "p50": 21.783333333333335,
+  "p90": 25.883333333333333,
+  "redRate": 0.07079646017699115,
+  "redBy": [
+   [
+    "CI",
+    7
+   ],
+   [
+    "Site",
+    1
+   ]
+  ]
+ },
+ "botRunShare": 0,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 3,
+  "spanMin": 25.183333333333334,
+  "jobMinutes": 48.93333333333334,
+  "billedMinutes": 50,
+  "subMinuteJobs": 0,
+  "queueP50Sec": 3,
+  "queueP90Sec": 4,
+  "setupShare": 0.06734113183686374,
+  "setupMinPerJob": 1.1500000000000001,
+  "critical": {
+   "name": "Windows — ASIO build + installer",
+   "minutes": 21.833333333333332,
+   "shareOfSpan": 0.9977151561309977
+  },
+  "longest": {
+   "name": "Windows — ASIO build + installer",
+   "minutes": 21.833333333333332
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    18
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 3,
+  "edges": 0,
+  "matrixJobs": 0,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "Windows — ASIO build + installer",
+    "runs": 4
+   },
+   {
+    "name": "Linux — format, lints, engine tests, UI tests",
+    "runs": 2
+   }
+  ],
+  "chain": [
+   {
+    "name": "Windows — ASIO build + installer",
+    "minutes": 21.9,
+    "share": 1,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 21.8,
+    "setupMin": 2.4
+   }
+  ],
+  "chainRuns": 4,
+  "pathJobsP50": 1,
+  "pathMinP50": 25.2,
+  "blockedMinP50": 0,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 25.1,
+  "setupInPathMinP50": 0,
+  "topBlockers": [],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 0,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46849742755,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 26,
+    "path": [
+     "Windows — ASIO build + installer"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Windows — ASIO build + installer",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 26,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 25.9,
+      "setupMin": 2.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux — format, lints, engine tests, UI tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 22.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 22.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux — builds on Ubuntu 22.04 and needs at most glibc 2.35",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46841552368,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 19.3,
+    "path": [
+     "Windows — ASIO build + installer"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Linux — builds on Ubuntu 22.04 and needs at most glibc 2.35",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows — ASIO build + installer",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 19.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 19.2,
+      "setupMin": 2.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux — format, lints, engine tests, UI tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 17.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 17.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46840257314,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 25.3,
+    "path": [
+     "Windows — ASIO build + installer"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Windows — ASIO build + installer",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 25.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 25.3,
+      "setupMin": 2.3,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux — builds on Ubuntu 22.04 and needs at most glibc 2.35",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux — format, lints, engine tests, UI tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 18.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 18.7,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46835650934,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 25.2,
+    "path": [
+     "Linux — format, lints, engine tests, UI tests"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Windows — ASIO build + installer",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 24.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 24.7,
+      "setupMin": 2.6,
+      "runner": "windows-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux — format, lints, engine tests, UI tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 25.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 25.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux — builds on Ubuntu 22.04 and needs at most glibc 2.35",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46788782955,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 21.9,
+    "path": [
+     "Windows — ASIO build + installer"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Linux — format, lints, engine tests, UI tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 20.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 20.8,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux — builds on Ubuntu 22.04 and needs at most glibc 2.35",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows — ASIO build + installer",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 21.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 21.8,
+      "setupMin": 2.7,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46775993555,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 43.5,
+    "path": [
+     "Linux — format, lints, engine tests, UI tests"
+    ],
+    "topBlocker": null,
+    "jobs": [
+     {
+      "name": "Linux — format, lints, engine tests, UI tests",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 43.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 43.4,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Linux — builds on Ubuntu 22.04 and needs at most glibc 2.35",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5,
+      "setupMin": 0.5,
+      "runner": "ubuntu-22.04",
+      "vcpus": 4
+     },
+     {
+      "name": "Windows — ASIO build + installer",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 25.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 25.8,
+      "setupMin": 2.4,
+      "runner": "windows-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 172,
+  "over10s": 2,
+  "top": [
+   {
+    "file": "src/api/mock.test.ts",
+    "sec": 16.039,
+    "job": "Linux — format, lints, engine tests, UI tests"
+   },
+   {
+    "file": "src/views/panelBoundaries.test.tsx",
+    "sec": 10.181,
+    "job": "Linux — format, lints, engine tests, UI tests"
+   },
+   {
+    "file": "src/views/midiMapsDialog.test.tsx",
+    "sec": 3.412,
+    "job": "Linux — format, lints, engine tests, UI tests"
+   },
+   {
+    "file": "src/state/pattern.test.ts",
+    "sec": 2.908,
+    "job": "Linux — format, lints, engine tests, UI tests"
+   },
+   {
+    "file": "src/views/channelPages.test.tsx",
+    "sec": 2.777,
+    "job": "Linux — format, lints, engine tests, UI tests"
+   }
+  ]
+ },
+ "practices": {
+  "workflows": 6,
+  "cancelInProgress": true,
+  "pathFilters": false,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": false,
+  "scheduled": true,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": true,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": true,
+  "shardsConfigured": false,
+  "timeouts": false,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [
+   "AGENTS.md"
+  ],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [],
+  "where": {
+   "cancelInProgress": ".github/workflows/ci.yml",
+   "scheduled": ".github/workflows/release-stats.yml",
+   "depCache": ".github/workflows/ci.yml",
+   "compilerCache": ".github/workflows/ci.yml",
+   "frozenInstall": ".github/workflows/ci.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    50
+   ],
+   [
+    "TypeScript",
+    39
+   ],
+   [
+    "HTML",
+    5
+   ],
+   [
+    "JavaScript",
+    2
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Cargo"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 2,
+   "cargo": 21,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [
+   "Vitest",
+   "Playwright",
+   "cargo test"
+  ],
+  "lintFormat": [
+   "Clippy",
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "parking_lot",
+    "ecosystem": "cargo",
+    "packages": 12
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 11
+   },
+   {
+    "name": "log",
+    "ecosystem": "cargo",
+    "packages": 9
+   },
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 9
+   },
+   {
+    "name": "ort",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "hound",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "libc",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "realfft",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "rtrb",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "thiserror",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "windows-sys",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "tempfile",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "x11rb",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "flacenc",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "sha2",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "vst3",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "zip",
+    "ecosystem": "cargo",
+    "packages": 2
+   },
+   {
+    "name": "asio-sys",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "audio_thread_priority",
+    "ecosystem": "cargo",
+    "packages": 1
+   },
+   {
+    "name": "base64",
+    "ecosystem": "cargo",
+    "packages": 1
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    18
+   ]
+  ],
+  "agentFiles": [
+   "AGENTS.md"
+  ],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "wave-app",
+     "path": "app/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-audio-io",
+      "wave-chords",
+      "wave-cli",
+      "wave-engine",
+      "wave-game",
+      "wave-lv2",
+      "wave-midi-in",
+      "wave-plugin-scan",
+      "wave-plugin-windows",
+      "wave-rmvpe",
+      "wave-session",
+      "wave-stems",
+      "wave-vst3"
+     ]
+    },
+    {
+     "name": "wave-audio-file",
+     "path": "crates/audio-file/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "wave-audio-io",
+     "path": "crates/audio-io/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-engine"
+     ]
+    },
+    {
+     "name": "wave-chords",
+     "path": "crates/chords/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-engine",
+      "wave-rmvpe",
+      "wave-stems"
+     ]
+    },
+    {
+     "name": "wave-cli",
+     "path": "crates/cli/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-engine",
+      "wave-game",
+      "wave-rmvpe",
+      "wave-session"
+     ]
+    },
+    {
+     "name": "wave-demo-synth",
+     "path": "crates/demo-synth/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "wave-engine",
+     "path": "crates/engine/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-audio-file",
+      "wave-stretch"
+     ]
+    },
+    {
+     "name": "wave-game",
+     "path": "crates/game/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-engine",
+      "wave-rmvpe"
+     ]
+    },
+    {
+     "name": "wave-keys-prep",
+     "path": "crates/keys-prep/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-audio-file",
+      "wave-engine"
+     ]
+    },
+    {
+     "name": "wave-lv2",
+     "path": "crates/lv2-host/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-engine",
+      "wave-plugin-scan",
+      "wave-plugin-windows"
+     ]
+    },
+    {
+     "name": "wave-midi-in",
+     "path": "crates/midi-in/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-engine"
+     ]
+    },
+    {
+     "name": "wave-perf",
+     "path": "crates/perf/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-engine",
+      "wave-vst3"
+     ]
+    },
+    {
+     "name": "wave-plugin-scan",
+     "path": "crates/plugin-scan/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "wave-plugin-windows",
+     "path": "crates/plugin-windows/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "wave-rmvpe",
+     "path": "crates/rmvpe/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-engine"
+     ]
+    },
+    {
+     "name": "wave-session",
+     "path": "crates/session/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "wave-stems",
+     "path": "crates/stems/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-audio-file",
+      "wave-rmvpe"
+     ]
+    },
+    {
+     "name": "wave-stretch",
+     "path": "crates/stretch/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "wave-tune-bench",
+     "path": "crates/tune-bench/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-engine",
+      "wave-game",
+      "wave-rmvpe"
+     ]
+    },
+    {
+     "name": "wave-vst3",
+     "path": "crates/vst3-host/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "wave-engine",
+      "wave-plugin-scan",
+      "wave-plugin-windows"
+     ]
+    },
+    {
+     "name": "wave-perf-harness",
+     "path": "perf/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    },
+    {
+     "name": "wave-ui",
+     "path": "ui/package.json",
+     "ecosystem": "npm",
+     "internal": [],
+     "exports": false
+    }
+   ],
+   "count": 23,
+   "edges": 42,
+   "cycles": [],
+   "maxDepth": 5,
+   "topFanIn": [
+    {
+     "name": "wave-engine",
+     "ecosystem": "cargo",
+     "dependents": 12
+    },
+    {
+     "name": "wave-rmvpe",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "wave-audio-file",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "wave-game",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "wave-plugin-scan",
+     "ecosystem": "cargo",
+     "dependents": 3
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 23,
+    "edges": 42
+   },
+   "nodes": [
+    {
+     "id": "wave-engine",
+     "dir": "crates/engine",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 12,
+     "depth": 1
+    },
+    {
+     "id": "wave-rmvpe",
+     "dir": "crates/rmvpe",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 6,
+     "depth": 2
+    },
+    {
+     "id": "wave-audio-file",
+     "dir": "crates/audio-file",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "wave-game",
+     "dir": "crates/game",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 3,
+     "depth": 3
+    },
+    {
+     "id": "wave-plugin-scan",
+     "dir": "crates/plugin-scan",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "wave-plugin-windows",
+     "dir": "crates/plugin-windows",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "wave-session",
+     "dir": "crates/session",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "wave-stems",
+     "dir": "crates/stems",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 2,
+     "depth": 3
+    },
+    {
+     "id": "wave-vst3",
+     "dir": "crates/vst3-host",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "wave-audio-io",
+     "dir": "crates/audio-io",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 2
+    },
+    {
+     "id": "wave-chords",
+     "dir": "crates/chords",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 1,
+     "depth": 4
+    },
+    {
+     "id": "wave-cli",
+     "dir": "crates/cli",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 1,
+     "depth": 4
+    },
+    {
+     "id": "wave-lv2",
+     "dir": "crates/lv2-host",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 1,
+     "depth": 2
+    },
+    {
+     "id": "wave-midi-in",
+     "dir": "crates/midi-in",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 2
+    },
+    {
+     "id": "wave-stretch",
+     "dir": "crates/stretch",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 1,
+     "depth": 0
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "wave-app",
+     "dir": "app",
+     "ecosystem": "cargo",
+     "dependencies": 13,
+     "dependents": 0,
+     "depth": 5
+    },
+    {
+     "id": "wave-demo-synth",
+     "dir": "crates/demo-synth",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "wave-keys-prep",
+     "dir": "crates/keys-prep",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "wave-perf",
+     "dir": "crates/perf",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 0,
+     "depth": 3
+    },
+    {
+     "id": "wave-perf-harness",
+     "dir": "perf",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "wave-tune-bench",
+     "dir": "crates/tune-bench",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 0,
+     "depth": 4
+    },
+    {
+     "id": "wave-ui",
+     "dir": "ui",
+     "ecosystem": "npm",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "wave-app",
+     "to": "wave-audio-io",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-app",
+     "to": "wave-chords",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-app",
+     "to": "wave-cli",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-app",
+     "to": "wave-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-app",
+     "to": "wave-game",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-app",
+     "to": "wave-lv2",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-app",
+     "to": "wave-midi-in",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-app",
+     "to": "wave-plugin-scan",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-app",
+     "to": "wave-plugin-windows",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-app",
+     "to": "wave-rmvpe",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-app",
+     "to": "wave-session",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-app",
+     "to": "wave-stems",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-app",
+     "to": "wave-vst3",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-audio-io",
+     "to": "wave-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-chords",
+     "to": "wave-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-chords",
+     "to": "wave-rmvpe",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-chords",
+     "to": "wave-stems",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-cli",
+     "to": "wave-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-cli",
+     "to": "wave-game",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-cli",
+     "to": "wave-rmvpe",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-cli",
+     "to": "wave-session",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-engine",
+     "to": "wave-audio-file",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-engine",
+     "to": "wave-stretch",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-game",
+     "to": "wave-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-game",
+     "to": "wave-rmvpe",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-keys-prep",
+     "to": "wave-audio-file",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-keys-prep",
+     "to": "wave-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-lv2",
+     "to": "wave-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-lv2",
+     "to": "wave-plugin-scan",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-lv2",
+     "to": "wave-plugin-windows",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-midi-in",
+     "to": "wave-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-perf",
+     "to": "wave-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-perf",
+     "to": "wave-vst3",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-rmvpe",
+     "to": "wave-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-stems",
+     "to": "wave-audio-file",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-stems",
+     "to": "wave-rmvpe",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-tune-bench",
+     "to": "wave-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-tune-bench",
+     "to": "wave-game",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-tune-bench",
+     "to": "wave-rmvpe",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-vst3",
+     "to": "wave-engine",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-vst3",
+     "to": "wave-plugin-scan",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "wave-vst3",
+     "to": "wave-plugin-windows",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 5,
+   "chain": [
+    "wave-app",
+    "wave-chords",
+    "wave-stems",
+    "wave-rmvpe",
+    "wave-engine",
+    "wave-audio-file"
+   ],
+   "topFanIn": [
+    {
+     "name": "wave-engine",
+     "ecosystem": "cargo",
+     "dependents": 12
+    },
+    {
+     "name": "wave-rmvpe",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "wave-audio-file",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "wave-game",
+     "ecosystem": "cargo",
+     "dependents": 3
+    },
+    {
+     "name": "wave-plugin-scan",
+     "ecosystem": "cargo",
+     "dependents": 3
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 2,
+    "packagesWithEntries": 0,
+    "filesRead": 1,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 7,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 1649
+   },
+   "nodes": [
+    {
+     "id": "wave-ui#build",
+     "pkg": "wave-ui",
+     "name": "build",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wave-ui#dev",
+     "pkg": "wave-ui",
+     "name": "dev",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wave-ui#perf",
+     "pkg": "wave-ui",
+     "name": "perf",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wave-ui#perf:compare",
+     "pkg": "wave-ui",
+     "name": "perf:compare",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wave-ui#preview",
+     "pkg": "wave-ui",
+     "name": "preview",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wave-ui#test",
+     "pkg": "wave-ui",
+     "name": "test",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    },
+    {
+     "id": "wave-ui#test:e2e",
+     "pkg": "wave-ui",
+     "name": "test:e2e",
+     "runner": "script",
+     "cached": false,
+     "inputs": {
+      "mode": "unknown",
+      "globs": [],
+      "files": null
+     },
+     "outputs": [],
+     "depth": 0
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 1,
+   "chain": [
+    "wave-ui#dev"
+   ],
+   "runners": [
+    "script"
+   ],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 3,
+    "edges": 0,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Windows — ASIO build + installer",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 25.9,
+     "runner": "windows-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux — format, lints, engine tests, UI tests",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 22.8,
+     "runner": "ubuntu-24.04",
+     "vcpus": 4
+    },
+    {
+     "id": "Linux — builds on Ubuntu 22.04 and needs at most glibc 2.35",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0,
+     "workMin": 4.2,
+     "runner": "ubuntu-22.04",
+     "vcpus": 4
+    }
+   ],
+   "edges": [],
+   "flags": [],
+   "chain": [
+    "Windows — ASIO build + installer"
+   ],
+   "pathMinP50": 25.2,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 1,
+   "calls": 1
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Run only what a change can reach: no path filters or affected-only selection on PR workflows",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Each job spends 1.2 minutes on setup: cache dependencies and build once",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/06-reuse-work-by-its-real-inputs.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "\"Windows — ASIO build + installer\" runs 22 min in one job: shard it",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/07-shards-runners-and-billing.md",
+   "wait": "down",
+   "bill": "up"
+  },
+  {
+   "text": "2 test files take over 10 s; the slowest, src/api/mock.test.ts, takes 16 s",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/10-slow-tests-the-method.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "Set timeout-minutes on jobs",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/03-workflow-anatomy.md",
+   "wait": "same",
+   "bill": "down"
+  }
+ ],
+ "notes": [],
+ "apiCalls": 38,
+ "read": {
+  "calls": 38,
+  "fromCache": 0
+ }
+}

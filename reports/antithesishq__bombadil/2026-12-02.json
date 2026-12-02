@@ -1,0 +1,4486 @@
+{
+ "repo": "antithesishq/bombadil",
+ "date": "2026-12-02",
+ "scorerVersion": "0.4.0",
+ "checkout": null,
+ "defaultBranch": "main",
+ "profile": {
+  "ageYears": 1,
+  "stars": 3410,
+  "forks": 118,
+  "languages": [
+   [
+    "Rust",
+    96
+   ],
+   [
+    "TypeScript",
+    1
+   ],
+   [
+    "HTML",
+    1
+   ],
+   [
+    "Python",
+    1
+   ]
+  ],
+  "linesOfCode": 59841,
+  "files": 481,
+  "sourceFiles": 221,
+  "treeTruncated": false,
+  "sourceLines": {
+   "implementation": 56413,
+   "tests": 846,
+   "integration": 2508,
+   "support": 74
+  },
+  "testShare": 0.05729422551388615,
+  "packages": {
+   "npm": 0,
+   "cargo": 21,
+   "go": 0,
+   "python": 0
+  },
+  "linesFrom": "tree",
+  "commitsPerWeek": 10.5,
+  "commitsPerWeekYear": 9.3,
+  "pace": 1,
+  "activeAuthors28d": 2,
+  "prsOpenedPerWeek": 22.6,
+  "prsMergedPerWeek": 14.2,
+  "botShareOfMergedPrs": 0,
+  "openToMergeHours": {
+   "p50": 38.5,
+   "p90": 94.1,
+   "n": 15
+  },
+  "prRunsPerDay": 21.3,
+  "runsPerMergedPr": 10.5
+ },
+ "window": {
+  "days": 7.4,
+  "runs": 158,
+  "runsInPeriod": 162,
+  "truncated": false,
+  "mainDays": 7.4
+ },
+ "size": "medium",
+ "headsPerWeek": 120,
+ "score": 80,
+ "grade": "B",
+ "band": "fast",
+ "parts": {
+  "speed": 80,
+  "reliability": 89,
+  "efficiency": 69
+ },
+ "detail": {
+  "speed": {
+   "wait": 82,
+   "forSize": 80,
+   "tail": 74
+  },
+  "reliability": {
+   "flakes": 80,
+   "mainRed": 100
+  },
+  "efficiency": {
+   "minutesPerPr": 0,
+   "runsPerPr": 70,
+   "setup": 100,
+   "queue": 100,
+   "shardIdle": null,
+   "path": 100,
+   "graphs": 100
+  }
+ },
+ "efficiency": {
+  "prJobMinutesPerDay": 1380.6,
+  "prBilledMinutesPerDay": 1655.8,
+  "jobMinutesPerMergedPr": 682.9,
+  "prVcpuMinutesPerDay": 5900.2,
+  "vcpuMinutesPerMergedPr": 2918.4,
+  "expectedVcpuMinutesPerMergedPr": 523.4,
+  "sizedShare": 1,
+  "usdPerMergedPr": 28.81,
+  "pricedShare": 1,
+  "standardRunnersFree": true,
+  "roundingShare": 0.16,
+  "cancelledShare": 0,
+  "failedShare": 0.22,
+  "osMatrix": {
+   "minutesShare": 0.32,
+   "jobs": [
+    "Check",
+    "Build",
+    "Fuzz test"
+   ]
+  },
+  "slowestSteps": [
+   {
+    "workflow": "CI",
+    "job": "Check",
+    "step": "Run nix build -L .#checks.aarch64-darwin.tests-browser",
+    "runs": 3,
+    "p50Sec": 350,
+    "p90Sec": 395
+   },
+   {
+    "workflow": "CI",
+    "job": "Check",
+    "step": "Run nix build -L .#checks.x86_64-linux.tests-unit",
+    "runs": 3,
+    "p50Sec": 297,
+    "p90Sec": 307
+   },
+   {
+    "workflow": "CI",
+    "job": "Check",
+    "step": "Run nix build -L .#checks.x86_64-linux.tests-browser",
+    "runs": 3,
+    "p50Sec": 284,
+    "p90Sec": 288
+   },
+   {
+    "workflow": "CI",
+    "job": "Check",
+    "step": "Run nix build -L .#checks.x86_64-linux.tests-exit-codes",
+    "runs": 3,
+    "p50Sec": 250,
+    "p90Sec": 264
+   },
+   {
+    "workflow": "CI",
+    "job": "Check",
+    "step": "Run nix build -L .#checks.aarch64-darwin.tests-exit-codes",
+    "runs": 3,
+    "p50Sec": 247,
+    "p90Sec": 269
+   },
+   {
+    "workflow": "CI",
+    "job": "Check",
+    "step": "Run nix build -L .#checks.x86_64-linux.tests-browser-headless-shell",
+    "runs": 3,
+    "p50Sec": 242,
+    "p90Sec": 257
+   },
+   {
+    "workflow": "CI",
+    "job": "Build Docker image",
+    "step": "Run nix build .#docker -o bombadil-docker-image.tar.gz",
+    "runs": 3,
+    "p50Sec": 241,
+    "p90Sec": 249
+   },
+   {
+    "workflow": "CI",
+    "job": "build-manual",
+    "step": "Build manual",
+    "runs": 3,
+    "p50Sec": 231,
+    "p90Sec": 261
+   }
+  ],
+  "runners": [
+   {
+    "name": "GitHub-hosted",
+    "label": "ubuntu-latest",
+    "jobs": 66,
+    "minutesShare": 0.69,
+    "usdShare": 0.17,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 4,
+    "setupMinPerJob": 0.28
+   },
+   {
+    "name": "GitHub larger",
+    "label": "macos-15-xlarge",
+    "jobs": 12,
+    "minutesShare": 0.31,
+    "usdShare": 0.83,
+    "pricedShare": 1,
+    "queueP50Sec": 3,
+    "queueP90Sec": 3,
+    "setupMinPerJob": 0.84
+   }
+  ],
+  "prices": {
+   "date": "2026-11-30",
+   "providers": [
+    "GitHub",
+    "Blacksmith",
+    "Depot",
+    "Namespace",
+    "WarpBuild",
+    "Ubicloud"
+   ]
+  },
+  "expectedMinutesPerMergedPr": 130.8,
+  "expectedWait": 10.5,
+  "workflowsOnPrs": 1
+ },
+ "evidence": {
+  "confidence": "high",
+  "reasons": [],
+  "measured": 1,
+  "missing": [],
+  "outsideCi": {
+   "sampled": 3,
+   "read": 3,
+   "configs": [],
+   "pushes": []
+  }
+ },
+ "wait": {
+  "heads": 127,
+  "ranHeads": 127,
+  "timed": 122,
+  "p50": 7.25,
+  "p75": 8.7,
+  "p90": 15.383333333333333,
+  "redRate": 0.23622047244094488,
+  "rerunRate": 0.031496062992125984,
+  "passedOnRerunRate": 0.031496062992125984,
+  "rerunsUnread": 0,
+  "cancelledRate": 0.007874015748031496,
+  "botHeads": 0,
+  "lightHeads": 0,
+  "neverRan": 0,
+  "botPushes": 0,
+  "bots": [],
+  "lastToFinish": [
+   [
+    "CI",
+    122
+   ]
+  ],
+  "lastWorkflow": ".github/workflows/ci.yml",
+  "redBy": [
+   [
+    "CI",
+    38
+   ]
+  ],
+  "from": "pull-requests",
+  "leftOut": [],
+  "heavyWorkflows": [
+   "CI"
+  ],
+  "allPushesP50": 7.25
+ },
+ "main": {
+  "heads": 10,
+  "p50": 2.1666666666666665,
+  "p90": 2.6166666666666667,
+  "redRate": 0,
+  "redBy": []
+ },
+ "botRunShare": 0.02976190476190476,
+ "jobs": {
+  "runsSampled": 6,
+  "jobs": 26,
+  "spanMin": 7.266666666666667,
+  "jobMinutes": 71.4,
+  "billedMinutes": 85,
+  "subMinuteJobs": 12,
+  "queueP50Sec": 3,
+  "queueP90Sec": 4,
+  "setupShare": 0.1523986217863769,
+  "setupMinPerJob": 0.3685897435897436,
+  "critical": {
+   "name": "all-checks-passed",
+   "minutes": 0.03333333333333333,
+   "shareOfSpan": 0.0045871559633027525
+  },
+  "longest": {
+   "name": "Check (tests, browser, aarch64-darwin)",
+   "minutes": 7.116666666666666
+  },
+  "providers": [
+   [
+    "GitHub-hosted",
+    132
+   ],
+   [
+    "GitHub larger",
+    24
+   ]
+  ]
+ },
+ "jobGraph": {
+  "runsSampled": 6,
+  "runsUsed": 6,
+  "runsLeftOut": 0,
+  "leftOutBecause": [],
+  "workflows": [
+   ".github/workflows/ci.yml"
+  ],
+  "jobs": 23,
+  "edges": 50,
+  "matrixJobs": 7,
+  "reusableCalls": 0,
+  "gateEnd": [
+   {
+    "name": "all-checks-passed",
+    "runs": 6
+   }
+  ],
+  "chain": [
+   {
+    "name": "Check (tests, browser, aarch64-darwin)",
+    "minutes": 7.2,
+    "share": 0.99,
+    "blockedMin": 0,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 7.1,
+    "setupMin": 1.2
+   },
+   {
+    "name": "all-checks-passed",
+    "minutes": 0.1,
+    "share": 0.01,
+    "blockedMin": 7.2,
+    "hiddenMin": 0,
+    "queueMin": 0.1,
+    "workMin": 0,
+    "setupMin": 0
+   }
+  ],
+  "chainRuns": 5,
+  "pathJobsP50": 2,
+  "pathMinP50": 7.3,
+  "blockedMinP50": 7.2,
+  "queueMinP50": 0.1,
+  "hiddenMinP50": 0,
+  "workMinP50": 7.2,
+  "setupInPathMinP50": 0,
+  "topBlockers": [
+   {
+    "name": "Build (x86_64-linux)",
+    "runs": 6,
+    "heldJobs": 3,
+    "jobs": 26,
+    "tookMin": 4.2,
+    "heldJobMin": 12.7
+   }
+  ],
+  "stepWaits": [],
+  "hidden": {
+   "runs": 0,
+   "jobs": [],
+   "lateMinP50": null,
+   "waitSteps": []
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "skippedP50": 5,
+  "unknown": [],
+  "perRun": [
+   {
+    "id": 46854692606,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.3,
+    "path": [
+     "Check (tests, browser, aarch64-darwin)",
+     "all-checks-passed"
+    ],
+    "topBlocker": "Build (x86_64-linux)",
+    "jobs": [
+     {
+      "name": "Check (tests, unit, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.5,
+      "setupMin": 1,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (fmt)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, unit, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build (aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3,
+      "setupMin": 0.5,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (clippy)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build (x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.2,
+      "setupMin": 1.2,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "build-npm-package",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "build-manual",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Docker image",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, exit codes, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, headless-shell, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build (aarch64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.8,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, exit codes, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4,
+      "setupMin": 0.6,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Fuzz test (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 3.2,
+      "createdMin": 3.2,
+      "startMin": 3.2,
+      "endMin": 4,
+      "blockedMin": 3.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (external-attach)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 3.2,
+      "createdMin": 3.2,
+      "startMin": 3.3,
+      "endMin": 3.9,
+      "blockedMin": 3.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Fuzz test (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 3.2,
+      "createdMin": 3.2,
+      "startMin": 3.3,
+      "endMin": 4.2,
+      "blockedMin": 3.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Inspect UI test (external-create-target)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 3.2,
+      "createdMin": 3.2,
+      "startMin": 3.2,
+      "endMin": 3.9,
+      "blockedMin": 3.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (managed)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 3.2,
+      "createdMin": 3.2,
+      "startMin": 3.3,
+      "endMin": 3.9,
+      "blockedMin": 3.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test npm package (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin",
+       "build-npm-package"
+      ],
+      "readyMin": 3.2,
+      "createdMin": 3.2,
+      "startMin": 3.2,
+      "endMin": 3.4,
+      "blockedMin": 3.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Smoke test (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 3.2,
+      "createdMin": 3.2,
+      "startMin": 3.3,
+      "endMin": 3.7,
+      "blockedMin": 3.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Test npm package (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin",
+       "build-npm-package"
+      ],
+      "readyMin": 3.2,
+      "createdMin": 3.2,
+      "startMin": 3.3,
+      "endMin": 3.4,
+      "blockedMin": 3.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke test (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 3.2,
+      "createdMin": 3.2,
+      "startMin": 3.3,
+      "endMin": 3.4,
+      "blockedMin": 3.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke test (docker)",
+      "needs": [
+       "build-docker"
+      ],
+      "readyMin": 4,
+      "createdMin": 4,
+      "startMin": 4.1,
+      "endMin": 5.1,
+      "blockedMin": 4,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.1,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "all-checks-passed",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-linux",
+       "build-aarch64-darwin",
+       "build-docker",
+       "check-fmt",
+       "check-clippy",
+       "check-tests-unit",
+       "check-tests-browser",
+       "check-tests-exit-codes",
+       "build-npm-package",
+       "build-manual",
+       "inspect-test",
+       "fuzz-test",
+       "smoke-test",
+       "smoke-test-docker",
+       "test-npm-package"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.3,
+      "endMin": 7.3,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46854692017,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 6.8,
+    "path": [
+     "Check (tests, browser, aarch64-darwin)",
+     "all-checks-passed"
+    ],
+    "topBlocker": "Build (x86_64-linux)",
+    "jobs": [
+     {
+      "name": "Build Docker image",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build (x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build (aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.4,
+      "setupMin": 0.6,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (tests, browser, headless-shell, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build (aarch64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "build-manual",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "build-npm-package",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.6,
+      "setupMin": 1.1,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (tests, unit, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.5,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (fmt)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, exit codes, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.7,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, exit codes, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 0.6,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (tests, unit, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.1,
+      "setupMin": 1.1,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (clippy)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Fuzz test (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.7,
+      "endMin": 4.5,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test npm package (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin",
+       "build-npm-package"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.7,
+      "endMin": 3.8,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Smoke test (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.7,
+      "endMin": 4,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Fuzz test (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.7,
+      "endMin": 4.6,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Test npm package (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin",
+       "build-npm-package"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.7,
+      "endMin": 3.9,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (external-create-target)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.7,
+      "endMin": 4.3,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke test (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.7,
+      "endMin": 4.1,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Inspect UI test (managed)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.7,
+      "endMin": 4.2,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (external-attach)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 3.6,
+      "createdMin": 3.6,
+      "startMin": 3.7,
+      "endMin": 4.2,
+      "blockedMin": 3.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke test (docker)",
+      "needs": [
+       "build-docker"
+      ],
+      "readyMin": 4.6,
+      "createdMin": 4.6,
+      "startMin": 4.7,
+      "endMin": 6,
+      "blockedMin": 4.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.3,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "all-checks-passed",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-linux",
+       "build-aarch64-darwin",
+       "build-docker",
+       "check-fmt",
+       "check-clippy",
+       "check-tests-unit",
+       "check-tests-browser",
+       "check-tests-exit-codes",
+       "build-npm-package",
+       "build-manual",
+       "inspect-test",
+       "fuzz-test",
+       "smoke-test",
+       "smoke-test-docker",
+       "test-npm-package"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 6.7,
+      "endMin": 6.8,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46853277125,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 13.2,
+    "path": [
+     "Check (tests, exit codes, x86_64-linux)",
+     "all-checks-passed"
+    ],
+    "topBlocker": "Build (x86_64-linux)",
+    "jobs": [
+     {
+      "name": "Build (x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 12.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 12,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "build-npm-package",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.5,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (fmt)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build (aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.1,
+      "setupMin": 0.5,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (tests, browser, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.2,
+      "setupMin": 1.1,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (tests, browser, headless-shell, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "build-manual",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 9.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 9.4,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build (aarch64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 10.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 10.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, exit codes, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 13.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 13,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, exit codes, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 0.6,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Build Docker image",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, unit, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (clippy)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.9,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, unit, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 3.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 3.9,
+      "setupMin": 1,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Smoke test (docker)",
+      "needs": [
+       "build-docker"
+      ],
+      "readyMin": 3.8,
+      "createdMin": 3.8,
+      "startMin": 3.8,
+      "endMin": 5,
+      "blockedMin": 3.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.2,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke test (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.1,
+      "startMin": 12.1,
+      "endMin": 12.3,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Fuzz test (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.1,
+      "startMin": 12.1,
+      "endMin": 13,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke test (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.1,
+      "startMin": 12.1,
+      "endMin": 12.5,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Test npm package (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin",
+       "build-npm-package"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.1,
+      "startMin": 12.1,
+      "endMin": 12.3,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Fuzz test (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.1,
+      "startMin": 12.1,
+      "endMin": 13,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.1,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Inspect UI test (external-create-target)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.1,
+      "startMin": 12.1,
+      "endMin": 12.7,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (managed)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.1,
+      "startMin": 12.1,
+      "endMin": 12.7,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test npm package (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin",
+       "build-npm-package"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.1,
+      "startMin": 12.1,
+      "endMin": 12.4,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Inspect UI test (external-attach)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 12.1,
+      "createdMin": 12.1,
+      "startMin": 12.1,
+      "endMin": 12.8,
+      "blockedMin": 12.1,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "all-checks-passed",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-linux",
+       "build-aarch64-darwin",
+       "build-docker",
+       "check-fmt",
+       "check-clippy",
+       "check-tests-unit",
+       "check-tests-browser",
+       "check-tests-exit-codes",
+       "build-npm-package",
+       "build-manual",
+       "inspect-test",
+       "fuzz-test",
+       "smoke-test",
+       "smoke-test-docker",
+       "test-npm-package"
+      ],
+      "readyMin": 13.1,
+      "createdMin": 13.1,
+      "startMin": 13.1,
+      "endMin": 13.2,
+      "blockedMin": 13.1,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46852150329,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 6.8,
+    "path": [
+     "Check (tests, browser, aarch64-darwin)",
+     "all-checks-passed"
+    ],
+    "topBlocker": "Build (x86_64-linux)",
+    "jobs": [
+     {
+      "name": "Build Docker image",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.6,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build (aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.7,
+      "setupMin": 1.4,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Build (x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, exit codes, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.5,
+      "setupMin": 1.3,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "build-manual",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (clippy)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build (aarch64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, exit codes, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.2,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (fmt)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, unit, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.8,
+      "setupMin": 1.2,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "build-npm-package",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, headless-shell, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.7,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.7,
+      "setupMin": 0.5,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (tests, unit, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (external-attach)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 4.2,
+      "createdMin": 4.2,
+      "startMin": 4.3,
+      "endMin": 4.9,
+      "blockedMin": 4.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (external-create-target)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 4.2,
+      "createdMin": 4.2,
+      "startMin": 4.3,
+      "endMin": 5,
+      "blockedMin": 4.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (managed)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 4.2,
+      "createdMin": 4.2,
+      "startMin": 4.3,
+      "endMin": 4.9,
+      "blockedMin": 4.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Fuzz test (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 4.8,
+      "createdMin": 4.8,
+      "startMin": 4.8,
+      "endMin": 5.7,
+      "blockedMin": 4.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Test npm package (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin",
+       "build-npm-package"
+      ],
+      "readyMin": 4.8,
+      "createdMin": 4.8,
+      "startMin": 4.8,
+      "endMin": 5.1,
+      "blockedMin": 4.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Smoke test (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 4.8,
+      "createdMin": 4.8,
+      "startMin": 4.8,
+      "endMin": 5,
+      "blockedMin": 4.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test npm package (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin",
+       "build-npm-package"
+      ],
+      "readyMin": 4.8,
+      "createdMin": 4.8,
+      "startMin": 4.8,
+      "endMin": 4.9,
+      "blockedMin": 4.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Fuzz test (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 4.8,
+      "createdMin": 4.8,
+      "startMin": 4.8,
+      "endMin": 5.7,
+      "blockedMin": 4.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke test (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 4.8,
+      "createdMin": 4.8,
+      "startMin": 4.8,
+      "endMin": 5.2,
+      "blockedMin": 4.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.3,
+      "setupMin": 0.1,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Smoke test (docker)",
+      "needs": [
+       "build-docker"
+      ],
+      "readyMin": 5.6,
+      "createdMin": 5.6,
+      "startMin": 5.7,
+      "endMin": 6.5,
+      "blockedMin": 5.6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "all-checks-passed",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-linux",
+       "build-aarch64-darwin",
+       "build-docker",
+       "check-fmt",
+       "check-clippy",
+       "check-tests-unit",
+       "check-tests-browser",
+       "check-tests-exit-codes",
+       "build-npm-package",
+       "build-manual",
+       "inspect-test",
+       "fuzz-test",
+       "smoke-test",
+       "smoke-test-docker",
+       "test-npm-package"
+      ],
+      "readyMin": 6.7,
+      "createdMin": 6.7,
+      "startMin": 6.8,
+      "endMin": 6.8,
+      "blockedMin": 6.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46850711133,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.3,
+    "path": [
+     "Check (tests, browser, aarch64-darwin)",
+     "all-checks-passed"
+    ],
+    "topBlocker": "Build (x86_64-linux)",
+    "jobs": [
+     {
+      "name": "Build (x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "build-manual",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build (aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.2,
+      "setupMin": 1.6,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Build (aarch64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.1,
+      "setupMin": 0.6,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (clippy)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.7,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Docker image",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.9,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (fmt)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.2,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, exit codes, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.4,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 7.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 7.1,
+      "setupMin": 1.3,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (tests, browser, headless-shell, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, unit, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, unit, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 1.4,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "build-npm-package",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, exit codes, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.4,
+      "setupMin": 1.3,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Inspect UI test (managed)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 4.2,
+      "createdMin": 4.3,
+      "startMin": 4.3,
+      "endMin": 4.9,
+      "blockedMin": 4.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (external-attach)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 4.2,
+      "createdMin": 4.3,
+      "startMin": 4.3,
+      "endMin": 4.9,
+      "blockedMin": 4.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (external-create-target)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 4.2,
+      "createdMin": 4.3,
+      "startMin": 4.3,
+      "endMin": 4.9,
+      "blockedMin": 4.2,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke test (docker)",
+      "needs": [
+       "build-docker"
+      ],
+      "readyMin": 5,
+      "createdMin": 5,
+      "startMin": 5,
+      "endMin": 5.9,
+      "blockedMin": 5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test npm package (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin",
+       "build-npm-package"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.3,
+      "startMin": 5.3,
+      "endMin": 5.5,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke test (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.3,
+      "startMin": 5.4,
+      "endMin": 5.7,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.1,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Smoke test (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.3,
+      "startMin": 5.3,
+      "endMin": 5.5,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test npm package (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin",
+       "build-npm-package"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.3,
+      "startMin": 5.4,
+      "endMin": 5.6,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Fuzz test (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.3,
+      "startMin": 5.4,
+      "endMin": 6.1,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.1,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Fuzz test (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 5.3,
+      "createdMin": 5.3,
+      "startMin": 5.3,
+      "endMin": 6.2,
+      "blockedMin": 5.3,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "all-checks-passed",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-linux",
+       "build-aarch64-darwin",
+       "build-docker",
+       "check-fmt",
+       "check-clippy",
+       "check-tests-unit",
+       "check-tests-browser",
+       "check-tests-exit-codes",
+       "build-npm-package",
+       "build-manual",
+       "inspect-test",
+       "fuzz-test",
+       "smoke-test",
+       "smoke-test-docker",
+       "test-npm-package"
+      ],
+      "readyMin": 7.2,
+      "createdMin": 7.2,
+      "startMin": 7.2,
+      "endMin": 7.3,
+      "blockedMin": 7.2,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   },
+   {
+    "id": 46850367114,
+    "fits": true,
+    "leftOutBecause": [],
+    "spanMin": 7.6,
+    "path": [
+     "Check (tests, browser, aarch64-darwin)",
+     "all-checks-passed"
+    ],
+    "topBlocker": "Build (x86_64-linux)",
+    "jobs": [
+     {
+      "name": "Build (aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 4.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 4.8,
+      "setupMin": 1.4,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (tests, exit codes, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 1.3,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Build (aarch64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.2,
+      "setupMin": 0.7,
+      "runner": "ubuntu-24.04-arm",
+      "vcpus": 4
+     },
+     {
+      "name": "Build Docker image",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 5.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "build-npm-package",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 0.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.8,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.6,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.6,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (fmt)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 1.1,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.1,
+      "setupMin": 0.5,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (clippy)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 2.8,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 2.8,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, browser, headless-shell, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.2,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.1,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Build (x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 4.7,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 4.6,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, unit, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.5,
+      "setupMin": 1.6,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (tests, browser, aarch64-darwin)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0,
+      "endMin": 7.5,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 7.5,
+      "setupMin": 1.3,
+      "runner": "macos-15-xlarge",
+      "vcpus": 5
+     },
+     {
+      "name": "Check (tests, exit codes, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.9,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.9,
+      "setupMin": 0.7,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Check (tests, unit, x86_64-linux)",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 6.3,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 6.3,
+      "setupMin": 0.6,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "build-manual",
+      "needs": [],
+      "readyMin": 0,
+      "createdMin": 0,
+      "startMin": 0.1,
+      "endMin": 5.4,
+      "blockedMin": 0,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 5.3,
+      "setupMin": 0.8,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (external-create-target)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 4.7,
+      "createdMin": 4.7,
+      "startMin": 4.7,
+      "endMin": 5.3,
+      "blockedMin": 4.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (managed)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 4.7,
+      "createdMin": 4.7,
+      "startMin": 4.7,
+      "endMin": 5.3,
+      "blockedMin": 4.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.6,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Inspect UI test (external-attach)",
+      "needs": [
+       "build-x86_64-linux"
+      ],
+      "readyMin": 4.7,
+      "createdMin": 4.7,
+      "startMin": 4.7,
+      "endMin": 5.4,
+      "blockedMin": 4.7,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.7,
+      "setupMin": 0.3,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Fuzz test (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 4.8,
+      "createdMin": 4.9,
+      "startMin": 4.9,
+      "endMin": 5.6,
+      "blockedMin": 4.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.8,
+      "setupMin": 0.2,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Test npm package (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin",
+       "build-npm-package"
+      ],
+      "readyMin": 4.8,
+      "createdMin": 4.9,
+      "startMin": 4.9,
+      "endMin": 5.1,
+      "blockedMin": 4.8,
+      "hiddenMin": 0,
+      "queueMin": 0,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Smoke test (ubuntu-latest)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 4.8,
+      "createdMin": 4.9,
+      "startMin": 4.9,
+      "endMin": 5.1,
+      "blockedMin": 4.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.1,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "Fuzz test (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 4.8,
+      "createdMin": 4.9,
+      "startMin": 4.9,
+      "endMin": 5.8,
+      "blockedMin": 4.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.9,
+      "setupMin": 0.2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Test npm package (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin",
+       "build-npm-package"
+      ],
+      "readyMin": 4.8,
+      "createdMin": 4.9,
+      "startMin": 4.9,
+      "endMin": 5.1,
+      "blockedMin": 4.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.2,
+      "setupMin": 0.2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Smoke test (macos-15)",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-darwin"
+      ],
+      "readyMin": 4.8,
+      "createdMin": 4.9,
+      "startMin": 4.9,
+      "endMin": 5.3,
+      "blockedMin": 4.8,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.4,
+      "setupMin": 0.2,
+      "runner": "macos-15",
+      "vcpus": 3
+     },
+     {
+      "name": "Smoke test (docker)",
+      "needs": [
+       "build-docker"
+      ],
+      "readyMin": 6,
+      "createdMin": 6,
+      "startMin": 6,
+      "endMin": 7.1,
+      "blockedMin": 6,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 1.1,
+      "setupMin": 0.4,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     },
+     {
+      "name": "all-checks-passed",
+      "needs": [
+       "build-x86_64-linux",
+       "build-aarch64-linux",
+       "build-aarch64-darwin",
+       "build-docker",
+       "check-fmt",
+       "check-clippy",
+       "check-tests-unit",
+       "check-tests-browser",
+       "check-tests-exit-codes",
+       "build-npm-package",
+       "build-manual",
+       "inspect-test",
+       "fuzz-test",
+       "smoke-test",
+       "smoke-test-docker",
+       "test-npm-package"
+      ],
+      "readyMin": 7.5,
+      "createdMin": 7.5,
+      "startMin": 7.6,
+      "endMin": 7.6,
+      "blockedMin": 7.5,
+      "hiddenMin": 0,
+      "queueMin": 0.1,
+      "workMin": 0.1,
+      "setupMin": 0,
+      "runner": "ubuntu-latest",
+      "vcpus": 4
+     }
+    ]
+   }
+  ]
+ },
+ "tests": {
+  "logsRead": 2,
+  "filesTimed": 0,
+  "over10s": 0,
+  "top": []
+ },
+ "practices": {
+  "workflows": 1,
+  "cancelInProgress": false,
+  "pathFilters": false,
+  "affected": false,
+  "draftSkip": false,
+  "mergeQueue": true,
+  "scheduled": false,
+  "depCache": true,
+  "remoteCache": false,
+  "compilerCache": null,
+  "stableCacheKeys": null,
+  "dockerLayerCache": null,
+  "frozenInstall": false,
+  "shardsConfigured": false,
+  "timeouts": true,
+  "taskRunner": false,
+  "packageManager": false,
+  "fastLint": false,
+  "eslint": false,
+  "testRunner": false,
+  "testResults": false,
+  "artifactRetention": false,
+  "depBotsBatched": null,
+  "agentsMd": [],
+  "agentRules": false,
+  "preCommit": false,
+  "hints": [
+   {
+    "practice": "compilerCache",
+    "path": ".github/workflows/ci.yml",
+    "kind": "word"
+   }
+  ],
+  "where": {
+   "mergeQueue": ".github/workflows/ci.yml",
+   "depCache": ".github/actions/setup-nix/action.yml",
+   "timeouts": ".github/workflows/ci.yml"
+  },
+  "unknown": [
+   "No dependency bot config and no bot pull requests merged in the window, so there are no updates to batch",
+   "compilerCache: .github/workflows/ci.yml hints at it, in a form the scorer doesn't check (word)"
+  ]
+ },
+ "stack": {
+  "languages": [
+   [
+    "Rust",
+    96
+   ],
+   [
+    "TypeScript",
+    1
+   ],
+   [
+    "HTML",
+    1
+   ],
+   [
+    "Python",
+    1
+   ]
+  ],
+  "workspace": {
+   "packageManagers": [
+    "Cargo"
+   ],
+   "tools": [
+    "Cargo workspace"
+   ]
+  },
+  "packages": {
+   "npm": 0,
+   "cargo": 21,
+   "go": 0,
+   "python": 0
+  },
+  "testRunners": [],
+  "lintFormat": [
+   "rustfmt"
+  ],
+  "libraries": [
+   {
+    "name": "serde",
+    "ecosystem": "cargo",
+    "packages": 13
+   },
+   {
+    "name": "serde_json",
+    "ecosystem": "cargo",
+    "packages": 13
+   },
+   {
+    "name": "anyhow",
+    "ecosystem": "cargo",
+    "packages": 12
+   },
+   {
+    "name": "hegeltest",
+    "ecosystem": "cargo",
+    "packages": 11
+   },
+   {
+    "name": "log",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "tempfile",
+    "ecosystem": "cargo",
+    "packages": 8
+   },
+   {
+    "name": "hotpath",
+    "ecosystem": "cargo",
+    "packages": 6
+   },
+   {
+    "name": "env_logger",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "insta",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "rand",
+    "ecosystem": "cargo",
+    "packages": 5
+   },
+   {
+    "name": "crossbeam-channel",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "url",
+    "ecosystem": "cargo",
+    "packages": 4
+   },
+   {
+    "name": "antithesis_sdk",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "boa_engine",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "clap",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "indoc",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "oxc",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "oxc_str",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "oxc_traverse",
+    "ecosystem": "cargo",
+    "packages": 3
+   },
+   {
+    "name": "axum",
+    "ecosystem": "cargo",
+    "packages": 2
+   }
+  ],
+  "runners": [
+   [
+    "GitHub-hosted",
+    132
+   ],
+   [
+    "GitHub larger",
+    24
+   ]
+  ],
+  "agentFiles": [],
+  "graph": {
+   "packages": [
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "antithesis-fuzzer",
+     "path": "lib/antithesis-fuzzer/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "bombadil-browser-integration-tests",
+     "path": "lib/bombadil-browser-integration-tests/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "bombadil",
+      "bombadil-browser",
+      "bombadil-ltl",
+      "bombadil-schema"
+     ]
+    },
+    {
+     "name": "bombadil-browser-keys",
+     "path": "lib/bombadil-browser-keys/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "bombadil-browser",
+     "path": "lib/bombadil-browser/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "antithesis-fuzzer",
+      "bombadil",
+      "bombadil-browser-keys",
+      "bombadil-ltl",
+      "bombadil-schema",
+      "bombadil-trace",
+      "cdp",
+      "cdp_protocol",
+      "stdx",
+      "stdx-derive"
+     ]
+    },
+    {
+     "name": "bombadil-cli",
+     "path": "lib/bombadil-cli/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "bombadil",
+      "bombadil-browser",
+      "bombadil-browser-keys",
+      "bombadil-ltl",
+      "bombadil-schema",
+      "bombadil-terminal",
+      "bombadil-trace",
+      "stdx"
+     ]
+    },
+    {
+     "name": "bombadil-inspect",
+     "path": "lib/bombadil-inspect/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "bombadil-browser-keys",
+      "bombadil-schema",
+      "stdx"
+     ]
+    },
+    {
+     "name": "bombadil-ltl",
+     "path": "lib/bombadil-ltl/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "bombadil-schema",
+     "path": "lib/bombadil-schema/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "small-string",
+      "stdx"
+     ]
+    },
+    {
+     "name": "bombadil-terminal",
+     "path": "lib/bombadil-terminal/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "bombadil",
+      "bombadil-schema",
+      "bombadil-trace",
+      "small-string",
+      "stdx-derive"
+     ]
+    },
+    {
+     "name": "bombadil-trace",
+     "path": "lib/bombadil-trace/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "bombadil",
+     "path": "lib/bombadil/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "antithesis-fuzzer",
+      "bombadil-ltl",
+      "bombadil-schema",
+      "bombadil-trace",
+      "stdx"
+     ]
+    },
+    {
+     "name": "cdp",
+     "path": "lib/cdp/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cdp_protocol",
+      "cdp_types"
+     ]
+    },
+    {
+     "name": "cdp_pdl",
+     "path": "lib/cdp/pdl/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cdp_types"
+     ]
+    },
+    {
+     "name": "cdp_protocol",
+     "path": "lib/cdp/protocol/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "cdp_pdl",
+      "cdp_types"
+     ]
+    },
+    {
+     "name": "cdp_types",
+     "path": "lib/cdp/types/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "cli-reference",
+     "path": "lib/cli-reference/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": [
+      "bombadil-cli"
+     ]
+    },
+    {
+     "name": "small-string",
+     "path": "lib/small-string/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "stdx-derive",
+     "path": "lib/stdx-derive/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "stdx",
+     "path": "lib/stdx/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    },
+    {
+     "name": "typescript-reference",
+     "path": "lib/typescript-reference/Cargo.toml",
+     "ecosystem": "cargo",
+     "internal": []
+    }
+   ],
+   "count": 21,
+   "edges": 43,
+   "cycles": [],
+   "maxDepth": 6,
+   "topFanIn": [
+    {
+     "name": "bombadil-schema",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "stdx",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "bombadil",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "bombadil-ltl",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "bombadil-trace",
+     "ecosystem": "cargo",
+     "dependents": 4
+    }
+   ]
+  },
+  "unknown": []
+ },
+ "graphs": {
+  "schema": 1,
+  "packages": {
+   "count": {
+    "nodes": 21,
+    "edges": 43
+   },
+   "nodes": [
+    {
+     "id": "bombadil-schema",
+     "dir": "lib/bombadil-schema",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 6,
+     "depth": 1
+    },
+    {
+     "id": "stdx",
+     "dir": "lib/stdx",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 5,
+     "depth": 0
+    },
+    {
+     "id": "bombadil",
+     "dir": "lib/bombadil",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 4,
+     "depth": 2
+    },
+    {
+     "id": "bombadil-ltl",
+     "dir": "lib/bombadil-ltl",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "bombadil-trace",
+     "dir": "lib/bombadil-trace",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 4,
+     "depth": 0
+    },
+    {
+     "id": "bombadil-browser-keys",
+     "dir": "lib/bombadil-browser-keys",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "cdp_types",
+     "dir": "lib/cdp/types",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 3,
+     "depth": 0
+    },
+    {
+     "id": "antithesis-fuzzer",
+     "dir": "lib/antithesis-fuzzer",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "bombadil-browser",
+     "dir": "lib/bombadil-browser",
+     "ecosystem": "cargo",
+     "dependencies": 10,
+     "dependents": 2,
+     "depth": 4
+    },
+    {
+     "id": "cdp_protocol",
+     "dir": "lib/cdp/protocol",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 2,
+     "depth": 2
+    },
+    {
+     "id": "small-string",
+     "dir": "lib/small-string",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "stdx-derive",
+     "dir": "lib/stdx-derive",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 2,
+     "depth": 0
+    },
+    {
+     "id": "bombadil-cli",
+     "dir": "lib/bombadil-cli",
+     "ecosystem": "cargo",
+     "dependencies": 8,
+     "dependents": 1,
+     "depth": 5
+    },
+    {
+     "id": "bombadil-terminal",
+     "dir": "lib/bombadil-terminal",
+     "ecosystem": "cargo",
+     "dependencies": 5,
+     "dependents": 1,
+     "depth": 3
+    },
+    {
+     "id": "cdp",
+     "dir": "lib/cdp",
+     "ecosystem": "cargo",
+     "dependencies": 2,
+     "dependents": 1,
+     "depth": 3
+    },
+    {
+     "id": "cdp_pdl",
+     "dir": "lib/cdp/pdl",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 1,
+     "depth": 1
+    },
+    {
+     "id": "bombadil-browser-integration-tests",
+     "dir": "lib/bombadil-browser-integration-tests",
+     "ecosystem": "cargo",
+     "dependencies": 4,
+     "dependents": 0,
+     "depth": 5
+    },
+    {
+     "id": "bombadil-inspect",
+     "dir": "lib/bombadil-inspect",
+     "ecosystem": "cargo",
+     "dependencies": 3,
+     "dependents": 0,
+     "depth": 2
+    },
+    {
+     "id": "Cargo.toml",
+     "dir": "",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    },
+    {
+     "id": "cli-reference",
+     "dir": "lib/cli-reference",
+     "ecosystem": "cargo",
+     "dependencies": 1,
+     "dependents": 0,
+     "depth": 6
+    },
+    {
+     "id": "typescript-reference",
+     "dir": "lib/typescript-reference",
+     "ecosystem": "cargo",
+     "dependencies": 0,
+     "dependents": 0,
+     "depth": 0
+    }
+   ],
+   "edges": [
+    {
+     "from": "bombadil-browser-integration-tests",
+     "to": "bombadil",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser-integration-tests",
+     "to": "bombadil-browser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser-integration-tests",
+     "to": "bombadil-ltl",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser-integration-tests",
+     "to": "bombadil-schema",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser",
+     "to": "antithesis-fuzzer",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser",
+     "to": "bombadil",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser",
+     "to": "bombadil-browser-keys",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser",
+     "to": "bombadil-ltl",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser",
+     "to": "bombadil-schema",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser",
+     "to": "bombadil-trace",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser",
+     "to": "cdp",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser",
+     "to": "cdp_protocol",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-browser",
+     "to": "stdx-derive",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-cli",
+     "to": "bombadil",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-cli",
+     "to": "bombadil-browser",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-cli",
+     "to": "bombadil-browser-keys",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-cli",
+     "to": "bombadil-ltl",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-cli",
+     "to": "bombadil-schema",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-cli",
+     "to": "bombadil-terminal",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-cli",
+     "to": "bombadil-trace",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-cli",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-inspect",
+     "to": "bombadil-browser-keys",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-inspect",
+     "to": "bombadil-schema",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-inspect",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-schema",
+     "to": "small-string",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-schema",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-terminal",
+     "to": "bombadil",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-terminal",
+     "to": "bombadil-schema",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-terminal",
+     "to": "bombadil-trace",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-terminal",
+     "to": "small-string",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil-terminal",
+     "to": "stdx-derive",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil",
+     "to": "antithesis-fuzzer",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil",
+     "to": "bombadil-ltl",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil",
+     "to": "bombadil-schema",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil",
+     "to": "bombadil-trace",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "bombadil",
+     "to": "stdx",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cdp",
+     "to": "cdp_protocol",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cdp",
+     "to": "cdp_types",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cdp_pdl",
+     "to": "cdp_types",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cdp_protocol",
+     "to": "cdp_pdl",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cdp_protocol",
+     "to": "cdp_types",
+     "ecosystem": "cargo"
+    },
+    {
+     "from": "cli-reference",
+     "to": "bombadil-cli",
+     "ecosystem": "cargo"
+    }
+   ],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 6,
+   "chain": [
+    "cli-reference",
+    "bombadil-cli",
+    "bombadil-browser",
+    "cdp",
+    "cdp_protocol",
+    "cdp_pdl",
+    "cdp_types"
+   ],
+   "topFanIn": [
+    {
+     "name": "bombadil-schema",
+     "ecosystem": "cargo",
+     "dependents": 6
+    },
+    {
+     "name": "stdx",
+     "ecosystem": "cargo",
+     "dependents": 5
+    },
+    {
+     "name": "bombadil",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "bombadil-ltl",
+     "ecosystem": "cargo",
+     "dependents": 4
+    },
+    {
+     "name": "bombadil-trace",
+     "ecosystem": "cargo",
+     "dependents": 4
+    }
+   ],
+   "unknown": []
+  },
+  "exports": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "packages": 0,
+    "packagesWithEntries": 0,
+    "filesRead": 0,
+    "undecided": 0
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "rootBarrels": 0,
+   "withStars": 0,
+   "worst": null,
+   "unknown": []
+  },
+  "layers": {
+   "nodes": null,
+   "edges": null,
+   "flags": [],
+   "note": "Layers inside a package need every file: run `scripts/graph/` in a checkout for layers and what triggers what"
+  },
+  "tasks": {
+   "count": {
+    "nodes": 0,
+    "edges": 0,
+    "cached": 0,
+    "trackedFiles": 481
+   },
+   "nodes": [],
+   "edges": [],
+   "flags": [],
+   "flagCounts": {},
+   "depth": 0,
+   "chain": [],
+   "runners": [],
+   "unread": [],
+   "unknown": []
+  },
+  "jobs": {
+   "count": {
+    "nodes": 23,
+    "edges": 50,
+    "runs": 6,
+    "runsOf": 6
+   },
+   "nodes": [
+    {
+     "id": "Check (tests, unit, aarch64-darwin)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 4.5,
+     "runner": "macos-15-xlarge",
+     "vcpus": 5
+    },
+    {
+     "id": "Check (fmt)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Check (tests, unit, x86_64-linux)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 5.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build (aarch64-darwin)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 3,
+     "runner": "macos-15-xlarge",
+     "vcpus": 5
+    },
+    {
+     "id": "Check (clippy)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 1.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build (x86_64-linux)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 3.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Check (tests, browser, aarch64-darwin)",
+     "needs": [],
+     "onPath": true,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 7.2,
+     "runner": "macos-15-xlarge",
+     "vcpus": 5
+    },
+    {
+     "id": "build-npm-package",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 0.5,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "build-manual",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 3.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build Docker image",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 3.9,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Check (tests, exit codes, x86_64-linux)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 4.4,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Check (tests, browser, headless-shell, x86_64-linux)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 4.3,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Build (aarch64-linux)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 3.5,
+     "runner": "ubuntu-24.04-arm",
+     "vcpus": 4
+    },
+    {
+     "id": "Check (tests, browser, x86_64-linux)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 4.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Check (tests, exit codes, aarch64-darwin)",
+     "needs": [],
+     "onPath": false,
+     "blockedMin": 0,
+     "queueMin": 0.1,
+     "workMin": 4,
+     "runner": "macos-15-xlarge",
+     "vcpus": 5
+    },
+    {
+     "id": "Fuzz test (ubuntu-latest)",
+     "needs": [
+      "build-x86_64-linux",
+      "build-aarch64-darwin"
+     ],
+     "onPath": false,
+     "blockedMin": 3.2,
+     "queueMin": 0.1,
+     "workMin": 0.8,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Inspect UI test (external-attach)",
+     "needs": [
+      "build-x86_64-linux"
+     ],
+     "onPath": false,
+     "blockedMin": 3.2,
+     "queueMin": 0.1,
+     "workMin": 0.6,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Fuzz test (macos-15)",
+     "needs": [
+      "build-x86_64-linux",
+      "build-aarch64-darwin"
+     ],
+     "onPath": false,
+     "blockedMin": 3.2,
+     "queueMin": 0.1,
+     "workMin": 0.9,
+     "runner": "macos-15",
+     "vcpus": 3
+    },
+    {
+     "id": "Inspect UI test (external-create-target)",
+     "needs": [
+      "build-x86_64-linux"
+     ],
+     "onPath": false,
+     "blockedMin": 3.2,
+     "queueMin": 0.1,
+     "workMin": 0.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Inspect UI test (managed)",
+     "needs": [
+      "build-x86_64-linux"
+     ],
+     "onPath": false,
+     "blockedMin": 3.2,
+     "queueMin": 0.1,
+     "workMin": 0.7,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Test npm package (macos-15)",
+     "needs": [
+      "build-x86_64-linux",
+      "build-aarch64-darwin",
+      "build-npm-package"
+     ],
+     "onPath": false,
+     "blockedMin": 3.2,
+     "queueMin": 0.1,
+     "workMin": 0.1,
+     "runner": "macos-15",
+     "vcpus": 3
+    },
+    {
+     "id": "Smoke test (macos-15)",
+     "needs": [
+      "build-x86_64-linux",
+      "build-aarch64-darwin"
+     ],
+     "onPath": false,
+     "blockedMin": 3.2,
+     "queueMin": 0.1,
+     "workMin": 0.4,
+     "runner": "macos-15",
+     "vcpus": 3
+    },
+    {
+     "id": "Test npm package (ubuntu-latest)",
+     "needs": [
+      "build-x86_64-linux",
+      "build-aarch64-darwin",
+      "build-npm-package"
+     ],
+     "onPath": false,
+     "blockedMin": 3.2,
+     "queueMin": 0.1,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Smoke test (ubuntu-latest)",
+     "needs": [
+      "build-x86_64-linux",
+      "build-aarch64-darwin"
+     ],
+     "onPath": false,
+     "blockedMin": 3.2,
+     "queueMin": 0.1,
+     "workMin": 0.2,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "Smoke test (docker)",
+     "needs": [
+      "build-docker"
+     ],
+     "onPath": false,
+     "blockedMin": 4,
+     "queueMin": 0.1,
+     "workMin": 1.1,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    },
+    {
+     "id": "all-checks-passed",
+     "needs": [
+      "build-x86_64-linux",
+      "build-aarch64-linux",
+      "build-aarch64-darwin",
+      "build-docker",
+      "check-fmt",
+      "check-clippy",
+      "check-tests-unit",
+      "check-tests-browser",
+      "check-tests-exit-codes",
+      "build-npm-package",
+      "build-manual",
+      "inspect-test",
+      "fuzz-test",
+      "smoke-test",
+      "smoke-test-docker",
+      "test-npm-package"
+     ],
+     "onPath": true,
+     "blockedMin": 7.2,
+     "queueMin": 0.1,
+     "workMin": 0,
+     "runner": "ubuntu-latest",
+     "vcpus": 4
+    }
+   ],
+   "edges": [
+    {
+     "from": "Fuzz test (ubuntu-latest)",
+     "to": "build-x86_64-linux"
+    },
+    {
+     "from": "Fuzz test (ubuntu-latest)",
+     "to": "build-aarch64-darwin"
+    },
+    {
+     "from": "Inspect UI test (external-attach)",
+     "to": "build-x86_64-linux"
+    },
+    {
+     "from": "Fuzz test (macos-15)",
+     "to": "build-x86_64-linux"
+    },
+    {
+     "from": "Fuzz test (macos-15)",
+     "to": "build-aarch64-darwin"
+    },
+    {
+     "from": "Inspect UI test (external-create-target)",
+     "to": "build-x86_64-linux"
+    },
+    {
+     "from": "Inspect UI test (managed)",
+     "to": "build-x86_64-linux"
+    },
+    {
+     "from": "Test npm package (macos-15)",
+     "to": "build-x86_64-linux"
+    },
+    {
+     "from": "Test npm package (macos-15)",
+     "to": "build-aarch64-darwin"
+    },
+    {
+     "from": "Test npm package (macos-15)",
+     "to": "build-npm-package"
+    },
+    {
+     "from": "Smoke test (macos-15)",
+     "to": "build-x86_64-linux"
+    },
+    {
+     "from": "Smoke test (macos-15)",
+     "to": "build-aarch64-darwin"
+    },
+    {
+     "from": "Test npm package (ubuntu-latest)",
+     "to": "build-x86_64-linux"
+    },
+    {
+     "from": "Test npm package (ubuntu-latest)",
+     "to": "build-aarch64-darwin"
+    },
+    {
+     "from": "Test npm package (ubuntu-latest)",
+     "to": "build-npm-package"
+    },
+    {
+     "from": "Smoke test (ubuntu-latest)",
+     "to": "build-x86_64-linux"
+    },
+    {
+     "from": "Smoke test (ubuntu-latest)",
+     "to": "build-aarch64-darwin"
+    },
+    {
+     "from": "Smoke test (docker)",
+     "to": "build-docker"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "build-x86_64-linux"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "build-aarch64-linux"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "build-aarch64-darwin"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "build-docker"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "check-fmt"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "check-clippy"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "check-tests-unit"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "check-tests-browser"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "check-tests-exit-codes"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "build-npm-package"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "build-manual"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "inspect-test"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "fuzz-test"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "smoke-test"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "smoke-test-docker"
+    },
+    {
+     "from": "all-checks-passed",
+     "to": "test-npm-package"
+    }
+   ],
+   "flags": [],
+   "chain": [
+    "Check (tests, browser, aarch64-darwin)",
+    "all-checks-passed"
+   ],
+   "pathMinP50": 7.3,
+   "unknown": []
+  },
+  "thresholds": {
+   "overloadModules": 20,
+   "overloadPackages": 3,
+   "top": 20,
+   "wideInputs": 0.5,
+   "deepChain": 6,
+   "maxFiles": 1000,
+   "maxTaskFiles": 300,
+   "maxReexportDepth": 8
+  },
+  "read": {
+   "files": 0,
+   "calls": 0
+  },
+  "unknown": []
+ },
+ "fixes": [
+  {
+   "text": "Run only what a change can reach: no path filters or affected-only selection on PR workflows",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "3% of PR heads went green only on a rerun: track and fix flakes",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/11-flakes.md",
+   "wait": "down",
+   "bill": "down"
+  },
+  {
+   "text": "p90 is 2.1× p50: find what makes the slow runs slow",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/12-budgets-health-and-spend.md",
+   "wait": "down",
+   "bill": "same"
+  },
+  {
+   "text": "Cancel superseded PR runs: no concurrency with cancel-in-progress",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/04-run-only-what-a-change-can-reach.md",
+   "wait": "same",
+   "bill": "down"
+  },
+  {
+   "text": "Move broad checks to a scheduled sweep",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/05-tiers-what-runs-where.md",
+   "wait": "down",
+   "bill": "down"
+  }
+ ],
+ "notes": [
+  {
+   "text": "No AGENTS.md: agents working here have no instructions, such as how to run one test",
+   "guide": "https://github.com/ref-0/ci-doctor/blob/main/docs/pages/15-the-agent-workflow-around-ci.md"
+  }
+ ],
+ "apiCalls": 34,
+ "read": {
+  "calls": 34,
+  "fromCache": 0
+ }
+}
