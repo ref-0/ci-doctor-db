@@ -36,7 +36,9 @@ const TRANSIENT =
   /HTTP 5\d\d|\b50[0-4]\b|connection (reset|refused)|ECONNRESET|ETIMEDOUT|timed? ?out|unexpected EOF|TLS handshake|no such host|network is unreachable/i;
 export const isTransient = (message: string) => TRANSIENT.test(message);
 
-const sleepSync = (ms: number) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+const sleepSync = (ms: number): void => {
+  Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+};
 
 // `fn`, tried again on a transient failure after 2, 4 and 8 seconds.
 export function withRetry<T>(

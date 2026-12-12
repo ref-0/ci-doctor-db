@@ -37,7 +37,14 @@ function fakeClock(start = T0): Clock & { slept: number[] } {
 }
 
 // A quota that each check spends `perCheck` of, resetting to `limit` on the hour.
-function fakeQuota(clock: Clock, { limit = 5000, start = limit, perCheck = 66 } = {}) {
+function fakeQuota(
+  clock: Clock,
+  {
+    limit = 5000,
+    start = limit,
+    perCheck = 66,
+  }: { limit?: number; start?: number; perCheck?: number } = {},
+) {
   let remaining = start;
   let reset = Math.floor((clock.now() + 3_600_000) / 1000);
   return {

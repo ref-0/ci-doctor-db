@@ -151,7 +151,7 @@ export function render(d: Digest, prev: Digest | null): string {
   if (d.movers.rows.length) {
     for (const m of d.movers.rows) {
       out.push(
-        `- **${m.repo}** ${m.from} → ${m.to}: p50 ${m.wait_p50[0]} → ${m.wait_p50[1]} min (${pct(m.change)}), score ${m.score[0]} → ${m.score[1]}. Changed: ${changed(m.changed)}.`,
+        `- **${m.repo}** ${m.from} → ${m.to}: p50 ${m.wait_p50[0]} → ${m.wait_p50[1]} min (${pct(m.change ?? 0)}), score ${m.score[0]} → ${m.score[1]}. Changed: ${changed(m.changed)}.`,
       );
     }
   } else out.push(`None: ${d.movers.note}.`);
