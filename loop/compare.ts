@@ -581,7 +581,7 @@ export function compare(
       `SELECT (SELECT COUNT(*) FROM repos) AS repos, (SELECT COUNT(*) FROM reports) AS reports,
               (SELECT COUNT(*) FROM reports WHERE seq = 0) AS measured, (SELECT COUNT(*) FROM checks) AS checks`,
     )
-    .get() as Row;
+    .get() as { repos: number; reports: number; measured: number; checks: number };
   const { noise, movers } = noiseAndMovers(db);
 
   return {

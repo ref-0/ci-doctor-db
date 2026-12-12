@@ -35,7 +35,6 @@ const FIXTURE = JSON.parse(
 const SCRATCH = process.env.LOOP_TEST_DIR ?? join(homedir(), '.cache', 'ci-loop-measure');
 const T0 = Date.parse('2026-11-29T09:00:00Z');
 const STOP = Date.parse('2026-11-29T13:00:00Z');
-const OLD = 'a'.repeat(64);
 const NEW = 'b'.repeat(64);
 
 const fakeClock = (start = T0): Clock => {
