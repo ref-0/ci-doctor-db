@@ -11,9 +11,20 @@ const ROOT = join(import.meta.dirname, '..');
 export function appToken(): string {
   const token = withRetry(() => {
     try {
-      return execFileSync('node', [join(ROOT, 'token.ts')], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], env: childEnv() }).trim();
+      return execFileSync('node', [join(ROOT, 'token.ts')], {
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'pipe'],
+        env: childEnv(),
+      }).trim();
     } catch (e) {
-      throw new Error(`token.ts: ${String((e as { stderr?: string }).stderr ?? '').trim().split('\n').at(-1) || (e as Error).message.split('\n')[0]}`);
+      throw new Error(
+        `token.ts: ${
+          String((e as { stderr?: string }).stderr ?? '')
+            .trim()
+            .split('\n')
+            .at(-1) || (e as Error).message.split('\n')[0]
+        }`,
+      );
     }
   });
   if (!token) throw new Error('token.ts printed no token');
@@ -21,13 +32,17 @@ export function appToken(): string {
 }
 
 // A read worth trying again: GitHub's 5xx, or the connection going.
-const TRANSIENT = /HTTP 5\d\d|\b50[0-4]\b|connection (reset|refused)|ECONNRESET|ETIMEDOUT|timed? ?out|unexpected EOF|TLS handshake|no such host|network is unreachable/i;
+const TRANSIENT =
+  /HTTP 5\d\d|\b50[0-4]\b|connection (reset|refused)|ECONNRESET|ETIMEDOUT|timed? ?out|unexpected EOF|TLS handshake|no such host|network is unreachable/i;
 export const isTransient = (message: string) => TRANSIENT.test(message);
 
 const sleepSync = (ms: number) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
 
 // `fn`, tried again on a transient failure after 2, 4 and 8 seconds.
-export function withRetry<T>(fn: () => T, { tries = 4, baseMs = 2_000, sleep = sleepSync, log = (_: string) => {} } = {}): T {
+export function withRetry<T>(
+  fn: () => T,
+  { tries = 4, baseMs = 2_000, sleep = sleepSync, log = (_: string) => {} } = {},
+): T {
   for (let attempt = 1; ; attempt++) {
     try {
       return fn();
@@ -41,25 +56,45 @@ export function withRetry<T>(fn: () => T, { tries = 4, baseMs = 2_000, sleep = s
   }
 }
 
-function gh(token: string, path: string, fields: Record<string, string | number> = {}, method = 'GET'): any {
+function gh(
+  token: string,
+  path: string,
+  fields: Record<string, string | number> = {},
+  method = 'GET',
+): any {
   return withRetry(() => ghOnce(token, path, fields, method));
 }
 
-function ghOnce(token: string, path: string, fields: Record<string, string | number>, method: string): any {
+function ghOnce(
+  token: string,
+  path: string,
+  fields: Record<string, string | number>,
+  method: string,
+): any {
   const args = ['api', '--hostname=github.com', '-X', method, path];
-  for (const [k, v] of Object.entries(fields)) args.push(typeof v === 'number' ? '-F' : '-f', `${k}=${v}`);
+  for (const [k, v] of Object.entries(fields))
+    args.push(typeof v === 'number' ? '-F' : '-f', `${k}=${v}`);
   try {
     const out = execFileSync('gh', args, {
       encoding: 'utf8',
       maxBuffer: 64 << 20,
       stdio: ['ignore', 'pipe', 'pipe'],
-      env: childEnv({ GH_TOKEN: token, GH_PROMPT_DISABLED: '1', GH_NO_UPDATE_NOTIFIER: '1', GH_TELEMETRY: 'false' }),
+      env: childEnv({
+        GH_TOKEN: token,
+        GH_PROMPT_DISABLED: '1',
+        GH_NO_UPDATE_NOTIFIER: '1',
+        GH_TELEMETRY: 'false',
+      }),
     });
     return JSON.parse(out);
   } catch (e) {
     // gh's own message, not the command line, which holds the whole GraphQL query.
     const err = e as { stderr?: string; stdout?: string; message: string };
-    const why = String(err.stderr ?? '').trim().split('\n').at(-1) || err.message.split('\n')[0];
+    const why =
+      String(err.stderr ?? '')
+        .trim()
+        .split('\n')
+        .at(-1) || err.message.split('\n')[0];
     throw Object.assign(new Error(`gh api ${path}: ${why}`), { stdout: err.stdout });
   }
 }
@@ -93,12 +128,20 @@ export const PR_EVENTS = ['pull_request', 'pull_request_target'] as const;
 // Whether any pull-request run was created at or after `since`, an ISO time, from the runs list filtered by event and
 // date, one result a page: one core call when a `pull_request` run is there, two when it asks for
 // `pull_request_target` too. A read that fails throws, after withRetry's tries.
-export function prRunsSince(token: string, repo: string, since: string): { changed: boolean; calls: number } {
+export function prRunsSince(
+  token: string,
+  repo: string,
+  since: string,
+): { changed: boolean; calls: number } {
   const created = `>=${since.replace(/\.\d+Z$/, 'Z')}`;
   let calls = 0;
   for (const event of PR_EVENTS) {
     calls++;
-    if ((gh(token, `repos/${repo}/actions/runs`, { event, created, per_page: 1 }).total_count ?? 0) > 0) return { changed: true, calls };
+    if (
+      (gh(token, `repos/${repo}/actions/runs`, { event, created, per_page: 1 }).total_count ?? 0) >
+      0
+    )
+      return { changed: true, calls };
   }
   return { changed: false, calls };
 }
@@ -165,7 +208,13 @@ export function liveGitHub(token: string) {
     },
     prRuns(repo, since) {
       calls.core++;
-      return gh(token, `repos/${repo}/actions/runs`, { event: 'pull_request', created: `>=${since}`, per_page: 1 }).total_count ?? 0;
+      return (
+        gh(token, `repos/${repo}/actions/runs`, {
+          event: 'pull_request',
+          created: `>=${since}`,
+          per_page: 1,
+        }).total_count ?? 0
+      );
     },
   };
   return { api, calls };
