@@ -22,16 +22,40 @@ export const PLACEHOLDER_THRESHOLD = 0.25;
 
 // Practices stored as 0/1. `workflows` is a count and the three named ones are text: they're traits, not effects.
 export const FLAGS = [
-  'cancel_in_progress', 'path_filters', 'affected', 'draft_skip', 'merge_queue', 'scheduled', 'dep_cache',
-  'remote_cache', 'compiler_cache', 'frozen_install', 'shards_configured', 'timeouts', 'fast_lint', 'eslint',
-  'test_results', 'dep_bots_batched', 'agent_rules', 'pre_commit',
+  'cancel_in_progress',
+  'path_filters',
+  'affected',
+  'draft_skip',
+  'merge_queue',
+  'scheduled',
+  'dep_cache',
+  'remote_cache',
+  'compiler_cache',
+  'frozen_install',
+  'shards_configured',
+  'timeouts',
+  'fast_lint',
+  'eslint',
+  'test_results',
+  'dep_bots_batched',
+  'agent_rules',
+  'pre_commit',
 ] as const;
 export const NAMED_TRAITS = ['package_manager', 'test_runner', 'task_runner'] as const;
 const PRACTICES = ['workflows', ...FLAGS, ...NAMED_TRAITS] as const;
 
 // Runner providers the scorer names from job labels; anything else is a raw label it didn't recognise.
 export const KNOWN_RUNNERS = new Set([
-  'Blacksmith', 'Depot', 'Namespace', 'BuildJet', 'WarpBuild', 'Ubicloud', 'RunsOn', 'self-hosted', 'GitHub larger', 'GitHub-hosted',
+  'Blacksmith',
+  'Depot',
+  'Namespace',
+  'BuildJet',
+  'WarpBuild',
+  'Ubicloud',
+  'RunsOn',
+  'self-hosted',
+  'GitHub larger',
+  'GitHub-hosted',
 ]);
 
 type Row = Record<string, any>;
@@ -46,15 +70,22 @@ export function pct(xs: number[], p: number): number | null {
 }
 
 const round = (x: number | null, d = 1) => (x === null ? null : Math.round(x * 10 ** d) / 10 ** d);
-const spread = (xs: number[], d = 1): Spread => ({ p10: round(pct(xs, 10), d), p50: round(pct(xs, 50), d), p90: round(pct(xs, 90), d) });
-const values = (rows: Row[], col: string) => rows.map((r) => r[col]).filter((v) => typeof v === 'number');
+const spread = (xs: number[], d = 1): Spread => ({
+  p10: round(pct(xs, 10), d),
+  p50: round(pct(xs, 50), d),
+  p90: round(pct(xs, 90), d),
+});
+const values = (rows: Row[], col: string) =>
+  rows.map((r) => r[col]).filter((v) => typeof v === 'number');
 const stackOf = (r: Row) => JSON.parse(r.stack ?? '{}');
 const mainRunner = (r: Row): string | null => stackOf(r).runners?.[0]?.[0] ?? null;
 
 function count<T>(xs: T[], key: (x: T) => string): { value: string; n: number }[] {
   const m = new Map<string, number>();
   for (const x of xs) m.set(key(x), (m.get(key(x)) ?? 0) + 1);
-  return [...m].map(([value, n]) => ({ value, n })).sort((a, b) => b.n - a.n || a.value.localeCompare(b.value));
+  return [...m]
+    .map(([value, n]) => ({ value, n }))
+    .sort((a, b) => b.n - a.n || a.value.localeCompare(b.value));
 }
 
 // ---------- labels: calibrate.py's trusted set ----------
@@ -68,26 +99,30 @@ export function parseCsv(text: string): Record<string, string>[] {
   for (let i = 0; i < text.length; i++) {
     const c = text[i];
     if (quoted) {
-      if (c === '"' && text[i + 1] === '"') (field += '"'), i++;
+      if (c === '"' && text[i + 1] === '"') ((field += '"'), i++);
       else if (c === '"') quoted = false;
       else field += c;
     } else if (c === '"') quoted = true;
-    else if (c === ',') row.push(field), (field = '');
+    else if (c === ',') (row.push(field), (field = ''));
     else if (c === '\n' || c === '\r') {
       if (c === '\r' && text[i + 1] === '\n') i++;
-      row.push(field), rows.push(row), (row = []), (field = '');
+      (row.push(field), rows.push(row), (row = []), (field = ''));
     } else field += c;
   }
-  if (field || row.length) row.push(field), rows.push(row);
+  if (field || row.length) (row.push(field), rows.push(row));
 
   const [head, ...body] = rows;
-  return body.filter((r) => r.length > 1).map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ''])));
+  return body
+    .filter((r) => r.length > 1)
+    .map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ''])));
 }
 
 // As calibration/calib.py's trust(): research.csv's fast and slow labels, less the well-run slice and every repo
 // sets.py distrusts or reports apart. sets.py is the one list; its quoted owner/name strings are read from it.
 export function trustedLabels(researchCsv: string, setsPy: string): Labels {
-  const excluded = new Set([...setsPy.matchAll(/'([\w.-]+\/[\w.-]+)'/g)].map((m) => m[1].toLowerCase()));
+  const excluded = new Set(
+    [...setsPy.matchAll(/'([\w.-]+\/[\w.-]+)'/g)].map((m) => m[1].toLowerCase()),
+  );
   const labels: Labels = new Map();
   for (const r of parseCsv(researchCsv)) {
     const repo = r.repo?.toLowerCase();
@@ -102,7 +137,9 @@ export function trustedLabels(researchCsv: string, setsPy: string): Labels {
 
 function latestScored(db: DatabaseSync): Row[] {
   return db
-    .prepare(`SELECT r.* FROM repos p JOIN reports r ON r.id = p.latest_report WHERE r.score IS NOT NULL ORDER BY r.repo`)
+    .prepare(
+      `SELECT r.* FROM repos p JOIN reports r ON r.id = p.latest_report WHERE r.score IS NOT NULL ORDER BY r.repo`,
+    )
     .all() as Row[];
 }
 
@@ -134,14 +171,17 @@ export function cohorts(scored: Row[]) {
   let skippedTraits = 0;
   for (const [k, members] of groups) {
     if (members.length < MIN_COHORT) {
-      skipped++, (skippedRepos += members.length);
+      (skipped++, (skippedRepos += members.length));
       continue;
     }
     const [size, language] = k.split('\u0000');
     const byTrait = new Map<string, Row[]>();
-    for (const r of members) for (const t of traits(r)) byTrait.set(t, [...(byTrait.get(t) ?? []), r]);
+    for (const r of members)
+      for (const t of traits(r)) byTrait.set(t, [...(byTrait.get(t) ?? []), r]);
     const traitRows = [];
-    for (const [trait, withIt] of [...byTrait].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))) {
+    for (const [trait, withIt] of [...byTrait].sort(
+      (a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]),
+    )) {
       if (withIt.length < MIN_COHORT) {
         skippedTraits++;
         continue;
@@ -151,7 +191,9 @@ export function cohorts(scored: Row[]) {
     rows.push({ size, language, n: members.length, ...metrics(members), traits: traitRows });
   }
 
-  rows.sort((a, b) => b.n - a.n || a.size.localeCompare(b.size) || a.language.localeCompare(b.language));
+  rows.sort(
+    (a, b) => b.n - a.n || a.size.localeCompare(b.size) || a.language.localeCompare(b.language),
+  );
   return {
     min_n: MIN_COHORT,
     rows,
@@ -170,7 +212,8 @@ function lastTwoMeasured(db: DatabaseSync): [Row, Row][] {
     )
     .all() as Row[];
   const pairs: [Row, Row][] = [];
-  for (let i = 0; i + 1 < rows.length; i++) if (rows[i].repo === rows[i + 1].repo) pairs.push([rows[i], rows[i + 1]]);
+  for (let i = 0; i + 1 < rows.length; i++)
+    if (rows[i].repo === rows[i + 1].repo) pairs.push([rows[i], rows[i + 1]]);
   return pairs;
 }
 
@@ -185,18 +228,28 @@ export function changes(a: Row, b: Row) {
   const sa = stackOf(a);
   const sb = stackOf(b);
   const stack: Record<string, [unknown, unknown]> = {};
-  const langs = (s: Row) => (s.languages ?? []).filter(([, pct]: [string, number]) => pct >= 5).map(([n]: [string]) => n);
-  const ecosystems = (s: Row) => Object.entries(s.packages ?? {}).filter(([, n]) => (n as number) > 0).map(([k]) => k).sort();
+  const langs = (s: Row) =>
+    (s.languages ?? []).filter(([, pct]: [string, number]) => pct >= 5).map(([n]: [string]) => n);
+  const ecosystems = (s: Row) =>
+    Object.entries(s.packages ?? {})
+      .filter(([, n]) => (n as number) > 0)
+      .map(([k]) => k)
+      .sort();
   if (!same(langs(sa), langs(sb))) stack.languages = [langs(sa), langs(sb)];
   if (!same(ecosystems(sa), ecosystems(sb))) stack.packages = [ecosystems(sa), ecosystems(sb)];
-  if (!same([...(sa.agentFiles ?? [])].sort(), [...(sb.agentFiles ?? [])].sort())) stack.agentFiles = [sa.agentFiles, sb.agentFiles];
+  if (!same([...(sa.agentFiles ?? [])].sort(), [...(sb.agentFiles ?? [])].sort()))
+    stack.agentFiles = [sa.agentFiles, sb.agentFiles];
 
   const providers = (s: Row) => (s.runners ?? []).map(([p]: [string]) => p).sort();
   const runners: Record<string, [unknown, unknown]> = {};
   if (!same(providers(sa), providers(sb))) runners.providers = [providers(sa), providers(sb)];
 
   const window: Record<string, [unknown, unknown]> = {};
-  for (const [k, col] of [['days', 'window_days'], ['runs', 'window_runs'], ['truncated', 'window_truncated']]) {
+  for (const [k, col] of [
+    ['days', 'window_days'],
+    ['runs', 'window_runs'],
+    ['truncated', 'window_truncated'],
+  ]) {
     if (!same(a[col], b[col])) window[k] = [a[col], b[col]];
   }
 
@@ -206,15 +259,23 @@ export function changes(a: Row, b: Row) {
 const relative = (from: number, to: number) => (to - from) / from;
 
 export function noiseAndMovers(db: DatabaseSync) {
-  const pairs = lastTwoMeasured(db).filter(([a, b]) => a.wait_p50 > 0 && typeof b.wait_p50 === 'number');
+  const pairs = lastTwoMeasured(db).filter(
+    ([a, b]) => a.wait_p50 > 0 && typeof b.wait_p50 === 'number',
+  );
 
   const steady = pairs.filter(([a, b]) => {
     const c = changes(a, b);
-    return !Object.keys(c.practices).length && !Object.keys(c.stack).length && !Object.keys(c.runners).length;
+    return (
+      !Object.keys(c.practices).length &&
+      !Object.keys(c.stack).length &&
+      !Object.keys(c.runners).length
+    );
   });
   const waitMoves = steady.map(([a, b]) => Math.abs(relative(a.wait_p50, b.wait_p50)));
   // Measured reports' own scores: one from before a recalibration keeps its older scale until it's rescored.
-  const scoreMoves = steady.filter(([a, b]) => a.score !== null && b.score !== null).map(([a, b]) => Math.abs(b.score - a.score));
+  const scoreMoves = steady
+    .filter(([a, b]) => a.score !== null && b.score !== null)
+    .map(([a, b]) => Math.abs(b.score - a.score));
   const placeholder = steady.length < MIN_NOISE;
   const threshold = placeholder ? PLACEHOLDER_THRESHOLD : (pct(waitMoves, 90) as number);
   const noise = {
@@ -226,7 +287,12 @@ export function noiseAndMovers(db: DatabaseSync) {
     note: placeholder
       ? `${steady.length} repos with two measured reports and no change in practices or stack, under the ${MIN_NOISE} needed: the movers threshold is a fixed ${PLACEHOLDER_THRESHOLD * 100}%, a placeholder`
       : `the movers threshold is the p90 of |relative p50 change| over ${steady.length} unchanged repos`,
-    repos: steady.map(([a, b]) => ({ repo: a.repo, from: a.date, to: b.date, change: round(relative(a.wait_p50, b.wait_p50), 3) })),
+    repos: steady.map(([a, b]) => ({
+      repo: a.repo,
+      from: a.date,
+      to: b.date,
+      change: round(relative(a.wait_p50, b.wait_p50), 3),
+    })),
   };
 
   const movers = pairs
@@ -260,24 +326,34 @@ export function noiseAndMovers(db: DatabaseSync) {
 const reason = (s: string | null) => (s ?? 'no reason given').replace(/\d+(\.\d+)?/g, 'N');
 
 export function probeHealth(db: DatabaseSync, scored: Row[], since: string | null) {
-  const checks = db.prepare(`SELECT * FROM checks WHERE ? IS NULL OR at > ? ORDER BY at`).all(since, since) as Row[];
+  const checks = db
+    .prepare(`SELECT * FROM checks WHERE ? IS NULL OR at > ? ORDER BY at`)
+    .all(since, since) as Row[];
   const failed = checks.filter((c) => c.report === null);
   const unscored = checks.filter((c) => c.report !== null && !c.scored);
 
   const timed = (rows: Row[]) => {
     const read = rows.filter((r) => r.logs_read > 0);
     const parsed = rows.filter((r) => r.files_timed > 0);
-    return { n: rows.length, logs_read: read.length, timed: parsed.length, share: rows.length ? round(parsed.length / rows.length, 3) : null };
+    return {
+      n: rows.length,
+      logs_read: read.length,
+      timed: parsed.length,
+      share: rows.length ? round(parsed.length / rows.length, 3) : null,
+    };
   };
   const by = (key: (r: Row) => string) => {
     const groups = new Map<string, Row[]>();
     for (const r of scored) groups.set(key(r), [...(groups.get(key(r)) ?? []), r]);
-    return [...groups].map(([value, rows]) => ({ value, ...timed(rows) })).sort((a, b) => b.n - a.n || a.value.localeCompare(b.value));
+    return [...groups]
+      .map(([value, rows]) => ({ value, ...timed(rows) }))
+      .sort((a, b) => b.n - a.n || a.value.localeCompare(b.value));
   };
 
   const runnerLabels = new Map<string, number>();
   for (const r of scored) {
-    for (const [p] of stackOf(r).runners ?? []) if (!KNOWN_RUNNERS.has(p)) runnerLabels.set(p, (runnerLabels.get(p) ?? 0) + 1);
+    for (const [p] of stackOf(r).runners ?? [])
+      if (!KNOWN_RUNNERS.has(p)) runnerLabels.set(p, (runnerLabels.get(p) ?? 0) + 1);
   }
   const noRunner = scored.filter((r) => !r.test_runner);
   const calls = values(scored, 'api_calls');
@@ -297,8 +373,13 @@ export function probeHealth(db: DatabaseSync, scored: Row[], since: string | nul
       by_language: by((r) => r.language ?? 'unknown'),
     },
     unrecognised: {
-      runner_labels: [...runnerLabels].map(([label, repos]) => ({ label, repos })).sort((a, b) => b.repos - a.repos || a.label.localeCompare(b.label)),
-      no_test_runner: { n: noRunner.length, by_language: count(noRunner, (r) => r.language ?? 'unknown') },
+      runner_labels: [...runnerLabels]
+        .map(([label, repos]) => ({ label, repos }))
+        .sort((a, b) => b.repos - a.repos || a.label.localeCompare(b.label)),
+      no_test_runner: {
+        n: noRunner.length,
+        by_language: count(noRunner, (r) => r.language ?? 'unknown'),
+      },
     },
     // GitHub's runs list stops at 1,000: a truncated window is a busy repo judged on fewer days.
     windows: {
@@ -325,16 +406,28 @@ export function scoreHealth(scored: Row[], labels: Labels, previous: Row | null)
   const fastOk = fast.filter((r) => r.score >= 75);
   const slowOk = slow.filter((r) => r.score < 50);
   const misses = [
-    ...fast.filter((r) => r.score < 75).map((r) => ({ repo: r.repo, label: 'fast', score: r.score, wait_p50: round(r.wait_p50) })),
-    ...slow.filter((r) => r.score >= 50).map((r) => ({ repo: r.repo, label: 'slow', score: r.score, wait_p50: round(r.wait_p50) })),
+    ...fast
+      .filter((r) => r.score < 75)
+      .map((r) => ({ repo: r.repo, label: 'fast', score: r.score, wait_p50: round(r.wait_p50) })),
+    ...slow
+      .filter((r) => r.score >= 50)
+      .map((r) => ({ repo: r.repo, label: 'slow', score: r.score, wait_p50: round(r.wait_p50) })),
   ];
   const scores = values(scored, 'score');
   const distribution = { n: scores.length, ...spread(scores, 0), bands: bands(scores) };
 
   return {
     separation: {
-      fast: { n: fast.length, at75: fastOk.length, share: fast.length ? round(fastOk.length / fast.length, 3) : null },
-      slow: { n: slow.length, under50: slowOk.length, share: slow.length ? round(slowOk.length / slow.length, 3) : null },
+      fast: {
+        n: fast.length,
+        at75: fastOk.length,
+        share: fast.length ? round(fastOk.length / fast.length, 3) : null,
+      },
+      slow: {
+        n: slow.length,
+        under50: slowOk.length,
+        share: slow.length ? round(slowOk.length / slow.length, 3) : null,
+      },
       misses,
       labels: labels.size,
       note: 'trusted labels as calibration/calib.py takes them: research.csv less the well-run slice and sets.py',
@@ -347,15 +440,25 @@ export function scoreHealth(scored: Row[], labels: Labels, previous: Row | null)
 // Within each cohort of 10 or more, the p50 wait with each practice and without it.
 export function practiceEffects(scored: Row[]) {
   const groups = new Map<string, Row[]>();
-  for (const r of scored) groups.set(`${r.size}\u0000${r.language}`, [...(groups.get(`${r.size}\u0000${r.language}`) ?? []), r]);
+  for (const r of scored)
+    groups.set(`${r.size}\u0000${r.language}`, [
+      ...(groups.get(`${r.size}\u0000${r.language}`) ?? []),
+      r,
+    ]);
 
   const rows = [];
   for (const [k, members] of groups) {
     if (members.length < MIN_EFFECT_COHORT) continue;
     const [size, language] = k.split('\u0000');
     for (const f of FLAGS) {
-      const withIt = values(members.filter((r) => r[f] === 1), 'wait_p50');
-      const without = values(members.filter((r) => r[f] === 0), 'wait_p50');
+      const withIt = values(
+        members.filter((r) => r[f] === 1),
+        'wait_p50',
+      );
+      const without = values(
+        members.filter((r) => r[f] === 0),
+        'wait_p50',
+      );
       if (!withIt.length || !without.length) continue;
       const w = pct(withIt, 50) as number;
       const wo = pct(without, 50) as number;
@@ -373,7 +476,8 @@ export function practiceEffects(scored: Row[]) {
   }
 
   // Strongest first: the larger |log ratio|, either way, among those with enough on both sides.
-  const strength = (r: { ratio: number | null; ranked: boolean }) => (r.ranked && r.ratio ? Math.abs(Math.log(r.ratio)) : -1);
+  const strength = (r: { ratio: number | null; ranked: boolean }) =>
+    r.ranked && r.ratio ? Math.abs(Math.log(r.ratio)) : -1;
   rows.sort((a, b) => strength(b) - strength(a) || b.cohort_n - a.cohort_n);
   return {
     min_cohort: MIN_EFFECT_COHORT,
@@ -407,16 +511,28 @@ export function hints(db: DatabaseSync) {
       kind: hs[0]!.kind,
       hints: hs.length,
       repos: byRepo.length,
-      examples: byRepo.slice(0, 3).map(({ value }) => ({ repo: value, path: hs.find((h) => h.repo === value)!.path })),
+      examples: byRepo
+        .slice(0, 3)
+        .map(({ value }) => ({ repo: value, path: hs.find((h) => h.repo === value)!.path })),
     };
   });
-  rows.sort((a, b) => b.hints - a.hints || b.repos - a.repos || a.practice.localeCompare(b.practice) || a.kind.localeCompare(b.kind));
+  rows.sort(
+    (a, b) =>
+      b.hints - a.hints ||
+      b.repos - a.repos ||
+      a.practice.localeCompare(b.practice) ||
+      a.kind.localeCompare(b.kind),
+  );
   return { n: all.length, repos: new Set(all.map((h) => h.repo)).size, rows };
 }
 
 function adoption(db: DatabaseSync) {
   const rows = db.prepare(`SELECT * FROM adoption ORDER BY first_seen, repo`).all() as Row[];
-  return { n: rows.length, rows, note: rows.length ? `${rows.length} adoption signals` : 'no adoption signals yet' };
+  return {
+    n: rows.length,
+    rows,
+    note: rows.length ? `${rows.length} adoption signals` : 'no adoption signals yet',
+  };
 }
 
 // ---------- the digest ----------
@@ -432,12 +548,19 @@ export function previousDigest(dir: string, date: string): Row | null {
 
 // When the previous digest was made, which "since" in a digest means. One made before digests kept their time has only
 // its date.
-export const digestSince = (previous: Row | null): string | null => previous?.made_at ?? previous?.date ?? null;
+export const digestSince = (previous: Row | null): string | null =>
+  previous?.made_at ?? previous?.date ?? null;
 
 // Reports measured or imported since `since`, by their checks' times: the measure run's are ISO times, an import's the
 // report's date. A rescore isn't a check, so it isn't counted.
 export function newReports(db: DatabaseSync, since: string | null): number {
-  return (db.prepare(`SELECT COUNT(*) AS n FROM checks WHERE report IS NOT NULL AND (? IS NULL OR at > ?)`).get(since, since) as { n: number }).n;
+  return (
+    db
+      .prepare(
+        `SELECT COUNT(*) AS n FROM checks WHERE report IS NOT NULL AND (? IS NULL OR at > ?)`,
+      )
+      .get(since, since) as { n: number }
+  ).n;
 }
 
 // Why there's no digest this time, when there's a previous one and no report newer than it: the one line both scripts
@@ -447,7 +570,10 @@ export function noDigest(db: DatabaseSync, previous: Row | null): string | null 
   return `no digest: no report is newer than the ${previous.date} digest, made ${digestSince(previous)}`;
 }
 
-export function compare(db: DatabaseSync, opts: { date: string; labels: Labels; previous: Row | null; now?: number }) {
+export function compare(
+  db: DatabaseSync,
+  opts: { date: string; labels: Labels; previous: Row | null; now?: number },
+) {
   const since = digestSince(opts.previous);
   const scored = latestScored(db);
   const totals = db
@@ -455,7 +581,7 @@ export function compare(db: DatabaseSync, opts: { date: string; labels: Labels; 
       `SELECT (SELECT COUNT(*) FROM repos) AS repos, (SELECT COUNT(*) FROM reports) AS reports,
               (SELECT COUNT(*) FROM reports WHERE seq = 0) AS measured, (SELECT COUNT(*) FROM checks) AS checks`,
     )
-    .get() as Row;
+    .get() as { repos: number; reports: number; measured: number; checks: number };
   const { noise, movers } = noiseAndMovers(db);
 
   return {
@@ -488,7 +614,10 @@ if (import.meta.main) {
   const date = arg('--date') ?? today();
   const out = arg('--out') ?? DEFAULT_OUT;
   const db = open(arg('--db') ?? DEFAULT_DB);
-  const labels = trustedLabels(readFileSync(arg('--labels') ?? DEFAULT_LABELS, 'utf8'), readFileSync(arg('--sets') ?? DEFAULT_SETS, 'utf8'));
+  const labels = trustedLabels(
+    readFileSync(arg('--labels') ?? DEFAULT_LABELS, 'utf8'),
+    readFileSync(arg('--sets') ?? DEFAULT_SETS, 'utf8'),
+  );
 
   const previous = previousDigest(out, date);
   const none = noDigest(db, previous);
@@ -503,5 +632,7 @@ if (import.meta.main) {
   mkdirSync(out, { recursive: true });
   const file = join(out, `${date}.json`);
   writeFileSync(file, JSON.stringify(digest, null, 2) + '\n');
-  console.log(`${file}: ${digest.totals.scored} scored repos, ${digest.cohorts.rows.length} cohorts, ${digest.movers.rows.length} movers, noise n ${digest.noise.n}`);
+  console.log(
+    `${file}: ${digest.totals.scored} scored repos, ${digest.cohorts.rows.length} cohorts, ${digest.movers.rows.length} movers, noise n ${digest.noise.n}`,
+  );
 }

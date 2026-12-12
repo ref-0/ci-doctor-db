@@ -1,0 +1,18 @@
+{
+  // The maintained sources Node runs as they are: the weekly run in loop/ and the submission check, with their tests.
+  // The research scripts at the root and card/, its own package, stay out.
+  "extends": "@ref0/workspace/tsconfig/node-next.json",
+  "compilerOptions": {
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    // Off until loop/ types its database rows and indexed reads: the preset's two would add 35 errors there.
+    "exactOptionalPropertyTypes": false,
+    "lib": ["ES2024"],
+    "noEmit": true,
+    "noUncheckedIndexedAccess": false,
+    "target": "ES2024",
+    "types": ["node"]
+  },
+  "include": ["loop/**/*.ts", "submission/**/*.ts", "scorer.ts", "vite.config.ts"],
+  "exclude": ["loop/test/fixtures*/**"]
+}
