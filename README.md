@@ -70,7 +70,7 @@ node loop/prune.ts --dry-run                         # list what 14-day cache re
 
 ### The weekly run
 
-The weekly run scores with ci-doctor's `main` branch from its own checkout and uses the `ref0-ci-doctor` GitHub App token. It starts on Sunday at 02:00 and runs for 11 hours by default, controlled by `--hours`. A lock file at `logs/measure.lock` allows one run at a time and prevents overlap with `loop/reread.ts`.
+The weekly run scores with ci-doctor's `main` branch from its own checkout and uses the `ref0-ci-doctor` GitHub App token. It starts on Sunday at 02:00 and runs for 11 hours by default, controlled by `--hours`. The scheduled job runs `node loop/measure.ts --push --prune`. A lock file at `logs/measure.lock` allows one run at a time and prevents overlap with `loop/reread.ts`.
 
 Each run works through these steps:
 
