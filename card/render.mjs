@@ -7,7 +7,6 @@
 //   node render.mjs compare a/b c/d [e/f]  → compare-b-d.png           (2 or 3 repos head to head)
 import { Resvg } from '@resvg/resvg-js';
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
-import { createRequire } from 'node:module';
 import satori from 'satori';
 import { scoreColour } from '../colour.ts';
 import { grade } from '../scorer.ts';
@@ -52,38 +51,24 @@ const fail = (message) => {
   throw new Error(message);
 };
 
-// A tiny h() so the cards read like JSX.
+// A tiny h() so the cards read like JSX. Sizes include padding and borders, and nothing shrinks to fit.
 const h = (type, props = {}, ...children) => ({
   type,
-  props: { ...props, children: children.flat().filter((c) => c !== false && c != null) },
+  props: {
+    ...props,
+    style: { boxSizing: 'border-box', flexShrink: 0, ...props.style },
+    children: children.flat().filter((c) => c !== false && c != null),
+  },
 });
 const box = (style, ...children) => h('div', { style: { display: 'flex', ...style } }, ...children);
 const text = (style, s) => h('div', { style: { display: 'flex', ...style } }, String(s));
-// A run of text whose [bracketed] parts are bold and in full ink.
-// Satori lays each word out at its unkerned width but draws it kerned, so a word with kerning pairs ("Top", "average") leaves a gap after it.
-// Each word is set on its own and pulled back by the kerning it loses, read from the same font files.
-const opentype = createRequire(import.meta.url)('@shuding/opentype.js');
-const faces = Object.fromEntries(
-  fonts
-    .filter((f) => f.name === 'Host Grotesk')
-    .map((f) => [
-      f.weight,
-      opentype.parse(f.data.buffer.slice(f.data.byteOffset, f.data.byteOffset + f.data.length)),
-    ]),
-);
-const kernLoss = (word, size, weight) =>
-  faces[weight].getAdvanceWidth(word, size, { kerning: true }) -
-  faces[weight].getAdvanceWidth(word, size, { kerning: false });
-const kerned = (str, size, weight) =>
-  str.split(/(?<= )/).map((w) => text({ marginRight: kernLoss(w.trimEnd(), size, weight) }, w));
-// Muted words with bracketed parts bold in full ink, at the size the parent sets.
-const line = (parts, size, color = C.muted) =>
-  box(
-    { color, whiteSpace: 'pre' },
-    ...parts.flatMap((p) =>
-      Array.isArray(p)
-        ? box({ fontWeight: 700, color: C.ink }, ...kerned(p[0], size, 700))
-        : kerned(p, size, 400),
+// Muted text with its [bracketed] parts bold in full ink, on one line at the size the parent sets.
+const line = (parts, color = C.muted) =>
+  h(
+    'div',
+    { style: { color, whiteSpace: 'pre' } },
+    ...parts.map((p) =>
+      Array.isArray(p) ? h('span', { style: { fontWeight: 700, color: C.ink } }, p[0]) : p,
     ),
   );
 const minutes = (m) => `${m.toFixed(1)} min`;
@@ -114,7 +99,7 @@ const arrow = (size, color = C.ink) =>
   });
 
 // One emoji by band: fast and up, ok, slow, drawn from Twemoji SVGs since Satori has no emoji font.
-// Each sits on the text's baseline and is raised so its drawing's centre meets the capitals' centre (cap height 0.7 em).
+// Each sits at the foot of the text's line and is raised so its drawing's centre meets the capitals' centre (cap height 0.7 em).
 // The turtle fills only the bottom half of its box, so it is drawn larger and raised more.
 const mood = (s) => (s >= 75 ? '1f525' : s >= 50 ? '1f610' : '1f422');
 const emoji = (code) =>
@@ -134,7 +119,7 @@ const moodIcon = (score, fontSize) => icon(mood(score), fontSize);
 const MEDALS = ['1f947', '1f948', '1f949'];
 const named = (name, score, style, code = score == null ? null : mood(score)) =>
   box(
-    { alignItems: 'baseline', gap: Math.round(style.fontSize * 0.35) },
+    { alignItems: 'flex-end', gap: Math.round(style.fontSize * 0.35) },
     text(style, name),
     code == null ? null : icon(code, style.fontSize),
   );
@@ -327,11 +312,11 @@ const repoCard = (me) => {
     ),
     footer(
       box(
-        { alignItems: 'baseline', gap: 12 },
+        { alignItems: 'flex-end', gap: 12 },
         glyph('timer', 32),
-        line([[me.wait.p50.toFixed(1)], ' min · ', [size(me)[0]], ` ${size(me)[1]}`], 32),
+        line([[me.wait.p50.toFixed(1)], ' min · ', [size(me)[0]], ` ${size(me)[1]}`]),
       ),
-      line(standing, 32),
+      line(standing),
     ),
   );
 };
@@ -381,7 +366,7 @@ const beforeAfter = (before, after, tight = false, pill) => {
           fontSize: 28,
           opacity: live ? 1 : 0.6,
         },
-        line([[mins.toFixed(1)], ' min'], 28),
+        line([[mins.toFixed(1)], ' min']),
       ),
       box(
         { alignItems: 'baseline', gap: 10, opacity: live ? 1 : 0.6 },
@@ -417,7 +402,7 @@ const beforeAfter = (before, after, tight = false, pill) => {
           border: `2px solid ${C.line}`,
         },
         pill === undefined
-          ? line([[`${times.toFixed(1)}×`], ' faster'], 26)
+          ? line([[`${times.toFixed(1)}×`], ' faster'])
           : text({ fontFamily: 'Plex Mono' }, pill),
       ),
       arrow(52, C.muted),
@@ -446,18 +431,7 @@ const titled = (url, title, words, ...children) =>
       text({ fontFamily: 'Plex Mono', fontSize: 22, color: C.faint }, url),
     ),
     text({ marginTop: 56, fontSize: 68, fontWeight: 500, letterSpacing: -2, lineHeight: 1 }, title),
-    box(
-      {
-        marginTop: 20,
-        fontSize: 30,
-        color: C.muted,
-        width: 940,
-        lineHeight: 1.3,
-        flexWrap: 'wrap',
-        whiteSpace: 'pre',
-      },
-      ...kerned(words, 30, 400),
-    ),
+    box({ marginTop: 20, fontSize: 30, color: C.muted, width: 940, lineHeight: 1.3 }, words),
     ...children,
   );
 
@@ -498,7 +472,7 @@ const howCard = () =>
           box(
             { flexGrow: w, flexBasis: 0, flexDirection: 'column', gap: 4 },
             text({ fontSize: 30, fontWeight: 500 }, name),
-            box({ fontSize: 26 }, line([[String(w)], ' points'], 26)),
+            box({ fontSize: 26 }, line([[String(w)], ' points'])),
           ),
         ),
       ),
@@ -535,7 +509,7 @@ const findingsCard = () => {
         text({ fontSize: 32, fontWeight: 500 }, 'The typical PR waits this long for CI'),
         box(
           { fontSize: 26 },
-          line(['The median p50 wait across ', [String(count)], ' scored repos'], 26),
+          line(['The median p50 wait across ', [String(count)], ' scored repos']),
         ),
       ),
     ),
@@ -559,8 +533,8 @@ const historyCard = (h) =>
       beforeAfter(h.before, h.after, true),
     ),
     footer(
-      line([[String(h.days)], ` ${plural(h.days, 'day')}`], 32),
-      line([[(h.before[1] - h.after[1]).toFixed(1)], ' min saved per PR'], 32),
+      line([[String(h.days)], ` ${plural(h.days, 'day')}`]),
+      line([[(h.before[1] - h.after[1]).toFixed(1)], ' min saved per PR']),
     ),
   );
 
@@ -632,7 +606,6 @@ const compareCard = (repos) => {
               ' than ',
               [short(byWait.at(-1))],
             ],
-        32,
       ),
       null,
     ),
@@ -678,17 +651,7 @@ const skillCard = ([name, words, left, top, turn]) => {
       skillMark(name, 32, hub ? BLUE : C.ink),
       text({ fontSize: 30, fontWeight: 500 }, name),
     ),
-    box(
-      {
-        width: 284,
-        fontSize: 22,
-        lineHeight: 1.35,
-        color: C.muted,
-        flexWrap: 'wrap',
-        whiteSpace: 'pre',
-      },
-      ...kerned(words, 22, 400),
-    ),
+    box({ width: 284, fontSize: 22, lineHeight: 1.35, color: C.muted }, words),
   );
 };
 const skillsCard = () =>
