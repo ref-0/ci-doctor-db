@@ -8,7 +8,14 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
-import { DEFAULT_OUT, noDigest, previousDigest, today, type Digest, type Spread } from './compare.ts';
+import {
+  DEFAULT_OUT,
+  noDigest,
+  previousDigest,
+  today,
+  type Digest,
+  type Spread,
+} from './compare.ts';
 import { DEFAULT_DB } from './db.ts';
 
 export const NARRATIVE_START = '<!-- learn: narrative and proposals start -->';
@@ -17,18 +24,26 @@ export const NARRATIVE_END = '<!-- learn: narrative and proposals end -->';
 const pc = (x: number | null) => (x === null ? 'n/a' : `${Math.round(x * 100)}%`);
 const sp = (s: Spread) => `${s.p10 ?? 'n/a'} / ${s.p50 ?? 'n/a'} / ${s.p90 ?? 'n/a'}`;
 const signed = (x: number) => (x >= 0 ? `+${x}` : `${x}`);
-const delta = (now: number, was: number | undefined) => (was === undefined ? `${now}` : `${now} (${signed(now - was)})`);
+const delta = (now: number, was: number | undefined) =>
+  was === undefined ? `${now}` : `${now} (${signed(now - was)})`;
 const pct = (x: number) => `${x > 0 ? '+' : ''}${Math.round(x * 100)}%`;
 // Text from a report, such as a path, as one table cell: no pipes, backticks or line breaks.
 const cell = (s: string) => s.replace(/[|`\r\n]+/g, ' ');
 const list = (xs: { value: string; n: number }[], limit = 6) =>
-  xs.length ? xs.slice(0, limit).map((x) => `${x.n} × ${x.value}`).join(', ') + (xs.length > limit ? `, and ${xs.length - limit} more` : '') : 'none';
+  xs.length
+    ? xs
+        .slice(0, limit)
+        .map((x) => `${x.n} × ${x.value}`)
+        .join(', ') + (xs.length > limit ? `, and ${xs.length - limit} more` : '')
+    : 'none';
 
 function changed(d: Digest['movers']['rows'][number]['changed']): string {
   const parts: string[] = [];
   for (const [kind, fields] of Object.entries(d)) {
     for (const [k, [a, b]] of Object.entries(fields as Record<string, [unknown, unknown]>)) {
-      parts.push(`${kind === 'practices' ? '' : `${kind}.`}${k} ${JSON.stringify(a)} → ${JSON.stringify(b)}`);
+      parts.push(
+        `${kind === 'practices' ? '' : `${kind}.`}${k} ${JSON.stringify(a)} → ${JSON.stringify(b)}`,
+      );
     }
   }
   return parts.length ? parts.join('; ') : 'nothing recorded changed';
@@ -64,14 +79,24 @@ export function render(d: Digest, prev: Digest | null): string {
     '',
   );
 
-  out.push(`## Since ${prev ? `the ${prev.date} digest` : 'last time'}`, '', ...sinceLast(d, prev), '');
+  out.push(
+    `## Since ${prev ? `the ${prev.date} digest` : 'last time'}`,
+    '',
+    ...sinceLast(d, prev),
+    '',
+  );
 
   out.push('## Health of the probe', '');
   out.push(
     `- **Checks${p.checks.since ? ` since ${p.checks.since}` : ', all so far'}:** ${p.checks.n}. Failed: ${p.checks.failed.n}${p.checks.failed.n ? ` (${list(p.checks.failed.why)})` : ''}. Unscored: ${p.checks.unscored.n}${p.checks.unscored.n ? ` (${list(p.checks.unscored.why)})` : ''}.`,
     `- **Test timings parsed:** ${t.timed} of ${t.n} scored repos (${pc(t.share)}); logs read for ${t.logs_read}.`,
     `  - By test runner: ${t.by_test_runner.map((r) => `${r.value} ${r.timed}/${r.n}`).join(', ')}.`,
-    `  - By language: ${t.by_language.filter((r) => r.n >= 5).map((r) => `${r.value} ${r.timed}/${r.n}`).join(', ') || 'none with 5+ repos'}${t.by_language.some((r) => r.n < 5) ? `; ${t.by_language.filter((r) => r.n < 5).length} languages under 5 repos left out` : ''}.`,
+    `  - By language: ${
+      t.by_language
+        .filter((r) => r.n >= 5)
+        .map((r) => `${r.value} ${r.timed}/${r.n}`)
+        .join(', ') || 'none with 5+ repos'
+    }${t.by_language.some((r) => r.n < 5) ? `; ${t.by_language.filter((r) => r.n < 5).length} languages under 5 repos left out` : ''}.`,
     `- **Runner labels not recognised:** ${p.unrecognised.runner_labels.length ? p.unrecognised.runner_labels.map((r) => `\`${r.label}\` (${r.repos})`).join(', ') : 'none'}.`,
     `- **No test runner detected:** ${p.unrecognised.no_test_runner.n} of ${t.n} scored repos: ${list(p.unrecognised.no_test_runner.by_language)}.`,
     `- **Windows:** ${p.windows.truncated} of ${p.windows.n} hit the 1,000-run cap; ${p.windows.under_3_days} cover under 3 days and ${p.windows.under_1_day} under 1 (days p10 / p50 / p90 ${sp(p.windows.days)}).`,
@@ -89,7 +114,9 @@ export function render(d: Digest, prev: Digest | null): string {
       '| --- | --- | --- | --- | --- |',
     );
     for (const h of d.hints.rows) {
-      out.push(`| ${cell(h.practice)} | ${cell(h.kind)} | ${h.hints} | ${h.repos} | ${h.examples.map((e) => `${e.repo} (\`${cell(e.path)}\`)`).join(', ')} |`);
+      out.push(
+        `| ${cell(h.practice)} | ${cell(h.kind)} | ${h.hints} | ${h.repos} | ${h.examples.map((e) => `${e.repo} (\`${cell(e.path)}\`)`).join(', ')} |`,
+      );
     }
     out.push('');
   }
@@ -109,28 +136,52 @@ export function render(d: Digest, prev: Digest | null): string {
     '',
   );
   if (ranked.length) {
-    out.push('| Cohort | Practice | With: p50 min (n) | Without: p50 min (n) | Ratio |', '| --- | --- | --- | --- | --- |');
-    for (const r of ranked) out.push(`| ${r.size} × ${r.language} (${r.cohort_n}) | ${r.practice} | ${r.with.wait_p50} (${r.with.n}) | ${r.without.wait_p50} (${r.without.n}) | ${r.ratio} |`);
+    out.push(
+      '| Cohort | Practice | With: p50 min (n) | Without: p50 min (n) | Ratio |',
+      '| --- | --- | --- | --- | --- |',
+    );
+    for (const r of ranked)
+      out.push(
+        `| ${r.size} × ${r.language} (${r.cohort_n}) | ${r.practice} | ${r.with.wait_p50} (${r.with.n}) | ${r.without.wait_p50} (${r.without.n}) | ${r.ratio} |`,
+      );
   } else out.push('No cohort has enough repos on both sides yet.');
   out.push('');
 
   out.push('## Movers', '');
   if (d.movers.rows.length) {
     for (const m of d.movers.rows) {
-      out.push(`- **${m.repo}** ${m.from} → ${m.to}: p50 ${m.wait_p50[0]} → ${m.wait_p50[1]} min (${pct(m.change)}), score ${m.score[0]} → ${m.score[1]}. Changed: ${changed(m.changed)}.`);
+      out.push(
+        `- **${m.repo}** ${m.from} → ${m.to}: p50 ${m.wait_p50[0]} → ${m.wait_p50[1]} min (${pct(m.change ?? 0)}), score ${m.score[0]} → ${m.score[1]}. Changed: ${changed(m.changed)}.`,
+      );
     }
   } else out.push(`None: ${d.movers.note}.`);
   out.push('');
 
   out.push('## Cohorts', '');
-  out.push(`${d.cohorts.rows.length} cohorts kept; ${d.cohorts.skipped.cohorts} cohorts (${d.cohorts.skipped.repos} repos) under ${d.cohorts.min_n} skipped. p10 / p50 / p90.`, '');
-  out.push('| Cohort | n | Wait p50 (min) | Score | Job min per merged PR |', '| --- | --- | --- | --- | --- |');
-  for (const c of d.cohorts.rows) out.push(`| ${c.size} × ${c.language} | ${c.n} | ${sp(c.wait_p50)} | ${sp(c.score)} | ${sp(c.job_minutes_per_merged_pr)} |`);
+  out.push(
+    `${d.cohorts.rows.length} cohorts kept; ${d.cohorts.skipped.cohorts} cohorts (${d.cohorts.skipped.repos} repos) under ${d.cohorts.min_n} skipped. p10 / p50 / p90.`,
+    '',
+  );
+  out.push(
+    '| Cohort | n | Wait p50 (min) | Score | Job min per merged PR |',
+    '| --- | --- | --- | --- | --- |',
+  );
+  for (const c of d.cohorts.rows)
+    out.push(
+      `| ${c.size} × ${c.language} | ${c.n} | ${sp(c.wait_p50)} | ${sp(c.score)} | ${sp(c.job_minutes_per_merged_pr)} |`,
+    );
   out.push('');
 
   out.push('## Adoption', '', `${d.adoption.n} rows: ${d.adoption.note}.`, '');
 
-  out.push('## Narrative and proposals', '', NARRATIVE_START, '_The learn job writes here._', NARRATIVE_END, '');
+  out.push(
+    '## Narrative and proposals',
+    '',
+    NARRATIVE_START,
+    '_The learn job writes here._',
+    NARRATIVE_END,
+    '',
+  );
   return out.join('\n');
 }
 
